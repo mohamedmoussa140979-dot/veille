@@ -1,0 +1,743 @@
+{
+ "version": 1,
+ "id": "2026-11-29-matin",
+ "date": "2026-11-29",
+ "edition": "matin",
+ "genere_le": "2026-11-29T10:19:28+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19933.51,
+   "variation_pct": 0.85,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-11-26"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.4013,
+   "variation_pct": 0.12,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-11-26"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 90.84,
+   "variation_pct": 0.22,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-11-27"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 7.0,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-10-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La Bourse de Tunis franchit le seuil des 20 000 points sur une hausse annuelle de 48,7 %, alors que les deux chambres du Parlement tunisien entament l'examen du projet de Loi de finances 2027.",
+   "articles": [
+    "4b3a3f988b4a",
+    "025b186efad9",
+    "6f79732db8b0"
+   ]
+  },
+  {
+   "texte": "Les échanges commerciaux au sein du continent africain ont été multipliés par trois depuis 2020, tandis que la CEEAC enregistre le retrait du Rwanda et transfère sa présidence au Tchad.",
+   "articles": [
+    "959fdf4f2712",
+    "e4316a5543c4",
+    "d8114002b30e"
+   ]
+  },
+  {
+   "texte": "À l'international, la plateforme de cryptoactifs Binance prépare l'arrêt de ses activités en Europe au 31 décembre faute d'agrément réglementaire.",
+   "articles": [
+    "feee3dd6a8c3"
+   ]
+  },
+  {
+   "texte": "Dans le secteur technologique, le projet afro-européen BridgeAI a réuni chercheurs et experts à Sousse pour clôturer ses travaux sur l'IA et l'Internet des objets appliqués à l'agriculture.",
+   "articles": [
+    "014d6727b04f",
+    "eaf9dc33b236"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Examen du projet de Loi de finances 2027 au Parlement",
+     "texte": "L'Assemblée des représentants du peuple et le Conseil national des régions et des districts débutent l'examen conjoint du projet de Loi de finances 2027 le 30 novembre 2026. Le texte traite notamment des volets financiers, fiscaux et d'emploi.",
+     "articles": [
+      "025b186efad9",
+      "6f79732db8b0"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Incertitude sur le projet de Banque postale",
+     "texte": "Des interrogations émergent concernant l'abandon définitif du projet de création d'une banque postale destinée à soutenir l'inclusion financière.",
+     "articles": [
+      "007f440c380e"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Publication de trois accords de financement au JORT",
+     "texte": "Trois textes portant sur des accords de coopération et de financement ont été officiellement publiés au Journal officiel de la République tunisienne.",
+     "articles": [
+      "d2f6e1ad9c04"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Réforme de la réglementation des marchés publics",
+     "texte": "La révision du décret de 2014 sur la commande publique vise à ajuster les délais et à faciliter l'accès des PME aux marchés publics.",
+     "articles": [
+      "ea87eedb683d"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Enjeux de gouvernance des entreprises publiques",
+     "texte": "La restructuration des entreprises publiques tunisiennes en difficulté nécessite d'améliorer leur gouvernance sans que les revendications syndicales ne fassent obstacle aux réformes.",
+     "articles": [
+      "310bf41c2e14"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-11-26",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19933.51,
+      "variation_pct": 0.85,
+      "variation_annee_pct": 48.21,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15294.75,
+      "variation_pct": 1.31,
+      "variation_annee_pct": 58.17,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "ubci",
+      "libelle": "UBCI",
+      "valeur": 44.41,
+      "variation_pct": 4.49,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tjari",
+      "libelle": "ATTIJARI BANK",
+      "valeur": 83.3,
+      "variation_pct": 4.26,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tre",
+      "libelle": "TUNIS RE",
+      "valeur": 8.96,
+      "variation_pct": 3.58,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "bhass",
+      "libelle": "BH ASSURANCE",
+      "valeur": 68.0,
+      "variation_pct": -10.5,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bl",
+      "libelle": "BEST LEASE",
+      "valeur": 2.35,
+      "variation_pct": -4.47,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.3,
+      "variation_pct": -4.41,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Le Tunindex franchit le cap des 20 000 points",
+     "texte": "L'indice principal de la Bourse de Tunis dépasse le seuil des 20 000 points, enregistrant une hausse de 48,7 % sur l'année 2026.",
+     "articles": [
+      "4b3a3f988b4a"
+     ]
+    },
+    {
+     "titre": "Maintien des participations de Tunisie Leasing dans Tuninvest",
+     "texte": "La société Tunisie Leasing et Factoring a renoncé à la cession prévue de sa participation au capital de Tuninvest SICAR.",
+     "articles": [
+      "67ac59746385"
+     ]
+    },
+    {
+     "titre": "Forts volumes d'échange sur le titre BNA",
+     "texte": "La Banque Nationale Agricole a dynamisé le marché boursier avec des transactions atteignant 3,7 millions de dinars.",
+     "articles": [
+      "75b5dbc1a59d"
+     ]
+    },
+    {
+     "titre": "Partenariat sanitaire avec Roche Diagnostics",
+     "texte": "Le ministère de la Santé et Roche Diagnostics s'associent pour renforcer les actions de dépistage précoce en Tunisie.",
+     "articles": [
+      "dc6c365d733d"
+     ]
+    },
+    {
+     "titre": "Vingt ans d'activité pour Blue Fish",
+     "texte": "La société d'entrepreneuriat social Blue Fish, fondée en 2006 par Leila Ben Gacem, célèbre ses vingt années d'engagement au service du patrimoine.",
+     "articles": [
+      "32389f155aa7"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 90.84,
+      "unite": "USD le baril",
+      "variation_pct": 0.22,
+      "au": "2026-11-27",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.491,
+      "unite": "USD par MMBtu",
+      "variation_pct": -4.57,
+      "au": "2026-11-27",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3668.5,
+      "unite": "USD l'once",
+      "variation_pct": 2.91,
+      "au": "2026-11-27",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 591.0,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.6,
+      "au": "2026-11-27",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7297.49,
+      "unite": "points",
+      "variation_pct": 1.6,
+      "au": "2026-11-27",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6089.2,
+      "unite": "points",
+      "variation_pct": 1.24,
+      "au": "2026-11-27",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8156.09,
+      "unite": "points",
+      "variation_pct": 0.58,
+      "au": "2026-11-27",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0939,
+      "unite": "",
+      "variation_pct": -0.33,
+      "au": "2026-11-27",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.4013,
+      "unite": "dinars",
+      "variation_pct": 0.12,
+      "au": "2026-11-26",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.061,
+      "unite": "dinars",
+      "variation_pct": -0.39,
+      "au": "2026-11-26",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Retrait imminent de Binance du marché européen",
+     "texte": "Faute d'agrément réglementaire dans l'Union européenne, la plateforme Binance cesses ses services sur le continent le 31 décembre et facture des frais pour inciter la clôture des comptes.",
+     "articles": [
+      "feee3dd6a8c3"
+     ]
+    },
+    {
+     "titre": "Appel patronal sur les cotisations dans le budget français",
+     "texte": "Près de 300 dirigeants d'entreprise demandent au président français de retirer du budget de la Sécurité sociale 2027 la mesure réduisant les allègements de cotisations patronales sur les bas salaires.",
+     "articles": [
+      "e7b16f0c148a"
+     ]
+    },
+    {
+     "titre": "Règles de remboursement des fraudes bancaires",
+     "texte": "La jurisprudence ajuste les critères de prise en charge des victimes d'escroqueries bancaires selon le statut juridique des opérations contestées.",
+     "articles": [
+      "bafe0a33382a"
+     ]
+    },
+    {
+     "titre": "Allègement des coupes budgétaires des collectivités en France",
+     "texte": "Le Sénat français a voté la réduction de plusieurs milliards d'euros de l'effort financier imposé aux collectivités locales dans le budget 2027.",
+     "articles": [
+      "0cc0611e1a42"
+     ]
+    },
+    {
+     "titre": "Prévision de hausse des prix alimentaires en France",
+     "texte": "Le ministre du Commerce anticipe une augmentation inévitable des prix alimentaires, après une hausse annuelle de 1,3 % en novembre portée par la flambée de 9,4 % des produits frais.",
+     "articles": [
+      "fcbd23d43c90"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Évolution de la présidence et de la composition de la CEEAC",
+     "texte": "La CEEAC a formalisé le retrait du Rwanda et confié sa présidence tournante au Tchad.",
+     "articles": [
+      "e4316a5543c4",
+      "d8114002b30e"
+     ]
+    },
+    {
+     "titre": "Report de la décision sur l'uranium de Tiris en Mauritanie",
+     "texte": "L'arbitrage final concernant l'investissement dans le projet d'uranium de Tiris a été décalé à 2027.",
+     "articles": [
+      "6a0894e03f30"
+     ]
+    },
+    {
+     "titre": "Projet de diversification économique en Libye",
+     "texte": "Un comité prépare une stratégie de sortie de la rente pétrolière en Libye, sans définir d'objectifs chiffrés à ce stade.",
+     "articles": [
+      "85a221c5de94"
+     ]
+    },
+    {
+     "titre": "Expansion de Sonelgaz en Côte d'Ivoire",
+     "texte": "Le groupe public algérien Sonelgaz se positionne sur le marché ivoirien pour exporter son expertise en ingénierie énergétique.",
+     "articles": [
+      "5bf8e537577a"
+     ]
+    },
+    {
+     "titre": "Triplement du commerce intra-africain",
+     "texte": "Les volumes d'échanges commerciaux entre les pays du continent africain ont multiplié par trois depuis l'année 2020.",
+     "articles": [
+      "959fdf4f2712"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Croissance de la fintech transfrontalière 80eight",
+     "texte": "Ancien cabinet de courtage, la société 80eight s'est transformée en fintech de paiements transfrontaliers gérant environ 18 millions de dollars de transactions mensuelles.",
+     "articles": [
+      "0ce13b4b4791"
+     ]
+    },
+    {
+     "titre": "Fin du projet afro-européen BridgeAI",
+     "texte": "Les travaux du consortium BridgeAI se sont achevés à Sousse après trois jours d'échanges sur l'application de l'IA et de l'IoT à l'agriculture méditerranéenne.",
+     "articles": [
+      "014d6727b04f",
+      "eaf9dc33b236"
+     ]
+    },
+    {
+     "titre": "Lauréats de Media Loves Tech 2026 à Tunis",
+     "texte": "L'événement dédié à l'innovation médiatique organisé à Tunis a récompensé les projets TanitBot et 7alazoun pour leurs solutions technologiques.",
+     "articles": [
+      "8ee4a34f5f7e",
+      "b224fc2c1e49"
+     ]
+    },
+    {
+     "titre": "Utilisation d'agents IA acheteurs pour le Black Friday",
+     "texte": "L'édition 2026 du Black Friday illustre l'émergence d'agents dotés d'intelligence artificielle effectuant directement des achats.",
+     "articles": [
+      "5c6563965224"
+     ]
+    },
+    {
+     "titre": "Organisation des IPDAYS 2026 sur le financement des startups",
+     "texte": "L'événement IPDAYS 2026 s'est tenu autour des méthodologies de présentation et des mécanismes de persuasion des investisseurs.",
+     "articles": [
+      "192ebd6b17ed"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "007f440c380e": {
+   "titre": "Inclusion financière : Le projet de banque postale serait définitivement enterré ?",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/28/577798/inclusion-financiere-le-projet-de-banque-postale-serait-definitivement-enterre/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "014d6727b04f": {
+   "titre": "BridgeAI : l’IA et l’Internet des objets au service de l’agriculture méditerranéenne",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/bridgeai-lia-et-linternet-des-objets-au-service-de-lagriculture-mediterraneenne/",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T09:51:31+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "025b186efad9": {
+   "titre": "PLF 2027 : financement, fiscalité, emploi… Ce que prévoit le budget tunisien",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/28/578216/plf-2027-financement-fiscalite-emploi-ce-que-prevoit-le-budget-tunisien/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0cc0611e1a42": {
+   "titre": "Budget 2027 : le Sénat réduit de plusieurs milliards d’euros l’effort demandé aux collectivités locales",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales_6816154_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T00:59:57+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "0ce13b4b4791": {
+   "titre": "Comment deux frères ont transformé une société de courtage en une fintech de paiements transfrontaliers",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/11/28/80eight-day-1-1000/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/11/28/80eight-day-1-1000/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-11-28T11:42:24+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "How two brothers turned a brokerage business into a cross-border payments fintech"
+  },
+  "192ebd6b17ed": {
+   "titre": "IPDAYS 2026: Du pitch au financement, les clés pour convaincre les investisseurs",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/11/28/ipdays-2026-du-pitch-au-financement-les-cles-pour-convaincre-les-investisseurs/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "310bf41c2e14": {
+   "titre": "Réforme des entreprises publiques en Tunisie | Droits sociaux, gouvernance et performance",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/11/28/reforme-des-entreprises-publiques-en-tunisie-droits-sociaux-gouvernance-et-performance/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T12:01:44+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "32389f155aa7": {
+   "titre": "Blue Fish et Leila Ben Gacem fêtent 20 ans d’entrepreneuriat social",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/11/28/blue-fish-et-leila-ben-gacem-fetent-20-ans-dentrepreneuriat-social/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T10:27:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4b3a3f988b4a": {
+   "titre": "Bourse de Tunis : le Tunindex franchit les 20 000 points et gagne 48,7 % en 2026",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/28/578185/bourse-de-tunis-le-tunindex-franchit-les-20-000-points-et-gagne-487-en-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5bf8e537577a": {
+   "titre": "Sonelgaz en Côte d’Ivoire : l’Algérie mise sur l’exportation de son ingénierie énergétique",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/27/578195/sonelgaz-en-cote-divoire-lalgerie-mise-sur-lexportation-de-son-ingenierie-energetique/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5c6563965224": {
+   "titre": "Black Friday 2026 : quand les agents IA deviennent eux-mêmes des acheteurs",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/28/578222/black-friday-2026-quand-les-agents-ia-deviennent-eux-memes-des-acheteurs/",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T09:00:46.174095+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "67ac59746385": {
+   "titre": "Tunisie Leasing et Factoring renonce à céder sa participation dans Tuninvest SICAR",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/11/28/tunisie-leasing-et-factoring-renonce-a-ceder-sa-participation-dans-tuninvest-sicar/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6a0894e03f30": {
+   "titre": "Mauritanie ! Uranium de Tiris : la décision finale d’investissement glisse vers 2027",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/27/578197/mauritanie-uranium-de-tiris-la-decision-finale-dinvestissement-glisse-vers-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6f79732db8b0": {
+   "titre": "Loi de finances 2027 : les deux chambres du Parlement entament l’examen du texte lundi",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/11/28/loi-de-finances-2027-les-deux-chambres-du-parlement-entament-lexamen-du-texte-lundi/1431204/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T14:19:19+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "75b5dbc1a59d": {
+   "titre": "Bourse de Tunis : BNA dynamise les échanges avec 3,7 MD de capitaux",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/28/578189/bourse-de-tunis-bna-dynamise-les-echanges-avec-37-md-de-capitaux/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "85a221c5de94": {
+   "titre": "Libye – Diversification : un comité prépare la sortie du modèle rentier, sans objectifs chiffrés",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/27/578196/libye-diversification-un-comite-prepare-la-sortie-du-modele-rentier-sans-objectifs-chiffres/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8ee4a34f5f7e": {
+   "titre": "Media Loves Tech 2026 : l’innovation médiatique à l’honneur à Tunis",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/28/578203/media-loves-tech-2026-linnovation-mediatique-a-lhonneur-a-tunis/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "959fdf4f2712": {
+   "titre": "126 Economie Économie : les échanges commerciaux entre les pays africains ont triplé depuis 2020",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/economie-les-echanges-commerciaux-entre-les-pays-africains-ont-triple-depuis-2020/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b224fc2c1e49": {
+   "titre": "Protéger les journalistes, défier le scroll: TanitBot et 7alazoun sacrés à Media Loves Tech 2026",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/11/28/proteger-les-journalistes-defier-le-scroll-tanitbot-et-7alazoun-sacres-a-media-loves-tech-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bafe0a33382a": {
+   "titre": "Arnaques bancaires : à quelles conditions les victimes sont-elles remboursées ?",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/argent/article/2026/11/29/arnaques-bancaires-a-quelles-conditions-les-victimes-sont-elles-remboursees_6816238_1657007.html",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T06:00:32+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "d2f6e1ad9c04": {
+   "titre": "Tunisie : trois accords de coopération et de financement publiés au JORT",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/28/578205/tunisie-trois-accords-de-cooperation-et-de-financement-publies-au-jort/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d8114002b30e": {
+   "titre": "La CEEAC prend officiellement acte du retrait du Rwanda",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1866619/politique/la-ceeac-prend-officiellement-acte-du-retrait-du-rwanda/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T11:22:09+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "dc6c365d733d": {
+   "titre": "Tunisie : Roche Diagnostics et le ministère de la Santé misent sur le dépistage précoce",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/28/578208/tunisie-roche-diagnostics-et-le-ministere-de-la-sante-misent-sur-le-depistage-precoce/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e4316a5543c4": {
+   "titre": "La CEEAC prend acte du retrait du Rwanda et confie sa présidence tournante au Tchad",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20855312-la-ceeac-prend-acte",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e7b16f0c148a": {
+   "titre": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T09:30:24+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "ea87eedb683d": {
+   "titre": "Marchés publics : la réforme du décret de 2014 à l’épreuve des délais et de l’accès des PME",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/27/578194/marches-publics-la-reforme-du-decret-de-2014-a-lepreuve-des-delais-et-de-lacces-des-pme/",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T17:54:42.713418+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eaf9dc33b236": {
+   "titre": "BridgeAI : l’IA et l’Internet des objets au service de l’agriculture méditerranéenne",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Régions/20855966-bridgeai-l-ia-et",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T09:00:46.174095+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fcbd23d43c90": {
+   "titre": "Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T23:52:29+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "feee3dd6a8c3": {
+   "titre": "Binance, géant mondial des cryptomonnaies, prépare sa sortie de l’Europe, faute de visa des régulateurs",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/28/binance-geant-mondial-des-cryptomonnaies-prepare-sa-sortie-de-l-europe-faute-de-visa-des-regulateurs_6816107_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T14:00:12+01:00",
+   "langue": "fr",
+   "payant": true
+  }
+ }
+}
