@@ -857,3 +857,8 @@
 {"t": "2026-11-29T18:56:30.385141+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "GET www.lapresse.tn : ConnectionError: HTTPSConnectionPool(host='www.lapresse.tn', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.lapresse.tn", "ctx": {"source": "la-presse"}}
 {"t": "2026-11-29T18:56:36.547232+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
 {"t": "2026-11-29T18:58:22.038083+01:00", "niveau": "info", "code": "collecte_terminee", "message": "78 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "48", "sources_en_erreur": "1", "lus": "2047", "rejetes": "16", "resolutions": "27", "resolutions_echec": "0"}}
+{"t": "2026-11-29T19:11:48.902466+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-11-29T19:12:48.894943+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-11-29T19:14:02.116709+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-11-29T19:14:58.672620+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-11-29T19:15:01.932667+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 0, \"gdelt\": 4, \"flux\": 0}", "ctx": {}}
