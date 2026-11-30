@@ -1,0 +1,698 @@
+{
+ "version": 1,
+ "id": "2026-11-30-matin",
+ "date": "2026-11-30",
+ "edition": "matin",
+ "genere_le": "2026-11-30T09:13:46+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19933.51,
+   "variation_pct": 0.85,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-11-26"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.4013,
+   "variation_pct": 0.12,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-11-26"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 91.67,
+   "variation_pct": 0.91,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-11-30"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 7.0,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-10-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La BCT appelle les banques à réorienter leur liquidité vers le soutien au tissu productif, tandis que l'examen du projet de budget 2027 est marqué par plusieurs amendements et décalages d'échéances.",
+   "articles": [
+    "f15e07775408",
+    "536bc6653215",
+    "42a5e06f0628",
+    "555da3205449",
+    "b1fcead859c1"
+   ]
+  },
+  {
+   "texte": "La Banque africaine de développement accorde un prêt de 71 millions d'euros pour moderniser l'assainissement et le traitement des eaux à Monastir.",
+   "articles": [
+    "bfb167f56245",
+    "b0184d709afc",
+    "2aa20a960b93",
+    "70ab6927dee2"
+   ]
+  },
+  {
+   "texte": "À l'international, l'OPEP+ reporte la révision de ses quotas d'extraction de pétrole en raison d'incertitudes sur le marché et de divergences internes.",
+   "articles": [
+    "d67df3126c16",
+    "8ff63353d1c1"
+   ]
+  },
+  {
+   "texte": "Dans le secteur technologique, la fintech Ziina boucle une levée de fonds de 52 millions de dollars, tandis que l'expansion des centres de données pour l'IA crée des tensions énergétiques.",
+   "articles": [
+    "6d27112e1213",
+    "5acac7871f0a"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Appel de la BCT pour un meilleur financement de l'économie",
+     "texte": "Le gouverneur de la Banque centrale de Tunisie s'est réuni avec les dirigeants bancaires pour les inciter à soutenir l'investissement et les entreprises. La BCT note une hausse de la liquidité du secteur bancaire malgré la baisse de régime de l'activité économique.",
+     "articles": [
+      "f15e07775408",
+      "536bc6653215"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Amendements et reports d'échéances dans le PLF 2027",
+     "texte": "Les commissions des finances ont introduit des reports de délais et la prorogation d'amnisties au sein du projet de loi de finances 2027. Ces arbitrages interviennent malgré les alertes répétées du ministère des Finances sur les risques de ces reconductions.",
+     "articles": [
+      "42a5e06f0628",
+      "555da3205449"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Ajustements de plusieurs mesures fiscales du projet de budget 2027",
+     "texte": "Cinq dispositions initiales du projet de loi de finances 2027 n'ont pas été retenues par les commissions parlementaires. Le texte amendé retire notamment des alourdissements fiscaux prévus sur les jeux et l'alcool ainsi qu'une baisse de droits sur les équipements solaires.",
+     "articles": [
+      "b1fcead859c1"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Prêt de 71 millions d'euros de la BAD pour l'assainissement à Monastir",
+     "texte": "La Banque africaine de développement a approuvé un financement de 71 millions d'euros en faveur de la Tunisie. Ce prêt servira à la construction d'un complexe de traitement et de valorisation des eaux usées à Monastir-Nord.",
+     "articles": [
+      "bfb167f56245",
+      "b0184d709afc",
+      "2aa20a960b93",
+      "70ab6927dee2"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Inquiétudes sur l'approvisionnement électrique durant l'été",
+     "texte": "Des craintes émergent quant à la capacité du réseau électrique tunisien à éviter des délestages lors des pics de consommation estivaux, alors que d'autres pays renforcent leurs capacités de production.",
+     "articles": [
+      "0d5c8a9b50ed"
+     ],
+     "rubrique": "presse",
+     "impact_menage": "Risques de interruptions temporaires d'électricité pendant les fortes chaleurs estivales."
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-11-26",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19933.51,
+      "variation_pct": 0.85,
+      "variation_annee_pct": 48.21,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15294.75,
+      "variation_pct": 1.31,
+      "variation_annee_pct": 58.17,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "ubci",
+      "libelle": "UBCI",
+      "valeur": 44.41,
+      "variation_pct": 4.49,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tjari",
+      "libelle": "ATTIJARI BANK",
+      "valeur": 83.3,
+      "variation_pct": 4.26,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tre",
+      "libelle": "TUNIS RE",
+      "valeur": 8.96,
+      "variation_pct": 3.58,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "bhass",
+      "libelle": "BH ASSURANCE",
+      "valeur": 68.0,
+      "variation_pct": -10.5,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bl",
+      "libelle": "BEST LEASE",
+      "valeur": 2.35,
+      "variation_pct": -4.47,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.3,
+      "variation_pct": -4.41,
+      "au": "2026-11-26",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": []
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 91.67,
+      "unite": "USD le baril",
+      "variation_pct": 0.91,
+      "au": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.451,
+      "unite": "USD par MMBtu",
+      "variation_pct": -1.15,
+      "au": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3686.7,
+      "unite": "USD l'once",
+      "variation_pct": 0.5,
+      "au": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 601.25,
+      "unite": "cents le boisseau",
+      "variation_pct": 1.73,
+      "au": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7297.49,
+      "unite": "points",
+      "variation_pct": 1.6,
+      "au": "2026-11-27",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6089.2,
+      "unite": "points",
+      "variation_pct": 1.24,
+      "au": "2026-11-27",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8156.09,
+      "unite": "points",
+      "variation_pct": 0.0,
+      "au": "2026-11-27",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0921,
+      "unite": "",
+      "variation_pct": -0.16,
+      "au": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.4013,
+      "unite": "dinars",
+      "variation_pct": 0.12,
+      "au": "2026-11-26",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.061,
+      "unite": "dinars",
+      "variation_pct": -0.39,
+      "au": "2026-11-26",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "L'OPEP+ ajourne ses décisions sur les quotas de production pétrolière",
+     "texte": "Les pays membres de l'alliance OPEP+ ont reporté l'ajustement de leurs niveaux de référence de production pétrolière. Le groupe met en avant le contexte d'incertitude économique et des désaccords internes sur les capacités d'extraction.",
+     "articles": [
+      "d67df3126c16",
+      "8ff63353d1c1"
+     ]
+    },
+    {
+     "titre": "Tensions à l'ouverture des négociations commerciales agroalimentaires",
+     "texte": "Les négociations annuelles entre distributeurs et industriels de l'agroalimentaire s'engagent dans un climat d'incertitude pour le revenu agricole. Les professionnels anticipent des répercussions à la hausse sur les prix de détail à compter de mars 2027.",
+     "articles": [
+      "f09bde38fada",
+      "e0385adf3bb3"
+     ]
+    },
+    {
+     "titre": "Recherche de rendement immédiat dans l'industrie minière",
+     "texte": "D'après l'étude annuelle du cabinet EY, les grandes compagnies minières orientent leurs capitaux vers la rentabilité des exploitations existantes plutôt que vers le lancement de projets d'exploration à long terme.",
+     "articles": [
+      "caf50166936f"
+     ]
+    },
+    {
+     "titre": "Repli de la devise européenne sur les marchés des changes",
+     "texte": "L'euro s'est déprécié pour s'établir à des niveaux proches de ses plus bas cours observés depuis le printemps 2025.",
+     "articles": [
+      "07326f5b40a3"
+     ]
+    },
+    {
+     "titre": "Moindre progression des ventes au détail en Allemagne",
+     "texte": "Le secteur de la vente au détail allemand a enregistré des chiffres de croissance inférieurs aux attentes au terme du mois d'octobre.",
+     "articles": [
+      "a8d8dbc190f8"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Progression des entreprises turques sur le continent africain",
+     "texte": "Les acteurs économiques turcs consolident leurs positions en Afrique, en ciblant particulièrement les marchés des infrastructures, de la santé et des équipements de défense.",
+     "articles": [
+      "cfe6e68e9f3c"
+     ]
+    },
+    {
+     "titre": "ArcelorMittal cède sa filiale en Afrique du Sud",
+     "texte": "Le groupe ArcelorMittal a conclu un accord visant à transférer le contrôle opérationnel de sa filiale sud-africaine à l'Industrial Development Corporation.",
+     "articles": [
+      "034617d85e96"
+     ]
+    },
+    {
+     "titre": "Rivalités économiques et politiques des pays du Golfe au Maghreb",
+     "texte": "La zone maghrébine suscite des compétitions d'influence et d'investissements croissantes entre les différentes monarchies du Golfe.",
+     "articles": [
+      "acab0916ff4b"
+     ]
+    },
+    {
+     "titre": "Sanctions nigériennes visant des sociétés pétrolières chinoises",
+     "texte": "Les autorités du Niger ont infligé des sanctions administratives et réglementaires à l'encontre de trois entreprises chinoises opérant dans le secteur pétrolier local.",
+     "articles": [
+      "e63d1a38e257"
+     ]
+    },
+    {
+     "titre": "Yango accélère son déploiement en Afrique",
+     "texte": "À la suite de la fin des opérations d'Uber dans certaines zones du continent, la plateforme Yango renforce sa stratégie d'expansion dans le secteur de la mobilité urbaine.",
+     "articles": [
+      "c03496f55150"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Levée de 52 millions de dollars pour la fintech Ziina",
+     "texte": "La plateforme de services financiers Ziina a clôturé une levée de fonds en Série B de 52 millions de dollars pour accompagner la forte croissance de ses revenus récurrents.",
+     "articles": [
+      "6d27112e1213"
+     ]
+    },
+    {
+     "titre": "Acquisitions et développements dans les télécoms régionaux",
+     "texte": "Le groupe iOCO réalise sa troisième opération de croissance externe, tandis que l'opérateur Mauritel s'équipe d'un nouveau centre de supervision de son réseau.",
+     "articles": [
+      "2f4c198532b4"
+     ]
+    },
+    {
+     "titre": "Pression énergétique des data centers d'IA en Île-de-France",
+     "texte": "Une étude de l'Institut Paris Région souligne les contraintes environnementales et la très forte hausse des besoins électriques engendrées par l'installation des centres de données dédiés à l'intelligence artificielle.",
+     "articles": [
+      "5acac7871f0a"
+     ]
+    },
+    {
+     "titre": "Interruption de services publics britanniques après une cyberattaque",
+     "texte": "Une attaque informatique survenue au Royaume-Uni a entraîné plus de 48 heures de dysfonctionnements dans la distribution de certaines prestations sociales et aides à la retraite.",
+     "articles": [
+      "626bf99727c3"
+     ]
+    },
+    {
+     "titre": "Projet d'infrastructures de données pour l'IA au Kenya par Vodacom",
+     "texte": "Vodacom étudie le développement de centres de données consacrés à l'IA au Kenya, tout en évaluant la viabilité financière et le niveau de demande du marché local.",
+     "articles": [
+      "8f811f4b39f9"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "034617d85e96": {
+   "titre": "ArcelorMittal va céder le contrôle de sa filiale sud-africaine à IDC",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20859727-arcelormittal-va",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T07:52:55.001821+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "07326f5b40a3": {
+   "titre": "64 Actualités L’euro proche de ses plus bas niveaux depuis avril 2025 après la victoire de la... Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/leuro-proche-de-ses-plus-bas-niveaux-depuis-avril-2025-apres-la-victoire-de-la-droite-en-espagne/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T07:52:55.001821+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0d5c8a9b50ed": {
+   "titre": "Électricité : l’Australie partage son abondance, le Maroc accélère, la Tunisie redoute un nouvel été de délestages",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/29/578219/electricite-laustralie-partage-son-abondance-le-maroc-accelere-la-tunisie-redoute-un-nouvel-ete-de-delestages/",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T17:55:41.844010+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2aa20a960b93": {
+   "titre": "La BAD accorde un prêt de 71 millions d’euros pour la réalisation d’un complexe de traitement des eaux usées à Monastir-Nord",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20857880-la-bad-accorde-un",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T17:55:41.844010+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2f4c198532b4": {
+   "titre": "TechCabal Daily – iOCO réussit un coup du chapeau",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/11/30/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-ioco-scores-a-hat-trick/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/11/30/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-ioco-scores-a-hat-trick/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-11-30T07:12:54+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "👨🏿‍🚀TechCabal Daily – iOCO scores a hat-trick"
+  },
+  "42a5e06f0628": {
+   "titre": "PLF 2027, le budget des reports en série",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/plf-2027-le-budget-des-reports-en-serie/",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T15:29:30+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "536bc6653215": {
+   "titre": "BCT : La liquidité abonde, Nouri invoque « la raison d’État »",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/bct-la-liquidite-abonde-nouri-invoque-la-raison-detat/",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T15:31:11+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "555da3205449": {
+   "titre": "Trop-plein de chiffres et trop peu de sens pour le Tunisien lambda",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/trop-plein-de-chiffres-et-trop-peu-de-sens-pour-le-tunisien-lambda/",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T15:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5acac7871f0a": {
+   "titre": "IA : comment l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T06:00:29+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "626bf99727c3": {
+   "titre": "120 Tech & Net Cyberattaque au Royaume-Uni : après plus de 48 heures, des services de retraite et d’aides... Il y a 6 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/royaume-uni-cyberattaque-dwp-retraites-prestations-sociales-novembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T17:55:41.844010+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6d27112e1213": {
+   "titre": "Ziina lève 52 millions de dollars en Série B après avoir multiplié par 18 ses revenus récurrents",
+   "source": "Wamda",
+   "url": "https://www.wamda.com/2026/11/ziina-raises-52-million-series-b-growing-recurring-revenue-18-fold",
+   "url_traduite": "https://www-wamda-com.translate.goog/2026/11/ziina-raises-52-million-series-b-growing-recurring-revenue-18-fold?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-11-30T09:44:55+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Ziina raises $52 million Series B after growing recurring revenue 18-fold"
+  },
+  "70ab6927dee2": {
+   "titre": "Monastir : la BAD mobilise 71 millions d’euros pour traiter et valoriser les eaux usées",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/11/29/monastir-la-bad-mobilise-71-millions-deuros-pour-traiter-et-valoriser-les-eaux-usees/1431248/",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T16:44:08+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8f811f4b39f9": {
+   "titre": "The Next Wave : Vodacom veut bâtir l'infrastructure IA du Kenya, mais qui va payer ?",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/11/29/the-next-wave-vodacom-wants-to-build-kenyas-ai-infrastructure-who-will-pay-for-it/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/11/29/the-next-wave-vodacom-wants-to-build-kenyas-ai-infrastructure-who-will-pay-for-it/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-11-29T15:19:48+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?"
+  },
+  "8ff63353d1c1": {
+   "titre": "L’OPEP+, en proie à des divisions internes, reporte sa décision sur les quotas de production de pétrole",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/29/l-opep-en-proie-a-des-divisions-internes-reporte-sa-decision-sur-les-quotas-de-production-de-petrole_6816382_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T20:11:09+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "a8d8dbc190f8": {
+   "titre": "Allemagne-Les ventes au détail progressent moins que prévu en octobre",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20859685-allemagne-les",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T07:52:55.001821+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "acab0916ff4b": {
+   "titre": "Le Maghreb, nouvelle frontière des rivalités entre les monarchies du Golfe",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1864008/politique/le-maghreb-nouvelle-frontiere-des-rivalites-entre-les-monarchies-du-golfe/",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T17:08:05+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "b0184d709afc": {
+   "titre": "62 Actualités La BAD mobilise 71 millions d’euros pour moderniser le système d’assainissement à Monastir Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/la-bad-mobilise-71-millions-deuros-pour-moderniser-le-systeme-dassainissement-a-monastir/",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T17:55:41.844010+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b1fcead859c1": {
+   "titre": "PLF 2027 : Le fisc plus d’une fois recalé",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/plf-2027-le-fisc-plus-dune-fois-recale/",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T10:52:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bfb167f56245": {
+   "titre": "La BAD accorde un prêt de 71 millions d’euros pour la réalisation d’un complexe de traitement des eaux usées à Monastir-Nord",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-bad-accorde-un-pret-de-71-millions-deuros-pour-la-realisation-dun-complexe-de-traitement-des-eaux-usees-a-monastir-nord/",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T18:26:11+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c03496f55150": {
+   "titre": "Après le retrait d’Uber, Yango redouble d’ambitions sur le continent",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1865878/economie-entreprises/apres-le-retrait-duber-yango-redouble-dambitions-sur-le-continent/",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T10:03:12+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "caf50166936f": {
+   "titre": "Soumis à des risques inédits, les grands groupes miniers privilégient la rentabilité aux nouveaux projets",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/30/soumis-a-des-risques-inedits-les-grands-groupes-miniers-privilegient-la-rentabilite-aux-nouveaux-projets_6816604_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T08:00:13+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "cfe6e68e9f3c": {
+   "titre": "BTP, santé, défense : comment la Turquie déploie ses champions en Afrique",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1858548/economie-entreprises/btp-sante-defense-comment-la-turquie-deploie-ses-champions-en-afrique/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T08:07:40+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "d67df3126c16": {
+   "titre": "L’OPEP+ reporte l’application des niveaux de production de référence",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/lopep-reporte-lapplication-des-niveaux-de-production-de-reference/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T08:46:33+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e0385adf3bb3": {
+   "titre": "Le monde agricole cherche à peser dans les négociations entre distributeurs et industriels : « Nous voulons savoir qui nous ment le plus »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/29/le-monde-agricole-cherche-a-peser-dans-les-negociations-entre-distributeurs-et-industriels-nous-voulons-savoir-qui-nous-ment-le-plus_6816341_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T14:00:04+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "e63d1a38e257": {
+   "titre": "Pétrole au Niger : série de sanctions contre trois sociétés chinoises",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1866631/economie-entreprises/petrole-au-niger-serie-de-sanctions-contre-trois-societes-chinoises/",
+   "url_traduite": null,
+   "publie_le": "2026-11-29T11:41:12+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "f09bde38fada": {
+   "titre": "Les négociations commerciales sur les prix alimentaires s’ouvrent en pleines crises du pouvoir d’achat et du monde agricole",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T05:30:02+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "f15e07775408": {
+   "titre": "Le gouverneur de la BCT appelle les banques à mieux financer l'investissement et le tissu productif",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/le-gouverneur-de-la-bct-appelle-les-banques-a-mieux-financer-l-investissement-et-le-tissu-productif_66014",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T08:21:04+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
