@@ -1,0 +1,1154 @@
+{
+ "version": 1,
+ "id": "2026-11-30-soir",
+ "date": "2026-11-30",
+ "edition": "soir",
+ "genere_le": "2026-11-30T19:21:39+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 20005.39,
+   "variation_pct": 0.36,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-11-27"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.4013,
+   "variation_pct": 0.12,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-11-26"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 88.54,
+   "variation_pct": 0.56,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-11-30"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 7.0,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-10-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Les débats sur le projet de loi de finances 2027 se poursuivent au Parlement tunisien, au moment où la Banque centrale invite le secteur bancaire à réorienter ses financements vers l'investissement productif.",
+   "articles": [
+    "0a8177eb27f3",
+    "d406dd2bee29",
+    "56d36f537f2b",
+    "483e9bf54068",
+    "9854f0f6238e",
+    "df48d9c0ca6e",
+    "dea6ed7981c8",
+    "9877ded17568",
+    "7c241061ba17",
+    "b26519c0e29d",
+    "a5cdf3cf5834",
+    "ebcde70c6a66",
+    "f85a73e3397c",
+    "1ee1bd764193",
+    "6644d54f37b8",
+    "bb3cde551f4c",
+    "4139eae73dae",
+    "85e505455a9a",
+    "23e441a199ae",
+    "21234c3f35bf",
+    "7ca191a57aad",
+    "60c79a249bc6",
+    "a06815908f7d",
+    "b06c149c5792"
+   ]
+  },
+  {
+   "texte": "La Banque africaine de développement accorde un prêt de 71 millions d'euros à la Tunisie pour moderniser les infrastructures d'assainissement de la région de Monastir.",
+   "articles": [
+    "363fc14727c8",
+    "7bd5c1440701",
+    "5251718a71fa",
+    "3da7d37915a9",
+    "8c0eb1dbf798",
+    "962bed672263"
+   ]
+  },
+  {
+   "texte": "Le secteur privé tunisien affiche des fragilités marquées, illustrées par l'arrêt de production chez Sitex et les incertitudes sur la poursuite d'activité de Tunisair.",
+   "articles": [
+    "42f5d8910b20",
+    "a8fcf7c0e8ed",
+    "857fa9c3daaf",
+    "44b983890f39",
+    "248274244e1f",
+    "23f189b7145f"
+   ]
+  },
+  {
+   "texte": "Les organismes sociaux tunisiens font face à de vives inquiétudes financières, alors que le taux moyen du marché monétaire se maintient à 6,99 % pour le mois de novembre.",
+   "articles": [
+    "4c202b50a366",
+    "e02ccbe77513",
+    "dcea87220732",
+    "a67bf5c5bcb1",
+    "eb291aa27c8d"
+   ]
+  },
+  {
+   "texte": "Face à des cyberattaques par essaims d'agents ciblant ses banques, la Banque du Ghana restreint temporairement les retraits de fonds.",
+   "articles": [
+    "13bd82736006",
+    "d14d06b3acbb"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Débats parlementaires autour du projet de loi de finances 2027",
+     "texte": "L'Assemblée des représentants du peuple et le Conseil national des régions ont entamé la discussion détaillée du projet de budget de l'État pour 2027, évalué à 82 402 millions de dinars. Les élus insistent sur l'urgence de stimuler l'investissement, de contenir l'endettement public et de réformer le système fiscal.",
+     "articles": [
+      "0a8177eb27f3",
+      "d406dd2bee29",
+      "56d36f537f2b",
+      "483e9bf54068",
+      "9854f0f6238e",
+      "df48d9c0ca6e",
+      "dea6ed7981c8",
+      "b26519c0e29d",
+      "a5cdf3cf5834",
+      "ebcde70c6a66",
+      "1ee1bd764193",
+      "6644d54f37b8",
+      "bb3cde551f4c",
+      "85e505455a9a",
+      "23e441a199ae",
+      "21234c3f35bf",
+      "7ca191a57aad",
+      "60c79a249bc6",
+      "b06c149c5792"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Financement de 71 millions d'euros de la BAD pour Monastir",
+     "texte": "La Banque africaine de développement a validé un prêt de 71 millions d'euros en faveur de la Tunisie. Cette enveloppe permettra de construire un complexe d'épuration et de réutilisation des eaux usées dans le nord de Monastir.",
+     "articles": [
+      "363fc14727c8",
+      "7bd5c1440701",
+      "5251718a71fa",
+      "3da7d37915a9",
+      "8c0eb1dbf798",
+      "962bed672263"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "La BCT exhorte les banques à soutenir l'investissement et les PME",
+     "texte": "Le gouverneur de la Banque centrale de Tunisie appelle les établissements bancaires du pays à canaliser davantage leurs liquidités vers l'économie réelle. L'accent doit être mis prioritairement sur l'agriculture, les petites et moyennes entreprises ainsi que les projets d'investissement.",
+     "articles": [
+      "9877ded17568",
+      "7c241061ba17",
+      "f85a73e3397c",
+      "4139eae73dae",
+      "a06815908f7d"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Déficits critiques de la CNRPS et créances record de la CNAM",
+     "texte": "Le ministère des Finances a alerté les commissions parlementaires sur la cessation de paiements constatée à la CNRPS et les créances supérieures à 12 milliards de dinars accumulées par la CNAM. Parallèlement, la CNAM rappelle la clôture du délai pour la modification du médecin de famille.",
+     "articles": [
+      "e02ccbe77513",
+      "dcea87220732",
+      "a67bf5c5bcb1",
+      "eb291aa27c8d"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Stabilité du TMM au mois de novembre",
+     "texte": "La Banque centrale de Tunisie signale que le taux moyen du marché monétaire s'est établi à 6,99 % au terme du mois de novembre.",
+     "articles": [
+      "4c202b50a366"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "TMM à 6,99 % : maintien des coûts de remboursement pour les ménages détenant des emprunts bancaires à taux variable."
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-11-27",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 20005.39,
+      "variation_pct": 0.36,
+      "variation_annee_pct": 48.74,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15404.94,
+      "variation_pct": 0.72,
+      "variation_annee_pct": 59.31,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "umed",
+      "libelle": "UNIMED",
+      "valeur": 8.7,
+      "variation_pct": 4.44,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bnass",
+      "libelle": "BNA ASSURANCES",
+      "valeur": 4.07,
+      "variation_pct": 3.56,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "ubci",
+      "libelle": "UBCI",
+      "valeur": 45.9,
+      "variation_pct": 3.36,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 10.55,
+      "variation_pct": -16.53,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 5.49,
+      "variation_pct": -4.19,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tinv",
+      "libelle": "TUNINVEST - SICAR",
+      "valeur": 46.02,
+      "variation_pct": -3.62,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Suspension des activités et incertitudes financières chez Sitex",
+     "texte": "Le Conseil du marché financier confirme l'interruption des opérations industrielles de Sitex en raison de lourdes contraintes de liquidité. Le groupe reste dans l'attente du déploiement d'un plan de restructuration financière estimé à 20 millions de dinars.",
+     "articles": [
+      "42f5d8910b20",
+      "a8fcf7c0e8ed",
+      "857fa9c3daaf",
+      "44b983890f39",
+      "23f189b7145f"
+     ]
+    },
+    {
+     "titre": "Tunisair consulte à nouveau ses actionnaires sur la continuité d'exploitation",
+     "texte": "Le transporteur aérien national Tunisair va soumettre une nouvelle fois la question du maintien de ses activités et de sa pérennité au vote de ses actionnaires lors d'une assemblée générale.",
+     "articles": [
+      "248274244e1f"
+     ]
+    },
+    {
+     "titre": "Pénurie de main-d'œuvre dans le secteur textile tunisien",
+     "texte": "Malgré la reprise des carnets de commandes à l'export, les industriels tunisiens du textile subissent un manque important de personnel. Ce déficit de compétence entrave l'exploitation des capacités de production disponibles.",
+     "articles": [
+      "fa2f1755eed0",
+      "c1da0dac4de1"
+     ]
+    },
+    {
+     "titre": "Opération de bloc enregistrée sur Délice Holding",
+     "texte": "La Bourse de Tunis a enregistré le dénouement d'une transaction de bloc significative portant sur le titre Délice Holding.",
+     "articles": [
+      "261235691524"
+     ]
+    },
+    {
+     "titre": "Intérêt allemand pour la modernisation ferroviaire en Tunisie",
+     "texte": "Un acteur industriel allemand étudie des opportunités de positionnement pour participer au renouvellement et à l'extension des réseaux de transport ferroviaire tunisiens.",
+     "articles": [
+      "6929f939aee9"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 88.54,
+      "unite": "USD le baril",
+      "variation_pct": 0.56,
+      "au": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.384,
+      "unite": "USD par MMBtu",
+      "variation_pct": -3.07,
+      "au": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3662.6,
+      "unite": "USD l'once",
+      "variation_pct": -0.16,
+      "au": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 589.25,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.3,
+      "au": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7364.47,
+      "unite": "points",
+      "variation_pct": 0.92,
+      "au": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6092.09,
+      "unite": "points",
+      "variation_pct": 0.05,
+      "au": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8150.11,
+      "unite": "points",
+      "variation_pct": -0.07,
+      "au": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0887,
+      "unite": "",
+      "variation_pct": -0.48,
+      "au": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.4013,
+      "unite": "dinars",
+      "variation_pct": 0.12,
+      "au": "2026-11-26",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.061,
+      "unite": "dinars",
+      "variation_pct": -0.39,
+      "au": "2026-11-26",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Avertissement de l'OPEP+ sur la sécurité des approvisionnements pétroliers",
+     "texte": "Sept pays membres de l'OPEP+ tirent la sonnette d'alarme quant aux menaces d'instabilité qui pèsent sur l'approvisionnement en pétrole à l'échelle mondiale.",
+     "articles": [
+      "f0a49f458111"
+     ]
+    },
+    {
+     "titre": "Divergence des politiques monétaires entre la Banque d'Angleterre et la Fed",
+     "texte": "Une étude de QNB souligne que la Banque d'Angleterre conserve une autonomie d'action face à la Réserve fédérale américaine, guidée par des contraintes macroéconomiques locales distinctes.",
+     "articles": [
+      "bea9f4cd4af3",
+      "d47d4771ca32"
+     ]
+    },
+    {
+     "titre": "Appréciation continue du dollar sur le marché des changes",
+     "texte": "Le dollar américain maintient sa dynamique haussière, bouclant un quatrième mois consécutif de progression et se rapprochant de ses plus hauts niveaux observés depuis mars 2025.",
+     "articles": [
+      "2113846a9eef",
+      "65b8a009325a"
+     ]
+    },
+    {
+     "titre": "Ralentissement de l'inflation harmonisée en Allemagne",
+     "texte": "L'indice des prix à la consommation harmonisé IPCH s'est replié à 2,7 % sur un an en novembre en Allemagne, concrétisant la modération des pressions inflationnistes.",
+     "articles": [
+      "8c869daf511c"
+     ]
+    },
+    {
+     "titre": "Restrictons chinoises sur les exportations destinées à la robotique",
+     "texte": "Pékin introduit des mesures de contrôle et d'autorisation sur l'exportation de composants technologiques clés utilisés dans la fabrication des robots marcheurs.",
+     "articles": [
+      "0462a55b1032"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Opportunités de la ZLECAf pour le secteur industriel tunisien",
+     "texte": "La mise en place de la Zone de libre-échange continentale africaine permet aux industriels tunisiens de diversifier leurs sources d'approvisionnement et de sécuriser leurs chaînes de valeur.",
+     "articles": [
+      "0956855668bb"
+     ]
+    },
+    {
+     "titre": "Le groupe Baladna envisage d'investir dans la filière coton en Algérie",
+     "texte": "Après avoir initié un mégaprojet laitier, l'investisseur qatari Baladna étudie le lancement de cultures de coton en Algérie afin de soutenir l'industrie textile locale.",
+     "articles": [
+      "63217fa520ac",
+      "c76bca95904d"
+     ]
+    },
+    {
+     "titre": "Projet de corridor commercial reliant la Tunisie à l'Afrique subsaharienne",
+     "texte": "Le TABC promeut le développement d'un axe logistique routier et commercial passant par la Libye pour faciliter les échanges tunisiens vers le Niger et le Tchad.",
+     "articles": [
+      "9030783aeb9c",
+      "8436945b8a55"
+     ]
+    },
+    {
+     "titre": "Prochaine cotation boursière pour la raffinerie Dangote",
+     "texte": "Le complexe pétrolier nigérian Dangote prépare son entrée sur les marchés boursiers, marquant une opération financière majeure pour le continent africain.",
+     "articles": [
+      "eaedd194b8b7"
+     ]
+    },
+    {
+     "titre": "Nouveau cadre pour l'importation de matériel agricole d'occasion en Algérie",
+     "texte": "Un décret exécutif clarifie les conditions, démarches douanières et délais administratifs régissant l'entrée d'équipements et chaînes de production agricoles usagés en Algérie.",
+     "articles": [
+      "8dcd93fe278b"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Plafonnement des retraits bancaires au Ghana après des attaques informatiques",
+     "texte": "La Banque du Ghana limite temporairement le montant des retraits sur les comptes bancaires et portefeuilles électroniques suite à des cyberattaques sophistiquées.",
+     "articles": [
+      "13bd82736006",
+      "d14d06b3acbb"
+     ]
+    },
+    {
+     "titre": "Perspectives de l'intelligence artificielle pour l'économie tunisienne",
+     "texte": "Karim Beguir souligne que l'adoption stratégique des technologies d'intelligence artificielle constitue une opportunité majeure d'accélération économique pour la Tunisie à l'horizon 2027.",
+     "articles": [
+      "636916bcf16e",
+      "fbeebbbf71a0"
+     ]
+    },
+    {
+     "titre": "Levée de fonds de 52 millions de dollars pour la fintech Ziina",
+     "texte": "La plateforme de services financiers Ziina, établie aux Émirats arabes unis, a clôturé un tour de table en Série B d'un montant de 52 millions de dollars.",
+     "articles": [
+      "49909cc9aa31"
+     ]
+    },
+    {
+     "titre": "Gestion intelligente du réseau d'eau tunisien par la SECADENORD",
+     "texte": "La SECADENORD déploie la solution logicielle « Aqua Min 360 », appuyée par l'intelligence artificielle, pour surveiller et optimiser les canaux de distribution d'eau dans le Nord de la Tunisie.",
+     "articles": [
+      "3e4941bfac02"
+     ]
+    },
+    {
+     "titre": "Deutsche Bank intègre la technologie d'Elliptic pour ses services crypto",
+     "texte": "Deutsche Bank a retenu les solutions de surveillance blockchain d'Elliptic afin de sécuriser ses dispositifs de conformité et d'analyse des risques liés aux crypto-actifs.",
+     "articles": [
+      "ab8089cf7cb7"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0462a55b1032": {
+   "titre": "La Chine imposera des contrôles à l'exportation sur certains articles liés aux robots marcheurs",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20861176-la-chine-imposera",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T13:38:27.640312+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0956855668bb": {
+   "titre": "Approvisionnement africain: ce que la ZLECAf pourrait apporter à l’industrie tunisienne",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/11/30/approvisionnement-africain-ce-que-la-zlecaf-pourrait-apporter-a-lindustrie-tunisienne/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T11:22:55.980793+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0a8177eb27f3": {
+   "titre": "PLF 2027 : les députés alertent sur la pression fiscale et l’endettement",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/30/578364/plf-2027-les-deputes-alertent-sur-la-pression-fiscale-et-lendettement/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T17:19:00.374143+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "13bd82736006": {
+   "titre": "Le Ghana limite les retraits bancaires après des cyberattaques par « essaims d'agents » sur des banques",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48834/ghana-limits-bank-withdrawals-after-agent-swarm-cyber-attacks-on-banks",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T16:29:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Ghana limits bank withdrawals after 'agent swarm' cyber-attacks on banks"
+  },
+  "1ee1bd764193": {
+   "titre": "Sghiri: Retour possible des articles sur l’énergie et les caisses sociales",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/sghiri-retour-possible-des-articles-sur-lenergie-et-les-caisses-sociales/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T13:07:53+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2113846a9eef": {
+   "titre": "45 Actualités Le dollar frôle ses plus hauts niveaux depuis mars 2025 et signe un quatrième mois... Il y a 53 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/le-dollar-frole-ses-plus-hauts-niveaux-depuis-mars-2025-et-signe-un-quatrieme-mois-de-hausse/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:22:59.244284+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "21234c3f35bf": {
+   "titre": "EDITO | PLF 2027 : la Tunisie face à l’équation de son modèle économique",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/30/578223/edito-plf-2027-la-tunisie-face-a-lequation-de-son-modele-economique/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T09:41:38.926531+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "23e441a199ae": {
+   "titre": "ARP-CNRD: Démarrage de la séance plénière conjointe consacrée à l’examen du PLF2027 et au vote",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/arp-cnrd-demarrage-de-la-seance-pleniere-conjointe-consacree-a-lexamen-du-plf2027-et-au-vote/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T10:56:23+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "23f189b7145f": {
+   "titre": "SITEX (Hors Cote) - Avis et communiqués - Communiqué du Conseil du Marché Financier",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/sitex-hors-cote-avis-et-communiqu%C3%A9s-communiqu%C3%A9-du-conseil-du-march%C3%A9-financier-30-11-26",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "248274244e1f": {
+   "titre": "Tunisair : la poursuite de l’activité à nouveau soumise au vote des actionnaires",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/30/578220/tunisair-la-poursuite-de-lactivite-a-nouveau-soumise-au-vote-des-actionnaires/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T09:41:38.926531+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "261235691524": {
+   "titre": "Délice Holding : Une transaction de bloc...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/delice-holding-une-transaction-de-bloc-realisee-pour-16-md",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T17:19:00.374143+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "363fc14727c8": {
+   "titre": "71 millions d’euros de la BAD pour la réutilisation des eaux usées à Monastir",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/71-millions-deuros-de-la-bad-pour-la-reutilisation-des-eaux-usees-a-monastir/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3da7d37915a9": {
+   "titre": "Monastir: la BAD mobilise 71 millions d’euros pour moderniser l’assainissement et valoriser les eaux usées",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/11/30/monastir-la-bad-mobilise-71-millions-deuros-pour-moderniser-lassainissement-et-valoriser-les-eaux-usees/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T11:22:55.980793+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3e4941bfac02": {
+   "titre": "Tunisie: l’IA au chevet des infrastructures hydrauliques",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisie-lia-au-chevet-des-infrastructures-hydrauliques/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T16:57:43+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4139eae73dae": {
+   "titre": "Finances: Appel aux banques à orienter davantage leurs financements vers l'investissement...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20860281-finances-appel-aux",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T11:22:55.980793+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "42f5d8910b20": {
+   "titre": "Sitex à l’arrêt : les caisses à sec et un plan de sauvetage qui peine à démarrer",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/11/30/sitex-a-larret-les-caisses-a-sec-et-un-plan-de-sauvetage-qui-peine-a-demarrer/1431324/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T12:13:31+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "44b983890f39": {
+   "titre": "Communiqué du CMF : SITEX",
+   "source": "CMF",
+   "url": "https://www.cmf.tn/?q=communiqu%C3%A9-du-cmf-sitex",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T10:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "483e9bf54068": {
+   "titre": "Saïdani: La Tunisie est un pays riche avec un peuple pauvre",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/saidani-la-tunisie-est-un-pays-riche-mais-son-peuple-est-pauvre/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T16:33:48+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "49909cc9aa31": {
+   "titre": "La fintech émiratie Ziina lève 52 millions de dollars",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48835/uae-based-fintech-ziina-raises-52m",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T17:03:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "UAE-based fintech Ziina raises $52m"
+  },
+  "4c202b50a366": {
+   "titre": "30 Actualités Banque Centrale de Tunisie : Le TMM du mois de novembre s’établit à 6,99% Il y a 36 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/banque-centrale-de-tunisie-le-tmm-du-mois-de-novembre-setablit-a-699/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T17:19:00.374143+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5251718a71fa": {
+   "titre": "La BAD accorde 71 millions d’euros à la Tunisie pour une station d’épuration à Monastir",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-bad-accorde-71-millions-deuros-a-la-tunisie-pour-une-station-depuration-a-monastir/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T13:38:27.640312+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "56d36f537f2b": {
+   "titre": "ARP: Fisc, investissement et application des lois en débat",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-reforme-fiscale-la-relance-de-linvestissement-et-lapplication-des-lois-au-coeur-des-debats-parlementaires/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T17:05:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "60c79a249bc6": {
+   "titre": "47 A la une Loi de finances 2027 : les débats et le vote s’ouvrent ce lundi Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-les-debats-et-le-vote-souvrent-ce-lundi/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T09:41:38.926531+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "63217fa520ac": {
+   "titre": "Après le lait en poudre, le groupe qatari Baladna envisage de produire du coton en Algérie",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/apres-le-lait-en-poudre-le-groupe-qatari-baladna-envisage-de-produire-du-coton-en-algerie_66034",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T14:21:11+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "636916bcf16e": {
+   "titre": "Pour Karim Beguir, l’IA offre à la Tunisie sa meilleure opportunité, avec la superintelligence en 2027",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/pour-karim-beguir-lia-offre-a-la-tunisie-sa-meilleure-opportunite-avec-la-superintelligence-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:22:59.244284+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "65b8a009325a": {
+   "titre": "Le dollar se rapproche d'un sommet...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international-usa-canada/le-dollar-se-rapproche-d-un-sommet-de-20-mois-porte-par-l-intelligence-artificielle-et-la-fed",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T09:41:38.926531+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6644d54f37b8": {
+   "titre": "7 A la une Loi de finances 2027 : tous les articles additionnels sont applicables, assure Ketari (Vidéo) Il y a 9 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-tous-les-articles-additionnels-sont-applicables-assure-ketari-video/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T11:22:55.980793+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6929f939aee9": {
+   "titre": "Projets ferroviaires tunisiens: une entreprise allemande veut entrer dans la course",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/11/30/projets-ferroviaires-tunisiens-une-entreprise-allemande-veut-entrer-dans-la-course/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:22:59.244284+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7bd5c1440701": {
+   "titre": "Monastir : la BAD accorde 71 millions d’euros pour traiter les eaux usées",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/30/578284/monastir-la-bad-accorde-71-millions-deuros-pour-traiter-les-eaux-usees/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T13:38:27.640312+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7c241061ba17": {
+   "titre": "BCT : Fethi Zouhaier Nouri appelle les b...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/bct-fethi-zouhaier-nouri-appelle-les-banques-a-soutenir-davantage-l-investissement-et-les-pme",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:22:59.244284+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7ca191a57aad": {
+   "titre": "7 A la une En direct : la ministre des Finances face aux élus lors du débat sur la loi de finances 2027 Il y a 7 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/en-direct-la-ministre-des-finances-face-aux-elus-lors-du-debat-sur-la-loi-de-finances-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T09:41:38.926531+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8436945b8a55": {
+   "titre": "Tunisie-Libye : Un corridor commercial vers le Tchad et le Niger à l'étude",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/tunisie-libye-un-corridor-commercial-vers-le-tchad-et-le-niger-a-l-etude_66022",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T10:37:18+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "857fa9c3daaf": {
+   "titre": "SITEX : les commissaires aux comptes ale...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-indicateurs-intermediaires/sitex-les-commissaires-aux-comptes-alertent-sur-la-degradation-continue-de-la-situation-financiere",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T11:22:55.980793+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "85e505455a9a": {
+   "titre": "Les députés examinent chapitre par chapitre, le PLF 2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/les-deputes-examinent-chapitre-par-chapitre-le-plf-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T10:59:33+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8c0eb1dbf798": {
+   "titre": "La BAD prête 71 millions d’euros à la Tunisie pour le traitement des eaux usées",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-bad-prete-71-millions-deuros-a-la-tunisie-pour-le-traitement-des-eaux-usees_66027",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T10:14:03+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8c869daf511c": {
+   "titre": "Allemagne-L'inflation IPCH décélère à 2,7% en novembre",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20861311-",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:22:59.244284+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8dcd93fe278b": {
+   "titre": "Algérie: De nouvelles modalités pour l’importation d’équipements agricoles usagés",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/algerie-de-nouvelles-modalites-pour-limportation-dequipements-agricoles-usages/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T14:44:32+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9030783aeb9c": {
+   "titre": "Corridor Tunisie-Libye-Sahel: ce que propose le TABC pour conquérir de nouveaux marchés",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/11/30/corridor-tunisie-libye-sahel-ce-que-propose-le-tabc-pour-conquerir-de-nouveaux-marches/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T11:22:55.980793+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "962bed672263": {
+   "titre": "La BAD engage 71 millions d’euros pour l...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/la-bad-engage-71-millions-d-euros-pour-le-traitement-et-la-reutilisation-des-eaux-usees-de-monastir",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T09:41:38.926531+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9854f0f6238e": {
+   "titre": "16 A la une Loi de finances 2027 : Hichem Hosni réclame le rétablissement des articles supprimés par la commission et leur examen en séance plénière (Vidéo) Il y a 8 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-hichem-hosni-reclame-le-retablissement-des-articles-supprimes-par-la-commission-et-leur-examen-en-seance-pleniere-video/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:22:59.244284+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9877ded17568": {
+   "titre": "BCT : Fethi Zouhaier Nouri appelle les banques à financer davantage l’investissement",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/30/578347/bct-fethi-zouhaier-nouri-appelle-les-banques-a-financer-davantage-linvestissement/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:22:59.244284+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a06815908f7d": {
+   "titre": "60 Actualités Tunisie : la BCT veut mieux orienter les ressources bancaires vers le tissu productif Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-la-bct-veut-mieux-orienter-les-ressources-bancaires-vers-le-tissu-productif/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T09:41:38.926531+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a5cdf3cf5834": {
+   "titre": "Imed Aouled Jebril à la ministre des Finances : « Nous voulons un ministère qui crée la richesse, pas une caisse de collecte des impôts »",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/11/30/imed-aouled-jebril-a-la-ministre-des-finances-nous-voulons-un-ministere-qui-cree-la-richesse-pas-une-caisse-de-collecte-des-impots/1431375/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:08:10+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a67bf5c5bcb1": {
+   "titre": "CNAM : Date du dernier délai pour changer de médecin de famille",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/cnam-date-du-dernier-delai-pour-changer-de-medecin-de-famille/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T10:31:37+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a8fcf7c0e8ed": {
+   "titre": "SITEX : un plan de sauvetage de 20 millions de dinars toujours attendu…",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/11/30/sitex-un-plan-de-sauvetage-de-20-millions-de-dinars-toujours-attendu/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T11:22:55.980793+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ab8089cf7cb7": {
+   "titre": "Deutsche Bank intègre la surveillance des risques blockchain d'Elliptic dans ses contrôles de conservation de crypto-actifs",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48833/deutsche-bank-wires-elliptic-blockchain-risk-monitoring-into-crypto-custody-controls",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:38:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Deutsche Bank wires Elliptic blockchain risk monitoring into crypto custody controls"
+  },
+  "b06c149c5792": {
+   "titre": "Jlassi: Proposition pour prolonger les avantages fiscaux et soutenir les investisseurs en 2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/jlassi-proposition-pour-prolonger-les-avantages-fiscaux-et-soutenir-les-investisseurs-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T09:20:31+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b26519c0e29d": {
+   "titre": "Ben Salah dénonce les mesures non appliquées du budget 2026",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/ben-salah-denonce-les-mesures-non-appliquees-du-budget-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:18:44+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bb3cde551f4c": {
+   "titre": "ARP-CNRD: Démarrage de la séance plénière conjointe consacrée à l'examen du PLF2027 et au...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20860123-arp-cnrd-démarrage",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T11:22:55.980793+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bea9f4cd4af3": {
+   "titre": "Même choc, économie différente : pourquoi la Banque d’Angleterre n’est pas tenue de suivre la Réserve fédérale américaine (Fed) (Analyse QNB)",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/communiques-de-presse/meme-choc-economie-differente-pourquoi-la-banque-d-angleterre-n-est-pas-tenue-de-suivre-la-reserve",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T17:19:00.374143+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c1da0dac4de1": {
+   "titre": "Textile-habillement : des commandes en hausse, mais les industriels tunisiens manquent de bras",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/11/30/textile-habillement-des-commandes-en-hausse-mais-les-industriels-tunisiens-manquent-de-bras/1431321/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T12:01:34+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c76bca95904d": {
+   "titre": "62 A la une Algérie : le Qatar veut faire du pays un géant du coton et du textile, les concurrents sont avertis Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/algerie-le-qatar-veut-faire-du-pays-un-geant-du-coton-et-du-textile-les-concurrents-sont-avertis/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T13:38:27.640312+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d14d06b3acbb": {
+   "titre": "Ghana: des banques et établissements financiers ciblés par des cyberattaques",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20860396-ghana-des-banques",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T11:22:55.980793+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d406dd2bee29": {
+   "titre": "42 Actualités parlementaires Budget 2027 : Bousma plaide pour l’investissement et l’accès au logement (Vidéo) Il y a 59 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/budget-2027-bousma-plaide-pour-linvestissement-et-lacces-au-logement-video/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T17:19:00.374143+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d47d4771ca32": {
+   "titre": "QNB Economics |Même choc, économies différentes : pourquoi la Banque d’Angleterre n’est pas tenue de suivre la Fed",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/30/578338/qnb-economics-meme-choc-economies-differentes-pourquoi-la-banque-dangleterre-nest-pas-tenue-de-suivre-la-fed/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:22:59.244284+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dcea87220732": {
+   "titre": "60 Economie Retraite en Tunisie : comment calculer sa future pension ? Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/retraite-en-tunisie-comment-calculer-sa-future-pension/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T11:22:55.980793+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dea6ed7981c8": {
+   "titre": "PLF2027 : La réforme fiscale, la relance de l'investissement et l'application des lois au...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20861554-plf2027-la",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:22:59.244284+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "df48d9c0ca6e": {
+   "titre": "PLF2027 : La réforme fiscale, la relance de l'investissement et l'application des lois au cœur des débats parlementaires",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20861554-plf2027-la",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:22:59.244284+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e02ccbe77513": {
+   "titre": "CNRPS « en cessation des paiements » & CNAM à plus de 12 Mds DT de créances",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/cnrps-en-cessation-des-paiements-cnam-a-plus-de-12-mds-dt-de-creances/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:32:11+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eaedd194b8b7": {
+   "titre": "Raffinerie Dangote : ce qu’il faut retenir de cette entrée en Bourse de tous les records",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1866879/economie-entreprises/raffinerie-dangote-ce-quil-faut-retenir-de-cette-entree-en-bourse-de-tous-les-records/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T18:01:41+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "eb291aa27c8d": {
+   "titre": "43 Sante CNAM : dernier jour pour changer de médecin de famille, voici comment déposer sa demande Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/cnam-changer-medecin-de-famille-30-novembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T09:41:38.926531+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ebcde70c6a66": {
+   "titre": "Un député plaide pour un budget moins dépendant de la fiscalité!",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/un-depute-plaide-pour-un-budget-moins-dependant-de-la-fiscalite/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T14:09:30+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f0a49f458111": {
+   "titre": "48 Actualités Pétrole : sept pays de l’OPEP+ alertent sur les perturbations de l’approvisionnement énergétique mondial Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/petrole-sept-pays-de-lopep-alertent-sur-les-perturbations-de-lapprovisionnement-energetique-mondial/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:22:59.244284+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f85a73e3397c": {
+   "titre": "La BCT appelle les banques à financer davantage les PME et l’agriculture",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/11/30/la-bct-appelle-les-banques-a-financer-davantage-les-pme-et-lagriculture/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T13:38:27.640312+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fa2f1755eed0": {
+   "titre": "Tex Awards 2026 : l’excellence, un levier de compétitivité pour le textile tunisien",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/30/578313/tex-awards-2026-lexcellence-un-levier-de-competitivite-pour-le-textile-tunisien/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:22:59.244284+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fbeebbbf71a0": {
+   "titre": "Karim Beguir : la Tunisie doit développe...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/karim-beguir-la-tunisie-doit-developper-ses-propres-solutions-d-ia",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T09:41:38.926531+00:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
