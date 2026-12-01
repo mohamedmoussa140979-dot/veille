@@ -1,0 +1,1181 @@
+{
+ "version": 1,
+ "id": "2026-12-01-soir",
+ "date": "2026-12-01",
+ "edition": "soir",
+ "genere_le": "2026-12-01T20:13:15+01:00",
+ "modele": "gemini-3-flash-preview",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19935.54,
+   "variation_pct": -0.35,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-11-30"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.4035,
+   "variation_pct": 0.06,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-11-27"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 92.07,
+   "variation_pct": 4.67,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-01"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "L'ARP a entamé le vote du projet de loi de finances 2027, marqué par le rejet du budget de l'ISIE et le démenti d'une taxe sur l'épargne.",
+   "articles": [
+    "2fb4ea82ea19",
+    "24667595e505",
+    "bc17e6b5d809",
+    "acb717c4800c",
+    "8e6fb399df20",
+    "15e503ee6cb7",
+    "882eb8ccb521",
+    "9991833a6932",
+    "616f6c6f1896",
+    "e575df20165c",
+    "489b0bbf2b93",
+    "d5ea50423f13",
+    "2a95fda1e25c",
+    "e13872e19779",
+    "85cfeb0f538c",
+    "ad5016b8bf12",
+    "8cfd7b6222ab",
+    "8ab27d2dd02a",
+    "65f295342373",
+    "d06ada3cfb1e"
+   ]
+  },
+  {
+   "texte": "Le Taux Moyen du Marché (TMM) a reculé à 6,99 % en novembre, repassant sous le seuil des 7 %.",
+   "articles": [
+    "ebb36d56ad43",
+    "87ad14f3691c"
+   ]
+  },
+  {
+   "texte": "La dette des hôpitaux publics envers les fournisseurs de matériel médical atteint 1 000 millions de dinars, menaçant la sécurité sanitaire.",
+   "articles": [
+    "91c561d06619",
+    "9567d373c99b",
+    "59c9c2ff518f",
+    "0e2f12d9fa91"
+   ]
+  },
+  {
+   "texte": "La Tunisie, l'Algérie et la Libye étudient la mise en place d'échanges commerciaux en monnaies locales via un nouveau forum d'affaires.",
+   "articles": [
+    "2a9f1c90d328",
+    "df1a96340c6d",
+    "fdd934a13a7f"
+   ]
+  },
+  {
+   "texte": "Le cours du pétrole Brent a franchi le seuil des 92 dollars en raison de tensions géopolitiques accrues.",
+   "articles": [
+    "3752fbb6e60f"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "PLF 2027 : Début des votes à l'ARP et rejet du budget de l'ISIE",
+     "texte": "L'Assemblée des représentants du peuple a entamé l'examen du projet de loi de finances 2027, rejetant le budget alloué à l'ISIE. La ministre des Finances a formellement démenti l'instauration d'une taxe sur l'épargne, tandis que les professionnels s'inquiètent d'une possible suppression d'avantages fiscaux pour le solaire.",
+     "articles": [
+      "2fb4ea82ea19",
+      "24667595e505",
+      "bc17e6b5d809",
+      "acb717c4800c",
+      "8e6fb399df20",
+      "15e503ee6cb7",
+      "882eb8ccb521",
+      "9991833a6932",
+      "616f6c6f1896",
+      "e575df20165c",
+      "489b0bbf2b93",
+      "d5ea50423f13",
+      "2a95fda1e25c",
+      "e13872e19779",
+      "85cfeb0f538c",
+      "ad5016b8bf12",
+      "8cfd7b6222ab",
+      "8ab27d2dd02a",
+      "65f295342373",
+      "d06ada3cfb1e"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Crise de la dette hospitalière et calendrier de remboursement souverain",
+     "texte": "Les dettes des hôpitaux publics atteignent 1 000 millions de dinars, provoquant l'alerte des fournisseurs de dispositifs médicaux sur les risques de rupture de stock. Parallèlement, le remboursement de la dette souveraine tunisienne s'annonce modéré pour cette fin d'année.",
+     "articles": [
+      "91c561d06619",
+      "9567d373c99b",
+      "59c9c2ff518f",
+      "0e2f12d9fa91"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Coopération régionale : Échanges en monnaies locales et corridors terrestres",
+     "texte": "Un forum d'affaires tuniso-algéro-libyen a été créé pour renforcer l'intégration économique et envisager des transactions commerciales en monnaies locales. La Tunisie plaide également pour un corridor terrestre reliant le pays à la Libye, au Tchad et au Niger.",
+     "articles": [
+      "2a9f1c90d328",
+      "df1a96340c6d",
+      "fdd934a13a7f"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Baisse du TMM à 6,99 % en novembre",
+     "texte": "Le Taux Moyen du Marché a enregistré une baisse d'un centième de point en novembre 2026, s'établissant à 6,99 % contre 7,00 % le mois précédent.",
+     "articles": [
+      "ebb36d56ad43",
+      "87ad14f3691c"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "TMM à 6,99 % : légère baisse du coût des crédits à taux variable pour les ménages."
+    },
+    {
+     "titre": "Financement de 78 millions d'euros de l'AFD",
+     "texte": "La Tunisie et l'Agence Française de Développement ont signé trois conventions de financement totalisant 78 millions d'euros.",
+     "articles": [
+      "95eea6a31d1e"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-11-30",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19935.54,
+      "variation_pct": -0.35,
+      "variation_annee_pct": 48.22,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15337.53,
+      "variation_pct": -0.44,
+      "variation_annee_pct": 58.62,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "plast",
+      "libelle": "OFFICE PLAST",
+      "valeur": 1.21,
+      "variation_pct": 4.31,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 5.72,
+      "variation_pct": 4.19,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.75,
+      "variation_pct": 4.17,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "nbl",
+      "libelle": "NEW BODY LINE",
+      "valeur": 2.23,
+      "variation_pct": -4.7,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "siame",
+      "libelle": "SIAME",
+      "valeur": 3.34,
+      "variation_pct": -3.47,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tlnet",
+      "libelle": "TELNET HOLDING",
+      "valeur": 12.41,
+      "variation_pct": -3.05,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Alerte du CMF sur la situation financière de SITEX",
+     "texte": "Le Conseil du Marché Financier a publié un avertissement concernant la dégradation continue des indicateurs financiers de la société SITEX.",
+     "articles": [
+      "abf8e0df7fda"
+     ]
+    },
+    {
+     "titre": "Transaction de bloc sur le titre Délice Holding",
+     "texte": "Un bloc de 78 000 actions Délice Holding a été échangé pour un montant de 1,6 million de dinars à un cours de 20,200 dinars.",
+     "articles": [
+      "bc41b3878fcf"
+     ]
+    },
+    {
+     "titre": "Repli du Tunindex à la Bourse de Tunis",
+     "texte": "L'indice de référence de la place boursière de Tunis a clôturé la séance en baisse.",
+     "articles": [
+      "04515ddeb12d"
+     ]
+    },
+    {
+     "titre": "Transactions de blocs sur City Cars",
+     "texte": "La valeur City Cars a enregistré trois transactions de blocs significatives sur le marché boursier.",
+     "articles": [
+      "207f2ee26abb"
+     ]
+    },
+    {
+     "titre": "Accord de licence pharmaceutique pour le marché tunisien",
+     "texte": "Xcovery Holdings et STADA ont signé un accord de licence pour la distribution de l'ensartinib en Tunisie et dans treize autres pays.",
+     "articles": [
+      "d3b13a27b707"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 92.07,
+      "unite": "USD le baril",
+      "variation_pct": 4.67,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.502,
+      "unite": "USD par MMBtu",
+      "variation_pct": 3.52,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3635.1,
+      "unite": "USD l'once",
+      "variation_pct": -0.84,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 592.75,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.64,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7404.49,
+      "unite": "points",
+      "variation_pct": 0.81,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6137.36,
+      "unite": "points",
+      "variation_pct": 0.74,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8217.69,
+      "unite": "points",
+      "variation_pct": 0.83,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0864,
+      "unite": "",
+      "variation_pct": -0.21,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.4035,
+      "unite": "dinars",
+      "variation_pct": 0.06,
+      "au": "2026-11-27",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0502,
+      "unite": "dinars",
+      "variation_pct": -0.35,
+      "au": "2026-11-27",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Le Brent dépasse les 92 dollars",
+     "texte": "Les cours du pétrole Brent ont franchi la barre des 92 dollars, portés par les tensions géopolitiques dans le détroit d'Ormuz.",
+     "articles": [
+      "3752fbb6e60f"
+     ]
+    },
+    {
+     "titre": "Gouvernance chez A2X et réformes au Royaume-Uni",
+     "texte": "Alasdair Haynes est nommé président non exécutif d'A2X Markets, alors que le Royaume-Uni prépare la modernisation de ses infrastructures de marché pour 2027.",
+     "articles": [
+      "7f4365c41ddb",
+      "c8865860656c"
+     ]
+    },
+    {
+     "titre": "Ralentissement de l'inflation en zone euro",
+     "texte": "L'inflation au sein de la zone euro est retombée à 3,7 % en novembre, malgré la persistance de prix élevés dans le secteur de l'énergie.",
+     "articles": [
+      "c7f9bc7f61d2"
+     ]
+    },
+    {
+     "titre": "Projet de taxe française sur les transferts de fonds",
+     "texte": "Une proposition en France vise à instaurer une taxe de 14 % sur les transferts d'argent effectués vers les pays du Maghreb.",
+     "articles": [
+      "837e77cdc565"
+     ]
+    },
+    {
+     "titre": "Analyse du coût réel des véhicules électriques",
+     "texte": "Malgré une forte part de marché en novembre, les économies d'usage des voitures électriques sont remises en question face aux dépenses quotidiennes réelles.",
+     "articles": [
+      "c2a4ae45e5cc"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Actualités de la BRVM : Coris Bank et Unilever CI",
+     "texte": "L'introduction en bourse de Coris Bank International Côte d'Ivoire dynamise le marché régional, tandis que le faible flottant d'Unilever CI interroge sur sa liquidité.",
+     "articles": [
+      "d5e8bb1a20f8",
+      "85eab9bb822e",
+      "3d12d6c8ba1b"
+     ]
+    },
+    {
+     "titre": "BNP Paribas finalise sa sortie de la BMCI au Maroc",
+     "texte": "Le groupe bancaire français a achevé la cession de sa participation au capital de la Banque Marocaine pour le Commerce et l'Industrie.",
+     "articles": [
+      "e09e876d3fa9"
+     ]
+    },
+    {
+     "titre": "Succès de l'IPO de Dangote au Nigeria",
+     "texte": "Le groupe Dangote a obtenu l'autorisation finale pour son introduction en bourse après une sursouscription massive de l'opération.",
+     "articles": [
+      "c8e6e8815e96"
+     ]
+    },
+    {
+     "titre": "Coopération financière et aides au développement en Afrique",
+     "texte": "Les Caisses de Dépôts du Sénégal et de Côte d'Ivoire signent un partenariat, tandis que le Niger mobilise 7 milliards FCFA auprès de la Suisse.",
+     "articles": [
+      "3ae8741b01a3",
+      "55fc5f7c46f8",
+      "bba4118c6369"
+     ]
+    },
+    {
+     "titre": "Financement des startups : Faible part pour la Tunisie",
+     "texte": "Les startups africaines ont levé 3 milliards de dollars en dix mois, mais la Tunisie n'en capte qu'une part marginale. Chowdeck lève 21 millions de dollars pour son expansion en Afrique de l'Ouest.",
+     "articles": [
+      "b708072119b6",
+      "10d7dff5c5e1"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Levée de fonds pour la startup tunisienne Talenteo",
+     "texte": "Talenteo a bouclé un tour de table financier avec le soutien de 216 Capital pour accélérer la numérisation des services RH en Afrique francophone.",
+     "articles": [
+      "55623e95ae48",
+      "1ba1d3a62e66",
+      "67347c552e5c",
+      "467550581227",
+      "8fb694abc202"
+     ]
+    },
+    {
+     "titre": "Cybersécurité et lutte contre la fraude par l'IA",
+     "texte": "L'IA est désormais utilisée par 56 % des institutions dans les pays émergents pour contrer la fraude, alors que l'AFP et les systèmes de chiffrement font face à de nouvelles menaces.",
+     "articles": [
+      "b62087b979e3",
+      "fbe90ebf7c25",
+      "4e8f5ab1710f",
+      "f129ebb42445"
+     ]
+    },
+    {
+     "titre": "Innovations dans les paiements numériques et programmables",
+     "texte": "Visa lance une plateforme marketing hyper-personnalisée en Asie, tandis que de nouvelles solutions de paiement par stablecoins et d'automatisation des tests émergent.",
+     "articles": [
+      "74d2d966fb85",
+      "fad6f8957519",
+      "2d52456b84b9",
+      "190eaef18467"
+     ]
+    },
+    {
+     "titre": "IA agentique et analyse de données bancaires",
+     "texte": "Les banques européennes passent à l'adoption de l'IA agentique, à l'instar d'ING qui renforce son infrastructure d'analyse de risques avec SAS Viya.",
+     "articles": [
+      "a8e818d63456",
+      "03bb5fbd57f3",
+      "729f80831e20"
+     ]
+    },
+    {
+     "titre": "Transformation numérique et IA au Bénin et en Afrique du Sud",
+     "texte": "Le Bénin déploie l'IA pour ses services publics après une décennie de numérisation, tandis qu'une startup sud-africaine utilise l'IA pour monétiser l'audience des petits éditeurs.",
+     "articles": [
+      "e0b1d5e8515d",
+      "e2c1e371a841"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "03bb5fbd57f3": {
+   "titre": "82 Actualités Intelligence artificielle : nos comptes bancaires et nos données personnelles bientôt menacés ? Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/intelligence-artificielle-claude-securite-bancaire-donnees-personnelles-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "04515ddeb12d": {
+   "titre": "Bourse de Tunis : Le Tunindex recule de...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-le-tunindex-recule-de-061-dans-un-volume-faible",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0e2f12d9fa91": {
+   "titre": "Tunisie: Les dettes des hôpitaux publics atteignent 1 000 MDT !",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisie-les-dettes-des-hopitaux-publics-atteignent-1-000-mdt/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T10:39:41+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "10d7dff5c5e1": {
+   "titre": "Chowdeck lève 21 millions de dollars pour accélérer son expansion en Afrique de l'Ouest",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/01/chowdeck-raises-21-million-for-expansion/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/01/chowdeck-raises-21-million-for-expansion/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-01T10:00:45+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Chowdeck raises $21 million to accelerate its West African expansion"
+  },
+  "15e503ee6cb7": {
+   "titre": "57,7 millions de dinars pour l’ISIE : les députés disent non",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/01/577-millions-de-dinars-pour-lisie-les-deputes-disent-non/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "190eaef18467": {
+   "titre": "Comment les paiements passent des transactions à un avenir de programmabilité",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/videoarticle/3650/how-payments-are-shifting-from-transactions-to-a-future-of-programmability",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:00:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "How Payments Are Shifting From Transactions To a Future of Programmability"
+  },
+  "1ba1d3a62e66": {
+   "titre": "Talenteo lève un nouveau tour à six chiffres pour accélérer la digitalisation RH en Afrique francophone",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/01/578416/talenteo-leve-un-nouveau-tour-a-six-chiffres-pour-accelerer-la-digitalisation-rh-en-afrique-francophone/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "207f2ee26abb": {
+   "titre": "City Cars : Trois transactions de blocs...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/city-cars-trois-transactions-de-blocs-realisees-pour-154-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "24667595e505": {
+   "titre": "Budget 2027 : la Tunisie prévoit 11,8 milliards de dinars de subventions et défend des allègements fiscaux",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/01/578425/budget-2027-la-tunisie-prevoit-118-milliards-de-dinars-de-subventions-et-defend-des-allegements-fiscaux/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2a95fda1e25c": {
+   "titre": "L’ARP entame le vote de PLF 2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/larp-entame-le-vole-de-plf2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:40:16+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2a9f1c90d328": {
+   "titre": "37 Economie Tunisie-Algérie-Libye : vers des échanges commerciaux en monnaies locales ? Il y a 42 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-algerie-libye-vers-des-echanges-commerciaux-en-monnaies-locales/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2d52456b84b9": {
+   "titre": "Fime lance une technologie de test de paiements",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111811/fime-launches-payments-testing-tech",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T14:18:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Fime launches payments testing tech"
+  },
+  "2fb4ea82ea19": {
+   "titre": "PLF 2027 : les grands arbitrages économiques de la Tunisie",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/01/578224/plf-2027-les-grands-arbitrages-economiques-de-la-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3752fbb6e60f": {
+   "titre": "84 Economie Pétrole : le Brent dépasse les 92 dollars sur fond de tensions dans le détroit... Il y a 3 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/petrole-le-brent-depasse-les-92-dollars-sur-fond-de-tensions-dans-le-detroit-dormuz/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3ae8741b01a3": {
+   "titre": "CDC Sénégal et Côte d’Ivoire nouent un partenariat pour plus de performances et d’impacts",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/cdc-senegal-et-cote-divoire-nouent-un-partenariat-pour-plus-de-performances-et-dimpacts_66049",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T10:34:01+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3d12d6c8ba1b": {
+   "titre": "BRVM / Semaine 47 : Sucrivoire et SETAO CI émergent d'une semaine sous tension",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/premium/brvm-semaine-47-sucrivoire-et-setao-ci-emergent-d-une-semaine-sous-tension_66023",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T10:52:29+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "467550581227": {
+   "titre": "Talenteo lève un nouveau tour à six chiffres pour accélérer la digitalisation RH en Afrique francophone",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/communiques-de-presse/talenteo-leve-un-nouveau-tour-a-six-chiffres-pour-accelerer-la-digitalisation-rh-en-afrique",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "489b0bbf2b93": {
+   "titre": "Les mesures du PLF 2027 contribuent à sauver les entreprises, selon un expert fiscal",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/les-mesures-du-plf-2027-contribuent-a-sauver-les-entreprises-selon-un-expert-fiscal/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T14:55:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4e8f5ab1710f": {
+   "titre": "Fico apporte un contexte client en temps réel à la défense contre la fraude en entreprise",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111817/fico-brings-real-time-customer-context-to-enterprise-fraud-defence",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T14:32:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Fico brings real-time customer context to enterprise fraud defence"
+  },
+  "55623e95ae48": {
+   "titre": "Talenteo lève de nouveaux fonds pour accélérer son expansion en Afrique",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/01/talenteo-leve-de-nouveaux-fonds-pour-accelerer-son-expansion-en-afrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "55fc5f7c46f8": {
+   "titre": "Niger : Près de 7 milliards FCFA mobilisés auprès de la Suisse pour accélérer le développement",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/niger-pres-de-7-milliards-fcfa-mobilises-aupres-de-la-suisse-pour-accelerer-le-developpement_66032",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T12:34:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "59c9c2ff518f": {
+   "titre": "Remboursement de dettes souveraines: une fin d’année calme",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/01/remboursement-de-dettes-souveraines-une-fin-dannee-calme/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "616f6c6f1896": {
+   "titre": "ARP: Le budget de l’ISIE rejeté !",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/arp-le-budget-de-lisie-rejete/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T15:59:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "65f295342373": {
+   "titre": "L'ARP entame le vote du PLF2027 [تحديث 1]",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20864858-l-arp-entame-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "67347c552e5c": {
+   "titre": "Talenteo lève un nouveau tour à six chiffres pour accélérer la digitalisation RH en Afrique francophone",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/talenteo-leve-un-nouveau-tour-a-six-chiffres-pour-accelerer-la-digitalisation-rh-en-afrique-francophone/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "729f80831e20": {
+   "titre": "ING étend ses charges de travail d'analyse et de risque existantes à SAS Viya",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111818/ing-extends-existing-analytics-and-risk-workloads-to-sas-viya",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T14:57:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "ING extends existing analytics and risk workloads to SAS Viya"
+  },
+  "74d2d966fb85": {
+   "titre": "Aracore et Bloquo explorent les paiements en stablecoins liés à Pix",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111815/aracore-and-bloquo-explore-pix-linked-stablecoin-payments",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T14:27:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Aracore and Bloquo explore Pix-linked stablecoin payments"
+  },
+  "7f4365c41ddb": {
+   "titre": "A2X Markets nomme Alasdair Haynes président non exécutif",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111816/a2x-markets-appoints-alasdair-haynes-non-executive-chairman",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T14:29:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "A2X Markets appoints Alasdair Haynes non-executive chairman"
+  },
+  "837e77cdc565": {
+   "titre": "138 A la une France : Après la carte de séjour et la naturalisation, ils veulent taxer à 14% les transferts d’argent des Tunisiens, des Algériens…",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/france-apres-la-carte-de-sejour-et-la-naturalisation-ils-veulent-taxer-a-14-les-transferts-dargent-des-tunisiens-des-algeriens/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "85cfeb0f538c": {
+   "titre": "Loi de finances 2027 : les députés réclament un bilan des mesures précédentes",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/01/578370/loi-de-finances-2027-les-deputes-reclament-un-bilan-des-mesures-precedentes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "85eab9bb822e": {
+   "titre": "BRVM : L'OPV de Coris CI ravive les couleurs du marché",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/brvm-l-opv-de-coris-ci-ravive-les-couleurs-du-marche_66038",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T16:43:08+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "87ad14f3691c": {
+   "titre": "Le TMM décroche d'un centième de point en novembre à 6,99 %",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/le-tmm-decroche-d-un-centieme-de-point-en-novembre-a-6-99-_66058",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T13:55:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "882eb8ccb521": {
+   "titre": "L'ARP rejette les crédits de la mission spéciale de l'ISIE",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20865780-l-arp-rejette-les",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8ab27d2dd02a": {
+   "titre": "L'ARP entame le vote du PLF2027 [تحديث 1]",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20864858-l-arp-entame-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8cfd7b6222ab": {
+   "titre": "86 A la une En direct : le vote sur la loi de finances 2027 s’ouvre au Parlement en... Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/en-direct-le-vote-sur-la-loi-de-finances-2027-souvre-au-parlement-en-presence-de-la-ministre-des-finances/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8e6fb399df20": {
+   "titre": "122 A la une Loi de finances 2027 : vers un boycott du vote sur la mission de l’ISIE... Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-vers-un-boycott-du-vote-sur-la-mission-de-lisie-zaghdoud-sexplique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8fb694abc202": {
+   "titre": "Talenteo lève un nouveau tour à six chiffres avec le soutien du fonds tunisien 216 Capital",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/talenteo-leve-un-nouveau-tour-a-six-chiffres-avec-le-soutien-du-fonds-tunisien-216-capital_66059",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T11:23:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "91c561d06619": {
+   "titre": "Hôpitaux publics: près de 1 000 MDT de dettes, le stock stratégique en danger",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/01/hopitaux-publics-pres-de-1-000-mdt-de-dettes-le-stock-strategique-en-danger/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9567d373c99b": {
+   "titre": "OPINION | Tunisie : quand l’impôt finance l’État et que la dette rembourse la dette, qui financera l’avenir ?",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/01/578407/opinion-tunisie-quand-limpot-finance-letat-et-que-la-dette-rembourse-la-dette-qui-financera-lavenir/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "95eea6a31d1e": {
+   "titre": "L'AFD signe trois conventions de financement de 78 millions d'euros avec la Tunisie",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/l-afd-signe-trois-conventions-de-financement-de-78-millions-d-euros-avec-la-tunisie_66065",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:38:07+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9991833a6932": {
+   "titre": "Budget de l'État 2027 : L'ARP adopte les crédits des missions et missions spéciales et...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20865317-budget-de-l-état",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a8e818d63456": {
+   "titre": "Construire l'avenir agentique : un plan pour les institutions bancaires européennes",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions",
+   "url_traduite": null,
+   "publie_le": "2027-01-28T16:00:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Building the agentic future: A blueprint for European banking institutions"
+  },
+  "abf8e0df7fda": {
+   "titre": "Tunisie : Le CMF alerte sur la situation financière de SITEX, en dégradation continue",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-le-cmf-alerte-sur-la-situation-financiere-de-sitex-en-degradation-continue/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "acb717c4800c": {
+   "titre": "92 A la une Loi de finances 2027 : la mission de l’ISIE n’obtient pas l’approbation des députés (Vidéo) Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-la-mission-de-lisie-nobtient-pas-lapprobation-des-deputes-video/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ad5016b8bf12": {
+   "titre": "62 A la une Tunisie : des députés interrompent le vote du projet de loi de finances 2027, Bouderbala... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-des-deputes-interrompent-le-vote-du-projet-de-loi-de-finances-2027-bouderbala-suspend-la-seance-video/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b62087b979e3": {
+   "titre": "Victime d’une cyberattaque, l’AFP ne rouvrira pas l’une de ses principales plateformes avant le 7 décembre",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/01/victime-d-une-cyberattaque-l-afp-ne-rouvrira-pas-l-une-de-ses-principales-plateformes-avant-le-7-decembre_6817246_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T17:15:05+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "b708072119b6": {
+   "titre": "Levée de fonds des strartups africaines : Des miettes pour les tunisiennes !",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/levee-de-fonds-des-strartups-africaines-des-miettes-pour-les-tunisiennes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T15:46:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bba4118c6369": {
+   "titre": "Le Cameroun et la Banque mondiale veulent porter à 225 millions d’euros la garan",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/le-cameroun-et-la-banque-mondiale-veulent-porter-a-225-millions-deuros-la-garantie-pour-le-reglement-des-factures-delectricite-de-nhpc_66016",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T08:18:45+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bc17e6b5d809": {
+   "titre": "67 A la une Loi de finances 2027 : le vote reprend à l’Assemblée après une interruption de séance... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-le-vote-reprend-a-lassemblee-apres-une-interruption-de-seance-en-direct/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bc41b3878fcf": {
+   "titre": "Délice Holding : un bloc sous le cours, un titre à +61 %",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/delice-holding-un-bloc-sous-le-cours-un-titre-a-61/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:56:27+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c2a4ae45e5cc": {
+   "titre": "Voiture électrique : derrière les promesses des constructeurs, des dépenses quotidiennes pas si avantageuses",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/01/voiture-electrique-derriere-les-promesses-des-constructeurs-des-depenses-quotidiennes-pas-si-avantageuses_6817232_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:00:05+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "c7f9bc7f61d2": {
+   "titre": "63 Actualités Zone euro : l’inflation retombe à 3,7 % en novembre, malgré la flambée des prix... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/zone-euro-linflation-retombe-a-37-en-novembre-malgre-la-flambee-des-prix-de-lenergie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c8865860656c": {
+   "titre": "Infrastructure synchronisée : les mises à niveau du marché britannique de 2027 et le volet financier du G20",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/blogposting/33623/synchronized-infrastructure-the-uks-2027-market-upgrades-and-g20-finance-track",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T05:11:33+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Synchronized Infrastructure: The UK’s 2027 Market Upgrades and G20 Finance Track"
+  },
+  "c8e6e8815e96": {
+   "titre": "Nigeria : Après la forte sursouscription de son IPO, Dangote obtient le feu vert",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/nigeria-apres-la-forte-sursouscription-de-son-ipo-dangote-obtient-le-feu-vert-pour-augmenter-le-nombre-dactions-a-attribuer_65918",
+   "url_traduite": null,
+   "publie_le": "2026-11-24T16:01:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d06ada3cfb1e": {
+   "titre": "PLF 2027 : aucune mesure ne prévoit de t...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/plf-2027-aucune-mesure-ne-prevoit-de-taxer-l-epargne-affirme-la-ministre-des-finances",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d3b13a27b707": {
+   "titre": "Pharmaceutique : Xcovery Holdings et STADA scellent un accord de licence pour l’ensartinib en Tunisie et dans 13 autres pays",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/pharmaceutique-xcovery-holdings-et-stada-scellent-un-accord-de-licence-pour-lensartinib-en-tunisie-et-dans-13-autres-pays/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d5e8bb1a20f8": {
+   "titre": "BRVM : Avec un flottant à 0,22 %, Unilever CI est-elle toujours une action cotée ?",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/premium/brvm-avec-un-flottant-a-0-22--unilever-ci-est-elle-toujours-une-action-cotee-_66053",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:37:48+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d5ea50423f13": {
+   "titre": "L’Isie provoque un nouveau tollé au Parlement : huées, députés debout et séance suspendue",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/01/lisie-provoque-un-nouveau-tolle-au-parlement-huees-deputes-debout-et-seance-suspendue/1431544/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T13:02:01+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "df1a96340c6d": {
+   "titre": "Création du Forum des hommes d’affaires tuniso-algéro-libyen",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/creation-officielle-du-forum-des-hommes-daffaires-tuniso-algero-libyen/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T14:38:22+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e09e876d3fa9": {
+   "titre": "BNP Paribas finalise la cession de sa participation dans la banque marocaine BMCI",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/bnp-paribas-finalise-la-cession-de-sa-participation-dans-la-banque-marocaine-bmci_66048",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T09:15:24+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e0b1d5e8515d": {
+   "titre": "Le Bénin a passé une décennie à numériser le gouvernement. Il se tourne désormais vers l'IA.",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/01/francophone-weekly-by-techcabal-050/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/01/francophone-weekly-by-techcabal-050/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-01T13:09:53+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Benin spent a decade digitising government. Now it is turning to AI."
+  },
+  "e13872e19779": {
+   "titre": "PLF 2027 : la ministre des Finances dément toute taxe sur l’épargne",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/01/578379/plf-2027-la-ministre-des-finances-dement-toute-taxe-sur-lepargne/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T12:29:52.642163+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e2c1e371a841": {
+   "titre": "Cette startup veut aider les petits éditeurs sud-africains à monétiser la publicité par l'IA",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/01/diretsa-small-publishers-ai-ads-platform/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/01/diretsa-small-publishers-ai-ads-platform/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-01T12:20:53+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "This startup wants small South African publishers to cash in on AI advertising"
+  },
+  "e575df20165c": {
+   "titre": "Energie solaire : Quid des allégements fiscaux et douaniers ?",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/energie-solaire-quid-des-allegements-fiscaux-et-douaniers/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T15:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ebb36d56ad43": {
+   "titre": "122 Economie Crédit à taux variable en Tunisie : que change un TMM à 6,99 % pour... Il y a 3 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/credit-taux-variable-tunisie-tmm-mensualite-novembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:17:13.132497+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f129ebb42445": {
+   "titre": "Percée de l’IA dans les pays émergents : 56% d’adoption contre la fraude financière",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/percee-de-lia-dans-les-pays-emergents-56-dadoption-contre-la-fraude-financiere_66043",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T18:45:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fad6f8957519": {
+   "titre": "Visa lance une plateforme marketing en Asie-Pacifique",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111814/visa-launches-marketing-platform-in-asia-pacific",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T14:25:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Visa launches marketing platform in Asia Pacific"
+  },
+  "fbe90ebf7c25": {
+   "titre": "Les dirigeants de la PRA et de Lloyds expriment des inquiétudes sur le chiffrement",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48838/pra-and-lloyds-chiefs-raise-encryption-concerns",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:02:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "PRA and Lloyds chiefs raise encryption concerns"
+  },
+  "fdd934a13a7f": {
+   "titre": "Vers un corridor terrestre reliant la Tunisie et la Libye au Tchad et au Niger",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/01/vers-un-corridor-terrestre-reliant-la-tunisie-et-la-libye-au-tchad-et-au-niger/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T10:48:18+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
