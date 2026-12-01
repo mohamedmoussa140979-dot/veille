@@ -1,0 +1,899 @@
+{
+ "version": 1,
+ "id": "2026-12-01-matin",
+ "date": "2026-12-01",
+ "edition": "matin",
+ "genere_le": "2026-12-01T10:03:57+01:00",
+ "modele": "gemini-3.5-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 20005.39,
+   "variation_pct": 0.36,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-11-27"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.4035,
+   "variation_pct": 0.06,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-11-27"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 89.33,
+   "variation_pct": 1.56,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-01"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Le projet de loi de finances 2027 vise la stabilité fiscale et la préservation de l'épargne, alors que la Tunisie fait face à une baisse de ses réserves de change à 87 jours d'importation et à une chute attendue de 40 % de la production d'huile d'olive.",
+   "articles": [
+    "d58ebe2ea8f1",
+    "e43523dc05f3",
+    "b2076bd5837e",
+    "692c996cb4b3",
+    "4a5fe31ce2f2",
+    "e0611c19ba60",
+    "2b7e9704c5ef",
+    "c32d707b0b6b",
+    "5a1ef6763e21",
+    "cb845e1cedf3",
+    "8a128c0b674e",
+    "87e117cfddc4",
+    "c4c1a4d228da",
+    "a6752e120926",
+    "80eae4199844",
+    "1b2322953ab7",
+    "01e2ca914457"
+   ]
+  },
+  {
+   "texte": "La BCT exhorte les établissements bancaires à mobiliser leur surliquidité au profit de l'investissement public et privé, soutenue par des recettes touristiques en hausse de 4,5 % à fin septembre 2026.",
+   "articles": [
+    "303cf73d9c8b",
+    "73b23aaa232a",
+    "12c4c5d061e8"
+   ]
+  },
+  {
+   "texte": "Sur les marchés internationaux, le prix du pétrole enregistre un repli mensuel de 18 % en novembre malgré les perturbations sécuritaires dans le détroit d'Ormuz, tandis que le patron de Nvidia fait face à l'audition du Congrès américain.",
+   "articles": [
+    "af3a53eaabaf",
+    "180c3f1fcb05",
+    "ed51b9c45a05",
+    "310af55ae0a7",
+    "f3b65b2a3b74",
+    "65b292616386",
+    "24c4d540aee9",
+    "8e487dcd8d7f",
+    "c6c52070788f"
+   ]
+  },
+  {
+   "texte": "En Afrique, Coris Bank Côte d'Ivoire clôture une OPV record à la BRVM, tandis que les transferts des résidents marocains à l'étranger dépassent 116 milliards de dirhams.",
+   "articles": [
+    "f30ad9d420e4",
+    "cfe813f36de5"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Repli des réserves de change de la Tunisie",
+     "texte": "Les avoirs nets en devises de la Tunisie ont enregistré un recul, couvrant désormais 87 jours d'importation.",
+     "articles": [
+      "4a5fe31ce2f2"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Incitations de la BCT pour le financement de l'économie",
+     "texte": "La Banque centrale de Tunisie appelle les banques à accroître l'octroi de crédits à l'investissement, constatant un niveau de liquidité équivalent à près du triple de l'exigence réglementaire.",
+     "articles": [
+      "73b23aaa232a"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Projet de loi de finances 2027 et garanties fiscales",
+     "texte": "La ministre des Finances a affirmé que le projet de loi de finances 2027 vise à alléger la pression fiscale sans introduire de nouveaux prélèvements ni porter atteinte à l'épargne. Des parlementaires préconisent une évaluation des lois de finances antérieures et un recentrage sur de nouveaux projets d'investissement public.",
+     "articles": [
+      "d58ebe2ea8f1",
+      "e43523dc05f3",
+      "692c996cb4b3",
+      "e0611c19ba60",
+      "2b7e9704c5ef",
+      "cb845e1cedf3",
+      "8a128c0b674e",
+      "87e117cfddc4",
+      "c4c1a4d228da",
+      "a6752e120926",
+      "80eae4199844",
+      "01e2ca914457"
+     ],
+     "rubrique": "presse",
+     "impact_menage": "Garantie de non-taxation supplémentaire sur l'épargne des particuliers dans le PLF 2027."
+    },
+    {
+     "titre": "Baisse prévisionnelle de la récolte d'huile d'olive",
+     "texte": "La production nationale d'huile d'olive pour la campagne 2026/2027 devrait diminuer de 40 % pour s'établir à environ 300 000 tonnes. Parallèlement, l'ONH lance la dixième édition du concours national de la meilleure huile extra vierge.",
+     "articles": [
+      "b2076bd5837e",
+      "c32d707b0b6b",
+      "5a1ef6763e21",
+      "1b2322953ab7"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Croissance des recettes touristiques à fin septembre 2026",
+     "texte": "Les recettes touristiques cumulées atteignent 6 367 millions de dinars à la fin du troisième trimestre 2026, affichant une progression de 4,5 % malgré un nombre d'arrivées en retrait.",
+     "articles": [
+      "303cf73d9c8b",
+      "12c4c5d061e8"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-11-27",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 20005.39,
+      "variation_pct": 0.36,
+      "variation_annee_pct": 48.74,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15404.94,
+      "variation_pct": 0.72,
+      "variation_annee_pct": 59.31,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "umed",
+      "libelle": "UNIMED",
+      "valeur": 8.7,
+      "variation_pct": 4.44,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bnass",
+      "libelle": "BNA ASSURANCES",
+      "valeur": 4.07,
+      "variation_pct": 3.56,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "ubci",
+      "libelle": "UBCI",
+      "valeur": 45.9,
+      "variation_pct": 3.36,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 10.55,
+      "variation_pct": -16.53,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 5.49,
+      "variation_pct": -4.19,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tinv",
+      "libelle": "TUNINVEST - SICAR",
+      "valeur": 46.02,
+      "variation_pct": -3.62,
+      "au": "2026-11-27",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Léger repli du Tunindex",
+     "texte": "Le principal indice de la Bourse de Tunis clôture en baisse de 0,35 % à 19 935 points.",
+     "articles": [
+      "29f3c7dc81b5",
+      "ead93ab78e48"
+     ]
+    },
+    {
+     "titre": "Initiative entrepreneuriale agricole à Sfax",
+     "texte": "Un diplômé en ingénierie chimique s'est reconverti dans la production et l'exploitation du fruit du dragon dans la région de Sfax.",
+     "articles": [
+      "280eb4d227c8"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 89.33,
+      "unite": "USD le baril",
+      "variation_pct": 1.56,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.447,
+      "unite": "USD par MMBtu",
+      "variation_pct": 1.89,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3677.5,
+      "unite": "USD l'once",
+      "variation_pct": 0.32,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 591.5,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.42,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7344.73,
+      "unite": "points",
+      "variation_pct": 0.65,
+      "au": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6107.41,
+      "unite": "points",
+      "variation_pct": 0.25,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8172.41,
+      "unite": "points",
+      "variation_pct": 0.27,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0918,
+      "unite": "",
+      "variation_pct": 0.28,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.4035,
+      "unite": "dinars",
+      "variation_pct": 0.06,
+      "au": "2026-11-27",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0502,
+      "unite": "dinars",
+      "variation_pct": -0.35,
+      "au": "2026-11-27",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Audition du dirigeant de Nvidia par le Congrès américain",
+     "texte": "Jensen Huang est interrogé sous serment par des commissions de la Chambre des représentants sur le respect des règles commerciales internationales et les enjeux de sécurité nationale.",
+     "articles": [
+      "af3a53eaabaf",
+      "180c3f1fcb05",
+      "65b292616386",
+      "24c4d540aee9",
+      "8e487dcd8d7f"
+     ]
+    },
+    {
+     "titre": "Baisse mensuelle des cours du pétrole en novembre",
+     "texte": "Malgré un sursaut ponctuel au-dessus de 1,5 %, le Brent affiche un recul de 18 % sur l'ensemble du mois de novembre. Aux États-Unis, le prix moyen de l'essence retombe à 3,51 dollars le gallon.",
+     "articles": [
+      "ed51b9c45a05",
+      "f3b65b2a3b74",
+      "c6c52070788f"
+     ]
+    },
+    {
+     "titre": "Incidents maritimes dans le détroit d'Ormuz",
+     "texte": "Un pétrolier subit une attaque dans le détroit d'Ormuz, maintenant un niveau élevé de tension géopolitique entre les États-Unis et l'Iran.",
+     "articles": [
+      "310af55ae0a7"
+     ]
+    },
+    {
+     "titre": "Evolutions budgétaires au 1er décembre en France",
+     "texte": "La France applique la revalorisation du Smic, une progression du tarif repère du gaz ainsi que le versement des allocations d'aide au carburant et de fin d'année.",
+     "articles": [
+      "2588ca961737"
+     ]
+    },
+    {
+     "titre": "Situation économique et politique en Espagne",
+     "texte": "L'Espagne affiche une hausse du PIB de 2,6 % en 2026 et un déficit ramené à 2,6 %, dans un contexte politique marqué par le succès électoral du Parti populaire.",
+     "articles": [
+      "3e4a2ae51e8e"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Succès financier pour Coris Bank International Côte d'Ivoire",
+     "texte": "L'offre publique de vente de Coris Bank International CI a été bouclée en 2 heures et 30 minutes, signant la clôture la plus rapide de la BRVM.",
+     "articles": [
+      "cfe813f36de5"
+     ]
+    },
+    {
+     "titre": "Progression des transferts des Marocains résidant à l'étranger",
+     "texte": "Les transferts financiers de la diaspora marocaine s'élèvent à 116,8 milliards de dirhams sur les dix premiers mois de 2026, marquant une augmentation de 13,2 % sur un an.",
+     "articles": [
+      "f30ad9d420e4"
+     ]
+    },
+    {
+     "titre": "Perspectives d'échanges commerciaux Tunisie-Nigeria",
+     "texte": "Les opportunités d'affaires entre la Tunisie et le Nigeria visent un volume potentiel de 200 millions de dollars à l'horizon 2028.",
+     "articles": [
+      "b419620f2819"
+     ]
+    },
+    {
+     "titre": "Enjeux des relations économiques entre l'Espagne et le Maghreb",
+     "texte": "Le changement de majorité politique en Espagne interroge la poursuite des relations commerciales avec le Maroc et l'Algérie.",
+     "articles": [
+      "6228b45ed18b"
+     ]
+    },
+    {
+     "titre": "Projet de modernisation des aéroports marocains",
+     "texte": "La Banque africaine de développement participe au programme d'extension des infrastructures aéroportuaires au Maroc.",
+     "articles": [
+      "dcaee56bb8e0"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Déploiement d'un corridor numérique continental",
+     "texte": "Un projet d'infrastructure digitale africaine est en cours de structuration afin d'interconnecter les réseaux du continent.",
+     "articles": [
+      "4b974c0432a0"
+     ]
+    },
+    {
+     "titre": "Partenariat stratégique de Yousend au Kenya",
+     "texte": "Yousend s'associe à Flex Money Transfer Limited pour déployer ses offres de transfert de fonds sur le marché kényan.",
+     "articles": [
+      "4a8ef137cf91"
+     ]
+    },
+    {
+     "titre": "Levée de fonds de 130 millions d'euros pour Quandela",
+     "texte": "La société française d'informatique quantique Quandela réunit 130 millions d'euros afin d'accélérer la production industrielle de ses calculateurs.",
+     "articles": [
+      "8b3fd1201742"
+     ]
+    },
+    {
+     "titre": "Fiscalité et régulations technologiques en Afrique",
+     "texte": "Le Nigeria projette de taxer les entreprises technologiques étrangères, pendant que le Ghana instaure des plafonds de transfert après des attaques informatiques.",
+     "articles": [
+      "4b72b1767316"
+     ]
+    },
+    {
+     "titre": "Financement Série B de 40 millions d'euros pour Reonic",
+     "texte": "Reonic obtient 40 millions d'euros pour accélérer le développement de solutions d'intelligence artificielle dédiées à la transition énergétique.",
+     "articles": [
+      "d81abd8960c1"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "01e2ca914457": {
+   "titre": "PLF 27 : Appel à évaluer les bilans des LF précédentes",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/plf2027-appel-a-evaluer-les-bilans-de-mise-en-oeuvre-des-lois-de-finances-precedentes/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T18:37:54+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "12c4c5d061e8": {
+   "titre": "Tunisie : Les recettes touristiques progressent de 4,5 % à fin septembre 2026 malgré un...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20862258-tunisie-les",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T20:13:28.036065+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "180c3f1fcb05": {
+   "titre": "Comment Jensen Huang est devenu indispensable à Donald Trump",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/international/article/2026/12/01/comment-jensen-huang-est-devenu-indispensable-a-donald-trump_6817012_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T09:00:38+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "1b2322953ab7": {
+   "titre": "Production d'huile d'olive : recul attendu de 40 % en 2026/2027 malgré la hausse des...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20862212-production-d-huile",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T20:13:28.036065+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "24c4d540aee9": {
+   "titre": "Scandale Nvidia : Jensen Huang s'explique devant le Congrès américain",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261201-scandale-nvidia-jensen-huang-s-explique-devant-le-congr%C3%A8s-am%C3%A9ricain",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T02:49:25+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2588ca961737": {
+   "titre": "Ce qui change au 1ᵉʳ décembre pour votre budget : hausse du smic, flambée du prix du gaz et prime de Noël",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/01/ce-qui-change-a-partir-du-1-decembre-pour-votre-budget-revalorisation-du-smic-flambee-du-prix-du-gaz-aide-grand-rouleur-prime-de-noel-heures-creuses-et-heures-pleines_6817045_1657007.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T06:00:03+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "280eb4d227c8": {
+   "titre": "TENDANCES EMPLOI & MÉTIERS | De l’ingénierie chimique au fruit du dragon : le pari d’un jeune ingénieur de Sfax",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/30/578290/tendances-emploi-metiers-de-lingenierie-chimique-au-fruit-du-dragon-le-pari-dun-jeune-ingenieur-de-sfax/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:43:02.840536+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "29f3c7dc81b5": {
+   "titre": "Bourse de Tunis : le Tunindex recule de 0,35 % à 19 935 points",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/30/578368/bourse-de-tunis-le-tunindex-recule-de-035-a-19-935-points/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:43:02.840536+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2b7e9704c5ef": {
+   "titre": "170 Actualités Loi de finances 2027 : la ministre des Finances exclut toute mesure touchant à l’épargne",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-la-ministre-des-finances-exclut-toute-mesure-touchant-a-lepargne/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:43:02.840536+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "303cf73d9c8b": {
+   "titre": "Tunisie : Les recettes touristiques progressent de 4,5 % à fin septembre 2026 malgré un repli des arrivées",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisie-les-recettes-touristiques-progressent-de-45-a-fin-septembre-2026-malgre-un-repli-des-arrivees/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:58:26+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "310af55ae0a7": {
+   "titre": "92 International Un pétrolier touché à Ormuz, Washington maintient la pression sur Téhéran Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/detroit-ormuz-petrolier-sanctions-iran-cours-petrole-1-decembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:43:02.840536+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3e4a2ae51e8e": {
+   "titre": "Victoire du Parti populaire : en Espagne, un sentiment de déclassement malgré une économie dynamique",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261130-victoire-du-pp-en-espagne-un-sentiment-de-d%C3%A9classement-malgr%C3%A9-une-%C3%A9conomie-dynamique",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T22:56:01+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4a5fe31ce2f2": {
+   "titre": "101 Actualités Tunisie: Les réserves en devises reculent à 87 jours d’importation",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-les-reserves-en-devises-reculent-a-87-jours-dimportation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:43:02.840536+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4a8ef137cf91": {
+   "titre": "Yousend s'implante au Kenya grâce à un partenariat avec Flex Money Transfer",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/01/yousend-launches-in-kenya-partners-flex/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/01/yousend-launches-in-kenya-partners-flex/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-01T08:24:31+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Yousend expands into Kenya with Flex Money Transfer partnership"
+  },
+  "4b72b1767316": {
+   "titre": "TechCabal Daily – La taxe sans fil du Nigeria",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/01/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-nigerias-wireless-tax/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/01/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-nigerias-wireless-tax/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-01T07:25:37+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "👨🏿‍🚀TechCabal Daily – Nigeria’s wireless tax"
+  },
+  "4b974c0432a0": {
+   "titre": "Un corridor digital africain verra bientôt le jour",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/01/un-corridor-digital-africain-verra-bientot-le-jour/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:43:02.840536+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5a1ef6763e21": {
+   "titre": "15 Actualités L’ONH organise la dixième édition du Concours pour la meilleure huile d’olive vierge extra Il y a 27 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/lonh-organise-la-dixieme-edition-du-concours-pour-la-meilleure-huile-dolive-vierge-extra/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:43:02.840536+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6228b45ed18b": {
+   "titre": "« Le business n’a pas d’idéologie » : du Maroc à l’Algérie, ce que la victoire de la droite espagnole pourrait changer (ou pas)",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1867096/economie-entreprises/le-business-na-pas-dideologie-du-maroc-a-lalgerie-ce-que-la-victoire-de-la-droite-espagnole-pourrait-changer-ou-pas/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:28:42+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "65b292616386": {
+   "titre": "Nvidia : les tribulations d’une entreprise au cœur de l’IA",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/podcasts/article/2026/12/01/nvidia-les-tribulations-d-une-entreprise-au-c-ur-de-l-ia_6816913_5463015.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T05:00:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "692c996cb4b3": {
+   "titre": "PLF 2027 : la ministre des Finances écarte toute taxation de l’épargne",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/plf-2027-la-ministre-des-finances-ecarte-toute-taxation-de-lepargne/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:55:50+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "73b23aaa232a": {
+   "titre": "Tunisie : La BCT presse les banques de financer l’investissement, la liquidité atteignant près de 3 fois le minimum réglementaire",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-la-bct-presse-les-banques-de-financer-linvestissement-la-liquidite-atteignant-pres-de-3-fois-le-minimum-reglementaire/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:43:02.840536+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "80eae4199844": {
+   "titre": "PLF 2027 : la ministre des Finances écarte toute taxation de l'épargne",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20862366-plf-2027-la",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T20:13:28.036065+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "87e117cfddc4": {
+   "titre": "55 Actualités Micheket Slama : la loi de finances 2027 vise à alléger la pression fiscale Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/micheket-slama-la-loi-de-finances-2027-vise-a-alleger-la-pression-fiscale/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T20:13:28.036065+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8a128c0b674e": {
+   "titre": "74 A la une Projet de loi de finances 2027 : le Conseil national des régions et des districts... Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/projet-de-loi-de-finances-2027-le-conseil-national-des-regions-et-des-districts-reporte-son-debat-general-video/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T20:13:28.036065+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8b3fd1201742": {
+   "titre": "Quandela, l’une des start-up françaises du quantique, tente de courir aussi vite que les Américains",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/01/quandela-l-une-des-start-up-francaises-du-quantique-tente-de-courir-aussi-vite-que-les-americains_6817150_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:00:12+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "8e487dcd8d7f": {
+   "titre": "43 Economie Intelligence artificielle : le patron de Nvidia auditionné par le Congrès américain ! Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/intelligence-artificielle-le-patron-de-nvidia-auditionne-par-le-congres-americain/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T20:13:28.036065+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a6752e120926": {
+   "titre": "PLF2027 : Appel à évaluer les bilans de mise en œuvre des lois de finances précédentes",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20862067-plf2027-appel-à",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T20:13:28.036065+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "af3a53eaabaf": {
+   "titre": "Nvidia : Jensen Huang sur le gril du Congrès américain",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261201-nvidia-jensen-huang-sur-le-gril-du-congr%C3%A8s-am%C3%A9ricain",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T09:39:40+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b2076bd5837e": {
+   "titre": "Production d’huile d’olive : recul attendu de 40 % en 2026/2027 malgré la hausse des exportations",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/production-dhuile-dolive-recul-attendu-de-40-en-2026-2027-malgre-la-hausse-des-exportations/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T09:04:07+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b419620f2819": {
+   "titre": "Tunisie-Nigeria : un marché de 200 millions de dollars à conquérir d’ici 2028",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/01/tunisie-nigeria-un-marche-de-200-millions-de-dollars-a-conquerir-dici-2028/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:43:02.840536+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c32d707b0b6b": {
+   "titre": "Huile d’olive : pourquoi la Tunisie ne transforme-t-elle pas davantage sa qualité en valeur ajoutée ?",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/11/30/578378/huile-dolive-pourquoi-la-tunisie-ne-transforme-t-elle-pas-davantage-sa-qualite-en-valeur-ajoutee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:43:02.840536+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c4c1a4d228da": {
+   "titre": "PLF 2027 : la ministre des Finances écarte toute taxation de l'épargne",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20862366-plf-2027-la",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T20:13:28.036065+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c6c52070788f": {
+   "titre": "USA : le prix moyen de l’essence recule à 3,51 dollars le gallon, sous l’effet de la baisse des cours du pétrole",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20862324-usa-le-prix-moyen",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T20:13:28.036065+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cb845e1cedf3": {
+   "titre": "Budget 2027 : après l’appel à l’effort des Tunisiens, la ministre des Finances se veut rassurante",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/11/30/budget-2027-apres-lappel-a-leffort-des-tunisiens-la-ministre-des-finances-se-veut-rassurante/1431434/",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T21:28:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cfe813f36de5": {
+   "titre": "Coris Bank International CI signe l’OPV la plus rapide de l’histoire de la BRVM en 2h 30",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/coris-bank-international-ci-signe-lopv-la-plus-rapide-de-lhistoire-de-la-brvm-en-2h-30_66031",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T12:25:22+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d58ebe2ea8f1": {
+   "titre": "Fenira: Les investissements de 2027 ne doivent pas se limiter aux projets en cours ou à l’arrêt !",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/fenira-les-investissements-de-2027-ne-doivent-pas-se-limiter-aux-projets-en-cours-ou-a-larret/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T09:14:14+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d81abd8960c1": {
+   "titre": "Reonic lève 40 millions d'euros en Série B pour accélérer le déploiement des énergies vertes grâce à l'IA",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-01T06:01:46+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Reonic raises €40m Series B to supercharge green energy rollout with AI"
+  },
+  "dcaee56bb8e0": {
+   "titre": "PPM - Maroc - Programme d’extension et de modernisation des infrastructures aéroportuaires du Maroc (simplifié) - PEMIA",
+   "source": "African Development Bank Group",
+   "url": "https://www.afdb.org/en/documents/ppm-maroc-programme-dextension-modernisation-99035",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T20:54:33+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e0611c19ba60": {
+   "titre": "30 A la une Tunisie : le Parlement ouvre ce mardi le vote sur le projet de loi de... Il y a 44 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-le-parlement-ouvre-ce-mardi-le-vote-sur-le-projet-de-loi-de-finances-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:43:02.840536+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e43523dc05f3": {
+   "titre": "Le PLF 2027 vise à alléger la pression fiscale, selon la ministre des Finances",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-plf-2027-vise-a-alleger-la-pression-fiscale-selon-la-ministre-des-finances/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T09:09:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ead93ab78e48": {
+   "titre": "163 Economie Bourse de Tunis : Une séance ordinaire pour une année exceptionnelle Il y a 11 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bourse-de-tunis-une-seance-ordinaire-pour-une-annee-exceptionnelle/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:43:02.840536+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ed51b9c45a05": {
+   "titre": "73 Actualités Le pétrole gagne plus de 1,5 % sur fond de craintes de perturbations des approvisionnements... Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/le-petrole-gagne-plus-de-15-sur-fond-de-craintes-de-perturbations-des-approvisionnements-via-le-detroit-dormuz/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:43:02.840536+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f30ad9d420e4": {
+   "titre": "Maroc : Les transferts des MRE s’envolent de 116,8 milliards de dirhams",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/maroc-les-transferts-des-mre-senvolent-de-1168-milliards-de-dirhams/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T09:19:10+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f3b65b2a3b74": {
+   "titre": "Le prix du Brent chute de 18 % en novembre",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-prix-du-brent-chute-de-18-en-novembre/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T08:40:29+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
