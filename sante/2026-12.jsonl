@@ -24,3 +24,8 @@
 {"t": "2026-12-01T11:11:19.713993+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-01T11:11:59.394621+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-01T11:12:02.525444+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 2, \"gdelt\": 6, \"flux\": 0}", "ctx": {}}
+{"t": "2026-12-01T13:30:37.782620+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "GET www.lapresse.tn : ConnectionError: HTTPSConnectionPool(host='www.lapresse.tn', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.lapresse.tn", "ctx": {"source": "la-presse"}}
+{"t": "2026-12-01T13:30:43.027804+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-01T13:31:18.710863+01:00", "niveau": "avertissement", "code": "gnews_resolution_echec", "message": "page d'article inexploitable (HTTP 429)", "ctx": {"lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUZtWjdWY1FKUkJzRWZNdS04UFV"}}
+{"t": "2026-12-01T13:32:11.054014+01:00", "niveau": "avertissement", "code": "gnews_resolution_echec", "message": "page d'article inexploitable (HTTP 429)", "ctx": {"lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVVFBRno0ang3VjZ6Q1VNSmVaTUM"}}
+{"t": "2026-12-01T13:33:58.903215+01:00", "niveau": "info", "code": "collecte_terminee", "message": "144 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "48", "sources_en_erreur": "1", "lus": "2043", "rejetes": "13", "resolutions": "49", "resolutions_echec": "2"}}
