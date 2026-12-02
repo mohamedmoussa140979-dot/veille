@@ -1,0 +1,1438 @@
+{
+ "version": 1,
+ "id": "2026-12-02-soir",
+ "date": "2026-12-02",
+ "edition": "soir",
+ "genere_le": "2026-12-02T20:21:11+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19750.98,
+   "variation_pct": -0.32,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-02"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.358,
+   "variation_pct": 0.16,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-01"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 92.64,
+   "variation_pct": 0.5,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-02"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "L'ARP valide plusieurs dispositions clés du projet de loi de finances 2027, incluant la prise en charge de dettes d'entreprises publiques et un soutien aux PME, parallèlement à l'application dès janvier 2027 des revalorisations salariales prévues.",
+   "articles": [
+    "8193a2769d36",
+    "04021dc57df8",
+    "88877cd130e6",
+    "128044a37c3c",
+    "e86339a7ae9c",
+    "7c389aaea3c9",
+    "6effa0fdeb14",
+    "7d4823e65d2f",
+    "c49366d1862a",
+    "2219e59ea430",
+    "124674dfda0f",
+    "e20377a20602",
+    "517ef0d81bfa",
+    "65cf3db3a852",
+    "92c18f53cc91",
+    "c654d7e98bf3",
+    "9203ce565c1e",
+    "473bd1ba30cd",
+    "77acda658213",
+    "64c003f17b1c",
+    "78adcfe6a911",
+    "fa05bafc02b5",
+    "71daffb6dd94",
+    "17ced0a9e9d1",
+    "01f5f3ac3300",
+    "d8651a07521d",
+    "7a752fdcba93",
+    "670589924a3f",
+    "fd7a27620145",
+    "919b68724c5b"
+   ]
+  },
+  {
+   "texte": "La Banque mondiale estime qu'un programme de réformes prioritaires permettrait d'accroître le PIB tunisien de 28 % et de créer 1,2 million d'emplois d'ici 2050, dans un contexte de pression sur les réserves de devises.",
+   "articles": [
+    "f8afcb5f895b",
+    "d30e18b0b3fa",
+    "33b80e2a9e02",
+    "ab1a04c1660e",
+    "1a314b91e71f",
+    "eb1a8f5e9975",
+    "bfdc77bd2205",
+    "8d57d95c4866",
+    "09d30f08d836",
+    "75b2176a2c5a",
+    "b11ff8128ba5",
+    "024812405f59",
+    "5150e685b3e3"
+   ]
+  },
+  {
+   "texte": "Sur le front corporate, l'OACA retient le groupement Artelia-SCET pour l'extension de l'aéroport Tunis-Carthage, alors que le fabricant textile SITEX annonce la suspension de ses opérations.",
+   "articles": [
+    "29a9db769482",
+    "493fa0808693",
+    "8d43c699414c",
+    "6f4e3a9fd4b8",
+    "7d4ec9583153",
+    "d444cda505cf",
+    "0a6cb697972d",
+    "f26117d16d59",
+    "aef08fe724cf",
+    "80e1556f507a",
+    "86d2708328cb",
+    "730da135eb0b",
+    "05d28da43e24"
+   ]
+  },
+  {
+   "texte": "L'actualité internationale est marquée par la disparition de l'investisseur Warren Buffett et par l'introduction réussie en Bourse de la raffinerie Dangote au Nigeria.",
+   "articles": [
+    "c38c530ce2eb",
+    "1009df514628",
+    "6cc3bcb28b02",
+    "eea55c038c9e",
+    "b8be21e7b477",
+    "8347178302ed"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Adoption des premiers articles du projet de loi de finances 2027",
+     "texte": "L'Assemblée des représentants du peuple a entamé le vote des dispositions du projet de loi de finances 2027. Le texte intègre la reprise par l'État des dettes de quatre entreprises publiques envers la CNRPS ainsi que des enveloppes de soutien aux startups et aux PME.",
+     "articles": [
+      "8193a2769d36",
+      "04021dc57df8",
+      "88877cd130e6",
+      "128044a37c3c",
+      "e86339a7ae9c",
+      "7c389aaea3c9",
+      "6effa0fdeb14",
+      "7d4823e65d2f",
+      "c49366d1862a",
+      "2219e59ea430",
+      "124674dfda0f",
+      "e20377a20602",
+      "517ef0d81bfa",
+      "65cf3db3a852",
+      "92c18f53cc91",
+      "c654d7e98bf3",
+      "9203ce565c1e",
+      "473bd1ba30cd",
+      "77acda658213",
+      "64c003f17b1c",
+      "78adcfe6a911",
+      "fa05bafc02b5",
+      "71daffb6dd94",
+      "17ced0a9e9d1",
+      "01f5f3ac3300",
+      "d8651a07521d",
+      "670589924a3f",
+      "919b68724c5b"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": "Baisse des droits de douane sur certains équipements et téléphones, et assouplissement des conditions d'acquisition d'un véhicule familial."
+    },
+    {
+     "titre": "Rapport de la Banque mondiale sur le potentiel économique de la Tunisie",
+     "texte": "La Banque mondiale a publié une étude traçant une feuille de route axée sur quatre axes de réformes structurelles. Selon l'institution, ces mesures pourraient augmenter le PIB de 28 % et générer ou améliorer 1,2 million d'emplois à l'horizon 2050.",
+     "articles": [
+      "d30e18b0b3fa",
+      "33b80e2a9e02",
+      "ab1a04c1660e",
+      "1a314b91e71f",
+      "eb1a8f5e9975",
+      "bfdc77bd2205",
+      "8d57d95c4866",
+      "09d30f08d836",
+      "75b2176a2c5a",
+      "024812405f59",
+      "5150e685b3e3"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Mandats de dépôt émis contre un expert financier et des cadres bancaires",
+     "texte": "La justice financière a ordonné le placement sous mandat de dépôt de l'expert Moez Joudi et de trois dirigeants centraux de la BTE. L'affaire porte sur des soupçons de blanchiment d'argent et de malversations financières.",
+     "articles": [
+      "75df1882b739",
+      "bb983530a2a4",
+      "4da65405130b"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Repli des réserves de change à 87 jours d'importation",
+     "texte": "La circulation fiduciaire a atteint 28 966 millions de dinars au cours du mois de novembre. En parallèle, les avoirs nets en devises poursuivent leur baisse pour ne couvrir que 87 jours d'importations.",
+     "articles": [
+      "f8afcb5f895b",
+      "b11ff8128ba5"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Application des augmentations salariales et des pensions en janvier 2027",
+     "texte": "Conformément au calendrier triennal fixé par la loi de finances 2026, de nouvelles majorations de salaires et de pensions de retraite entreront en vigueur en janvier 2027 pour les secteurs public et privé.",
+     "articles": [
+      "7a752fdcba93",
+      "fd7a27620145"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": "Revalorisation des revenus nets et des pensions de retraite à compter de janvier 2027."
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-02",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19750.98,
+      "variation_pct": -0.32,
+      "variation_annee_pct": 46.85,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15129.63,
+      "variation_pct": -0.3,
+      "variation_annee_pct": 56.47,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "smd",
+      "libelle": "SANIMED",
+      "valeur": 0.34,
+      "variation_pct": 9.68,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bhl",
+      "libelle": "BH LEASING",
+      "valeur": 4.4,
+      "variation_pct": 3.53,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mpbs",
+      "libelle": "MPBS",
+      "valeur": 10.58,
+      "variation_pct": 0.76,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.25,
+      "variation_pct": -5.3,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "stip",
+      "libelle": "STIP",
+      "valeur": 7.45,
+      "variation_pct": -4.49,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bl",
+      "libelle": "BEST LEASE",
+      "valeur": 2.36,
+      "variation_pct": -4.45,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Attribution de l'étude d'extension de l'aéroport Tunis-Carthage",
+     "texte": "L'Office de l'aviation civile et des aéroports a signé un contrat de 14 mois avec le groupement Artelia et SCET Tunisie. L'étude doit préparer l'agrandissement des infrastructures pour porter la capacité d'accueil à 18 millions de passagers par an.",
+     "articles": [
+      "493fa0808693",
+      "8d43c699414c",
+      "6f4e3a9fd4b8",
+      "7d4ec9583153",
+      "d444cda505cf",
+      "0a6cb697972d",
+      "f26117d16d59",
+      "aef08fe724cf",
+      "80e1556f507a",
+      "05d28da43e24"
+     ]
+    },
+    {
+     "titre": "Arrêt d'activité et saisies d'actifs chez la société SITEX",
+     "texte": "La Société Industrielle de Textile traverse de severed difficultés financières matérialisées par des impayés et des blocages douaniers sur ses matières premières. Les commissaires aux comptes ont signalé la suspension de l'exploitation.",
+     "articles": [
+      "29a9db769482",
+      "86d2708328cb",
+      "730da135eb0b"
+     ]
+    },
+    {
+     "titre": "Clôture en baisse pour la Bourse de Tunis",
+     "texte": "Le Tunindex a enregistré un repli de 0,32 % à l'issue de la séance boursière.",
+     "articles": [
+      "4dd60b00cec2",
+      "2f4bad306ac2"
+     ]
+    },
+    {
+     "titre": "Avertissement de BNA Capitaux sur les tendances de marché",
+     "texte": "La société d'intermédiation BNA Capitaux a émis une note d'avertissement attirant l'attention des investisseurs sur la conduite des récentes opérations du marché.",
+     "articles": [
+      "ee0da3074c00"
+     ]
+    },
+    {
+     "titre": "Recomposition du capital chez MAC Private Management",
+     "texte": "Le Conseil du Marché Financier signale une modification de la répartition du capital de la société de gestion MAC Private Management, sans altération de sa structure de contrôle.",
+     "articles": [
+      "781004533e32"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 92.64,
+      "unite": "USD le baril",
+      "variation_pct": 0.5,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.557,
+      "unite": "USD par MMBtu",
+      "variation_pct": 2.07,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3685.7,
+      "unite": "USD l'once",
+      "variation_pct": 1.6,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 593.5,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.3,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7418.05,
+      "unite": "points",
+      "variation_pct": 0.19,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6210.59,
+      "unite": "points",
+      "variation_pct": 1.19,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8359.09,
+      "unite": "points",
+      "variation_pct": 1.72,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.084,
+      "unite": "",
+      "variation_pct": -0.18,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.358,
+      "unite": "dinars",
+      "variation_pct": 0.16,
+      "au": "2026-12-01",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0682,
+      "unite": "dinars",
+      "variation_pct": 0.46,
+      "au": "2026-12-01",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Décès de l'investisseur américain Warren Buffett",
+     "texte": "Le président emblématique du groupe Berkshire Hathaway, Warren Buffett, s'est éteint à l'âge de 96 ans, laissant derrière lui une empreinte majeure sur l'industrie financière mondiale.",
+     "articles": [
+      "c38c530ce2eb",
+      "1009df514628",
+      "eea55c038c9e",
+      "b8be21e7b477",
+      "8347178302ed"
+     ]
+    },
+    {
+     "titre": "Cyberattaque et fuite de données chez BRED Banque Populaire",
+     "texte": "La BRED Banque Populaire a dû interrompre provisoirement l'accès à ses plateformes numériques après la détection d'une intrusion informatique. L'établissement indique qu'aucun dommage financier direct n'a été constaté.",
+     "articles": [
+      "a30d4301908a"
+     ]
+    },
+    {
+     "titre": "Soutien des prix du pétrole par les tensions dans le détroit d'Ormuz",
+     "texte": "Les cours du pétrole restent fermes en raison du regain de tensions géopolitiques le long des routes maritimes stratégiques du détroit d'Ormuz.",
+     "articles": [
+      "e85f17ae424f"
+     ]
+    },
+    {
+     "titre": "Proposition européenne sur la protection des réseaux énergétiques",
+     "texte": "La Commission européenne prépare un nouveau règlement destiné à préserver les infrastructures énergétiques de l'Union face aux menaces physiques et cybernétiques.",
+     "articles": [
+      "50c11c56767c"
+     ]
+    },
+    {
+     "titre": "Appui européen à Vodafone face aux acteurs télécoms chinois",
+     "texte": "L'Union européenne accorde son soutien au groupe Vodafone pour renforcer sa position concurrentielle face à l'expansion des équipementiers chinois.",
+     "articles": [
+      "803cc575d18a"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Débuts boursiers en forte hausse pour la raffinerie Dangote",
+     "texte": "La raffinerie nigériane Dangote a réussi son introduction en Bourse, voyant le cours de ses actions grimper de 24 % dès la première journée de cotation tout en versant 1,5 milliard de dollars de dividendes.",
+     "articles": [
+      "6cc3bcb28b02"
+     ]
+    },
+    {
+     "titre": "Analyse de S&P sur l'émergence des agences de notation en Afrique",
+     "texte": "L'agence S&P Global Ratings estime que le renforcement des agences de notation locales en Afrique constitue une dynamique concurrentielle favorable au marché du crédit.",
+     "articles": [
+      "b1ec9ba3d8f0"
+     ]
+    },
+    {
+     "titre": "Projet de budget unifié 2027 en Libye",
+     "texte": "Les autorités libyennes préparent la mise en place d'un budget unifié pour l'exercice 2027, dont les arbitrages définitifs sont attendus pour la fin du mois.",
+     "articles": [
+      "8b9a11475b51"
+     ]
+    },
+    {
+     "titre": "Progression des envois de fonds de la diaspora marocaine",
+     "texte": "Les transferts financiers de la communauté marocaine résidant à l'étranger enregistrent une croissance de 13,2 %, soutenant l'investissement dans le pays d'origine.",
+     "articles": [
+      "6bc0db5f8274"
+     ]
+    },
+    {
+     "titre": "Publication de l'indice Mo Ibrahim 2026 sur la gouvernance",
+     "texte": "La Fondation Mo Ibrahim a rendu public son rapport 2026 mesurant les performances en matière de gouvernance sur le continent africain, intégrant le positionnement de la Tunisie.",
+     "articles": [
+      "221ec655f1ce"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Partenariats et développements dans l'écosystème mondial des paiements",
+     "texte": "Banco do Brasil s'associe à Wise Platform pour proposer des comptes multi-devises, tandis qu'Airwallex rejoint le réseau Cartes Bancaires en France et que Mangopay équipe la fintech Bravo.",
+     "articles": [
+      "29a46df57d01",
+      "30d151df41b7",
+      "ddb2edf50943",
+      "975eefd29670",
+      "c52ef9dae5fa",
+      "a45cb5aca32b",
+      "d964e912059d",
+      "d08e8a471b9e"
+     ]
+    },
+    {
+     "titre": "Seuil mondial de réchauffement de 2 °C franchi en novembre 2026",
+     "texte": "Les données climatiques indiquent que les températures mondiales ont dépassé de plus de 2 °C les moyennes de l'ère préindustrielle sur l'ensemble du mois de novembre 2026.",
+     "articles": [
+      "bae739360307",
+      "426988488028"
+     ]
+    },
+    {
+     "titre": "Intégration d'infrastructures de trading pour les crypto-actifs",
+     "texte": "Tatra banka lance un service d'investissement en actifs numériques en Slovaquie avec Boerse Stuttgart Digital, au moment où Broadridge élargit sa connectivité aux plateformes de trading crypto.",
+     "articles": [
+      "85adf7c88477",
+      "05f0ee70239a"
+     ]
+    },
+    {
+     "titre": "Projets et réflexions autour de la tokenisation des marchés financiers",
+     "texte": "Sharegain et Digital Asset s'associent pour porter le prêt de titres sur le réseau tokenisé Canton, tandis que le débat européen s'oriente vers la préférence pour les dépôts tokenisés.",
+     "articles": [
+      "4207c2e63369",
+      "d9e4a4ddc3d7"
+     ]
+    },
+    {
+     "titre": "MoneySuperMarket s'associe à OpenAI au Royaume-Uni",
+     "texte": "Le comparateur financier MoneySuperMarket s'intègre aux agents conversationnels de ChatGPT pour proposer ses services lors du déploiement de ces fonctionnalités au Royaume-Uni.",
+     "articles": [
+      "a13853063469"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "01f5f3ac3300": {
+   "titre": "PLF 2027 : 35 millions de dinars mobilisés pour financer les startups et les petites entreprises",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/02/plf-2027-35-millions-de-dinars-mobilises-pour-financer-les-startups-et-les-petites-entreprises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "024812405f59": {
+   "titre": "Un nouveau rapport de la Banque mondiale trace la voie pour relancer la croissance en Tunisie",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/un-nouveau-rapport-de-la-banque-mondiale-trace-la-voie-pour-relancer-la-croissance-en-tunisie_66077",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T11:09:26+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "04021dc57df8": {
+   "titre": "PLF 2027 | Sécurité sociale : Objectif, 150 millions de dinars de recettes supplémentaires",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578227/plf-2027-securite-sociale-objectif-150-millions-de-dinars-de-recettes-supplementaires/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "05d28da43e24": {
+   "titre": "Extension de l’aéroport Tunis-Carthage : le contrat d’études enfin signé",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/02/extension-de-laeroport-tunis-carthage-le-contrat-detudes-enfin-signe/1431724/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:12:28+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "05f0ee70239a": {
+   "titre": "Broadridge déploie une connectivité vers les plateformes de trading de cryptomonnaies",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111835/broadridge-launches-connectivity-to-crypto-trading-venues",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T14:35:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Broadridge launches connectivity to crypto trading venues"
+  },
+  "09d30f08d836": {
+   "titre": "Tunisie: un nouveau rapport trace la voie pour relancer la croissance et créer 1,2 million d’emplois plus nombreux et de meilleure qualité",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/02/tunisie-un-nouveau-rapport-trace-la-voie-pour-relancer-la-croissance-et-creer-12-million-demplois-plus-nombreux-et-de-meilleure-qualite/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0a6cb697972d": {
+   "titre": "Vers l’extension de la capacité de l’aéroport de Tunis-Cartage à 18 millions de passagers",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/02/vers-lextension-de-la-capacite-de-laeroport-de-tunis-cartage-a-18-millions-de-passagers/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T13:03:39+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1009df514628": {
+   "titre": "Warren Buffett : l’héritage d’un capitalisme patient",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578486/warren-buffett-lheritage-dun-capitalisme-patient/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "124674dfda0f": {
+   "titre": "PLF 2027 : 140 millions de dinars pour soutenir l’élevage bovin et la filière oléicole",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578464/plf-2027-140-millions-de-dinars-pour-soutenir-lelevage-bovin-et-la-filiere-oleicole/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "128044a37c3c": {
+   "titre": "15 A la une Maher Ketari : la ministre des Finances a manqué aux engagements pris en commission (Vidéo) Il y a 7 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/maher-ketari-la-ministre-des-finances-a-manque-aux-engagements-pris-en-commission-video/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "17ced0a9e9d1": {
+   "titre": "L’État reprend les dettes de quatre entreprises publiques envers la CNRPS",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/02/letat-reprend-les-dettes-de-quatre-entreprises-publiques-envers-la-cnrps/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1a314b91e71f": {
+   "titre": "Banque Mondiale: Une feuille de route pour libérer le potentiel économique de la Tunisie ...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20869542-banque-mondiale",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2219e59ea430": {
+   "titre": "PLF 2027 en Tunisie : dix nouvelles mesures pour la santé, le logement et la solidarité",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578465/plf-2027-en-tunisie-dix-nouvelles-mesures-pour-la-sante-le-logement-et-la-solidarite/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "221ec655f1ce": {
+   "titre": "Indice Mo Ibrahim 2026 : classement gouvernance Afrique et score de la Tunisie",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/577946/indice-mo-ibrahim-2026-classement-gouvernance-afrique-et-score-de-la-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "29a46df57d01": {
+   "titre": "Banco do Brasil s'associe à Wise Platform pour proposer des comptes multi-devises et des paiements internationaux",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48844/banco-do-brasil-partners-wise-platform-on-multi-currency-accounts-and-international-payments",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T15:59:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Banco do Brasil partners Wise Platform on multi-currency accounts and international payments"
+  },
+  "29a9db769482": {
+   "titre": "Sitex objet de saisie, sur matière 1ère et comptes bancaires",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/sitex-a-fait-lobjet-de-saisie-sur-matiere-1ere-et-comptes-bancaires/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:58:34+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2f4bad306ac2": {
+   "titre": "Bourse de Tunis :Le Tunindex clôture mercredi sur une note morose(-0,32%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20870316-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "30d151df41b7": {
+   "titre": "Airwallex rejoint le réseau français Cartes Bancaires (CB)",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111837/airwallex-joins-frances-cb-network",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T15:56:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Airwallex joins France's CB network"
+  },
+  "33b80e2a9e02": {
+   "titre": "140 A la une Tunisie : un nouveau rapport de la Banque mondiale trace la voie pour relancer la... Il y a 3 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-un-nouveau-rapport-de-la-banque-mondiale-trace-la-voie-pour-relancer-la-croissance-et-creer-12-million-demplois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4207c2e63369": {
+   "titre": "Sharegain et Digital Asset s'associent pour faire avancer le prêt de titres sur les marchés tokenisés",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111832/sharegain-and-digital-asset-partner-to-advance-securities-lending-in-tokenised-markets",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T14:29:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Sharegain and Digital Asset partner to advance securities lending in tokenised markets"
+  },
+  "426988488028": {
+   "titre": "Climat: le monde s'est réchauffé de plus de 2°C en novembre par rapport à l'ère préindustrielle, une première",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/en-bref/20261202-climat-le-monde-s-est-r%C3%A9chauff%C3%A9-de-plus-de-2%C2%B0c-en-novembre-par-rapport-%C3%A0-l-%C3%A8re-pr%C3%A9industrielle-une-premi%C3%A8re",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T14:00:15+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "473bd1ba30cd": {
+   "titre": "PLF 2027 en Tunisie : l’Éducation, la Santé et les Affaires sociales mobilisent 20,6 milliards de dinars",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578440/plf-2027-en-tunisie-leducation-la-sante-et-les-affaires-sociales-mobilisent-206-milliards-de-dinars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "493fa0808693": {
+   "titre": "104 Actualités Aéroport de Tunis-Carthage : signature du contrat d’études pour une extension à 18 millions de passagers par an",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/aeroport-de-tunis-carthage-signature-du-contrat-detudes-pour-une-extension-a-18-millions-de-passagers-par-an/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4da65405130b": {
+   "titre": "Blanchiment d’argent : mandats de dépôt contre Moez Joudi et trois cadres de la BTE",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/02/blanchiment-dargent-mandats-de-depot-contre-moez-joudi-et-trois-cadres-de-la-bte/1431702/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T10:28:31+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4dd60b00cec2": {
+   "titre": "Bourse de Tunis :Le Tunindex clôture mercredi sur une note morose(-0,32%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20870316-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "50c11c56767c": {
+   "titre": "Sécurité énergétique : la Commission veut réviser la stratégie européenne et alerte sur les « attaques physiques » et les « cybermenaces » contre les infrastructures",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/02/nous-devons-mieux-proteger-nos-infrastructures-contre-les-attaques-physiques-mais-aussi-contre-les-cybermenaces-alerte-le-commissaire-europeen-a-l-energie-dan-jorgensen_6817562_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T15:30:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "5150e685b3e3": {
+   "titre": "BM : 4 réformes sont prioritaires pour la croissance en Tunisie",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/banque-mondiale-quatre-domaines-de-reforme-prioritaires-pour-stimuler-la-croissance-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T10:59:01+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "517ef0d81bfa": {
+   "titre": "PLF 2027 : les premiers votes privilégient la restructuration des entreprises publiques, le solaire reste en suspens",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578476/plf-2027-les-premiers-votes-privilegient-la-restructuration-des-entreprises-publiques-le-solaire-reste-en-suspens/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "64c003f17b1c": {
+   "titre": "PLF 2027 : 40 millions de dinars supplémentaires pour les sociétés communautaires",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578445/plf-2027-40-millions-de-dinars-supplementaires-pour-les-societes-communautaires/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "65cf3db3a852": {
+   "titre": "Tunisie-plf2027 : smartphones, équipements et tracteurs bénéficient de baisses des droits de douane",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578462/tunisie-plf2027-smartphones-equipements-et-tracteurs-beneficient-de-baisses-des-droits-de-douane/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "670589924a3f": {
+   "titre": "Voici les conditions pour « une voiture par famille »",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/voici-les-conditions-pour-beneficier-du-dispositif-une-voiture-par-famille/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T11:44:18+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6bc0db5f8274": {
+   "titre": "Maroc : les transferts de la diaspora bondissent de 13,2 %, un levier pour l’investissement",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578480/maroc-les-transferts-de-la-diaspora-bondissent-de-132-un-levier-pour-linvestissement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6cc3bcb28b02": {
+   "titre": "La raffinerie nigériane de Dangote entre en Bourse, les actionnaires reçoivent 1,5 milliard de dollars de dividendes dès le premier jour",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/02/la-raffinerie-nigeriane-de-dangote-entre-en-bourse-les-actionnaires-recoivent-1-5-milliard-de-dollars-de-dividendes-des-le-premier-jour_6817530_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T11:30:04+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "6effa0fdeb14": {
+   "titre": "PLF 2027: réparation des navires, CTN, formation des pilotes… ce qui va changer",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/02/plf-2027-reparation-des-navires-ctn-formation-des-pilotes-ce-qui-va-changer/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6f4e3a9fd4b8": {
+   "titre": "Tunis-Carthage prépare sa mue: au moins 11 millions de passagers pour le nouveau terminal",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/02/tunis-carthage-prepare-sa-mue-au-moins-11-millions-de-passagers-pour-le-nouveau-terminal/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "71daffb6dd94": {
+   "titre": "Tunisie – Loi de Finances 2027 : L’ARP vote 3 mesures de financement en faveur des startups et des micro-entreprises",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-loi-de-finances-2027-larp-vote-3-mesures-de-financement-en-faveur-des-startups-et-des-micro-entreprises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "730da135eb0b": {
+   "titre": "SITEX : les pertes reculent, mais l’urgence financière demeure",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578479/sitex-les-pertes-reculent-mais-lurgence-financiere-demeure/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "75b2176a2c5a": {
+   "titre": "Banque Mondiale : Quatre réformes priori...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/banque-mondiale-quatre-reformes-prioritaires-pour-relancer-la-croissance-l-emploi-et-l",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "75df1882b739": {
+   "titre": "Mandat de dépôt contre un expert financier et des banquiers !",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/mandat-de-depot-contre-un-expert-financier-et-des-banquiers/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T13:36:04+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "77acda658213": {
+   "titre": "PLF 2027 : quatre ans d’exonération fiscale pour encourager la création d’entreprises",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578226/plf-2027-quatre-ans-dexoneration-fiscale-pour-encourager-la-creation-dentreprises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "781004533e32": {
+   "titre": "Modification de la structure du capital d’une société de gestion de portefeuilles de valeurs mobilières pour le compte de tiers n’entrainant pas le changement de son contrôle : MAC PRIVATE MANAGEMENT",
+   "source": "CMF",
+   "url": "https://www.cmf.tn/?q=modification-de-la-structure-du-capital-d%E2%80%99une-soci%C3%A9t%C3%A9-de-gestion-de-portefeuilles-de-valeurs-5",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T13:40:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "78adcfe6a911": {
+   "titre": "PLF 2027 : l’ARP adopte les premières dispositions budgétaires",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578442/plf-2027-larp-adopte-les-premieres-dispositions-budgetaires/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7a752fdcba93": {
+   "titre": "Tunisie : les augmentations salariales de 2027, mode d’emploi",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578488/tunisie-les-augmentations-salariales-de-2027-mode-demploi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7c389aaea3c9": {
+   "titre": "76 A la une PLF 2027 : près de 100 propositions des députés, difficiles à financer pour la plupart... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/plf-2027-pres-de-100-propositions-des-deputes-difficiles-a-financer-pour-la-plupart-selon-ketari-video/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7d4823e65d2f": {
+   "titre": "PLF 2027 : l’ARP adopte dix articles à v...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/plf-2027-l-arp-adopte-dix-articles-a-vocation-sociale-portant-sur-la-sante-le-logement-et-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7d4ec9583153": {
+   "titre": "Aéroport Tunis-Carthage : lancement des...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/aeroport-tunis-carthage-lancement-des-etudes-d-extension-pour-porter-la-capacite-a-18-millions-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "803cc575d18a": {
+   "titre": "Télécoms : pourquoi l’UE mise sur Vodafone pour contrer la concurrence chinoise",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1867620/economie-entreprises/telecoms-pourquoi-lue-mise-sur-vodafone-pour-contrer-la-concurrence-chinoise/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T14:02:15+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "80e1556f507a": {
+   "titre": "Transport aérien : Des études bientôt lancées pour développer l'infrastructure et...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20868954-transport-aérien",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8193a2769d36": {
+   "titre": "PLF 2027 : la Tunisie adopte de nouvelles mesures pour soutenir l’industrie locale",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578498/plf-2027-la-tunisie-adopte-de-nouvelles-mesures-pour-soutenir-lindustrie-locale/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8347178302ed": {
+   "titre": "Warren Buffett, légende de la finance américaine, est décédé à l'âge 96 ans",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/warren-buffett-legende-de-la-finance-americaine-est-decede-a-l-age-96-ans_66075",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:21:31+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "85adf7c88477": {
+   "titre": "Boerse Stuttgart Digital soutient le lancement de l'investissement en crypto de Tatra banka",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111838/boerse-stuttgart-digital-supports-tatra-bankas-crypto-investing-launch",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T15:57:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Boerse Stuttgart Digital support's Tatra banka's crypto investing launch"
+  },
+  "86d2708328cb": {
+   "titre": "SITEX à l’arrêt, des matières premières bloquées en douane après des impayés",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578477/sitex-a-larret-des-matieres-premieres-bloquees-en-douane-apres-des-impayes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "88877cd130e6": {
+   "titre": "PLF 2027 : l’État prend en charge les dettes de quatre entreprises publiques envers la CNRPS",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578497/plf-2027-letat-prend-en-charge-les-dettes-de-quatre-entreprises-publiques-envers-la-cnrps/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8b9a11475b51": {
+   "titre": "Libye : le budget unifié 2027 à l’épreuve du 23 décembre",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578481/libye-le-budget-unifie-2027-a-lepreuve-du-23-decembre/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8d43c699414c": {
+   "titre": "Le français Artelia et SCET Tunisie retenus pour les études d’extension de l’aéroport Tunis-Carthage",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/le-francais-artelia-et-scet-tunisie-retenus-pour-les-etudes-dextension-de-laeroport-tunis-carthage/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8d57d95c4866": {
+   "titre": "Banque mondiale: pourquoi la croissance tunisienne peine à décoller et l’emploi à suivre",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/02/banque-mondiale-pourquoi-la-croissance-tunisienne-peine-a-decoller-et-lemploi-a-suivre/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "919b68724c5b": {
+   "titre": "ARP : 5 MDT pour les « stagiaires entrepreneurs »",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/adoption-de-larticle-16-relatif-a-la-creation-dune-ligne-de-financement-dun-montant-de-5-millions-dt-pour-encourager-la-creation-des-projets/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T10:36:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9203ce565c1e": {
+   "titre": "PLF 2027 : 40 millions de dinars pour soutenir les startups et micro-entreprises",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578446/plf-2027-40-millions-de-dinars-pour-soutenir-les-startups-et-micro-entreprises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "92c18f53cc91": {
+   "titre": "PLF 2027 : la ministre des Finances clarifie la position du gouvernement",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578461/plf-2027-la-ministre-des-finances-clarifie-la-position-du-gouvernement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "975eefd29670": {
+   "titre": "Bravo choisit Mangopay pour moderniser le remboursement de dettes via des portefeuilles virtuels",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111833/bravo-selects-mangopay-to-modernise-debt-repayments-with-wallets",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T14:31:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Bravo selects Mangopay to modernise debt repayments with wallets"
+  },
+  "a13853063469": {
+   "titre": "MoneySuperMarket intègre les services financiers aux agents intelligents de ChatGPT pour son lancement au Royaume-Uni",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48845/moneysupermarket-brings-financial-services-to-dots-in-chatgpt-for-uk-launch",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:22:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch"
+  },
+  "a30d4301908a": {
+   "titre": "BRED Banque populaire suspend l’accès à son site Internet et à son appli après une attaque informatique et « une fuite de données »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/02/la-bred-suspend-l-acces-a-son-site-internet-et-a-son-appli-apres-avoir-ete-visee-par-une-attaque-informatique_6817572_4408996.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:53:50+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "a45cb5aca32b": {
+   "titre": "Okto Payments se lance en Colombie",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111829/okto-payments-launches-in-colombia",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T14:24:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Okto Payments launches in Colombia"
+  },
+  "ab1a04c1660e": {
+   "titre": "Banque mondiale: les réformes pourraient créer ou améliorer 1,2 million d’emplois en Tunisie d’ici à 2050",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/02/banque-mondiale-les-reformes-pourraient-creer-ou-ameliorer-12-million-demplois-en-tunisie-dici-2050/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "aef08fe724cf": {
+   "titre": "Transport aérien : Des études bientôt lancées pour développer l'infrastructure et...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20868954-transport-aérien",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b11ff8128ba5": {
+   "titre": "Réserves en devises: la couverture des importations recule à 87 jours",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/02/reserves-en-devises-la-couverture-des-importations-recule-a-87-jours/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b1ec9ba3d8f0": {
+   "titre": "« La concurrence est saine » : comment S&P aborde le renforcement des agences de notation africaines",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1866755/economie-entreprises/la-concurrence-est-saine-comment-sp-aborde-le-renforcement-des-agences-de-notation-africaines/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T17:03:06+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "b8be21e7b477": {
+   "titre": "Warren Buffett, le légendaire investisseur américain, est mort à 96 ans",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/02/warren-buffett-le-legendaire-investisseur-americain-est-mort-a-96-ans/1431692/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T10:08:21+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bae739360307": {
+   "titre": "Le seuil de 2 °C de réchauffement par rapport à l’ère préindustrielle a été dépassé pour la première fois en novembre 2026",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/02/climat-le-seuil-de-2-c-de-rechauffement-par-rapport-a-l-ere-preindustrielle-depasse-en-novembre-une-premiere_6817568_3244.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:13:35+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "bb983530a2a4": {
+   "titre": "Tunis | Mandats de dépôt à l’encontre de Moez Joudi",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/02/tunis-mandats-de-depot-a-lencontre-de-moez-joudi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T11:54:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bfdc77bd2205": {
+   "titre": "Tunisie : La Banque mondiale voit un potentiel de 1,2 million de postes créés ou améliorés grâce aux réformes",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-la-banque-mondiale-voit-un-potentiel-de-12-million-de-postes-crees-ou-ameliores-grace-aux-reformes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c38c530ce2eb": {
+   "titre": "Warren Buffett : organiser le don de sa fortune, au-delà des annonces",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578495/warren-buffett-organiser-le-don-de-sa-fortune-au-dela-des-annonces/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c49366d1862a": {
+   "titre": "Loi de finances 2027 : 100 articles parlementaires, entre mesures impossibles à financer et dispositions hors sujet",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/02/loi-de-finances-2027-100-articles-parlementaires-entre-mesures-impossibles-a-financer-et-dispositions-hors-sujet/1431755/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:25:07+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c52ef9dae5fa": {
+   "titre": "Mypinpad et Commtec s'associent pour intégrer le SoftPOS sur les terminaux Android",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111831/mypinpad-and-commtec-join-forces-to-bring-softpos-to-android-devices",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T14:27:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Mypinpad and Commtec join forces to bring SoftPOS to Android devices"
+  },
+  "c654d7e98bf3": {
+   "titre": "PLF 2027 : la Tunisie allège la fiscalité du transport maritime et aérien",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578459/plf-2027-la-tunisie-allege-la-fiscalite-du-transport-maritime-et-aerien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d08e8a471b9e": {
+   "titre": "L'industrie des paiements n'atteindra jamais l'interopérabilité en négociant avec un seul fournisseur à la fois",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/blogposting/33634/the-payments-industry-will-never-achieve-interoperability-by-negotiating-with-one-vendor-at-a-time",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T22:36:34+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "The Payments Industry Will Never Achieve Interoperability by Negotiating with One Vendor at a Time"
+  },
+  "d30e18b0b3fa": {
+   "titre": "Tunisie : les réformes pourraient augmenter le PIB de 28 % d’ici 2050, selon la Banque mondiale",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578502/tunisie-les-reformes-pourraient-augmenter-le-pib-de-28-dici-2050-selon-la-banque-mondiale/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d444cda505cf": {
+   "titre": "Les études de l'extension de l’aéroport Tunis-Carthage confiées à un groupement franco-tunisien",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/les-etudes-de-l-extension-de-laeroport-tunis-carthage-confiees-a-un-groupement-franco-tunisien_66089",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T15:07:25+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d8651a07521d": {
+   "titre": "PLF 2027 : l’ARP poursuit l’examen des articles et entame le vote des dispositions...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20868236-plf-2027-l-arp",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d964e912059d": {
+   "titre": "L'avantage concurrentiel invisible derrière chaque passage en caisse réussi",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/blogposting/33637/the-invisible-competitive-advantage-behind-every-successful-checkout",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:29:14+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "The Invisible Competitive Advantage Behind Every Successful Checkout"
+  },
+  "d9e4a4ddc3d7": {
+   "titre": "Le prochain banquier central européen préfère les dépôts tokenisés : l'Europe est-elle en décalage sur les stablecoins ?",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/blogposting/33636/europes-next-central-banker-prefers-tokenised-deposits-is-europe-out-of-step-on-stablecoins",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:29:01+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Europe's Next Central Banker Prefers Tokenised Deposits. Is Europe Out of Step on Stablecoins?"
+  },
+  "ddb2edf50943": {
+   "titre": "Travelex et Tesco lancent une carte de voyage prépayée",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111834/travelex-and-tesco-launch-pre-paid-travel-card",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T14:33:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Travelex and Tesco launch pre-paid travel card"
+  },
+  "e20377a20602": {
+   "titre": "PLF 2027 : 5 millions de dinars pour financer les projets des étudiants entrepreneurs en Tunisie",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578444/plf-2027-5-millions-de-dinars-pour-financer-les-projets-des-etudiants-entrepreneurs-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e85f17ae424f": {
+   "titre": "Pétrole : les tensions dans le détroit d...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international/petrole-les-tensions-dans-le-detroit-d-ormuz-propulsent-le-brent-au-dessus-de-96-dollars",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e86339a7ae9c": {
+   "titre": "52 A la une En direct – PLF 2027 : les débats reprennent autour des propositions d’articles additionnels Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/en-direct-plf-2027-les-debats-reprennent-autour-des-propositions-darticles-additionnels/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eb1a8f5e9975": {
+   "titre": "Banque mondiale : des réformes pourraient créer ou améliorer 1,2 million d’emplois en Tunisie",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/02/banque-mondiale-des-reformes-pourraient-creer-ou-ameliorer-12-million-demplois-en-tunisie/1431722/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T15:30:55+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ee0da3074c00": {
+   "titre": "BNA Capitaux met en garde contre des ten...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/bna-capitaux-met-en-garde-contre-des-tentatives-d-usurpation-de-son-identite",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:32:29.369683+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eea55c038c9e": {
+   "titre": "Warren Buffett, la disparition d'un milliardaire à contre-courant",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261202-warren-buffett-la-disparition-d-un-milliardaire-%C3%A0-contre-courant",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T11:00:55+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f26117d16d59": {
+   "titre": "Artelia et SCET feront l’étude d’extension pour un prix tu",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/des-etudes-bientot-lancees-pour-developper-linfrastructure-et-renforcer-la-capacite-daccueil-de-laeroport-tunis-carthage/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:30:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f8afcb5f895b": {
+   "titre": "Le cash s’envole et les devises s’érodent",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-cash-senvole-et-les-devises-serodent/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T17:07:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fa05bafc02b5": {
+   "titre": "30 A la une PLF 2027 : la séance plénière suspendue face à près de 100 propositions d’articles additionnels... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/plf-2027-la-seance-pleniere-suspendue-face-a-pres-de-100-propositions-darticles-additionnels-video/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T12:24:31.384936+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fd7a27620145": {
+   "titre": "Janvier 2027 : ce qui va changer sur les fiches de paie et les pensions de retraite",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/02/janvier-2027-ce-qui-va-changer-sur-les-fiches-de-paie-et-les-pensions-de-retraite/1431716/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T11:32:35+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
