@@ -1,0 +1,1248 @@
+{
+ "version": 1,
+ "id": "2026-12-02-matin",
+ "date": "2026-12-02",
+ "edition": "matin",
+ "genere_le": "2026-12-02T10:03:19+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19935.54,
+   "variation_pct": -0.35,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-11-30"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.4035,
+   "variation_pct": 0.06,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-11-27"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 96.1,
+   "variation_pct": 1.38,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-02"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "L'Assemblée des représentants du peuple poursuit l'examen du projet de loi de finances 2027 avec l'adoption de nombreuses mesures en faveur des entreprises et du secteur agricole, tout en rejetant le budget de l'ISIE.",
+   "articles": [
+    "0b8e975660cb",
+    "1fd4c445352b",
+    "a7b87274f609",
+    "6a9e504e70c0",
+    "4ee1c0f96675",
+    "6b2fb70c4926",
+    "01689dd70e90",
+    "1e63dac9dd50",
+    "413d04411f03",
+    "01ab02157c33",
+    "f63a86327ba8",
+    "c6537b4ced00",
+    "def156d64c37",
+    "84477b074882",
+    "997681755e38",
+    "2b90b137e318",
+    "98187637276b",
+    "cf30f1d7c35c",
+    "0acbc06aae14",
+    "efac66837173",
+    "f5fda5e666a3",
+    "01d82a46d3e9",
+    "12d296b56a44",
+    "a642dd471f87",
+    "4543699a0614",
+    "07f3d1e19d1a",
+    "aa0229a7038e",
+    "ac0e93623058",
+    "108b540d584b",
+    "3823308c1933",
+    "07ecd8d72287",
+    "fd76face047c",
+    "16b755aa24c7",
+    "505f186a3e82",
+    "d26a07db7494",
+    "4aededfc43ac",
+    "64b5a7f7bb76",
+    "627ee9334d98",
+    "e73c68289bab"
+   ]
+  },
+  {
+   "texte": "La Tunisie a conclu trois conventions de financement avec l'AFD d'un montant global de 72,5 millions d'euros pour moderniser le transport, l'assainissement et la formation touristique.",
+   "articles": [
+    "127ca2e95f2f",
+    "55d7a4fd1b4b",
+    "722eb1c6be62",
+    "c6ae83daf31a",
+    "6daeee46620e",
+    "0ebf229a3ffa"
+   ]
+  },
+  {
+   "texte": "Les cours mondiaux du pétrole enregistrent une nette hausse à la suite d'incidents sécuritaires survenus dans le détroit d'Hormuz.",
+   "articles": [
+    "f9b11c3fed83"
+   ]
+  },
+  {
+   "texte": "Le monde des affaires salue la mémoire de l'investisseur américain Warren Buffett, décédé à l'âge de 96 ans.",
+   "articles": [
+    "cae918adee8a",
+    "2d9294df3eb9",
+    "115048325061"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Adoption de plusieurs dispositions du projet de loi de finances 2027",
+     "texte": "L'Assemblée des représentants du peuple a validé une série de mesures du projet de loi de finances 2027 destinées à soutenir les startups, le secteur agricole et la compétitivité industrielle. Le texte prévoit également la restructuration des dettes de plusieurs entreprises publiques envers les caisses sociales.",
+     "articles": [
+      "0b8e975660cb",
+      "1fd4c445352b",
+      "a7b87274f609",
+      "6a9e504e70c0",
+      "4ee1c0f96675",
+      "6b2fb70c4926",
+      "01689dd70e90",
+      "1e63dac9dd50",
+      "413d04411f03",
+      "01ab02157c33",
+      "f63a86327ba8",
+      "c6537b4ced00",
+      "def156d64c37",
+      "84477b074882",
+      "997681755e38",
+      "2b90b137e318",
+      "98187637276b",
+      "cf30f1d7c35c",
+      "0acbc06aae14",
+      "efac66837173",
+      "f5fda5e666a3",
+      "01d82a46d3e9",
+      "a642dd471f87",
+      "4543699a0614",
+      "07f3d1e19d1a",
+      "aa0229a7038e",
+      "ac0e93623058",
+      "108b540d584b",
+      "3823308c1933",
+      "07ecd8d72287",
+      "fd76face047c",
+      "16b755aa24c7"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Octroi de 20 millions de dinars de prêts sans intérêt destinés aux ménages vulnérables et à faibles revenus."
+    },
+    {
+     "titre": "Signature de 72,5 millions d'euros d'accords de financement avec l'AFD",
+     "texte": "La Tunisie et l'Agence française de développement ont signé trois conventions de prêt totalisant 72,5 millions d'euros. Ces fonds serviront au financement de projets dans le transport ferroviaire, la modernisation de l'assainissement et la formation touristique.",
+     "articles": [
+      "127ca2e95f2f",
+      "55d7a4fd1b4b",
+      "722eb1c6be62",
+      "c6ae83daf31a",
+      "6daeee46620e",
+      "0ebf229a3ffa"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Adoption de la quasi-totalité des crédits ministériels du budget 2027",
+     "texte": "Les députés ont approuvé les dotations budgétaires des différentes missions ministérielles au titre de l'exercice 2027. L'allocation de l'Instance supérieure indépendante pour les élections a été la seule écartée du vote.",
+     "articles": [
+      "12d296b56a44",
+      "505f186a3e82",
+      "d26a07db7494",
+      "627ee9334d98"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Rejet par le Parlement des crédits alloués à l'ISIE",
+     "texte": "Les crédits budgétaires réservés à l'Instance supérieure indépendante pour les élections n'ont pas été adoptés lors de la séance plénière. Ce rejet remet en question le mode de financement de l'organisme pour l'année 2027.",
+     "articles": [
+      "4aededfc43ac",
+      "64b5a7f7bb76",
+      "e73c68289bab"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Enquête de l'INS sur les difficultés de l'industrie manufacturière",
+     "texte": "Selon une enquête de l'Institut national de la statistique, 69 % des industriels manufacturiers déclarent faire face à des entraves au deuxième trimestre 2026. L'activité s'inscrit néanmoins dans un contexte où la demande est perçue plus favorablement.",
+     "articles": [
+      "d466a6edb821",
+      "bb727a0194bb"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-11-30",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19935.54,
+      "variation_pct": -0.35,
+      "variation_annee_pct": 48.22,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15337.53,
+      "variation_pct": -0.44,
+      "variation_annee_pct": 58.62,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "plast",
+      "libelle": "OFFICE PLAST",
+      "valeur": 1.21,
+      "variation_pct": 4.31,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 5.72,
+      "variation_pct": 4.19,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.75,
+      "variation_pct": 4.17,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "nbl",
+      "libelle": "NEW BODY LINE",
+      "valeur": 2.23,
+      "variation_pct": -4.7,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "siame",
+      "libelle": "SIAME",
+      "valeur": 3.34,
+      "variation_pct": -3.47,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tlnet",
+      "libelle": "TELNET HOLDING",
+      "valeur": 12.41,
+      "variation_pct": -3.05,
+      "au": "2026-11-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Forte hausse des volumes d'échange à la Bourse de Tunis en novembre",
+     "texte": "La Bourse de Tunis a vu son volume de transactions doubler au cours du mois de novembre. Cette progression de l'activité s'accompagne d'une orientation haussière continue du Tunindex.",
+     "articles": [
+      "bb46bef7a210"
+     ]
+    },
+    {
+     "titre": "Repli du Tunindex lors de la séance du 1er décembre",
+     "texte": "Le Tunindex a enregistré une baisse de 0,61 % à l'issue de la séance boursière du 1er décembre. L'indice principal de la Bourse de Tunis s'établit désormais à 19 814,5 points.",
+     "articles": [
+      "1df226c98866",
+      "044d7ba8c051"
+     ]
+    },
+    {
+     "titre": "Interruption de l'activité de l'usine Mdhilla 1 du Groupe chimique tunisien",
+     "texte": "Les opérations de production au sein de l'usine Mdhilla 1 ont été suspendues à la suite d'une rupture de ses stocks de matières premières. Cette situation paralyse le fonctionnement normal des unités industrielles.",
+     "articles": [
+      "d3c1cc941446"
+     ]
+    },
+    {
+     "titre": "Progression du marché boursier tunisien face aux places arabes",
+     "texte": "La Bourse de Tunis s'est inscrite en hausse de 1,29 %, affichant une dynamique positive à contre-courant de treize autres marchés boursiers de la région arabe qui ont essuyé des pertes.",
+     "articles": [
+      "9449d71cf3fb"
+     ]
+    },
+    {
+     "titre": "Présentation des nouvelles mesures économiques par Maher Ketari",
+     "texte": "Maher Ketari est intervenu pour détailler l'impact et la portée des récentes mesures économiques adoptées.",
+     "articles": [
+      "84124c4557ab"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 96.1,
+      "unite": "USD le baril",
+      "variation_pct": 1.38,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.521,
+      "unite": "USD par MMBtu",
+      "variation_pct": 1.03,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3646.2,
+      "unite": "USD l'once",
+      "variation_pct": 0.51,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 603.5,
+      "unite": "cents le boisseau",
+      "variation_pct": 1.99,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7404.2,
+      "unite": "points",
+      "variation_pct": 0.81,
+      "au": "2026-12-01",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6166.66,
+      "unite": "points",
+      "variation_pct": 0.48,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8282.2,
+      "unite": "points",
+      "variation_pct": 0.79,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0862,
+      "unite": "",
+      "variation_pct": 0.02,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.4035,
+      "unite": "dinars",
+      "variation_pct": 0.06,
+      "au": "2026-11-27",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0502,
+      "unite": "dinars",
+      "variation_pct": -0.35,
+      "au": "2026-11-27",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Décès de l'investisseur américain Warren Buffett",
+     "texte": "Le multimilliardaire et homme d'affaires américain Warren Buffett est mort à l'âge de 96 ans. Sa disparition marque la fin du parcours d'une figure centrale de la finance mondiale.",
+     "articles": [
+      "cae918adee8a",
+      "2d9294df3eb9",
+      "115048325061"
+     ]
+    },
+    {
+     "titre": "Audition du PDG de Nvidia devant le Parlement américain",
+     "texte": "Jensen Huang a été entendu à huis clos par les membres du Congrès des États-Unis au sujet des règles d'exportation de puces informatiques. Plusieurs parlementaires ont exprimé leurs doutes quant aux explications fournies.",
+     "articles": [
+      "04cb6d5628ad",
+      "8d8daa7bdfb9",
+      "ed6945fba9bc"
+     ]
+    },
+    {
+     "titre": "Nette remontée des prix du pétrole sur les marchés internationaux",
+     "texte": "Le cours du baril de Brent a gagné près de 4 % pour frôler les 93 dollars en raison d'attaques aux abords du détroit d'Hormuz. Les perturbations font craindre un resserrement de l'offre pétrolière mondiale.",
+     "articles": [
+      "f9b11c3fed83"
+     ]
+    },
+    {
+     "titre": "Engie prône une stratégie d'indépendance énergétique",
+     "texte": "Catherine MacGregor a insisté sur l'importance de réduire la dépendance extérieure des approvisionnements énergétiques. Elle préconise d'allier nucléaire, gaz verts et énergies renouvelables pour sécuriser la transition.",
+     "articles": [
+      "2b7e79f6ed80",
+      "4706d3bfc082"
+     ]
+    },
+    {
+     "titre": "Forte baisse de la valeur du jeton de World Liberty Financial",
+     "texte": "La plateforme crypto World Liberty Financial subit des turbulences après un effondrement de 50 % de la valeur de son actif numérique en un week-end. Les actifs de la structure portée par le clan Trump traversent une zone de tension.",
+     "articles": [
+      "84d2e4c2b25d",
+      "5675c6782a6d"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Tensions autour de la transformation locale du manganèse au Gabon",
+     "texte": "Le gouvernement gabonais exige désormais la transformation sur son sol du manganèse exploité par le groupe français Eramet. Cette nouvelle orientation réglementaire accentue la concurrence avec les groupes chinois et indiens.",
+     "articles": [
+      "2877b5ad7bdf"
+     ]
+    },
+    {
+     "titre": "Perspectives économiques et tensions budgétaires en Algérie",
+     "texte": "Les prévisions d'activité pour l'Algérie anticipent une croissance économique de 4,2 % pour l'année 2027. Les comptes publics restent toutefois sous pression en raison de contraintes budgétaires persistantes.",
+     "articles": [
+      "e9a66d00585b"
+     ]
+    },
+    {
+     "titre": "Partenariat minier au Sénégal pour le minerai de fer de Falémé",
+     "texte": "Les autorités sénégalaises ont désigné le groupe Planet One comme partenaire stratégique pour développer le gisement de fer de Falémé.",
+     "articles": [
+      "def3d3a83721"
+     ]
+    },
+    {
+     "titre": "Guinée équatoriale : recours aux capacités de raffinage de Dangote",
+     "texte": "La Guinée équatoriale envisage d'expédier son pétrole brut vers les installations du groupe Dangote afin de le faire raffiner. L'objectif est de mettre fin aux pénuries de carburant qui touchent le pays.",
+     "articles": [
+      "cd25616913ae"
+     ]
+    },
+    {
+     "titre": "Projet de coentreprise de défense entre IAI et Al Nasr au Maroc",
+     "texte": "Israel Aerospace Industries prépare l'établissement d'une joint-venture industrielle avec Al Nasr au Maroc. L'accord vise la création de capacités de fabrication locales d'équipements de défense.",
+     "articles": [
+      "2dd1ed743bbb"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "S&P Global met en garde contre les risques informatiques de l'IA",
+     "texte": "S&P Global Ratings indique que la généralisation de l'intelligence artificielle accroît le risque cyber systémique sur la chaîne d'approvisionnement logicielle et le cloud. L'agence souligne également la concentration du risque de crédit associée à ces technologies.",
+     "articles": [
+      "7e85051410ea",
+      "10d9f7d5f5af"
+     ]
+    },
+    {
+     "titre": "Déploiement des infrastructures de stablecoins de Circle en Afrique",
+     "texte": "L'entreprise Circle noue un partenariat avec Luno pour étendre l'utilisation de son stablecoin USDC dans trois pays africains. Ce projet soulève des interrogations concernant son impact sur la souveraineté monétaire locale.",
+     "articles": [
+      "6de2ccccf14c"
+     ]
+    },
+    {
+     "titre": "Pression concurrentielle accrue sur l'e-commerçant Takealot en Afrique du Sud",
+     "texte": "Takealot affronte une concurrence internationale intensifiée sur le marché sud-africain avec la progression de plateformes comme Amazon, Shein et Temu. L'acteur historique doit convertir ses capacités logistiques en avantages durables.",
+     "articles": [
+      "f8e168a5bda9"
+     ]
+    },
+    {
+     "titre": "Dynamique des financements dans le secteur tech africain",
+     "texte": "Le marché africain des technologies enregistre des opérations de financement majeures, illustrées par la levée de 21 millions de dollars par Chowdeck et la clôture d'un fonds de 60 millions de dollars par LoftyInc.",
+     "articles": [
+      "a553aed280c7"
+     ]
+    },
+    {
+     "titre": "Exigence de transparence financière imposée à Visa et Mastercard au Royaume-Uni",
+     "texte": "Le régulateur britannique des systèmes de paiement impose à Visa et Mastercard de soumettre des comptes rendus financiers détaillés sur leurs activités de traitement de cartes dans le pays.",
+     "articles": [
+      "3a2683b0cfb8"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "01689dd70e90": {
+   "titre": "Adoption des articles 51 à 54 sur la restructuration des dettes de plusieurs entreprises publiques",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/adoption-des-articles-51-a-54-sur-la-restructuration-des-dettes-de-plusieurs-entreprises-publiques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:06:39+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "01ab02157c33": {
+   "titre": "Loi de finances 2027 : la ministre des Finances précise la position du gouvernement sur les amendements des députés",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/02/loi-de-finances-2027-la-ministre-des-finances-precise-la-position-du-gouvernement-sur-les-amendements-des-deputes/1431683/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:58:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "01d82a46d3e9": {
+   "titre": "PLF 2027: l'ARP adopte dix articles à vocation sociale",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20867831-plf-2027-l-arp",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:44:54.921960+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "044d7ba8c051": {
+   "titre": "Bourse de Tunis : le Tunindex recule de 0,61 % à 19 814,5 points",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/01/578441/bourse-de-tunis-le-tunindex-recule-de-061-a-19-8145-points/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "04cb6d5628ad": {
+   "titre": "Le PDG de Nvidia, Jensen Huang, auditionné à huis clos par le Congrès, dément avoir violé les règles américaines d’exportation, sans convaincre",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/02/auditionne-a-huis-clos-par-le-congres-le-pdg-de-nvidia-jensen-huang-dement-avoir-viole-les-regles-americaines-d-exportation-sans-convaincre_6817483_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T05:33:25+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "07ecd8d72287": {
+   "titre": "L’Etat reprend les dettes de quatre entreprises publiques envers la CNRPS",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20866836-l-etat-reprend-les",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "07f3d1e19d1a": {
+   "titre": "104 Actualités PLF 2027 : l’ARP adopte une ligne de financement de 5 millions de dinars au profit des étudiants entrepreneurs",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/plf-2027-larp-adopte-une-ligne-de-financement-de-5-millions-de-dinars-au-profit-des-etudiants-entrepreneurs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0acbc06aae14": {
+   "titre": "PLF 2027: l'ARP adopte deux mesures fiscales en faveur des entrepreneurs",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20867861-plf-2027-l-arp",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:44:54.921960+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0b8e975660cb": {
+   "titre": "PLF 2027 : va-t-on payer plus d’impôts ou perdre une partie de son épargne ?",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/02/plf-2027-va-t-on-payer-plus-dimpots-ou-perdre-une-partie-de-son-epargne/1431690/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:35:51+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0ebf229a3ffa": {
+   "titre": "Tunisie-AFD : 72,5 millions d’euros de nouveaux financements pour le rail, l’assainissement et la formation touristique",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/01/tunisie-afd-725-millions-deuros-de-nouveaux-financements-pour-le-rail-lassainissement-et-la-formation-touristique/1431597/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T18:10:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "108b540d584b": {
+   "titre": "PLF 2027 : de nouvelles mesures pour soutenir le transport maritime et aérien",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20866911-plf-2027-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "10d9f7d5f5af": {
+   "titre": "S&P Global Ratings : les opportunités de l'IA mettent l'accent sur la concentration du crédit",
+   "source": "Private Funds CFO",
+   "url": "https://www.privatefundscfo.com/sp-global-ratings-ai-opportunity-puts-credit-concentration-in-focus/",
+   "url_traduite": "https://www-privatefundscfo-com.translate.goog/sp-global-ratings-ai-opportunity-puts-credit-concentration-in-focus/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-01T03:00:02+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "S&P Global Ratings: AI opportunity puts credit concentration in focus"
+  },
+  "115048325061": {
+   "titre": "Warren Buffett, le grand oracle de la finance, est mort",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/disparitions/article/2026/12/02/warren-buffett-le-grand-oracle-de-la-finance-est-mort_6817310_3382.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T00:35:35+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "127ca2e95f2f": {
+   "titre": "Tunisie-France : Trois conventions de financement de 241 MD pour soutenir le transport ferroviaire, l’assainissement et l’emploi des jeunes",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisie-france-trois-conventions-de-financement-de-241-md-pour-soutenir-le-transport-ferroviaire-lassainissement-et-lemploi-des-jeunes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:09:42+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "12d296b56a44": {
+   "titre": "Kaïs Saïed, budget de l’État 2027, Isie…Les 5 infos de la journée",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/01/kais-saied-budget-de-letat-2027-isieles-5-infos-de-la-journee/1431673/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T23:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "16b755aa24c7": {
+   "titre": "PLF 2027 : de nouvelles mesures pour soutenir le transport maritime et aérien",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20866911-plf-2027-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1df226c98866": {
+   "titre": "175 Economie Lire le marché boursier : ce que révèle la séance du 1er décembre Il y a 11 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/lire-le-marche-boursier-ce-que-revele-la-seance-du-1er-decembre/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:44:54.921960+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1e63dac9dd50": {
+   "titre": "La ministre des Finances précise que les articles additionnels émanent des députés",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-ministre-des-finances-precise-que-les-articles-additionnels-emanent-des-deputes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:04:41+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1fd4c445352b": {
+   "titre": "35 MDT pour soutenir les sociétés communautaires",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/35-mdt-pour-soutenir-les-societes-communautaires/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:22:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2877b5ad7bdf": {
+   "titre": "Au Gabon, le manganèse, dernier actif majeur de la France en Afrique, sous la menace",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/02/au-gabon-le-manganese-dernier-actif-majeur-de-la-france-en-afrique-sous-la-menace_6817489_3212.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T06:00:00+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "2b7e79f6ed80": {
+   "titre": "Catherine MacGregor, directrice générale d’Engie : « Ne plus dépendre d’un partenaire est la priorité numéro un, dans l’énergie comme pour les métaux rares ou l’intelligence artificielle »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/video/2026/12/02/catherine-macgregor-directrice-generale-d-engie-ne-plus-dependre-d-un-partenaire-est-la-priorite-numero-un-dans-l-energie-comme-pour-les-metaux-rares-ou-l-intelligence-artificielle_6817511_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:35:36+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "2b90b137e318": {
+   "titre": "159 Actualités Le Parlement adopte plusieurs mesures en faveur du transport maritime et aérien",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/le-parlement-adopte-plusieurs-mesures-en-faveur-du-transport-maritime-et-aerien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:44:54.921960+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2d9294df3eb9": {
+   "titre": "« Unique en son genre », « un mentor » : les hommages se succèdent après la mort de l’investisseur américain Warren Buffett",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/disparitions/article/2026/12/02/unique-en-son-genre-un-mentor-les-hommages-se-succedent-apres-la-mort-de-l-investisseur-americain-warren-buffet_6817408_3382.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T03:05:42+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "2dd1ed743bbb": {
+   "titre": "Israel Aerospace Industry prévoit une JV avec Al Nasr au Maroc !",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/israel-aerospace-industry-prevoit-une-jv-avec-al-nasr-au-maroc/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:34:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3823308c1933": {
+   "titre": "PLF 2027 : L’ARP adopte cinq articles visant à soutenir la compétitivité de l’industrie...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20866816-plf-2027-l-arp",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3a2683b0cfb8": {
+   "titre": "Le régulateur britannique exige de Visa et Mastercard qu'ils fournissent des rapports financiers détaillés",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48840/uk-regulator-tells-visa-and-mastercard-to-provide-detailed-financial-reports",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T19:40:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "UK regulator tells Visa and Mastercard to provide detailed financial reports"
+  },
+  "413d04411f03": {
+   "titre": "L’ARP adopte une série de mesures fiscales, douanières et administratives",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/larp-adopte-une-serie-de-mesures-fiscales-douanieres-et-administratives/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:03:43+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4543699a0614": {
+   "titre": "Projet de loi de finances 2027 : les commissions parlementaires valident une version amendée axée sur le soutien aux entreprises, à l’industrie et à l’investissement",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/01/578061/projet-de-loi-de-finances-2027-les-commissions-parlementaires-valident-une-version-amendee-axee-sur-le-soutien-aux-entreprises-a-lindustrie-et-a-linvestissement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4706d3bfc082": {
+   "titre": "Catherine MacGregor (Engie) : « L’avenir de l’énergie tient à trois mots : diversification, transition et localisation »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/podcasts/article/2026/12/02/catherine-macgregor-engie-l-avenir-de-l-energie-tient-a-trois-mots-diversification-transition-et-localisation_6817504_5463015.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:58:08+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "4aededfc43ac": {
+   "titre": "97 A la une Budget 2027 : la mission de l’ISIE rejetée, voici le détail des votes au Parlement... Il y a 3 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/budget-2027-la-mission-de-lisie-rejetee-voici-le-detail-des-votes-au-parlement-video/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4ee1c0f96675": {
+   "titre": "L’Etat reprend les dettes de quatre entreprises publiques envers la CNRPS",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/letat-reprend-les-dettes-de-quatre-entreprises-publiques-envers-la-cnrps/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:08:15+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "505f186a3e82": {
+   "titre": "Budget 2027 : le Parlement tunisien adopte les crédits des ministères, sauf ceux de l’ISIE",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/01/578438/budget-2027-le-parlement-tunisien-adopte-les-credits-des-ministeres-sauf-ceux-de-lisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "55d7a4fd1b4b": {
+   "titre": "L’AFD renforce son partenariat avec la Tunisie à travers trois nouveaux financements en faveur de la mobilité, de l’environnement et de l’emploi des jeunes",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/lafd-renforce-son-partenariat-avec-la-tunisie-a-travers-trois-nouveaux-financements-en-faveur-de-la-mobilite-de-lenvironnement-et-de-lemploi-des-jeunes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:44:54.921960+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5675c6782a6d": {
+   "titre": "Un empire crypto et financier qui se fissure : la fin des bonnes affaires pour Donald Trump ?",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261201-un-empire-crypto-et-financier-qui-se-fissure-la-fin-des-bonnes-affaires-pour-donald-trump",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T17:21:51+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "627ee9334d98": {
+   "titre": "Budget de l’État 2027 : les députés adoptent les budgets des différentes missions",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/01/budget-de-letat-2027-les-deputes-adoptent-les-budgets-des-differentes-missions/1431620/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T19:32:48+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "64b5a7f7bb76": {
+   "titre": "149 A la une ISIE-Parlement : les griefs d’un communiqué soumis au vote des députés (Vidéo) Il y a 4 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/isie-parlement-les-griefs-dun-communique-soumis-au-vote-des-deputes-video/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6a9e504e70c0": {
+   "titre": "L’ARP adopte cinq articles visant à soutenir la compétitivité de l’industrie locale",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/larp-adopte-cinq-articles-visant-a-soutenir-la-competitivite-de-lindustrie-locale/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:09:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6b2fb70c4926": {
+   "titre": "De nouvelles mesures pour soutenir le transport maritime et aérien",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/de-nouvelles-mesures-pour-soutenir-le-transport-maritime-et-aerien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:06:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6daeee46620e": {
+   "titre": "106 Actualités Tunisie – AFD : trois conventions de financement de 72,5 millions d’euros pour le transport, l’assainissement et le tourisme",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-afd-trois-conventions-de-financement-de-725-millions-deuros-pour-le-transport-lassainissement-et-le-tourisme/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6de2ccccf14c": {
+   "titre": "Circle déploie ses ambitions d'infrastructures de stablecoins sur trois marchés africains",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/02/circle-africa-financial-future-usdc/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/02/circle-africa-financial-future-usdc/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-02T09:40:03+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Circle brings its stablecoin infrastructure ambitions to three African markets"
+  },
+  "722eb1c6be62": {
+   "titre": "L’AFD investit 21,4 millions d’euros dans la formation touristique en Tunisie",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/02/lafd-investit-214-millions-deuros-dans-la-formation-touristique-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:44:54.921960+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7e85051410ea": {
+   "titre": "S&P Global avertit que l'IA augmente le risque cyber systémique dans les chaînes d'approvisionnement du cloud et des logiciels",
+   "source": "Traders Union",
+   "url": "https://tradersunion.com/news/companies/show/4498930-ai-cyber-risk-cloud-software/",
+   "url_traduite": "https://tradersunion-com.translate.goog/news/companies/show/4498930-ai-cyber-risk-cloud-software/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-02T03:19:37+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "S&P Global warns AI raises systemic cyber risk across cloud and software supply chains"
+  },
+  "84124c4557ab": {
+   "titre": "Maher Ketari détaille les nouvelles mesu...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/maher-ketari-detaille-les-nouvelles-mesures-du-budget-2027",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "84477b074882": {
+   "titre": "36 A la une Projet de loi de finances 2027 : le Parlement reprend le vote ce mercredi Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/projet-de-loi-de-finances-2027-le-parlement-reprend-le-vote-ce-mercredi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:44:54.921960+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "84d2e4c2b25d": {
+   "titre": "La société de cryptomonnaies soutenue par la famille Trump dans la tourmente",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/02/la-societe-de-cryptomonnaies-soutenue-par-la-famille-trump-dans-la-tourmente_6817506_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:00:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "8d8daa7bdfb9": {
+   "titre": "Audition de Jensen Huang au Congrès : le patron de Nvidia jugé \"très naïf\" et peu transparent",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261202-audition-jensen-huang-congres-patron-de-nvidia-juge-tres-naif-peu-transparent",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T04:46:13+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9449d71cf3fb": {
+   "titre": "124 Economie Comment la Bourse de Tunis a-t-elle gagné 1,29% quand treize places arabes reculaient ? Il y a 4 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/comment-la-bourse-de-tunis-a-t-elle-gagne-129-quand-treize-places-arabes-reculaient/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "98187637276b": {
+   "titre": "155 Actualités PLF 2027 : 20 millions de dinars de prêts sans intérêt au profit des catégories vulnérables et à faibles revenus",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/plf-2027-20-millions-de-dinars-de-prets-sans-interet-au-profit-des-categories-vulnerables-et-a-faibles-revenus/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:44:54.921960+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "997681755e38": {
+   "titre": "153 Actualités L’ARP adopte les articles 49 et 50 du projet de loi de finances 2027 relatifs à l’apurement des dettes de la CNSS",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/larp-adopte-les-articles-49-et-50-du-projet-de-loi-de-finances-2027-relatifs-a-lapurement-des-dettes-de-la-cnss/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:44:54.921960+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a553aed280c7": {
+   "titre": "TechCabal Daily – Un menu à 21 millions de dollars",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/02/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-a-21-million-menu/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/02/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-a-21-million-menu/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-02T06:59:58+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "👨🏿‍🚀TechCabal Daily – A $21 million menu"
+  },
+  "a642dd471f87": {
+   "titre": "PLF 2027 : La préférence nationale dans le secteur du médicament",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/01/578047/plf-2027-la-preference-nationale-dans-le-secteur-du-medicament/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a7b87274f609": {
+   "titre": "L’ARP adopte de nouvelles lignes de financement au profit des startups et des micro-entreprises",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/larp-adopte-de-nouvelles-lignes-de-financement-au-profit-des-startups-et-des-micro-entreprises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:11:25+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "aa0229a7038e": {
+   "titre": "110 Actualités Loi de finances 2027 : l’ARP adopte trois mesures en faveur des startups et des petites entreprises",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-larp-adopte-trois-mesures-en-faveur-des-startups-et-des-petites-entreprises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ac0e93623058": {
+   "titre": "PLF 2027 : adoption des articles 51 à 54 sur la restructuration des dettes de plusieurs entreprises publiques",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20866946-plf-2027-adoption",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bb46bef7a210": {
+   "titre": "Bourse de Tunis : Les volumes doublent en novembre, le Tunindex poursuit sa remontée",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/bourse-de-tunis-les-volumes-doublent-en-novembre-le-tunindex-poursuit-sa-remontee_66071",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:13:10+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bb727a0194bb": {
+   "titre": "Industrie tunisienne : près de sept entreprises sur dix signalent des difficultés",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/01/industrie-tunisienne-pres-de-sept-entreprises-sur-dix-signalent-des-difficultes/1431590/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T16:45:25+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c6537b4ced00": {
+   "titre": "L’ARP adopte dix articles à vocation sociale",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/larp-adopte-dix-articles-a-vocation-sociale/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:56:11+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c6ae83daf31a": {
+   "titre": "Tunisie | Trois nouvelles conventions signées avec l’AFD ( Les détails)",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/01/tunisie-trois-nouvelles-conventions-signees-avec-lafd-les-details/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T23:24:57+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cae918adee8a": {
+   "titre": "45 Actualités Mort de Warren Buffett : disparition d’une légende de la finance mondiale Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/mort-de-warren-buffett-disparition-dune-legende-de-la-finance-mondiale/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:44:54.921960+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cd25616913ae": {
+   "titre": "La Guinée équatoriale va solliciter Dangote pour raffiner son brut et enrayer les pénuries de carburants",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/la-guinee-equatoriale-va-solliciter-dangote-pour-raffiner-son-brut-et-enrayer-les-penuries-de-carburants_66012",
+   "url_traduite": null,
+   "publie_le": "2026-11-28T18:42:28+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cf30f1d7c35c": {
+   "titre": "Tunisie : L’Etat reprend les dettes de quatre entreprises publiques envers la CNRPS",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-letat-reprend-les-dettes-de-quatre-entreprises-publiques-envers-la-cnrps/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:44:54.921960+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d26a07db7494": {
+   "titre": "135 Economie Budget 2027 : comment se répartissent les 68,9 milliards de dinars de dépenses de l’État... Il y a 4 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/budget-2027-comment-se-repartissent-les-689-milliards-de-dinars-de-depenses-de-letat-tunisien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d3c1cc941446": {
+   "titre": "L’usine Mdhilla 1 est à l’arrêt suite à l’épuisement de matière première !",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/lusine-mdhilla-1-est-a-larret-suite-a-lepuisement-de-matiere-premiere/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:17:28+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d466a6edb821": {
+   "titre": "54 Economie Industrie tunisienne : 69% des entreprises freinées, et pourtant le moral monte Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/industrie-tunisienne-69-des-entreprises-freinees-et-pourtant-le-moral-monte/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "def156d64c37": {
+   "titre": "L’ARP adopte deux mesures fiscales en faveur des entrepreneurs",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/larp-adopte-deux-mesures-fiscales-en-faveur-des-entrepreneurs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:54:07+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "def3d3a83721": {
+   "titre": "Sénégal : qui est Planet One, le nouvel allié de Bassirou Diomaye Faye pour le fer de Falémé ?",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1866809/economie-entreprises/senegal-qui-est-planet-one-le-nouvel-allie-de-bassirou-diomaye-faye-pour-le-fer-de-faleme/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T19:49:44+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "e73c68289bab": {
+   "titre": "Le budget de l’Isie rejeté au Parlement : quelles solutions pour financer l’Instance ?",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/01/protocole-bras-de-fer-et-boycott-le-budget-de-lisie-rejete-au-parlement/1431567/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T15:58:05+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e9a66d00585b": {
+   "titre": "Algérie : une croissance de 4,2 % en 2027, mais des finances publiques sous pression",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/01/578452/algerie-une-croissance-de-42-en-2027-mais-des-finances-publiques-sous-pression/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ed6945fba9bc": {
+   "titre": "Robert Reich : « Trump a fait passer la Bourse et sa propre fortune avant la sécurité nationale »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/01/robert-reich-trump-a-fait-passer-la-bourse-et-sa-propre-fortune-avant-la-securite-nationale_6817257_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T18:00:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "efac66837173": {
+   "titre": "PLF 2027: L'ARP vote 40 MD pour les bovins et 100 MD pour la filière oléicole",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20867794-plf-2027-l-arp",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:44:54.921960+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f5fda5e666a3": {
+   "titre": "PLF 2027 : L’ARP adopte une série de mesures fiscales, douanières et administratives",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20867057-plf-2027-l-arp",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:44:54.921960+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f63a86327ba8": {
+   "titre": "L’ARP vote 40 MDT pour les bovins et 100 MDT pour la filière oléicole",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/larp-vote-40-mdt-pour-les-bovins-et-100-mdt-pour-la-filiere-oleicole/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:56:22+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f8e168a5bda9": {
+   "titre": "La bataille du commerce électronique sud-africain se durcit pour Takealot",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/02/takealot-sa-e-commerce-competition/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/02/takealot-sa-e-commerce-competition/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-02T08:14:27+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "The battle for South African e-commerce is getting tougher for Takealot"
+  },
+  "f9b11c3fed83": {
+   "titre": "Les prix du pétrole flambent suite aux attaques contre Hormuz",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/les-prix-du-petrole-flambent-suite-aux-attaques-contre-hormuz/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:53:59+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fd76face047c": {
+   "titre": "PLF 2027 : adoption des articles 51 à 54 sur la restructuration des dettes de plusieurs entreprises publiques",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20866946-plf-2027-adoption",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T21:11:16.821740+00:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
