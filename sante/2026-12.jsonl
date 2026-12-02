@@ -82,3 +82,6 @@
 {"t": "2026-12-02T11:04:51.024010+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-02T11:06:14.926803+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-02T11:06:24.117136+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 0, \"gdelt\": 4, \"flux\": 0}", "ctx": {}}
+{"t": "2026-12-02T13:26:19.440501+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "GET www.lapresse.tn : ConnectionError: HTTPSConnectionPool(host='www.lapresse.tn', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.lapresse.tn", "ctx": {"source": "la-presse"}}
+{"t": "2026-12-02T13:26:24.275223+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-02T13:28:20.286947+01:00", "niveau": "info", "code": "collecte_terminee", "message": "113 nouveau(x), 2 alerte(s)", "ctx": {"sources_ok": "48", "sources_en_erreur": "1", "lus": "2056", "rejetes": "13", "resolutions": "25", "resolutions_echec": "0"}}
