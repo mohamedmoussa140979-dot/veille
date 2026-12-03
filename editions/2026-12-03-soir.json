@@ -1,0 +1,903 @@
+{
+ "version": 1,
+ "id": "2026-12-03-soir",
+ "date": "2026-12-03",
+ "edition": "soir",
+ "genere_le": "2026-12-03T20:18:09+01:00",
+ "modele": "gemini-3-flash-preview",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19731.37,
+   "variation_pct": -0.1,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-03"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3552,
+   "variation_pct": -0.08,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-02"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 90.29,
+   "variation_pct": -2.56,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-03"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La Banque mondiale estime qu'un programme de réformes structurelles pourrait accroître le PIB tunisien de 28 % et créer 1,2 million d'emplois d'ici 2050.",
+   "articles": [
+    "544eca0f682c",
+    "dac566133769",
+    "252c7cb61ae6",
+    "8bb3b2c65b87"
+   ]
+  },
+  {
+   "texte": "À fin septembre 2026, le dinar tunisien affiche une stabilité face à l'euro mais enregistre une dépréciation de 2,6 % par rapport au dollar américain.",
+   "articles": [
+    "bded6aa402c8",
+    "0745d7b5c78f",
+    "2afc6475862f",
+    "83d51c3b883b",
+    "879de84ed369"
+   ]
+  },
+  {
+   "texte": "L'actualité des entreprises est marquée par l'inauguration d'une usine Valeo à Ben Arous et la clôture de l'emprunt obligataire d'Ennakl Automobiles.",
+   "articles": [
+    "745d63f646e0",
+    "c5c182761da8",
+    "0cac3b135b41",
+    "33c7af0fb570"
+   ]
+  },
+  {
+   "texte": "Sur la scène internationale, le secteur technologique est sous pression avec l'audition du PDG de Nvidia au Congrès et le projet d'IPO d'Anthropic.",
+   "articles": [
+    "42419e46f2d5",
+    "aa3d1b18eecf",
+    "50551fef6bb1"
+   ]
+  },
+  {
+   "texte": "La Tunisie renforce ses ambitions africaines en identifiant cinq filières d'importation via la ZLECAf et en visant Sabha comme hub logistique vers le Sahel.",
+   "articles": [
+    "594641404373",
+    "0691740d4da1",
+    "d2e295e38170",
+    "b6feb0074d6c",
+    "a7c23c20c098"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Évolution du taux de change du dinar",
+     "texte": "Le dinar tunisien a maintenu sa stabilité face à l'euro à fin septembre 2026. En revanche, il s'est déprécié de 2,6 % face au dollar et de 1,6 % face au yen, tout en progressant de 4,3 % face au dirham marocain.",
+     "articles": [
+      "bded6aa402c8",
+      "0745d7b5c78f",
+      "2afc6475862f",
+      "83d51c3b883b",
+      "879de84ed369"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Diversification des approvisionnements via la ZLECAf",
+     "texte": "Une étude identifie cinq filières prioritaires, dont le textile, le cuir et les huiles naturelles, pour accroître les importations tunisiennes depuis le continent africain. Cette stratégie vise à réduire la dépendance commerciale envers l'Europe et l'Asie.",
+     "articles": [
+      "594641404373",
+      "0691740d4da1",
+      "d2e295e38170",
+      "a7c23c20c098"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Perspectives de croissance de la Banque mondiale",
+     "texte": "La mise en œuvre de réformes sectorielles pour stimuler la concurrence pourrait générer un gain de croissance annuel moyen d'un point pour la Tunisie. Ce scénario prévoit une augmentation significative de la productivité et de l'investissement à long terme.",
+     "articles": [
+      "544eca0f682c",
+      "dac566133769",
+      "252c7cb61ae6",
+      "8bb3b2c65b87"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Création potentielle de 1,2 million d'emplois à l'horizon 2050."
+    },
+    {
+     "titre": "Examen de la loi de finances 2027",
+     "texte": "Les députés tunisiens procèdent aux votes détaillés des articles de la loi de finances 2027. Les débats portent notamment sur les mesures fiscales liées aux secteurs des phosphates, du marbre et de l'importation de véhicules.",
+     "articles": [
+      "150a3033f8a9",
+      "b72421ba2cbf",
+      "0948eecdc1a6"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Régularisation de l'endettement agricole",
+     "texte": "Les agriculteurs ont jusqu'au 31 décembre 2026 pour demander le rééchelonnement de leurs créances impayées. Cette procédure permet de régulariser leur situation financière et de redevenir éligibles aux nouveaux financements bancaires.",
+     "articles": [
+      "a6cd419ef2cd",
+      "fe8bbb936b98",
+      "f686f9b79a44"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": "Accès restauré aux crédits bancaires pour les exploitants agricoles régularisant leur situation."
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-03",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19731.37,
+      "variation_pct": -0.1,
+      "variation_annee_pct": 46.7,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15085.17,
+      "variation_pct": -0.29,
+      "variation_annee_pct": 56.01,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "assad",
+      "libelle": "ASSAD",
+      "valeur": 2.65,
+      "variation_pct": 7.29,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "pltu",
+      "libelle": "PLACEMENTS DE TUNISIE - SICAF",
+      "valeur": 40.56,
+      "variation_pct": 4.48,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.3,
+      "variation_pct": 4.0,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "tinv",
+      "libelle": "TUNINVEST - SICAR",
+      "valeur": 45.0,
+      "variation_pct": -4.26,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 5.47,
+      "variation_pct": -4.2,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.73,
+      "variation_pct": -3.95,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Inauguration d'une usine Valeo à Ben Arous",
+     "texte": "L'équipementier automobile français Valeo a ouvert une nouvelle unité industrielle de haute technologie à Chbedda. Ce site marque le retour industriel du groupe dans la région cinq ans après un incendie majeur.",
+     "articles": [
+      "745d63f646e0",
+      "c5c182761da8"
+     ]
+    },
+    {
+     "titre": "Clôture de l'emprunt obligataire d'Ennakl",
+     "texte": "La société Ennakl Automobiles a annoncé la clôture des souscriptions pour son emprunt obligataire « ENNAKL 2026-2 ». Cette émission a été réalisée sans recours à l'appel public à l'épargne.",
+     "articles": [
+      "0cac3b135b41",
+      "33c7af0fb570"
+     ]
+    },
+    {
+     "titre": "Stratégie 2030 de Taysir Microfinance",
+     "texte": "L'institution de microfinance a publié un document de référence exposant ses objectifs de développement pour les prochaines années. Le plan vise à renforcer son positionnement sur le marché tunisien d'ici 2030.",
+     "articles": [
+      "68d4be1ed23b",
+      "a7d203d632b4"
+     ]
+    },
+    {
+     "titre": "Forte croissance des actifs des OPCVM",
+     "texte": "L'actif net global des organismes de placement collectif en valeurs mobilières a bondi de 48,4 %. Cette progression témoigne d'une dynamique accrue de la gestion collective sur la place financière.",
+     "articles": [
+      "ecf8bcdbe95b"
+     ]
+    },
+    {
+     "titre": "Litige juridique de Zenith Energy",
+     "texte": "La compagnie pétrolière canadienne Zenith Energy a mandaté des avocats tunisiens pour engager des discussions en vue d'un règlement à l'amiable. Ce mandat concerne les litiges en cours liés à ses activités d'exploration en Tunisie.",
+     "articles": [
+      "95daad77aaaf"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 90.29,
+      "unite": "USD le baril",
+      "variation_pct": -2.56,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.673,
+      "unite": "USD par MMBtu",
+      "variation_pct": 3.41,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3788.0,
+      "unite": "USD l'once",
+      "variation_pct": 2.95,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 589.25,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.63,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7400.16,
+      "unite": "points",
+      "variation_pct": -0.01,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6221.01,
+      "unite": "points",
+      "variation_pct": 0.17,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8365.59,
+      "unite": "points",
+      "variation_pct": 0.08,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0824,
+      "unite": "",
+      "variation_pct": -0.18,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3552,
+      "unite": "dinars",
+      "variation_pct": -0.08,
+      "au": "2026-12-02",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0619,
+      "unite": "dinars",
+      "variation_pct": -0.21,
+      "au": "2026-12-02",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Décès de Warren Buffett",
+     "texte": "Warren Buffett, figure historique de l'investissement et président de Berkshire Hathaway, est décédé. Son parcours a profondément marqué les stratégies de gestion de portefeuille et la finance mondiale durant plusieurs décennies.",
+     "articles": [
+      "8efb8b0a9c33"
+     ]
+    },
+    {
+     "titre": "Audition du PDG de Nvidia au Congrès",
+     "texte": "Jensen Huang a témoigné devant le Sénat américain concernant des allégations de contrebande de puces et d'espionnage. L'audition porte sur les risques pour la sécurité nationale liés aux exportations de technologies sensibles.",
+     "articles": [
+      "42419e46f2d5",
+      "50551fef6bb1"
+     ]
+    },
+    {
+     "titre": "Projet d'introduction en bourse d'Anthropic",
+     "texte": "La start-up d'intelligence artificielle Anthropic prépare son entrée en bourse. Ce mouvement stratégique accentue les débats sur l'équilibre entre les impératifs de rentabilité boursière et les engagements éthiques de l'entreprise.",
+     "articles": [
+      "aa3d1b18eecf"
+     ]
+    },
+    {
+     "titre": "Coût économique de la sécheresse en Europe",
+     "texte": "Une étude évalue à 112 milliards d'euros les pertes économiques dues aux conditions climatiques de l'été 2026 en Europe. La France est le pays le plus impacté avec un préjudice estimé à 29 milliards d'euros.",
+     "articles": [
+      "1c03751a3277"
+     ]
+    },
+    {
+     "titre": "Chute du Bitcoin sous les 52 000 dollars",
+     "texte": "Le cours du bitcoin a chuté à 51 500 dollars, marquant son niveau le plus bas depuis deux ans. Cette baisse reflète une volatilité persistante sur le marché des crypto-actifs.",
+     "articles": [
+      "04b2eae7c1c4"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Gestion de la dette au Sénégal",
+     "texte": "Le Sénégal bénéficie d'une conjoncture favorable dans ses négociations avec le FMI et le Club de Paris. Cette dynamique vise à stabiliser les finances publiques après la révélation de dettes non déclarées.",
+     "articles": [
+      "c8043c0bbc38"
+     ]
+    },
+    {
+     "titre": "Soutien européen aux télécoms en Afrique",
+     "texte": "L'Union européenne appuie le groupe Vodafone pour promouvoir les équipementiers européens sur le marché africain. Cette initiative vise à contrer l'influence croissante des fournisseurs technologiques non européens.",
+     "articles": [
+      "6b1a32b45a49"
+     ]
+    },
+    {
+     "titre": "Partenariat économique Algérie-Égypte",
+     "texte": "L'Algérie et l'Égypte renforcent leur coopération avec des projets d'investissement croisés atteignant 10 milliards de dollars. Ce rapprochement cible des secteurs stratégiques pour les deux plus grandes économies d'Afrique du Nord.",
+     "articles": [
+      "0977c2d4d07b"
+     ]
+    },
+    {
+     "titre": "Accord énergétique Algérie-Sénégal",
+     "texte": "Alger et Dakar ont scellé un partenariat stratégique centré sur le secteur de l'énergie. Cet accord vise à faire de l'énergie le moteur principal de la coopération bilatérale entre les deux pays.",
+     "articles": [
+      "9df57cc58899"
+     ]
+    },
+    {
+     "titre": "Hub logistique tunisien vers le Sahel",
+     "texte": "La Tunisie ambitionne de transformer la ville libyenne de Sabha en un carrefour logistique majeur. Ce projet vise à faciliter le transit des marchandises tunisiennes vers les marchés du Tchad et du Niger.",
+     "articles": [
+      "b6feb0074d6c"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Appel à l'investissement européen dans l'IA",
+     "texte": "Le président français exhorte l'Europe à intensifier ses investissements publics et privés dans l'intelligence artificielle. Il met en garde contre le risque de dépendance technologique face aux États-Unis et à la Chine.",
+     "articles": [
+      "2b93ede35af8"
+     ]
+    },
+    {
+     "titre": "Nouveau service de cartes stablecoin par Stripe",
+     "texte": "Stripe a lancé un programme permettant aux entreprises de créer des cartes virtuelles liées à des soldes en stablecoins. Ce service vise à simplifier et accélérer les transactions financières pour les entreprises.",
+     "articles": [
+      "49c8a233bf5d"
+     ]
+    },
+    {
+     "titre": "Partenariat MoneyHash et Paystack en Afrique",
+     "texte": "MoneyHash s'est associé à Paystack pour intégrer ses infrastructures de paiement locales. Cette collaboration facilite l'expansion des entreprises sur le continent en simplifiant l'accès aux réseaux de paiement africains.",
+     "articles": [
+      "5760b156ff1d"
+     ]
+    },
+    {
+     "titre": "Expansion de Circle sur le marché kényan",
+     "texte": "L'émetteur de stablecoins Circle cible les marchés de capitaux du Kenya à travers un accord avec la bourse de Nairobi. Ce partenariat illustre l'intérêt croissant des acteurs des actifs numériques pour l'Afrique de l'Est.",
+     "articles": [
+      "0369715ea20a"
+     ]
+    },
+    {
+     "titre": "Accélérateur Fintech de Visa en Égypte",
+     "texte": "Trois startups égyptiennes, spécialisées dans l'IA et les services financiers, ont achevé le programme d'accélération de Visa. Ce programme a réuni 21 entreprises technologiques opérant sur l'ensemble du continent africain.",
+     "articles": [
+      "dcbf1ab9c141"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0369715ea20a": {
+   "titre": "L'émetteur de stablecoins Circle cible les marchés de capitaux du Kenya via un accord avec la bourse de Nairobi",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/03/circle-nse-stock-market/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/03/circle-nse-stock-market/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-03T15:37:43+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Stablecoin issuer Circle targets Kenya’s capital markets in deal with Nairobi bourse"
+  },
+  "04b2eae7c1c4": {
+   "titre": "76 Actualités Le bitcoin chute à 51 500 dollars, son plus bas niveau depuis deux ans",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/le-bitcoin-chute-a-51-500-dollars-son-plus-bas-niveau-depuis-deux-ans/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:38:11.713427+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0691740d4da1": {
+   "titre": "Importations africaines : Cinq filières identifiées pour réduire la dépendance de la Tunisie envers l’Europe et l’Asie",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/importations-africaines-cinq-filieres-identifiees-pour-reduire-la-dependance-de-la-tunisie-envers-leurope-et-lasie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:38:11.713427+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0745d7b5c78f": {
+   "titre": "Le dinar tunisien quasi stable face à l’euro à fin septembre 2026",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/03/le-dinar-tunisien-quasi-stable-face-a-leuro-a-fin-septembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T15:41:24+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0948eecdc1a6": {
+   "titre": "95 A la une Voitures, phosphates, marbre : les votes détaillés des députés sur la loi de finances 2027 Il y a 3 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/voitures-phosphates-marbre-les-votes-detailles-des-deputes-sur-la-loi-de-finances-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T12:33:20.305031+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0977c2d4d07b": {
+   "titre": "A la une Algérie-Égypte : La 2e économie africaine mise gros sur la 4e, 10 milliards de dollars Il y a 2 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/algerie-egypte-la-2e-economie-africaine-mise-gros-sur-la-4e-10-milliards-de-dollars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:38:11.713427+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0cac3b135b41": {
+   "titre": "ENNAKL boucle son emprunt obligataire de...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-emprunts-obligataires/ennakl-automobiles-ennakl-boucle-son-emprunt-obligataire-de-30-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:38:11.713427+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "150a3033f8a9": {
+   "titre": "44 A la une Loi de finances 2027 : Ahmed Bennour réclame la publication des votes des députés (Vidéo) Il y a 52 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-ahmed-bennour-reclame-la-publication-des-votes-des-deputes-video/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:38:11.713427+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1c03751a3277": {
+   "titre": "Le coût économique de l’été 2026 évalué à près de 112 milliards d’euros en Europe, la France est le pays le plus touché",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/03/le-cout-economique-de-l-ete-2026-evalue-a-pres-de-112-milliards-d-euros-en-europe-la-france-est-le-pays-le-plus-touche_6817907_3244.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T17:00:29+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "252c7cb61ae6": {
+   "titre": "Tunisie | Un potentiel de croissance qui demande à se concrétiser",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/03/tunisie-un-potentiel-de-croissance-qui-demande-a-se-concretiser/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T13:37:07+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2afc6475862f": {
+   "titre": "Change devises en dinar tunisien : Cours du 03 Décembre 2026",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/03/578574/change-devises-en-dinar-tunisien-cours-du-03-decembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T12:33:20.305031+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2b93ede35af8": {
+   "titre": "IA: Macron appelle l’Europe à accélérer ses investissements face aux géants américains et chinois",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/ia-macron-appelle-leurope-a-accelerer-face-aux-geants-americains-et-chinois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T17:05:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "33c7af0fb570": {
+   "titre": "Clôture des souscriptions : Emprunt obligataire « ENNAKL 2026-2 » émis sans recours à l’Appel Public à l’Epargne",
+   "source": "CMF",
+   "url": "https://www.cmf.tn/?q=cl%C3%B4ture-des-souscriptions-emprunt-obligataire-%C2%AB-ennakl-2026-2-%C2%BB-%C3%A9mis-sans-recours-%C3%A0-l%E2%80%99appel-public-%C3%A0",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T15:54:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "42419e46f2d5": {
+   "titre": "Jensen Huang reconnaît devant le Congrès américain que des puces Nvidia font l’objet d’une contrebande vers l’étranger",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/03/jensen-huang-reconnait-devant-le-congres-americain-que-des-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-etranger_6817913_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T17:18:48+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "49c8a233bf5d": {
+   "titre": "Stripe lance un programme de cartes gérées en stablecoins",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:25:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Stripe launches managed stablecoin card programme"
+  },
+  "50551fef6bb1": {
+   "titre": "Nvidia : une affaire d'État ? Parlons-en avec L. Mörch, C. Dansette et G. Grallet",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261203-nvidia-une-affaire-d-%C3%A9tat-parlons-en-avec-l-m%C3%B6rch-c-dansette-et-g-grallet",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T13:59:26+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "544eca0f682c": {
+   "titre": "78 Actualités Tunisie : 1,2 million d’emplois créés ou améliorés d’ici 2050, le scénario de la Banque mondiale",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-12-million-demplois-crees-ou-ameliores-dici-2050-le-scenario-de-la-banque-mondiale/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:38:11.713427+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5760b156ff1d": {
+   "titre": "MoneyHash intègre l'infrastructure de paiement de Paystack dans son réseau panafricain",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/03/moneyhash-paystack-partnership/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/03/moneyhash-paystack-partnership/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-03T16:20:26+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "MoneyHash brings Paystack’s payment infrastructure into its Pan-African network"
+  },
+  "594641404373": {
+   "titre": "ZLECAf : la Tunisie mise sur cinq filières pour diversifier ses approvisionnements",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/03/578587/zlecaf-la-tunisie-mise-sur-cinq-filieres-pour-diversifier-ses-approvisionnements/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:38:11.713427+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "68d4be1ed23b": {
+   "titre": "Cap sur 2030 : Taysir Microfinance veut...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/cap-sur-2030-taysir-microfinance-veut-plus-que-tripler-son-encours-de-credits",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:38:11.713427+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6b1a32b45a49": {
+   "titre": "Télécoms : avec Vodafone, Bruxelles défend la place des équipementiers européens en Afrique",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/1343282789869814/telecoms-avec-vodafone-bruxelles-defend-la-place-des-equipementiers-europeens-en-afrique",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T17:00:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "745d63f646e0": {
+   "titre": "Cinq ans après l'incendie, Valeo revient à Ben Arous avec une usine high-tech",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/cinq-ans-apres-l-incendie-valeo-revient-a-ben-arous-avec-une-usine-high-tech_66119",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T17:13:23+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "83d51c3b883b": {
+   "titre": "Le dinar tunisien quasi stable face à l’euro à fin septembre 2026 (BCT)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20873078-le-dinar-tunisien",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T12:33:20.305031+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "879de84ed369": {
+   "titre": "Le dinar tunisien quasi stable face à l’euro à fin septembre 2026",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-dinar-tunisien-quasi-stable-face-a-leuro-a-fin-septembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T12:19:25+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8bb3b2c65b87": {
+   "titre": "La Banque mondiale chiffre à 60 milliards de dinars le gain d'un programme de réformes pour la Tunisie",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-banque-mondiale-chiffre-a-60-milliards-de-dinars-le-gain-d-un-programme-de-reformes-pour-la-tunisie_66103",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T09:40:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8efb8b0a9c33": {
+   "titre": "L’oracle de la finance Warren Buffet est mort",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/liberons-les-crayons/article/2026/12/03/l-oracle-de-la-finance-warren-buffet-est-mort_6817901_6598835.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:31:07+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "95daad77aaaf": {
+   "titre": "Zénith mandate des avocats tunisiens pour un règlement à l’amiable",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/zenith-commet-un-cabinet-davocats-tunisien-pour-un-reglement-a-lamiable-avec-la-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T15:14:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9df57cc58899": {
+   "titre": "Algérie-Sénégal: l’énergie, nouveau moteur d’un partenariat stratégique",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/03/algerie-senegal-lenergie-nouveau-moteur-dun-partenariat-strategique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:38:11.713427+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a6cd419ef2cd": {
+   "titre": "Endettement agricole : Le rééchelonnement ouvre de nouveau l'accès au financement...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20870261-endettement",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:38:11.713427+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a7c23c20c098": {
+   "titre": "5 filières industrielles tunisiennes s’approvisionneraient en Afrique",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/industrie-cinq-filieres-identifiees-pour-renforcer-les-approvisionnements-tunisiens-du-continent-africain/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T14:05:29+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a7d203d632b4": {
+   "titre": "TAYSIR MICROFINANCE (Hors Cote) - Document de référence du 30/11/2026",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/taysir-microfinance-hors-cote-document-de-r%C3%A9f%C3%A9rence-du-30112026",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "aa3d1b18eecf": {
+   "titre": "« L’introduction en Bourse d’Anthropic accroît la pression sur son image »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/03/l-introduction-en-bourse-d-anthropic-accroit-la-pression-sur-son-image_6817909_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T17:00:35+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "b6feb0074d6c": {
+   "titre": "Logistique : la Tunisie veut faire de Sabha, en Libye, un carrefour stratégique vers le Tchad et le Niger",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/62936071708967/logistique-la-tunisie-veut-faire-de-sabha-en-libye-un-carrefour-strategique-vers-le-tchad-et-le-niger",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T15:53:17+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b72421ba2cbf": {
+   "titre": "103 A la une Loi de finances 2027 : suivez le vote des députés en direct Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-suivez-le-vote-des-deputes-en-direct/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T12:33:20.305031+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bded6aa402c8": {
+   "titre": "Change : le dinar tunisien résiste face à l’euro mais recule face au dollar",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/03/578580/change-le-dinar-tunisien-resiste-face-a-leuro-mais-recule-face-au-dollar/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:38:11.713427+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c5c182761da8": {
+   "titre": "Composants automobiles: Une nouvelle usine ouvre ses portes à Ben Arous",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/composants-automobiles-une-nouvelle-usine-ouvre-ses-portes-a-ben-arous/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:41:44+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c8043c0bbc38": {
+   "titre": "FMI, Club de Paris et dette cachée… Pour Dakar, les planètes s’alignent",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1867971/economie-entreprises/fmi-club-de-paris-et-dette-cachee-pour-dakar-les-planetes-salignent/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T13:11:15+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "d2e295e38170": {
+   "titre": "Industrie : Cinq filières identifiées pour renforcer les approvisionnements tunisiens du...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20873238-industrie-cinq",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:38:11.713427+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dac566133769": {
+   "titre": "La recette de la BM pour booster le binôme croissance/emploi en Tunisie",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-recette-de-la-bm-pour-booster-le-binome-croissance-emploi-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T15:13:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dcbf1ab9c141": {
+   "titre": "Trois startups égyptiennes diplômées de l'accélérateur Visa Africa Fintech",
+   "source": "Wamda",
+   "url": "https://www.wamda.com/2026/12/egyptian-startups-graduate-visa-africa-fintech-accelerator",
+   "url_traduite": "https://www-wamda-com.translate.goog/2026/12/egyptian-startups-graduate-visa-africa-fintech-accelerator?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-03T15:06:30+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Three Egyptian startups graduate from Visa Africa Fintech Accelerator"
+  },
+  "ecf8bcdbe95b": {
+   "titre": "OPCVM : l’actif net bondit de 48,4 % à 1...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-indicateurs-intermediaires/opcvm-l-actif-net-bondit-de-484-a-126-milliards-de-dinars-a-fin-novembre",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:38:11.713427+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f686f9b79a44": {
+   "titre": "Endettement agricole : Le rééchelonnement comme solution",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/endettement-agricole-le-reechelonnement-ouvre-de-nouveau-lacces-au-financement-bancaire/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T15:28:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fe8bbb936b98": {
+   "titre": "Endettement agricole : le rééchelonnement ouvre de nouveau l’accès aux crédits bancaires",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/03/endettement-agricole-le-reechelonnement-ouvre-de-nouveau-lacces-aux-credits-bancaires/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:32:40+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
