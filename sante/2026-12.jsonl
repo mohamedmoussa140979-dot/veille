@@ -141,3 +141,12 @@
 {"t": "2026-12-03T10:18:08.731132+01:00", "niveau": "avertissement", "code": "gemini_modele_echec", "message": "gemini-3.6-flash : HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}", "ctx": {"tour": "2"}}
 {"t": "2026-12-03T10:18:11.515638+01:00", "niveau": "avertissement", "code": "gemini_modele_echec", "message": "gemini-3.5-flash : HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}", "ctx": {"tour": "2"}}
 {"t": "2026-12-03T10:18:30.487171+01:00", "niveau": "info", "code": "edition_produite", "message": "2026-12-03-matin", "ctx": {"sujets": "24", "articles": "62", "modele": "gemini-3-flash-preview"}}
+{"t": "2026-12-03T11:08:02.587240+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gnews"}}
+{"t": "2026-12-03T11:09:06.202655+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gnews"}}
+{"t": "2026-12-03T11:09:52.053441+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-03T11:11:35.699585+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-03T11:12:13.876661+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-03T11:12:52.312743+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-03T11:13:28.561902+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-03T11:14:05.845488+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-03T11:14:12.945326+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 2, \"gdelt\": 6, \"flux\": 0}", "ctx": {}}
