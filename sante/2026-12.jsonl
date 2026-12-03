@@ -153,3 +153,5 @@
 {"t": "2026-12-03T13:33:57.863658+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
 {"t": "2026-12-03T13:34:15.656338+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 403", "ctx": {"source": "finextra"}}
 {"t": "2026-12-03T13:35:34.924241+01:00", "niveau": "info", "code": "collecte_terminee", "message": "106 nouveau(x), 2 alerte(s)", "ctx": {"sources_ok": "48", "sources_en_erreur": "1", "lus": "2062", "rejetes": "24", "resolutions": "22", "resolutions_echec": "0"}}
+{"t": "2026-12-03T17:39:18.366386+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-03T17:41:28.770147+01:00", "niveau": "info", "code": "collecte_terminee", "message": "141 nouveau(x), 1 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2013", "rejetes": "15", "resolutions": "31", "resolutions_echec": "0"}}
