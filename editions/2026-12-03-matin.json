@@ -1,0 +1,1101 @@
+{
+ "version": 1,
+ "id": "2026-12-03-matin",
+ "date": "2026-12-03",
+ "edition": "matin",
+ "genere_le": "2026-12-03T10:13:53+01:00",
+ "modele": "gemini-3-flash-preview",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19750.98,
+   "variation_pct": -0.32,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-02"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.358,
+   "variation_pct": 0.16,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-01"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 91.7,
+   "variation_pct": -1.04,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-03"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Le Parlement tunisien examine 104 articles additionnels au PLF 2027, incluant des mesures fiscales sur l'automobile et le marbre, ainsi que le report des sanctions sur la facturation électronique.",
+   "articles": [
+    "0d9a9afe1ab7",
+    "5d4da051add9",
+    "a46f32451e8e",
+    "1b8d83057bec",
+    "e50c9b294a88",
+    "fe4f5f3fd824",
+    "69aba0ecc4ba",
+    "cac2af4a8698",
+    "d8479e0f0931",
+    "ef1ead756fb7",
+    "27eeacd9db7c",
+    "6a448ad437d8",
+    "87e7723fb98f",
+    "dfcc60dc301f",
+    "829f2a62541f",
+    "19765344208c",
+    "97bf653c3fc7"
+   ]
+  },
+  {
+   "texte": "L'OACA lance les études pour l'extension de l'aéroport Tunis-Carthage visant 18 millions de passagers, tandis que 42 millions d'euros sont mobilisés pour le RFR.",
+   "articles": [
+    "11236a3b7c54",
+    "a1b3ac9bd64c",
+    "748b5bedfb73",
+    "5d1f21d09b90",
+    "c8d207aa2f28"
+   ]
+  },
+  {
+   "texte": "La Banque mondiale projette un gain potentiel de 28 % du PIB tunisien d'ici 2050 grâce à quatre réformes structurelles majeures.",
+   "articles": [
+    "8781fd0916ad",
+    "d9bab5fc1f15",
+    "9a3f03ae05dd"
+   ]
+  },
+  {
+   "texte": "Un investissement de 315 millions de dinars est acté pour la construction d'une centrale solaire de 100 MW à Tataouine.",
+   "articles": [
+    "99eaf15c1bbc",
+    "12980a199253",
+    "966242a4bf69",
+    "c1f27ea4cc88",
+    "5c9f83da0e86"
+   ]
+  },
+  {
+   "texte": "Le Tunindex poursuit son repli dans un marché atone, marqué toutefois par des transactions de blocs de 15,3 MDT sur City Cars.",
+   "articles": [
+    "98c2f4758782",
+    "b4de4123c7eb",
+    "045e4fc0c6e6",
+    "979353fada7e",
+    "b4493f6afa7d",
+    "b3b993cf71fe",
+    "10ffeb2a6de5"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Débats sur le PLF 2027 et mesures fiscales",
+     "texte": "L'ARP examine 104 articles additionnels, dont l'exonération de taxe sur le marbre local et la conversion de 134,9 MDT de créances de la CPG en capital. Un avantage fiscal pour l'achat d'un véhicule neuf par famille a également été adopté.",
+     "articles": [
+      "0d9a9afe1ab7",
+      "5d4da051add9",
+      "a46f32451e8e",
+      "1b8d83057bec",
+      "e50c9b294a88",
+      "69aba0ecc4ba",
+      "cac2af4a8698",
+      "d8479e0f0931",
+      "ef1ead756fb7",
+      "dfcc60dc301f",
+      "829f2a62541f",
+      "19765344208c",
+      "97bf653c3fc7"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": "Avantage fiscal pour l'achat d'un véhicule neuf par famille."
+    },
+    {
+     "titre": "Infrastructures de transport : Aéroport et RFR",
+     "texte": "L'OACA a signé les contrats d'études pour l'extension de l'aéroport Tunis-Carthage, prévue sur quatre ans. Parallèlement, 42 millions d'euros sont alloués à l'achèvement de la première phase du train rapide du Grand Tunis.",
+     "articles": [
+      "11236a3b7c54",
+      "a1b3ac9bd64c",
+      "748b5bedfb73",
+      "5d1f21d09b90",
+      "c8d207aa2f28"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Report des sanctions sur la facturation électronique",
+     "texte": "Les députés ont voté le report des sanctions liées à la facturation électronique au 1er janvier 2028 afin de soutenir la restructuration financière des entreprises.",
+     "articles": [
+      "fe4f5f3fd824",
+      "27eeacd9db7c",
+      "6a448ad437d8",
+      "87e7723fb98f"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Perspectives de croissance de la Banque mondiale",
+     "texte": "Un nouveau rapport de la Banque mondiale indique que la mise en œuvre de quatre réformes clés pourrait libérer un potentiel de 60 milliards de dinars pour l'économie tunisienne.",
+     "articles": [
+      "8781fd0916ad",
+      "d9bab5fc1f15",
+      "9a3f03ae05dd"
+     ],
+     "rubrique": "notations",
+     "impact_menage": null
+    },
+    {
+     "titre": "Niveau d'endettement de la Tunisie",
+     "texte": "La Tunisie affiche désormais le deuxième ratio d'endettement public le plus élevé parmi les pays d'Afrique du Nord.",
+     "articles": [
+      "0f8790c1cfc6"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-02",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19750.98,
+      "variation_pct": -0.32,
+      "variation_annee_pct": 46.85,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15129.63,
+      "variation_pct": -0.3,
+      "variation_annee_pct": 56.47,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "smd",
+      "libelle": "SANIMED",
+      "valeur": 0.34,
+      "variation_pct": 9.68,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bhl",
+      "libelle": "BH LEASING",
+      "valeur": 4.4,
+      "variation_pct": 3.53,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mpbs",
+      "libelle": "MPBS",
+      "valeur": 10.58,
+      "variation_pct": 0.76,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.25,
+      "variation_pct": -5.3,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "stip",
+      "libelle": "STIP",
+      "valeur": 7.45,
+      "variation_pct": -4.49,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bl",
+      "libelle": "BEST LEASE",
+      "valeur": 2.36,
+      "variation_pct": -4.45,
+      "au": "2026-12-02",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Repli du Tunindex et faibles volumes",
+     "texte": "La Bourse de Tunis a enregistré sa troisième séance consécutive de baisse, le Tunindex cédant 0,32 % à 19 750 points dans un volume d'échanges de 3,5 MDT.",
+     "articles": [
+      "98c2f4758782",
+      "b4de4123c7eb",
+      "045e4fc0c6e6",
+      "979353fada7e",
+      "b4493f6afa7d",
+      "10ffeb2a6de5"
+     ]
+    },
+    {
+     "titre": "Transactions de blocs sur City Cars",
+     "texte": "Trois transactions de blocs portant sur plus de 850 000 actions City Cars ont été réalisées pour un montant global de 15,36 millions de dinars au prix unitaire de 18 DT.",
+     "articles": [
+      "b3b993cf71fe"
+     ]
+    },
+    {
+     "titre": "Nomination chez JL Invest",
+     "texte": "Khaled Kharrat a été nommé à la direction du marketing et des ventes au sein de la structure JL Invest.",
+     "articles": [
+      "440a0b69d98f"
+     ]
+    },
+    {
+     "titre": "Condamnation syndicale chez Triki",
+     "texte": "Le tribunal de Sfax a condamné trois syndicalistes de la confiserie Triki à trois mois de prison, tout en ordonnant leur mise en liberté.",
+     "articles": [
+      "ef8a8210d5c4"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 91.7,
+      "unite": "USD le baril",
+      "variation_pct": -1.04,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.502,
+      "unite": "USD par MMBtu",
+      "variation_pct": -1.41,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3677.3,
+      "unite": "USD l'once",
+      "variation_pct": -0.06,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 587.0,
+      "unite": "cents le boisseau",
+      "variation_pct": -1.01,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7401.26,
+      "unite": "points",
+      "variation_pct": -0.04,
+      "au": "2026-12-02",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6215.11,
+      "unite": "points",
+      "variation_pct": 0.07,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8369.49,
+      "unite": "points",
+      "variation_pct": 0.12,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0818,
+      "unite": "",
+      "variation_pct": -0.24,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.358,
+      "unite": "dinars",
+      "variation_pct": 0.16,
+      "au": "2026-12-01",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0682,
+      "unite": "dinars",
+      "variation_pct": 0.46,
+      "au": "2026-12-01",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Auditions parlementaires sur l'affaire Nvidia",
+     "texte": "Le Congrès américain auditionne les dirigeants de Nvidia et le ministre du Commerce concernant des soupçons de favoritisme interne et les exportations de puces vers la Chine.",
+     "articles": [
+      "60e586f84f4a",
+      "11ca27b16717",
+      "a285ce856b34"
+     ]
+    },
+    {
+     "titre": "Tensions diplomatiques entre l'Iran et les USA",
+     "texte": "Téhéran menace de riposter au blocus américain alors que Washington défend le maintien de ses sanctions économiques contre l'Iran.",
+     "articles": [
+      "1c31b42b6553"
+     ]
+    },
+    {
+     "titre": "Stabilisation des cours du pétrole",
+     "texte": "Le baril de pétrole se maintient autour de 87 dollars, soutenu par l'intensification des tensions géopolitiques au Moyen-Orient.",
+     "articles": [
+      "530371bfd14c"
+     ]
+    },
+    {
+     "titre": "Diplomatie du G20 et position de Trump",
+     "texte": "Donald Trump s'est déclaré ouvert à une participation de Vladimir Poutine au prochain sommet du G20.",
+     "articles": [
+      "26b020010983"
+     ]
+    },
+    {
+     "titre": "Budget militaire américain record",
+     "texte": "Donald Trump exhorte le Congrès à valider un budget militaire de 1 500 milliards de dollars pour prévenir une paralysie des services publics.",
+     "articles": [
+      "9932e2ef69ed"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Initiatives de la Banque africaine de développement",
+     "texte": "La BAD a désigné J.P. Morgan pour le financement du commerce et lance un programme de renforcement des capacités pour les notations souveraines en Afrique.",
+     "articles": [
+      "d1080fae22a7",
+      "02cfd84afb87",
+      "60865eaa4af6",
+      "c7df351903b9",
+      "473725e9088d",
+      "57dddca5c74f"
+     ]
+    },
+    {
+     "titre": "Correction et reprise à la BRVM",
+     "texte": "Après une correction inédite en novembre, le marché financier régional de l'UEMOA montre des signes de redressement portés par Solibra et Coris Bank.",
+     "articles": [
+      "5ad2b1970475",
+      "9449dcd09643"
+     ]
+    },
+    {
+     "titre": "Baisse des prix du GPL par Sonatrach",
+     "texte": "Le groupe algérien Sonatrach a réduit ses prix de vente officiels du gaz de pétrole liquéfié de 10 % à 16 % pour le mois de décembre.",
+     "articles": [
+      "1e2dd28bcb38"
+     ]
+    },
+    {
+     "titre": "Investissement massif d'Axian dans l'énergie",
+     "texte": "Le groupe Axian prévoit d'allouer 2 milliards de dollars au développement des énergies renouvelables sur le continent africain.",
+     "articles": [
+      "74f9cd81bcb1"
+     ]
+    },
+    {
+     "titre": "Impact des blocages pétroliers en Libye",
+     "texte": "Les fermetures répétées des installations pétrolières en Libye ont causé des pertes financières estimées à plus de 434 millions de dollars.",
+     "articles": [
+      "902e687d893d"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Centrale solaire photovoltaïque à Tataouine",
+     "texte": "Un accord a été signé pour la réalisation d'une centrale solaire de 100 MW à Remada, nécessitant un investissement de 315 millions de dinars.",
+     "articles": [
+      "99eaf15c1bbc",
+      "12980a199253",
+      "966242a4bf69",
+      "c1f27ea4cc88",
+      "5c9f83da0e86"
+     ]
+    },
+    {
+     "titre": "Consommation énergétique des data centers",
+     "texte": "L'implantation de nouveaux centres de données en France suscite des inquiétudes sur la pression exercée sur les ressources en eau et en électricité.",
+     "articles": [
+      "96c54227539c"
+     ]
+    },
+    {
+     "titre": "Réglementation technologique au Kenya",
+     "texte": "Le Kenya déploie un outil de surveillance des crypto-actifs et instaure de nouvelles règles sur la protection des données pour l'intelligence artificielle.",
+     "articles": [
+      "53caf9a9ed54"
+     ]
+    },
+    {
+     "titre": "STMicroelectronics face au marché de l'IA",
+     "texte": "Le fabricant franco-italien STMicroelectronics se trouve relégué aux segments périphériques, peinant à s'imposer sur les processeurs de pointe pour l'IA.",
+     "articles": [
+      "cca797ba6f54"
+     ]
+    },
+    {
+     "titre": "Levée de fonds pour la conformité IA",
+     "texte": "La plateforme Narrative a levé 30 millions de dollars pour développer ses solutions d'IA dédiées à la gestion des risques réglementaires pour les banques.",
+     "articles": [
+      "8dbedb6103f3"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "02cfd84afb87": {
+   "titre": "AGPM - Maroc - Programme d’extension et de modernisation des infrastructures aéroportuaires du Maroc - PEMIA",
+   "source": "African Development Bank Group",
+   "url": "https://www.afdb.org/en/documents/agpm-maroc-programme-dextension-modernisation-99037",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T20:53:09+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "045e4fc0c6e6": {
+   "titre": "45 Economie Tunindex de novembre : la Bourse de Tunis en mode autonome Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunindex-de-novembre-la-bourse-de-tunis-en-mode-autonome/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T21:18:52.697567+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0d9a9afe1ab7": {
+   "titre": "Un député propose un article pour la couverture sociale du personnel des mosquées",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/un-depute-propose-un-article-pour-la-couverture-sociale-du-personnel-des-mosquees/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T09:33:44+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0f8790c1cfc6": {
+   "titre": "Dette publique : La Tunisie affiche le deuxième ratio d’endettement le plus élevé d’Afrique du Nord",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/dette-publique-la-tunisie-affiche-le-deuxieme-ratio-dendettement-le-plus-eleve-dafrique-du-nord_66101",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:39:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "10ffeb2a6de5": {
+   "titre": "TPR cède, Biat recule, et Amen en repli",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tpr-cede-biat-recule-et-amen-en-repli/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T18:38:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "11236a3b7c54": {
+   "titre": "Aéroport Tunis-Carthage : une extension sur quatre ans et demi et une liaison envisagée avec le métro",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/03/aeroport-tunis-carthage-une-extension-sur-quatre-ans-et-demi-et-une-liaison-envisagee-avec-le-metro/1431852/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:27:27+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "11ca27b16717": {
+   "titre": "Affaire Nvidia : le ministre du commerce américain sera auditionné par le Congrès",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-le-ministre-du-commerce-americain-sera-auditionne-par-le-congres_6817705_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T01:36:21+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "12980a199253": {
+   "titre": "157 Actualités Tataouine : signature d’un accord pour la réalisation d’un projet photovoltaïque de 100 MW à Remada",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tataouine-signature-dun-accord-pour-la-realisation-dun-projet-photovoltaique-de-100-mw-a-remada/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "19765344208c": {
+   "titre": "Marbre : exonération de la taxe à la consommation sur les produits locaux jusqu’au 31...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20870958-marbre",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T21:18:52.697567+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1b8d83057bec": {
+   "titre": "Aucun accord entre la commission des finances et le ministère sur les articles additionnels",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/aucun-accord-entre-la-commission-des-finances-et-le-ministere-sur-les-articles-additionnels/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T09:03:11+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1c31b42b6553": {
+   "titre": "101 International Blocus de l’Iran : Téhéran menace de riposter, Washington défend ses sanctions Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/blocus-iran-detroit-ormuz-sanctions-petrole/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1e2dd28bcb38": {
+   "titre": "Sonatrach abaisse de 10% à 16% les prix de vente du GPL pour décembre",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/sonatrach-abaisse-de-10-a-16-les-prix-de-vente-du-gpl-pour-decembre/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T09:10:09+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "26b020010983": {
+   "titre": "158 Economie G20 : pour Trump, la porte est ouverte pour une participation de Poutine !",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/g20-pour-trump-la-porte-est-ouverte-pour-une-participation-de-poutine/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "27eeacd9db7c": {
+   "titre": "Facturation électronique: les sanctions reportées à janvier 2028",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/03/facturation-electronique-les-sanctions-reportees-a-janvier-2028/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "440a0b69d98f": {
+   "titre": "Marketing et ventes: Khaled Kharrat aux manettes chez JL Invest",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/03/marketing-et-ventes-khaled-kharrat-aux-manettes-chez-jl-invest/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "473725e9088d": {
+   "titre": "Afrique de l’Ouest : la Banque africaine de développement et la CEDEAO lancent un projet rizicole pour l’autosuffisance",
+   "source": "African Development Bank Group",
+   "url": "https://www.afdb.org/fr/news-and-events/press-releases/afrique-louest-banque-africaine-developpement-98957",
+   "url_traduite": null,
+   "publie_le": "2026-11-26T17:29:09+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "530371bfd14c": {
+   "titre": "89 Actualités Le pétrole autour de 87 dollars le baril sur fond de tensions croissantes au Moyen-Orient",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/le-petrole-autour-de-87-dollars-le-baril-sur-fond-de-tensions-croissantes-au-moyen-orient/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "53caf9a9ed54": {
+   "titre": "TechCabal Quotidien – « Détective Crypto »",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/03/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-crypto-detective/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/03/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-crypto-detective/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-03T07:43:58+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "👨🏿‍🚀TechCabal Daily – ‘Crypto detective’"
+  },
+  "57dddca5c74f": {
+   "titre": "La BAD lance une initiative pour renforcer les capacités de l’Afrique en matière de notation souveraine",
+   "source": "African Development Bank Group",
+   "url": "https://www.afdb.org/fr/news-and-events/press-releases/bad-lance-initiative-renforcer-capacites-lafrique-98942",
+   "url_traduite": null,
+   "publie_le": "2026-11-26T01:11:58+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5ad2b1970475": {
+   "titre": "BRVM : Le marché confirme son réveil, Solibra et Coris BF en vedette",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/brvm-le-marche-confirme-son-reveil-solibra-et-coris-bf-en-vedette_66097",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:33:19+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5c9f83da0e86": {
+   "titre": "Tataouine : un projet de centrale solaire de 100 MW mobilise 315 millions de dinars",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20871076-tataouine-un",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T21:18:52.697567+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5d1f21d09b90": {
+   "titre": "La Tunisie mobilise 42 millions € pour achever la phase 1 du train rapide du Grand Tunis",
+   "source": "AGENCE ECOFIN",
+   "url": "https://www.agenceecofin.com/actualites-infrastructures/0212-144011-la-tunisie-mobilise-42-millions-pour-achever-la-phase-1-du-train-rapide-du-grand-tunis",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T19:49:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5d4da051add9": {
+   "titre": "Articles additionnels du PLF : Aucun accord entre l’ARP et le ministère des Fianances",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/articles-additionnels-du-plf-aucun-accord-entre-larp-et-le-ministere-des-fianances/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T09:13:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "60865eaa4af6": {
+   "titre": "La Banque africaine de développement désigne J.P. Morgan Payments comme banque confirmatrice pour les garanties de financement du commerce",
+   "source": "African Development Bank Group",
+   "url": "https://www.afdb.org/fr/news-and-events/press-releases/banque-africaine-developpement-designe-jp-morgan-98996",
+   "url_traduite": null,
+   "publie_le": "2026-11-27T18:19:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "60e586f84f4a": {
+   "titre": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher, affirme un cadre de l’entreprise",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T03:59:45+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "69aba0ecc4ba": {
+   "titre": "PLF 2027 | Lait et viande : la Tunisie mise sur la reconstitution de son cheptel bovin",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/03/578242/plf-2027-lait-et-viande-la-tunisie-mise-sur-la-reconstitution-de-son-cheptel-bovin/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6a448ad437d8": {
+   "titre": "Facturation électronique : l'ARP reporte la sanction à janvier 2028",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20871714-facturation",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "748b5bedfb73": {
+   "titre": "Aéroport Tunis-Carthage : un projet d’extension pour accueillir 18 millions de passagers",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578507/aeroport-tunis-carthage-un-projet-dextension-pour-accueillir-18-millions-de-passagers/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T21:18:52.697567+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "74f9cd81bcb1": {
+   "titre": "Énergies renouvelables : le pari stratégique à 2 milliards de dollars du groupe Axian",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1866988/economie-entreprises/energies-renouvelables-le-pari-strategique-a-2-milliards-de-dollars-du-groupe-axian/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:00:19+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "829f2a62541f": {
+   "titre": "PLF 2027 : Aucun accord entre la commission des finances et le ministère sur les articles...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20871051-plf-2027-aucun",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T21:18:52.697567+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8781fd0916ad": {
+   "titre": "Réformes économiques en Tunisie : La Banque mondiale parie sur un gain de PIB de 28 % à l’horizon 2050",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578510/reformes-economiques-en-tunisie-la-banque-mondiale-parie-sur-un-gain-de-pib-de-28-a-lhorizon-2050/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T21:18:52.697567+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "87e7723fb98f": {
+   "titre": "Facturation électronique : l’ARP reporte...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/facturation-electronique-l-arp-reporte-les-sanctions-au-1er-janvier-2028",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8dbedb6103f3": {
+   "titre": "Narrative lève 30 millions de dollars pour le jugement de conformité assisté par l'IA",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48849/narrative-raises-30-million-for-ai-powered-compliance-judgement",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T01:01:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Narrative raises $30 Million for AI-powered compliance judgement"
+  },
+  "902e687d893d": {
+   "titre": "121 Actualités Libye : les fermetures d’installations pétrolières entraînent des pertes de plus de 434 millions de dollars",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/libye-les-fermetures-dinstallations-petrolieres-entrainent-des-pertes-de-plus-de-434-millions-de-dollars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T21:18:52.697567+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9449dcd09643": {
+   "titre": "Novembre rouge à la BRVM : Les 5 chiffres qui expliquent une correction d’une ampleur inédite",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/premium/novembre-rouge-a-la-brvm-les-5-chiffres-qui-expliquent-une-correction-dune-ampleur-inedite_66072",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T09:11:26+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "966242a4bf69": {
+   "titre": "Tataouine : 315 millions de dinars pour une nouvelle centrale solaire de 100 MW",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/03/tataouine-315-millions-de-dinars-pour-une-nouvelle-centrale-solaire-de-100-mw/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "96c54227539c": {
+   "titre": "Comment les futurs data centers en France risquent d’accaparer l’eau et l’électricité",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/comment-les-futurs-data-centers-en-france-risquent-d-accaparer-l-eau-et-l-electricite_6817826_4355771.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:37:49+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "979353fada7e": {
+   "titre": "Bourse de Tunis : Le Tunindex subit sa t...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-le-tunindex-subit-sa-troisieme-baisse-consecutive-dans-un-marche-toujours-peu-anime",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T21:18:52.697567+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "97bf653c3fc7": {
+   "titre": "Approbation de la conversion de 134,9 millions DT de créances de l’État sur la CPG en participation au capital",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/approbation-de-la-conversion-de-1349-millions-dt-de-creances-de-letat-sur-la-cpg-en-participation-au-capital/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T19:58:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "98c2f4758782": {
+   "titre": "Bourse de Tunis : le Tunindex recule de 0,32 % à 19 750 points",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578517/bourse-de-tunis-le-tunindex-recule-de-032-a-19-750-points/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9932e2ef69ed": {
+   "titre": "Trump exhorte le Congrès américain à approuver un budget militaire de 1 500 milliards de dollars",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/trump-exhorte-le-congres-americain-a-approuver-un-budget-militaire-de-1-500-milliards-de-dollars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:45:25+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "99eaf15c1bbc": {
+   "titre": "Tataouine : un projet de centrale solaire de 100 MW mobilise 315 millions DT",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tataouine-un-projet-de-centrale-solaire-de-100-mw-mobilise-315-millions-dt/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T09:00:41+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9a3f03ae05dd": {
+   "titre": "Tunisie : un nouveau rapport trace la voie pour relancer la croissance et créer 1,2 million d’emplois plus nombreux et de meilleure qualité",
+   "source": "www.banquemondiale.org",
+   "url": "https://www.banquemondiale.org/fr/news/press-release/2026/12/02/tunisia-new-report-charts-a-path-to-reignite-growth-and-create-1-2-million-more-an",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T15:35:17+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a1b3ac9bd64c": {
+   "titre": "L'aéroport de Tunis-Carthage prépare son extension pour soutenir la croissance du trafic",
+   "source": "AGENCE ECOFIN",
+   "url": "https://www.agenceecofin.com/actualites-infrastructures/0312-144014-laeroport-de-tunis-carthage-prepare-son-extension-pour-soutenir-la-croissance-du-trafic",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T07:01:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a285ce856b34": {
+   "titre": "La maîtresse de Jensen Huang lui a demandé de l'embaucher chez Nvidia",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261202-la-ma%C3%AEtresse-de-jensen-huang-lui-a-demand%C3%A9-de-l-embaucher-chez-nvidia",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T16:15:36+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a46f32451e8e": {
+   "titre": "Marbre : exonération de la taxe à la consommation sur les produits locaux jusqu’au 31 décembre 2031",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/marbre-exoneration-de-la-taxe-a-la-consommation-sur-les-produits-locaux-jusquau-31-decembre-2031/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T09:07:51+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b3b993cf71fe": {
+   "titre": "City Cars : trois blocs, 15 MDT et aucun nom",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/city-cars-trois-blocs-15-mdt-et-aucun-nom/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T19:13:41+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b4493f6afa7d": {
+   "titre": "Bourse de Tunis :Le Tunindex clôture mercredi sur une note morose",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/bourse-de-tunis-le-tunindex-cloture-mercredi-sur-une-note-morose/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T20:01:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b4de4123c7eb": {
+   "titre": "166 A la une Bourse de Tunis : un marché qui s’échange au compte-gouttes Il y a 11 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bourse-de-tunis-un-marche-qui-sechange-au-compte-gouttes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c1f27ea4cc88": {
+   "titre": "Tataouine : un projet de centrale solaire de 100 MW mobilise 315 millions de dinars",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20871076-tataouine-un",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T21:18:52.697567+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c7df351903b9": {
+   "titre": "AMI - Niger - Consultant/Firme pour la mise en œuvre des activités d’Information, Education et de Communication à Zinder - PREPAAR- ZMVE",
+   "source": "African Development Bank Group",
+   "url": "https://www.afdb.org/fr/documents/ami-niger-consultant/firme-mise-oeuvre-activites-98980",
+   "url_traduite": null,
+   "publie_le": "2026-11-27T14:42:31+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c8d207aa2f28": {
+   "titre": "Extension de l’aéroport Tunis-Carthage : ils ont signé, mais… la réalité risque de les rattraper",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/extension-de-laeroport-tunis-carthage-ils-ont-signe-mais-la-realite-risque-de-les-rattraper/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T19:16:39+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cac2af4a8698": {
+   "titre": "25 Economie Une voiture par famille : qui pourrait acheter neuf avec l’avantage fiscal voté le 2 décembre ? Il y a 40 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/voiture-par-famille-article-71-conditions-achat-neuf-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cca797ba6f54": {
+   "titre": "Comment STMicroelectronics et l’Europe ont été relégués en seconde division dans les puces pour IA",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/03/comment-stmicroelectronics-et-l-europe-ont-ete-relegues-en-seconde-division-dans-les-puces-pour-ia_6817828_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T06:30:04+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "d1080fae22a7": {
+   "titre": "Contract Awards - Assistance Technique à la Mise en place d’un fonds d’appui à la mise en œuvre du programme national d’Accès Universel à la Cuisson Propre au Togo - PERN",
+   "source": "African Development Bank Group",
+   "url": "https://www.afdb.org/en/documents/contract-awards-assistance-technique-mise-place-99057",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T04:03:31+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d8479e0f0931": {
+   "titre": "30 A la une Projet de loi de finances 2027 : le Parlement reprend le vote ce jeudi Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/projet-de-loi-de-finances-2027-le-parlement-reprend-le-vote-ce-jeudi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d9bab5fc1f15": {
+   "titre": "Tunisie : quatre réformes pour libérer un potentiel de 60 milliards de dinars",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/02/578523/tunisie-quatre-reformes-pour-liberer-un-potentiel-de-60-milliards-de-dinars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T21:18:52.697567+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dfcc60dc301f": {
+   "titre": "65 Actualités PLF 2027 : 134,9 millions de dinars de créances de l’État convertis en participation au... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/plf-2027-1349-millions-de-dinars-de-creances-de-letat-convertis-en-participation-au-capital-de-la-cpg/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T21:18:52.697567+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e50c9b294a88": {
+   "titre": "104 articles additionnels proposés par les députés",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/104-articles-additionnels-proposes-par-les-deputes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:59:37+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ef1ead756fb7": {
+   "titre": "PLF 2027 : 104 articles additionnels proposés par les députés",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20871167-plf-2027-104",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:51:24.237195+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ef8a8210d5c4": {
+   "titre": "Affaire de la confiserie Triki : trois syndicalistes condamnés à trois mois de prison et remis en liberté",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/02/affaire-de-la-confiserie-triki-trois-syndicalistes-condamnes-a-trois-mois-de-prison-et-remis-en-liberte/1431790/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T20:15:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fe4f5f3fd824": {
+   "titre": "Facturation électronique : l’ARP reporte la sanction à janvier 2028",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/facturation-electronique-larp-reporte-la-sanction-a-janvier-2028/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T08:59:30+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
