@@ -199,3 +199,5 @@
 {"t": "2026-12-04T10:31:48.130162+01:00", "niveau": "info", "code": "collecte_terminee", "message": "70 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2012", "rejetes": "10", "resolutions": "14", "resolutions_echec": "0"}}
 {"t": "2026-12-04T12:15:12.407926+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
 {"t": "2026-12-04T12:16:19.187274+01:00", "niveau": "info", "code": "collecte_terminee", "message": "71 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2009", "rejetes": "5", "resolutions": "12", "resolutions_echec": "0"}}
+{"t": "2026-12-04T14:37:18.818388+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-04T14:38:51.250192+01:00", "niveau": "info", "code": "collecte_terminee", "message": "81 nouveau(x), 2 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2068", "rejetes": "13", "resolutions": "19", "resolutions_echec": "0"}}
