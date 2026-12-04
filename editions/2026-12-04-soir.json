@@ -1,0 +1,1351 @@
+{
+ "version": 1,
+ "id": "2026-12-04-soir",
+ "date": "2026-12-04",
+ "edition": "soir",
+ "genere_le": "2026-12-04T19:22:24+01:00",
+ "modele": "gemini-3.8-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19731.37,
+   "variation_pct": -0.1,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-03"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3552,
+   "variation_pct": -0.08,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-02"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 91.4,
+   "variation_pct": -1.66,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-04"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "L'ARP poursuit l'examen du projet de loi de finances 2027 en adoptant plusieurs articles additionnels, instaurant une amnistie sur les dettes non fiscales et réduisant la TVA pour les auxiliaires de justice.",
+   "articles": [
+    "89e5a6e1cfe3",
+    "02787c315cee",
+    "4d2f78a6d72e",
+    "8f43c57c595d",
+    "2d0ed2640702",
+    "2bf026f9bb20",
+    "93d9aacb5fe5",
+    "933b8028ecca",
+    "000c55291e17",
+    "218a6d0d53ee",
+    "657080360f7b",
+    "10b17f7e9d51",
+    "e39c69920478",
+    "95cb0e13d028",
+    "dd9edd247412",
+    "058ab8c80c96",
+    "fe10cddec1f0",
+    "4b32a754b964",
+    "f13c43b66368",
+    "d1b7207aa919",
+    "95b91295bbbb",
+    "29f43925f781",
+    "4cbe7a2388cb",
+    "f233a7ae3b0b"
+   ]
+  },
+  {
+   "texte": "La Tunisie enregistre d'importants engagements industriels et énergétiques avec l'inauguration du nouveau site de Valeo et un projet solaire de 315 millions de dinars conclu avec Scatec et Toyota Tsusho.",
+   "articles": [
+    "93be0d839e47",
+    "2782b28f7e34",
+    "5d896c09b0b7",
+    "34901923514c",
+    "afc1ecfc34ad",
+    "455453cf0a58",
+    "33f8f84e65c3",
+    "d5f998599394",
+    "c3ff4774c56c",
+    "15c5b8c20d1b",
+    "5b483a6a6a8e",
+    "82007e4e1814",
+    "51137ee0b61b"
+   ]
+  },
+  {
+   "texte": "L'OCDE revoit à la hausse ses prévisions pour l'économie mondiale, anticipant désormais une croissance de 3,2 % pour 2026 en dépit du contexte d'inflation.",
+   "articles": [
+    "82be3660f072",
+    "4d595264fcda",
+    "073da591ccca",
+    "32d4a0feb03e"
+   ]
+  },
+  {
+   "texte": "Dans la zone UEMOA, la BCEAO choisit de maintenir son taux directeur à 3 %, tandis que la régulation financière internationale évolue avec de nouvelles règles de l'OCC et de la BCE.",
+   "articles": [
+    "df4a96e5bc78",
+    "ce93ce758660",
+    "ea036093dde1"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Adoption d'articles additionnels au PLF 2027",
+     "texte": "Lors de la séance plénière consacrée au projet de loi de finances 2027, les députés ont voté 13 articles additionnels sur les 61 proposés. Les mesures adoptées incluent l'abaissement de la TVA à 7 % pour les professions de justice, la révision de primes parlementaires et la régularisation de plusieurs catégories d'agents publics.",
+     "articles": [
+      "89e5a6e1cfe3",
+      "02787c315cee",
+      "4d2f78a6d72e",
+      "8f43c57c595d",
+      "2d0ed2640702",
+      "93d9aacb5fe5",
+      "933b8028ecca",
+      "000c55291e17",
+      "218a6d0d53ee",
+      "657080360f7b",
+      "95cb0e13d028",
+      "dd9edd247412",
+      "058ab8c80c96",
+      "fe10cddec1f0",
+      "4b32a754b964",
+      "f13c43b66368",
+      "d1b7207aa919",
+      "95b91295bbbb",
+      "4cbe7a2388cb"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "TVA à 7 % sur les prestations de justice : allègement potentiel des honoraires facturés aux justiciables par les avocats, notaires et huissiers."
+    },
+    {
+     "titre": "Prospection du CADFund en Tunisie",
+     "texte": "Une délégation du Fonds de développement Chine-Afrique a rencontré la direction de la FIPA afin d'examiner les opportunités d'investissement direct et de partenariat dans le pays.",
+     "articles": [
+      "0b763bc88e24",
+      "e37149983e9b",
+      "b229e72d00ca",
+      "6cdc3d12cb9d",
+      "a2639927f372",
+      "b57c4fb39a09",
+      "114666cdad4d",
+      "8efab54ae05c",
+      "ba9ec0b49977"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Prorogation du règlement des créances non fiscales",
+     "texte": "Le Parlement a approuvé dans le cadre du budget 2027 une mesure prolongeant d'un an les facilités accordées pour apurer les créances publiques non fiscales. Cette disposition vise à permettre aux entreprises et particuliers de régulariser leurs arriérés.",
+     "articles": [
+      "2bf026f9bb20",
+      "10b17f7e9d51",
+      "e39c69920478",
+      "29f43925f781",
+      "f233a7ae3b0b"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": "Délai supplémentaire d'un an accordé aux débiteurs pour s'acquitter de leurs dettes non fiscales envers l'État."
+    },
+    {
+     "titre": "Partenariat Tunisie-FAO pour la sécurité alimentaire",
+     "texte": "La Tunisie et la FAO ont signé un accord de coopération technique pour élaborer la stratégie agricole 2026-2035. Ce programme inclut également l'actualisation du cadre national sur la souveraineté alimentaire d'ici 2040.",
+     "articles": [
+      "4f817c3350eb",
+      "9b682683c3e4",
+      "a86679cc9cf4",
+      "962a77075d26"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Encadrement du travail sur plateformes numériques",
+     "texte": "Le ministère des Affaires sociales prépare un projet de loi destiné à formaliser et sécuriser l'emploi lié aux plateformes en ligne. L'initiative s'appuie sur une étude menée avec le Bureau international du travail pour limiter la précarité du secteur.",
+     "articles": [
+      "343df969f0ba",
+      "3e545ec541e1",
+      "92713f539ea1",
+      "d626f33f0e64"
+     ],
+     "rubrique": "presse",
+     "impact_menage": "Possibilité d'un cadre contractuel plus protecteur et d'une couverture sociale accrue pour les travailleurs des plateformes."
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-03",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19731.37,
+      "variation_pct": -0.1,
+      "variation_annee_pct": 46.7,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15085.17,
+      "variation_pct": -0.29,
+      "variation_annee_pct": 56.01,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "assad",
+      "libelle": "ASSAD",
+      "valeur": 2.65,
+      "variation_pct": 7.29,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "pltu",
+      "libelle": "PLACEMENTS DE TUNISIE - SICAF",
+      "valeur": 40.56,
+      "variation_pct": 4.48,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.3,
+      "variation_pct": 4.0,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "tinv",
+      "libelle": "TUNINVEST - SICAR",
+      "valeur": 45.0,
+      "variation_pct": -4.26,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 5.47,
+      "variation_pct": -4.2,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.73,
+      "variation_pct": -3.95,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Inauguration de l'usine Valeo à Chebedda",
+     "texte": "L'équipementier automobile Valeo a mis en service son nouveau pôle technologique à Ben Arous, représentant un investissement supérieur à 160 millions de dinars. L'infrastructure accueille des lignes de production de haute technologie et prévoit 180 embauches.",
+     "articles": [
+      "93be0d839e47",
+      "2782b28f7e34",
+      "34901923514c",
+      "afc1ecfc34ad",
+      "455453cf0a58",
+      "c3ff4774c56c",
+      "15c5b8c20d1b",
+      "5b483a6a6a8e",
+      "82007e4e1814",
+      "51137ee0b61b"
+     ]
+    },
+    {
+     "titre": "Distinction internationale pour la Banque de Tunisie",
+     "texte": "La publication The Banker a attribué le prix de « Bank of the Year – Tunisia » à la Banque de Tunisie pour la troisième année consécutive.",
+     "articles": [
+      "5ac1f4bc3a5e",
+      "20ff65423c44",
+      "d02cf0d6e8f5",
+      "b3e54d6900cc",
+      "82ec58c20963",
+      "85aace7cc920"
+     ]
+    },
+    {
+     "titre": "Feu vert pour la cotation de Taysir Microfinance",
+     "texte": "L'institution de microfinance a obtenu l'accord de principe pour son admission sur le marché boursier tunisien. En parallèle, l'établissement affiche l'objectif de porter la taille de son réseau à 50 agences à l'horizon 2030.",
+     "articles": [
+      "79a3cfafff31",
+      "3620b02aab85",
+      "a3334ecfa48b",
+      "f6daf7b01a4c"
+     ]
+    },
+    {
+     "titre": "Clôture hebdomadaire négative pour le Tunindex",
+     "texte": "L'indice de référence de la Bourse de Tunis a enregistré sa quatrième journée consécutive de baisse pour terminer la semaine sur un recul cumulé de 1,5 %.",
+     "articles": [
+      "50cefc7ed070",
+      "3a4ccd3d5cf2",
+      "2c2747435e1b"
+     ]
+    },
+    {
+     "titre": "Centrale solaire de 100 MW à Tataouine",
+     "texte": "Le tandem composé du norvégien Scatec et du groupe nippon Toyota Tsusho, via sa filiale Aeolus, va injecter 315 millions de dinars dans une unité photovoltaïque à Remada. La capacité installée de 100 MW doit fournir 280 GWh d'électricité par an.",
+     "articles": [
+      "5d896c09b0b7",
+      "33f8f84e65c3",
+      "d5f998599394"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 91.4,
+      "unite": "USD le baril",
+      "variation_pct": -1.66,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.566,
+      "unite": "USD par MMBtu",
+      "variation_pct": -2.54,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3783.5,
+      "unite": "USD l'once",
+      "variation_pct": 0.33,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 584.25,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.89,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7295.39,
+      "unite": "points",
+      "variation_pct": -1.49,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6201.54,
+      "unite": "points",
+      "variation_pct": -0.31,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8347.4,
+      "unite": "points",
+      "variation_pct": -0.22,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.083,
+      "unite": "",
+      "variation_pct": 0.08,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3552,
+      "unite": "dinars",
+      "variation_pct": -0.08,
+      "au": "2026-12-02",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0619,
+      "unite": "dinars",
+      "variation_pct": -0.21,
+      "au": "2026-12-02",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Révision à la hausse de la croissance mondiale par l'OCDE",
+     "texte": "L'OCDE anticipe une progression du produit intérieur brut mondial de 3,2 % pour l'exercice 2026. L'organisation ajuste ses calculs vers le haut malgré la persistance des tensions sur les coûts énergétiques.",
+     "articles": [
+      "82be3660f072",
+      "4d595264fcda",
+      "073da591ccca",
+      "32d4a0feb03e"
+     ]
+    },
+    {
+     "titre": "Audition du dirigeant de Nvidia au Sénat",
+     "texte": "Jensen Huang a confirmé devant le Congrès des États-Unis que des puces graphiques de son entreprise avaient été acheminées illégalement sur le territoire chinois, soulevant des interrogations sur la sécurité nationale.",
+     "articles": [
+      "237cd459f65c",
+      "25ff10540750"
+     ]
+    },
+    {
+     "titre": "Baisse du baril de Brent sous 91 dollars",
+     "texte": "Les cours pétroliers ont poursuivi leur trajectoire descendante, le prix du baril de référence se négociant à 90,74 dollars.",
+     "articles": [
+      "ed6af5b17c2b"
+     ]
+    },
+    {
+     "titre": "Repli du billet vert vis-à-vis de l'euro",
+     "texte": "Le dollar américain a cédé du terrain par rapport à la monnaie unique européenne lors des dernières séances d'échanges.",
+     "articles": [
+      "284143faa444"
+     ]
+    },
+    {
+     "titre": "Ouverture contrastée des indices à Wall Street",
+     "texte": "La place boursière new-yorkaise a entamé sa séance de manière hésitante, l'indice Nasdaq étant notamment tiré vers le bas par les incertitudes touchant le titre Nvidia.",
+     "articles": [
+      "25dcbd372b9e"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Retrait du Burkina Faso de l'ITIE",
+     "texte": "Les autorités burkinabè ont formalisé leur sortie de l'Initiative pour la transparence des industries extractives afin de mettre en place un dispositif étatique national de supervision de leurs ressources.",
+     "articles": [
+      "ff5163251764"
+     ]
+    },
+    {
+     "titre": "Statu quo sur le taux directeur de la BCEAO",
+     "texte": "L'institut d'émission ouest-africain a reconduit son taux d'intérêt principal à 3 %, préférant stabiliser ses conditions financières malgré les tensions observées sur l'inflation.",
+     "articles": [
+      "df4a96e5bc78"
+     ]
+    },
+    {
+     "titre": "75,8 milliards de dirhams d'aides sociales au Maroc",
+     "texte": "Les décaissements publics marocains alloués au programme de transferts monétaires directs ont atteint près de 75,8 milliards de dirhams depuis sa création jusqu'à fin novembre 2026.",
+     "articles": [
+      "dcd1fa22cec3"
+     ]
+    },
+    {
+     "titre": "Alliance entre Oryx Energies et NDC",
+     "texte": "Le distributeur pétrolier Oryx Energies renforce son positionnement par un partenariat stratégique avec Niangadou Distribution Company dans le but de développer des synergies régionales.",
+     "articles": [
+      "1021e58a7306"
+     ]
+    },
+    {
+     "titre": "Amélioration des perspectives de crédit en Éthiopie",
+     "texte": "La hausse des recettes d'exportation générées par l'or et la filière café améliore les comptes extérieurs éthiopiens, soutenant la probabilité d'une revalorisation de la notation souveraine.",
+     "articles": [
+      "1bd12400be0d"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Priorité aux règlements interentreprises pour Visa en Tunisie",
+     "texte": "À l'occasion du forum Visa Connect Tunisia, les discussions ont porté sur l'accélération de la numérisation des transactions B2B et l'élargissement des solutions d'encaissement électronique.",
+     "articles": [
+      "7557ca8dedf7"
+     ]
+    },
+    {
+     "titre": "Enquête new-yorkaise sur l'IA dans la finance",
+     "texte": "Le département des services financiers de New York demande aux établissements bancaires et technologiques de détailler leurs dispositifs de contrôle applicables aux outils d'intelligence artificielle destinés aux clients.",
+     "articles": [
+      "ef542ec8b0cf"
+     ]
+    },
+    {
+     "titre": "Acquisition de Januar par Thunes",
+     "texte": "L'opérateur de transferts internationaux Thunes rachète la société européenne d'infrastructure Januar pour développer l'interopérabilité des flux entre stablecoins et devises fiduciaires.",
+     "articles": [
+      "7b531402b7be"
+     ]
+    },
+    {
+     "titre": "Adoption des standards de l'EPC pour l'euro numérique",
+     "texte": "La Banque centrale européenne s'est accordée avec l'European Payments Council pour reprendre ses normes techniques de code QR et de confirmation du destinataire de paiement pour le projet de monnaie digitale.",
+     "articles": [
+      "ce93ce758660"
+     ]
+    },
+    {
+     "titre": "Feu vert de l'OCC aux investissements bancaires en VC fintech",
+     "texte": "Le régulateur bancaire américain OCC autorise désormais les banques sous sa juridiction à placer des capitaux dans des fonds de capital-risque dédiés aux technologies financières.",
+     "articles": [
+      "ea036093dde1"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "000c55291e17": {
+   "titre": "Presse tunisienne : les organismes publics pourront financer leurs abonnements",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/04/578617/presse-tunisienne-les-organismes-publics-pourront-financer-leurs-abonnements/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T11:14:29.650503+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "02787c315cee": {
+   "titre": "PLF 2027 : l’ARP relève la prime de ses agents malgré l’opposition de la ministre des Finances",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/04/plf-2027-larp-releve-la-prime-de-ses-agents-malgre-lopposition-de-la-ministre-des-finances/1432192/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:02:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "058ab8c80c96": {
+   "titre": "PLF 2027 : les enseignants vacataires des ISET concernés par une régularisation",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/04/578598/plf-2027-les-enseignants-vacataires-des-iset-concernes-par-une-regularisation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T09:29:40.465203+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "073da591ccca": {
+   "titre": "Croissance mondiale : l’OCDE revoit ses...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international/croissance-mondiale-l-ocde-revoit-ses-estimations-a-la-hausse-pour-2026-et-2027",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T13:36:41.778643+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0b763bc88e24": {
+   "titre": "Investissements chinois en Tunisie : le CADFund explore de nouvelles pistes",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/04/578660/investissements-chinois-en-tunisie-le-cadfund-explore-de-nouvelles-pistes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:23:25.595676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1021e58a7306": {
+   "titre": "Moussa Diao (Oryx Energies) : « Le rapprochement avec Niangadou Distribution Company nous permet de développer de nouvelles synergies »",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1862855/economie-entreprises/moussa-diao-oryx-energies-le-rapprochement-avec-niangadou-distribution-company-nous-permet-de-developper-de-nouvelles-synergies/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T12:33:49+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "10b17f7e9d51": {
+   "titre": "PLF 2027 : une amnistie fiscale pour faciliter la régularisation des dettes",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/04/578618/plf-2027-une-amnistie-fiscale-pour-faciliter-la-regularisation-des-dettes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T11:14:29.650503+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "114666cdad4d": {
+   "titre": "Tunisie : La FIPA et le CADFund discutent partenariats et investissements",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-la-fipa-et-le-cadfund-discutent-partenariats-et-investissements/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T11:14:29.650503+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "15c5b8c20d1b": {
+   "titre": "Valeo inaugure ses nouveaux locaux à Chebedda : Un nouveau départ placé sous le signe de l’innovation et de la performance",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/04/valeo-inaugure-ses-nouveaux-locaux-a-chebedda-un-nouveau-depart-place-sous-le-signe-de-linnovation-et-de-la-performance/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T09:45:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1bd12400be0d": {
+   "titre": "Portée par l’or et le café, l’Éthiopie se rapproche d’un relèvement de sa note souveraine",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/155157225915/portee-par-l-or-et-le-cafe-l-ethiopie-se-rapproche-d-un-relevement-de-sa-note-souveraine",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T11:56:44+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "20ff65423c44": {
+   "titre": "La Banque de Tunisie sacrée « Bank of the Year » pour la troisième année consécutive",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/04/la-banque-de-tunisie-sacree-bank-of-the-year-pour-la-troisieme-annee-consecutive/1432191/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T16:55:51+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "218a6d0d53ee": {
+   "titre": "PLF 2027 : l’ARP adopte un tarif réduit pour les radios associatives et une TVA à 7 %",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/04/578616/plf-2027-larp-adopte-un-tarif-reduit-pour-les-radios-associatives-et-une-tva-a-7/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T11:14:29.650503+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "237cd459f65c": {
+   "titre": "Affaire Nvidia : Jensen Huang admet que des puces ont été exportées clandestinement",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261204-affaire-nvidia-jensen-huang-admet-puces-export%C3%A9es-clandestinement-chine-%C3%A9tats-unis-trump-congr%C3%A8s",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T10:45:51+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "25dcbd372b9e": {
+   "titre": "BOURSE-Wall Street ouvre dans le désordre, Nvidia pèse à nouveau sur le Nasdaq",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20877749-bourse-wall-street",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:23:25.595676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "25ff10540750": {
+   "titre": "Puces Nvidia : Jensen Huang passe aux aveux devant le Sénat américain",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261203-puces-nvidia-jensen-huang-aux-aveux",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T19:00:08+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2782b28f7e34": {
+   "titre": "Valeo à Chebedda : 160 millions de dinars pour une nouvelle génération industrielle",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/04/578663/valeo-a-chebedda-160-millions-de-dinars-pour-une-nouvelle-generation-industrielle/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:18:37.885549+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "284143faa444": {
+   "titre": "49 Actualités Le dollar perd du terrain face à l’euro Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/le-dollar-perd-du-terrain-face-a-leuro/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:23:25.595676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "29f43925f781": {
+   "titre": "Dettes non fiscales : l’ARP offre une « dernière chance » aux débiteurs",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/dettes-non-fiscales-larp-offre-une-derniere-chance-aux-debiteurs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T09:28:07+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2bf026f9bb20": {
+   "titre": "Amnistie fiscale 2027 : une fenêtre de régularisation pour les entreprises tunisiennes",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/04/578656/amnistie-fiscale-2027-une-fenetre-de-regularisation-pour-les-entreprises-tunisiennes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:23:25.595676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2c2747435e1b": {
+   "titre": "Bourse de Tunis: Le marché boursier clôture la semaine sur une note baissière",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20877860-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:18:37.885549+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2d0ed2640702": {
+   "titre": "PLF 2027 : l'Assemblée des représentants du peuple adopte 5 articles additionnels,...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20877401-plf-2027",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:23:25.595676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "32d4a0feb03e": {
+   "titre": "La croissance mondiale devrait s'établir à 3,2% en 2026 (OCDE)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20876838-la-croissance",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T11:14:29.650503+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "33f8f84e65c3": {
+   "titre": "La Tunisie signe avec Scatec et Aeolus un accord pour une centrale solaire de 100 MW à Remada",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-tunisie-signe-avec-scatec-et-aeolus-un-accord-pour-une-centrale-solaire-de-100-mw-a-remada/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T13:36:41.778643+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "343df969f0ba": {
+   "titre": "Le travail sur les plateformes numériques a favorisé l’émergence de nouvelles formes de précarité sur le marché de l’emploi",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-travail-sur-les-plateformes-numeriques-a-favorise-lemergence-de-nouvelles-formes-de-precarite-sur-le-marche-de-lemploi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:51:36+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "34901923514c": {
+   "titre": "Valeo inaugure une nouvelle usine de 163 millions de dinars à Ben Arous et mise sur la haute technologie",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/04/valeo-inaugure-une-nouvelle-usine-de-163-millions-de-dinars-a-ben-arous-et-mise-sur-la-haute-technologie/1432172/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:05:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3620b02aab85": {
+   "titre": "Taysir Microfinance obtient l’accord de principe pour s’introduire à la Bourse de Tunis",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/taysir-microfinance-obtient-laccord-de-principe-pour-sintroduire-a-la-bourse-de-tunis_66150",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:01:30+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3a4ccd3d5cf2": {
+   "titre": "Bourse Tunis: Le Tunindex clôture la semaine boursière sur une baisse(-1,5%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20877934-bourse-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:18:37.885549+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3e545ec541e1": {
+   "titre": "Le travail sur les plateformes numériques a favorisé l'émergence de nouvelles formes de précarité sur le marché de l’emploi (Lahmar)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20877211-le-travail-sur-les",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:23:25.595676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "455453cf0a58": {
+   "titre": "Vidéo – Valeo célèbre l’inauguration de sa nouvelle usine en Tunisie",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/04/video-valeo-celebre-linauguration-de-sa-nouvelle-usine-en-tunisie/1432141/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T14:47:11+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4b32a754b964": {
+   "titre": "11 A la une Loi de finances 2027 : articles additionnels adoptés ou rejetés, le détail des votes Il y a 12 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-articles-additionnels-adoptes-ou-rejetes-le-detail-des-votes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T09:29:40.465203+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4cbe7a2388cb": {
+   "titre": "L’ARP ramène à 7% la TVA des services de justice",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/larp-ramene-a-7-la-tva-des-services-de-justice/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T09:26:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4d2f78a6d72e": {
+   "titre": "Presse tunisienne : les abonnements publics, un nouveau levier de revenus ?",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/04/578659/presse-tunisienne-les-abonnements-publics-un-nouveau-levier-de-revenus/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:23:25.595676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4d595264fcda": {
+   "titre": "L'OCDE relève sa prévision de croissance mondiale à 3,2 % pour 2026",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/l-ocde-releve-sa-prevision-de-croissance-mondiale-a-3-2-pour-2026_66145",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:24:58+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4f817c3350eb": {
+   "titre": "Tunisie-FAO : deux nouvelles stratégies agricoles et alimentaires à l’horizon 2040",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/04/578671/tunisie-fao-deux-nouvelles-strategies-agricoles-et-alimentaires-a-lhorizon-2040/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:18:37.885549+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "50cefc7ed070": {
+   "titre": "Bourse de Tunis : le Tunindex prolonge sa baisse pour la quatrième séance consécutive",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/04/578667/bourse-de-tunis-le-tunindex-prolonge-sa-baisse-pour-la-quatrieme-seance-consecutive/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:18:37.885549+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "51137ee0b61b": {
+   "titre": "Mariem Frikha, Directrice générale des sites de Valeo en Tunisie, à La Presse : «Ce site témoigne de la confiance que le groupe continue d’accorder aux compétences tunisiennes»",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/04/mariem-frikha-directrice-generale-des-sites-de-valeo-en-tunisie-a-la-presse-ce-site-temoigne-de-la-confiance-que-le-groupe-continue-daccorder-aux-competences-tunisiennes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T09:16:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5ac1f4bc3a5e": {
+   "titre": "La Banque de Tunisie signe un triplé historique avec un troisième sacre consécutif de “Bank of the Year – Tunisia” décerné par The Banker",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/04/la-banque-de-tunisie-signe-un-triple-historique-avec-un-troisieme-sacre-consecutif-de-bank-of-the-year-tunisia-decerne-par-the-banker/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:12:28+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5b483a6a6a8e": {
+   "titre": "Valeo mise 160 millions de dinars sur la Tunisie avec un nouveau pôle industriel qui devrait créer 180 emplois",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/valeo-mise-160-millions-de-dinars-sur-la-tunisie-avec-un-nouveau-pole-industriel-qui-devrait-creer-180-emplois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T09:29:40.465203+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5d896c09b0b7": {
+   "titre": "Tataouine : Scatec et Toyota Tsusho investissent 315 MD dans une centrale solaire de 100 MW",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/04/tataouine-scatec-et-toyota-tsusho-investissent-315-md-dans-une-centrale-solaire-de-100-mw/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:16:57+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "657080360f7b": {
+   "titre": "38 A la une Loi de finances 2027 : suivez le vote des députés en direct Il y a 52 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-suivez-le-vote-des-deputes-en-direct-2/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T11:14:29.650503+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6cdc3d12cb9d": {
+   "titre": "Le Fonds de développement Chine-Afrique...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/le-fonds-de-developpement-chine-afrique-s-interesse-aux-opportunites-d-investissement-en-tunisie",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T13:36:41.778643+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7557ca8dedf7": {
+   "titre": "Visa en Tunisie : les paiements B2B et l’acceptation digitale parmi les priorités",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/04/visa-en-tunisie-les-paiements-b2b-et-lacceptation-digitale-parmi-les-priorites/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:19:48+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "79a3cfafff31": {
+   "titre": "Taysir Microfinance : accord de principe...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-introductions/taysir-microfinance-accord-de-principe-de-la-bourse-de-tunis-pour-une-introduction-par-opo-portant",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:18:37.885549+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7b531402b7be": {
+   "titre": "Thunes acquiert Januar pour l'interopérabilité transfrontalière des stablecoins et des monnaies fiduciaires",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48857/thunes-to-buy-januar-for-cross-border-stablecoin-and-fiat-interoperability",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:45:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Thunes to buy Januar for cross-border stablecoin and fiat interoperability"
+  },
+  "82007e4e1814": {
+   "titre": "Christophe Périllat, directeur général de Valeo : « Ce site constitue une véritable référence en matière d’industrie du futur »",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/04/christophe-perillat-directeur-general-de-valeo-ce-site-constitue-une-veritable-reference-en-matiere-dindustrie-du-futur/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T09:24:34+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "82be3660f072": {
+   "titre": "68 Actualités Croissance mondiale : l’OCDE relève ses prévisions malgré le choc énergétique et les tensions inflationnistes Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/croissance-mondiale-locde-releve-ses-previsions-malgre-le-choc-energetique-et-les-tensions-inflationnistes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:18:37.885549+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "82ec58c20963": {
+   "titre": "La Banque de Tunisie sacrée « Bank of the Year - Tunisia » pour la 3ᵉ année consécutive",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-banque-de-tunisie-sacree-bank-of-the-year--tunisia-pour-la-3%E1%B5%89-annee-consecutive_66147",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:31:06+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "85aace7cc920": {
+   "titre": "30 A la une La Banque de Tunisie réalise un triplé historique en remportant pour la troisième année consécutive le prix « Bank of the Year – Tunisia » décerné par The Banker. Il y a 26 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/la-banque-de-tunisie-realise-un-triple-historique-en-remportant-pour-la-troisieme-annee-consecutive-le-prix-bank-of-the-year-tunisia-decerne-par-the-banker/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:23:25.595676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "89e5a6e1cfe3": {
+   "titre": "53 A la une Loi de finances 2027 : débat énergétique à l’ARP, la ministre des finances évoque des projets rejetés (Vidéo) Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-debat-energetique-a-larp-la-ministre-des-finances-evoque-des-projets-rejetes-video/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:18:37.885549+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8efab54ae05c": {
+   "titre": "Coopération : Le Fonds de développement Chine-Afrique explore les opportunités d’investissement en Tunisie",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20876720-coopération-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T11:14:29.650503+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8f43c57c595d": {
+   "titre": "PLF 2027 : soutien à la presse, amnistie fiscale et inclusion professionnelle",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/04/578651/plf-2027-soutien-a-la-presse-amnistie-fiscale-et-inclusion-professionnelle/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:23:25.595676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "92713f539ea1": {
+   "titre": "Un nouveau projet de loi pour encadrer le travail via les plateformes numériques en...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20876941-un-nouveau-projet",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T13:36:41.778643+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "933b8028ecca": {
+   "titre": "PLF 2027: Régularisation de la situation de cette catégorie d’enseignants vacataires",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/plf-2027-regularisation-de-la-situation-de-cette-categorie-denseignants-vacataires/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T13:09:08+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "93be0d839e47": {
+   "titre": "Vidéo – Christophe Périllat s’exprime sur le nouveau site de Valeo",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/04/video-christophe-perillat-sexprime-sur-le-nouveau-site-de-valeo/1432205/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:36:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "93d9aacb5fe5": {
+   "titre": "La TVA passe à 7% pour les avocats, notaires, huissiers de justice et experts judiciaires",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/04/la-tva-passe-a-7-pour-les-avocats-notaires-huissiers-de-justice-et-experts-judiciaires/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T13:36:41.778643+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "95b91295bbbb": {
+   "titre": "PLF 2027 : quatre professions juridiques...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/plf-2027-quatre-professions-juridiques-beneficieront-d-une-tva-reduite-a-7",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T09:29:40.465203+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "95cb0e13d028": {
+   "titre": "L’ARP adopte 13 articles additionnels sur 61 soumis au vote",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/larp-adopte-13-articles-additionnels-sur-61-soumis-au-vote/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T09:30:37+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "962a77075d26": {
+   "titre": "Tunisie- FAO : Signature d'un projet de coopération technique",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20876960-tunisie-fao",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T13:36:41.778643+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9b682683c3e4": {
+   "titre": "Tunisie- FAO : Signature d’un projet de coopération technique",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisie-fao-signature-dun-projet-de-cooperation-technique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:06:53+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a2639927f372": {
+   "titre": "Investissements chinois : le CADFund manifeste son intérêt pour le marché tunisien",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/04/investissements-chinois-le-cadfund-manifeste-son-interet-pour-le-marche-tunisien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T13:10:25+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a3334ecfa48b": {
+   "titre": "Tunisie : Taysir Microfinance prévoit de passer de 33 à 50 agences d’ici 2030",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-taysir-microfinance-prevoit-de-passer-de-33-a-50-agences-dici-2030/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T13:36:41.778643+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a86679cc9cf4": {
+   "titre": "Tunisie- FAO : Signature d'un projet de coopération technique",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20876960-tunisie-fao",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T13:36:41.778643+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "afc1ecfc34ad": {
+   "titre": "Valeo inaugure à Ben Arous sa 4ᵉ usine en Tunisie: un nouveau pôle industriel et d’ingénierie de haute technologie",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/04/valeo-inaugure-a-ben-arous-sa-4%e1%b5%89-usine-en-tunisie-un-nouveau-pole-industriel-et-dingenierie-de-haute-technologie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:23:25.595676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b229e72d00ca": {
+   "titre": "Investissements: le géant chinois CADFund prend le pouls du marché tunisien",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/04/investissements-le-geant-chinois-cadfund-prend-le-pouls-du-marche-tunisien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:23:25.595676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b3e54d6900cc": {
+   "titre": "La Banque de Tunisie sacrée « Bank of the Year » pour la troisième année consécutive",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/04/la-banque-de-tunisie-realise-un-triple-historique-en-remportant-pour-la-troisieme-annee-consecutive-le-prix-bank-of-the-year-tunisia-decerne-par-the-banker/1432171/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T16:04:03+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b57c4fb39a09": {
+   "titre": "Le Fonds de développement Chine-Afrique explore les opportunités d’investissement en Tunisie",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-fonds-de-developpement-chine-afrique-explore-les-opportunites-dinvestissement-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T12:00:04+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ba9ec0b49977": {
+   "titre": "Coopération : Le Fonds de développement Chine-Afrique explore les opportunités...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20876720-coopération-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T11:14:29.650503+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c3ff4774c56c": {
+   "titre": "Marc Vrecko, DGA du groupe Valeo à La Presse : “La Tunisie pourrait accueillir l’un de nos grands centres de réparation”",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/04/marc-vrecko-dga-du-groupe-valeo-a-la-presse-la-tunisie-pourrait-accueillir-lun-de-nos-grands-centres-de-reparation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T11:45:23+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ce93ce758660": {
+   "titre": "La BCE va réutiliser les normes de l'European Payments Council pour l'euro numérique",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48856/ecb-to-reuse-european-payments-council-standards-for-digital-euro",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:31:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "ECB to reuse European Payments Council standards for digital euro"
+  },
+  "d02cf0d6e8f5": {
+   "titre": "La Banque de Tunisie réalise un triplé historique en remportant pour la troisièmeannée consécutive le prix « Bank of the Year – Tunisia » décerné par The Banker.",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-banque-de-tunisie-realise-un-triple-historique-en-remportant-pour-la-troisiemeannee-consecutive-le-prix-bank-of-the-year-tunisia-decerne-par-the-banker/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T16:37:55+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d1b7207aa919": {
+   "titre": "60 A la une Projet de loi de finances 2027 : le Parlement reprend le vote ce vendredi Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/projet-de-loi-de-finances-2027-le-parlement-reprend-le-vote-ce-vendredi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T09:29:40.465203+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d5f998599394": {
+   "titre": "Scatec et Toyota Tsusho préparent une centrale solaire de 100 MW à Tataouine",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/scatec-et-toyota-tsusho-preparent-une-centrale-solaire-de-100-mw-a-tataouine_66139",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T12:55:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d626f33f0e64": {
+   "titre": "Un nouveau projet de loi pour encadrer le travail via les plateformes numériques en gestation",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/un-nouveau-projet-de-loi-pour-encadrer-le-travail-via-les-plateformes-numeriques-en-gestation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T13:22:54+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dcd1fa22cec3": {
+   "titre": "Maroc: 75,8 milliards de dirhams mobilisés pour le programme d’aide sociale",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/maroc-758-milliards-de-dirhams-mobilises-pour-le-programme-daide-sociale/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T14:03:10+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dd9edd247412": {
+   "titre": "PLF 2027 : les produits agricoles tunisiens favorisés dans les marchés publics",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/04/578606/plf-2027-les-produits-agricoles-tunisiens-favorises-dans-les-marches-publics/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T09:29:40.465203+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "df4a96e5bc78": {
+   "titre": "UEMOA : pourquoi la BCEAO maintient son taux directeur à 3 % malgré la remontée des prix",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/19815497079141/uemoa-pourquoi-la-bceao-maintient-son-taux-directeur-a-3-malgre-la-remontee-des-prix",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T16:27:39+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e37149983e9b": {
+   "titre": "53 Economie Investissement : le Fonds de développement Chine-Afrique s’intéresse au marché tunisien Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/investissement-le-fonds-de-developpement-chine-afrique-sinteresse-au-marche-tunisien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:23:25.595676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e39c69920478": {
+   "titre": "Tunisie : l’ARP prolonge d’un an l’amnistie sur les créances non fiscales",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/04/578614/tunisie-larp-prolonge-dun-an-lamnistie-sur-les-creances-non-fiscales/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T11:14:29.650503+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ea036093dde1": {
+   "titre": "L'OCC autorise les banques à investir dans des fonds de capital-risque axés sur les fintechs",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48855/occ-clears-banks-to-invest-in-fintech-focused-vcs",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:17:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "OCC clears banks to invest in fintech-focused VCs"
+  },
+  "ed6af5b17c2b": {
+   "titre": "33 Actualités Les prix du pétrole poursuivent leur baisse, le Brent recule à 90,74 dollars le baril Il y a 25 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/les-prix-du-petrole-poursuivent-leur-baisse-le-brent-recule-a-9074-dollars-le-baril/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T17:18:37.885549+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ef542ec8b0cf": {
+   "titre": "Le régulateur de New York demande des précisions sur l'utilisation de l'IA dans les services financiers",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T16:43:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "New York regulator seeks details of AI use in financial services"
+  },
+  "f13c43b66368": {
+   "titre": "45 Economie Solaire, impôts, emploi public : cinq mesures du budget 2027 votées par les députés Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/budget-2027-tunisie-cinq-mesures-solaire-impots-emploi-justice/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T09:29:40.465203+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f233a7ae3b0b": {
+   "titre": "Loi de Finances 2027 : Le Parlement adopte un dispositif d'amnistie fiscale",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/loi-de-finances-2027-le-parlement-adopte-un-dispositif-d-amnistie-fiscale_66130",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T08:53:01+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f6daf7b01a4c": {
+   "titre": "TAYSIR MICROFINANCE (Hors Cote) - Admission de la Société Taysir Microfinance",
+   "source": "BVMT · Avis et décisions",
+   "url": "https://tunis-stockexchange.com/taysir-microfinance-hors-cote-admission-de-la-soci%C3%A9t%C3%A9-taysir-microfinance",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fe10cddec1f0": {
+   "titre": "PLF 2027 : les agents occasionnels des municipalités bientôt intégrés",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/04/578595/plf-2027-les-agents-occasionnels-des-municipalites-bientot-integres/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T09:29:40.465203+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ff5163251764": {
+   "titre": "Souverainisme minier : le Burkina Faso quitte l’Itie et crée sa propre organisation",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1868618/economie-entreprises/souverainisme-minier-le-burkina-faso-quitte-litie-et-cree-sa-propre-organisation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T16:56:15+01:00",
+   "langue": "fr",
+   "payant": true
+  }
+ }
+}
