@@ -1,0 +1,856 @@
+{
+ "version": 1,
+ "id": "2026-12-04-matin",
+ "date": "2026-12-04",
+ "edition": "matin",
+ "genere_le": "2026-12-04T08:58:41+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19731.37,
+   "variation_pct": -0.1,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-03"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3552,
+   "variation_pct": -0.08,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-02"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 89.38,
+   "variation_pct": -0.99,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-04"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "L'Assemblée des représentants du peuple poursuit l'examen du PLF 2027 avec l'adoption d'un dispositif d'amnistie fiscale, d'un quota d'emploi pour les personnes en situation de handicap et de la baisse de la TVA à 7 % sur les services juridiques.",
+   "articles": [
+    "7bb6f86bf6be",
+    "be4a72eeef85",
+    "246bee36ff42",
+    "366047e81d15",
+    "dbf050d2daa3",
+    "17df290217e3",
+    "d62491a99066",
+    "ee6fddb9d1a2",
+    "67f350da765a",
+    "de06d95c673e",
+    "5f55dfd1cb42",
+    "54afc3c686ee"
+   ]
+  },
+  {
+   "texte": "Les recettes cumulées du secteur touristique et des transferts de la diaspora tunisienne s'élèvent à près de 16 milliards de dinars à la fin du mois de novembre 2026.",
+   "articles": [
+    "d94b544dd08b"
+   ]
+  },
+  {
+   "texte": "Le marché des cryptoactifs enregistre un décrochage supérieur à 14 % sur le bitcoin lié aux inquiétudes sur la sécurité de l'IA, tandis que l'or repasse sous la barre des 3 700 dollars l'once.",
+   "articles": [
+    "83ab5a6bd3dc",
+    "2976155b5b55"
+   ]
+  },
+  {
+   "texte": "Le secteur de la fintech confirme sa dynamique avec plus de 150 millions de dollars levés par les startups de l'accélérateur Visa en Afrique et l'ouverture du marché des changes nigérian aux acteurs technologiques.",
+   "articles": [
+    "ec3c0af41851",
+    "ca30f3ce2b43"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Adoption d'une amnistie fiscale et d'un rééchelonnement des dettes dans le PLF 2027",
+     "texte": "L'Assemblée des représentants du peuple a adopté un article du projet de loi de finances 2027 instaurant la suppression des pénalités fiscales. Ce texte met également en place un schéma d'échelonnement pour le règlement des dettes non fiscales.",
+     "articles": [
+      "246bee36ff42",
+      "366047e81d15",
+      "dbf050d2daa3",
+      "67f350da765a"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Amnistie et échelonnement : opportunité de régularisation pour les contribuables ayant des arriérés."
+    },
+    {
+     "titre": "Arbitrage de rentabilité au sein du secteur bancaire tunisien",
+     "texte": "Les établissements bancaires en Tunisie effectuent des choix d'arbitrage stratégiques entre le placement de liquidités en Bons du Trésor et l'octroi de financements à l'économie réelle.",
+     "articles": [
+      "49bce97dc4db"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Recettes touristiques et transferts de la diaspora à 16 milliards de dinars",
+     "texte": "Les apports financiers cumulés issus du tourisme et des transferts des Tunisiens résidant à l'étranger atteignent près de 16 milliards de dinars à la fin du mois de novembre 2026.",
+     "articles": [
+      "d94b544dd08b"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Adoption de plusieurs amendements et mesures dans le PLF 2027",
+     "texte": "L'ARP a validé la réservation de 3 % des recrutements publics aux diplômés en situation de handicap et autorisé les structures publiques à souscrire des abonnements de presse. En parallèle, des ajustements ont été votés sur les redevances de diffusion radio, malgré les votes contre émis par les députés du Mouvement Echaâb.",
+     "articles": [
+      "7bb6f86bf6be",
+      "be4a72eeef85",
+      "ee6fddb9d1a2",
+      "de06d95c673e",
+      "5f55dfd1cb42"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Réduction à 7 % de la TVA appliquée aux services de justice",
+     "texte": "Un amendement au projet de loi de finances 2027 rabaisse à 7 % le taux de taxe sur la valeur ajoutée ciblant les honoraires et prestations des avocats et huissiers de justice.",
+     "articles": [
+      "17df290217e3",
+      "d62491a99066",
+      "54afc3c686ee"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "TVA abaissée à 7 % : réduction du coût des prestations d'avocats et d'huissiers pour les particuliers."
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-03",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19731.37,
+      "variation_pct": -0.1,
+      "variation_annee_pct": 46.7,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15085.17,
+      "variation_pct": -0.29,
+      "variation_annee_pct": 56.01,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "assad",
+      "libelle": "ASSAD",
+      "valeur": 2.65,
+      "variation_pct": 7.29,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "pltu",
+      "libelle": "PLACEMENTS DE TUNISIE - SICAF",
+      "valeur": 40.56,
+      "variation_pct": 4.48,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.3,
+      "variation_pct": 4.0,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "tinv",
+      "libelle": "TUNINVEST - SICAR",
+      "valeur": 45.0,
+      "variation_pct": -4.26,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 5.47,
+      "variation_pct": -4.2,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.73,
+      "variation_pct": -3.95,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Plan d'assainissement de la BNA pour 40 000 agriculteurs",
+     "texte": "La Banque Nationale Agricole met en place une mesure de restructuration de créances accordant une nouvelle opportunité d'échelonnement à 40 000 exploitants agricoles.",
+     "articles": [
+      "e635562c9e0b"
+     ]
+    },
+    {
+     "titre": "Bourse de Tunis : repli marginal de 0,1 % du Tunindex",
+     "texte": "La Bourse de Tunis clôture la séance sur une note quasi stable avec un Tunindex à 19 731,37 points. Les échanges ont atteint 7,7 millions de dinars, dominés par les transactions sur SFBT et Amen Bank pour plus de 3 millions de dinars.",
+     "articles": [
+      "921e3b61552f",
+      "7d1cf4128121"
+     ]
+    },
+    {
+     "titre": "Inauguration d'une nouvelle usine Valeo à Chbedda",
+     "texte": "L'équipementier automobile Valeo a démarré les activités d'un nouveau site industriel spécialisé dans les hautes technologies dans la zone de Chbedda.",
+     "articles": [
+      "c6d510060689"
+     ]
+    },
+    {
+     "titre": "Ouverture d'un point de vente directe du producteur au consommateur à l'Ariana",
+     "texte": "Un espace de vente en circuit court proposant d'ici le 10 décembre des dattes, de l'huile d'olive et des fruits à prix modérés a été mis en place au parc Bir Belhassen.",
+     "articles": [
+      "44514a61dbc0",
+      "b85adbacc2bd",
+      "19ecf37083c0",
+      "940972c430c8"
+     ]
+    },
+    {
+     "titre": "Démarche d'AOC pour l'huile d'olive d'Ellès au Kef",
+     "texte": "La filière oléicole de la localité d'Ellès, située dans le gouvernorat du Kef, réunit les conditions requises pour l'obtention de l'appellation d'origine contrôlée.",
+     "articles": [
+      "f271388efe12"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 89.38,
+      "unite": "USD le baril",
+      "variation_pct": -0.99,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.65,
+      "unite": "USD par MMBtu",
+      "variation_pct": -0.25,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3656.1,
+      "unite": "USD l'once",
+      "variation_pct": -3.04,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 590.0,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.08,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7405.98,
+      "unite": "points",
+      "variation_pct": 0.06,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6221.01,
+      "unite": "points",
+      "variation_pct": 0.17,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8365.59,
+      "unite": "points",
+      "variation_pct": 0.08,
+      "au": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0807,
+      "unite": "",
+      "variation_pct": -0.13,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3552,
+      "unite": "dinars",
+      "variation_pct": -0.08,
+      "au": "2026-12-02",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0619,
+      "unite": "dinars",
+      "variation_pct": -0.21,
+      "au": "2026-12-02",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Tensions et revendications de contrôle dans le détroit d'Ormuz",
+     "texte": "Les forces américaines déclarent avoir refoulé 163 bâtiments maritimes dans la zone du détroit d'Ormuz, tandis que l'Iran réaffirme sa pleine maîtrise sur la circulation du détroit.",
+     "articles": [
+      "2101ba0a6838"
+     ]
+    },
+    {
+     "titre": "Repli du cours de l'or sous la barre des 3 700 dollars",
+     "texte": "Les cotations de l'or se sont repliées pour repasser sous le seuil des 3 700 dollars l'once, entraînées par les incertitudes entourant l'impact du secteur technologique.",
+     "articles": [
+      "83ab5a6bd3dc"
+     ]
+    },
+    {
+     "titre": "BHP investit dans la fonte de cuivre",
+     "texte": "Le groupe minier BHP fait le choix d'accroître ses investissements dans les capacités de fonte de cuivre, marquant une rupture stratégique avec le retrait constaté chez plusieurs acteurs occidentaux.",
+     "articles": [
+      "1ec8b3b0d177"
+     ]
+    },
+    {
+     "titre": "Projet de renforcement de la coopération Mercosur-Union européenne",
+     "texte": "Le Mercosur et l'Union européenne affichent la volonté commune de resserrer leurs liens économiques et commerciaux dans le cadre existant de leur accord partenarial.",
+     "articles": [
+      "e4534b0424fb"
+     ]
+    },
+    {
+     "titre": "Chute de plus de 14 % du bitcoin face aux inquiétudes sur l'IA",
+     "texte": "Le bitcoin enregistre un décrochage soudain de plus de 14 % au cours d'une séance. La baisse provient de doutes sur la capacité de la technologie blockchain à résister aux piratages développés via l'intelligence artificielle.",
+     "articles": [
+      "2976155b5b55"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Orientations financières des budgets 2027 en Afrique subsaharienne",
+     "texte": "Les gouvernements du Sénégal, de RDC, du Gabon et de Côte d'Ivoire préparent leurs budgets 2027 en concentrant leurs ressources sur la soutenabilité de la dette, les partenariats avec le FMI et la sécurité.",
+     "articles": [
+      "2383f4aa12ba"
+     ]
+    },
+    {
+     "titre": "Multiplication par dix des exportations pharmaceutiques algériennes",
+     "texte": "L'Algérie enregistre une multiplication par dix de ses ventes de produits pharmaceutiques à l'étranger dans le cadre du déploiement de sa stratégie d'autonomie sanitaire.",
+     "articles": [
+      "df8933ff9661"
+     ]
+    },
+    {
+     "titre": "Prévision de 3,6 % de croissance économique au Cameroun en 2027",
+     "texte": "Les estimations macroéconomiques pour le Cameroun indiquent un taux de progression du produit intérieur brut de 3,6 % à l'horizon 2027.",
+     "articles": [
+      "a4a91a21f0fe"
+     ]
+    },
+    {
+     "titre": "Progression du paiement mobile en Algérie malgré la prédominance du cash",
+     "texte": "Les opérations de paiement mobile ont généré un volume de 63 milliards de dinars en Algérie, bien que l'utilisation des espèces demeure dominante dans le pays.",
+     "articles": [
+      "149762c5a913"
+     ]
+    },
+    {
+     "titre": "Hausse de 10,8 % du chiffre d'affaires des sociétés cotées à Casablanca",
+     "texte": "Les revenus globaux des entreprises inscrites à la Bourse de Casablanca progressent de 10,8 %, tirés par les performances du secteur des mines.",
+     "articles": [
+      "20e75668a8c1"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Levées de fonds et ouvertures réglementaires dans la fintech africaine",
+     "texte": "Les 125 startups ayant participé au programme d'accélérateur Visa en Afrique ont réuni plus de 150 millions de dollars. Parallèlement, le Nigeria autorise les entreprises fintech à traiter les opérations de change.",
+     "articles": [
+      "ec3c0af41851",
+      "ca30f3ce2b43"
+     ]
+    },
+    {
+     "titre": "Nvidia s'explique devant le Sénat américain sur des fuites de puces",
+     "texte": "Auditionné par la commission bancaire du Sénat des États-Unis, le PDG de Nvidia, Jensen Huang, a concédé l'existence de réseaux de contrebande de ses puces vers la Chine tout en niant en avoir eu connaissance au préalable.",
+     "articles": [
+      "685176b2f5ff"
+     ]
+    },
+    {
+     "titre": "Finalisation du cadre transfrontalier du système FedNow",
+     "texte": "La Réserve fédérale des États-Unis a publié la version définitive des règles permettant aux utilisateurs de son système de paiement instantané FedNow de réaliser des transferts internationaux.",
+     "articles": [
+      "7cffc39f869e"
+     ]
+    },
+    {
+     "titre": "Rain acquiert Dipocket pour s'implanter sur le marché européen",
+     "texte": "La plateforme américaine de paiements en stablecoins Rain étend ses opérations en Europe et au Royaume-Uni via le rachat du groupe Dipocket et l'obtention de ses licences d'établissement de monnaie électronique.",
+     "articles": [
+      "beecb6057fda"
+     ]
+    },
+    {
+     "titre": "Aries Global lève 500 millions de dollars pour des acquisitions en IA",
+     "texte": "Le consolidateur d'entreprises Aries Global a finalisé une levée de capital de 500 millions de dollars destinée au rachat de sociétés spécialisées dans l'intelligence artificielle aux États-Unis.",
+     "articles": [
+      "eb22f75020ef"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "149762c5a913": {
+   "titre": "Algérie : 63 milliards de dinars de paiements mobiles, mais le cash résiste",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/03/578610/algerie-63-milliards-de-dinars-de-paiements-mobiles-mais-le-cash-resiste/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T21:15:18.051113+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "17df290217e3": {
+   "titre": "133 Société Adoption de mesures en faveur des radios associatives et réduction de la TVA sur les services liés à l’accès à la justice",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/adoption-de-mesures-en-faveur-des-radios-associatives-et-reduction-de-la-tva-sur-les-services-lies-a-lacces-a-la-justice/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T07:42:20.141187+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "19ecf37083c0": {
+   "titre": "Ariana : ouverture d’un point de vente du producteur au consommateur",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Régions/20875136-ariana-ouverture",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T21:15:18.051113+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1ec8b3b0d177": {
+   "titre": "Pourquoi BHP investit dans la fonte de cuivre alors que l'Occident se retire",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/asia-pacific/why-bhp-is-investing-copper-smelting-west-retreats-2026-12-03/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T00:43:05+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Why BHP is investing in copper smelting as the West retreats"
+  },
+  "20e75668a8c1": {
+   "titre": "Bourse de Casablanca : les mines propulsent les revenus des sociétés cotées de 10,8 %",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/03/578608/bourse-de-casablanca-les-mines-propulsent-les-revenus-des-societes-cotees-de-108/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T21:15:18.051113+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2101ba0a6838": {
+   "titre": "33 International Ormuz : Washington dit avoir refoulé 163 navires, Téhéran revendique le contrôle du détroit Il y a 35 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/ormuz-blocus-ports-iraniens-163-navires-4-decembre/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T07:42:20.141187+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2383f4aa12ba": {
+   "titre": "Sénégal, RDC, Gabon, Côte d’Ivoire… Dette, sécurité et FMI au cœur des budgets 2027",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1867681/economie-entreprises/senegal-rdc-gabon-cote-divoire-dette-securite-et-fmi-au-coeur-des-budgets-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T08:38:38+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "246bee36ff42": {
+   "titre": "Loi de finances 2027 : l’ARP adopte un dispositif d’abandon des pénalités fiscales et d’échelonnement des dettes",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/04/loi-de-finances-2027-larp-adopte-un-dispositif-dabandon-des-penalites-fiscales-et-dechelonnement-des-dettes/1432003/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T08:23:48+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2976155b5b55": {
+   "titre": "Le bitcoin plonge, affaibli par les craintes autour de piratages alimentés par l’IA",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/03/le-bitcoin-plonge-affaibli-par-les-craintes-autour-de-piratages-alimentes-par-l-ia_6817932_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T18:54:52+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "366047e81d15": {
+   "titre": "Amnistie fiscale en 2027: les détails",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/04/amnistie-fiscale-en-2027-les-details/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T07:42:20.141187+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "44514a61dbc0": {
+   "titre": "Ariana | Ouverture d’un point de vente du producteur au consommateur",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/03/ariana-ouverture-dun-point-de-vente-du-producteur-au-consommateur/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T22:40:29+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "49bce97dc4db": {
+   "titre": "Banques tunisiennes : Bons du Trésor ou crédits à l’économie, le grand arbitrage de la rentabilité",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/banques-tunisiennes-bons-du-tresor-ou-credits-a-leconomie-le-grand-arbitrage-de-la-rentabilite_66129",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T08:26:59+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "54afc3c686ee": {
+   "titre": "PLF 2027 : la TVA sur les prestations des avocats et des huissiers ramenée à 7 %",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/03/plf-2027-la-tva-sur-les-prestations-des-avocats-et-des-huissiers-ramenee-a-7/1431965/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T20:02:36+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5f55dfd1cb42": {
+   "titre": "17 Société Budget 2027 : deux articles additionnels pour réduire les redevances de diffusion des radios privées Il y a 9 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/budget-2027-deux-articles-additionnels-pour-reduire-les-redevances-de-diffusion-des-radios-privees/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T21:15:18.051113+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "67f350da765a": {
+   "titre": "PLF 2027: adoption d’un article additionnel portant regularisation de la situation des...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20875024-plf-2027-adoption",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T21:15:18.051113+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "685176b2f5ff": {
+   "titre": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T05:28:26+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "7bb6f86bf6be": {
+   "titre": "ARP: 3 % des postes publics aux diplômés en situation de handicap",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/arp-3-des-postes-publics-aux-diplomes-en-situation-de-handicap/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T08:38:33+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7cffc39f869e": {
+   "titre": "La Fed finalise la règle sur les paiements transfrontaliers pour FedNow",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48853/fed-finalises-rule-for-fednow-cross-border-payments",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T01:01:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Fed finalises rule for FedNow cross-border payments"
+  },
+  "7d1cf4128121": {
+   "titre": "SFBT prend 1,4 %, OTH reste inchangé et Poulina grignote",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/sfbt-prend-14-oth-reste-inchange-et-poulina-grignote/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T18:56:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "83ab5a6bd3dc": {
+   "titre": "71 Actualités L’or retombe sous les 3 700 dollars l’once, pénalisé par les inquiétudes autour de l’intelligence... Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/lor-retombe-sous-les-3-700-dollars-lonce-penalise-par-les-inquietudes-autour-de-lintelligence-artificielle/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T07:42:20.141187+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "921e3b61552f": {
+   "titre": "Bourse de Tunis : Le Tunindex perd quelq...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-le-tunindex-perd-quelques-points-8",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T21:15:18.051113+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "940972c430c8": {
+   "titre": "Ariana : ouverture d’un point de vente du producteur au consommateur",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20875136-ariana-ouverture",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T21:15:18.051113+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a4a91a21f0fe": {
+   "titre": "L'économie camerounaise devrait connaître une croissance de 3,6% en 2027",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20876104-l-économie",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T07:42:20.141187+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b85adbacc2bd": {
+   "titre": "115 Actualités Ariana : de l’huile d’olive, des dattes et des fruits à prix préférentiels jusqu’au 10 décembre",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/ariana-de-lhuile-dolive-des-dattes-et-des-fruits-a-prix-preferentiels-jusquau-10-decembre/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T21:15:18.051113+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "be4a72eeef85": {
+   "titre": "PLF 2027 : les organismes publics autorisés à s’abonner aux journaux tunisiens et à publier leurs annonces sur les sites d’information",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/04/plf-2027-les-organismes-publics-autorises-a-sabonner-aux-journaux-tunisiens-et-a-publier-leurs-annonces-sur-les-sites-dinformation/1432006/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T08:33:06+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "beecb6057fda": {
+   "titre": "Rain s'étend en Europe grâce à l'acquisition de Dipocket",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48854/rain-expands-to-europe-via-dipocket-acquisition",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T19:32:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Rain expands to Europe via Dipocket acquisition"
+  },
+  "c6d510060689": {
+   "titre": "Nouveau site Valeo à Chbedda tourné vers les technologies de demain",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/04/nouveau-site-valeo-a-chbedda-tourne-vers-les-technologies-de-demain/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T07:54:58+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ca30f3ce2b43": {
+   "titre": "Les startups du programme Visa Africa Fintech Accelerator ont levé plus de 150 millions de dollars",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48852/visa-africa-fintech-accelerator-startups-raise-over-150m",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T19:05:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Visa Africa Fintech Accelerator startups raise over $150m"
+  },
+  "d62491a99066": {
+   "titre": "PLF 2027: l'ARP ramène à 7% la TVA des services de justice",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20875797-plf-2027-l-arp",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T07:42:20.141187+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d94b544dd08b": {
+   "titre": "101 Actualités Tunisie: Tourisme et diaspora rapportent près de 16 milliards de dinars à fin novembre 2026",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-tourisme-et-diaspora-rapportent-pres-de-16-milliards-de-dinars-a-fin-novembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T21:15:18.051113+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dbf050d2daa3": {
+   "titre": "Dettes non fiscales : l'ARP offre une « dernière chance » aux débiteurs",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20875784-dettes-non-fiscales",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T07:42:20.141187+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "de06d95c673e": {
+   "titre": "94 A la une Tunisie – Loi de finances 2027 : après le rejet du budget de l’ISIE par... Il y a 3 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-loi-de-finances-2027-apres-le-rejet-du-budget-de-lisie-par-larp-le-conseil-des-regions-remet-le-dossier-sur-la-table-declaration/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T21:15:18.051113+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "df8933ff9661": {
+   "titre": "128 Economie Algérie : la souveraineté pharmaceutique renforcée, les exportations multipliées par dix",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/algerie-la-souverainete-pharmaceutique-renforcee-les-exportations-multipliees-par-dix/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T07:42:20.141187+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e4534b0424fb": {
+   "titre": "Le Mercosur et l’UE entendent approfondir leur coopération dans le cadre de leur accord commercial",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20875069-le-mercosur-et-l-ue",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T21:15:18.051113+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e635562c9e0b": {
+   "titre": "Dettes agricoles : la BNA accorde une nouvelle chance à 40 000 agriculteurs",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/03/578591/dettes-agricoles-la-bna-accorde-une-nouvelle-chance-a-40-000-agriculteurs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T21:15:18.051113+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eb22f75020ef": {
+   "titre": "Le groupe IA Aries Global vise des acquisitions aux États-Unis après une levée de 500 millions de dollars",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-04T06:00:46+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "AI rollup Aries Global eyes US acquisitions after $500m raise"
+  },
+  "ec3c0af41851": {
+   "titre": "TechCabal Daily - Que le marché des changes soit avec vous",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/04/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-may-the-forex-be-with-you/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/04/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-may-the-forex-be-with-you/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-04T07:25:46+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "👨🏿‍🚀TechCabal Daily – ‘May the forex be with you’"
+  },
+  "ee6fddb9d1a2": {
+   "titre": "Les députés Echaâb rejettent le projet de Loi de finances 2027",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/03/les-deputes-echaab-rejettent-le-projet-de-loi-de-finances-2027/1431985/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T22:42:40+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f271388efe12": {
+   "titre": "49 Actualités Le Kef : l’huile d’olive d’Ellès en voie d’obtenir l’appellation d’origine contrôlée Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/le-kef-lhuile-dolive-delles-en-voie-dobtenir-lappellation-dorigine-controlee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T07:42:20.141187+00:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
