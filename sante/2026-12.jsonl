@@ -238,3 +238,4 @@
 {"t": "2026-12-05T19:15:06.703244+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "gtx : HTTP 429", "ctx": {}}
 {"t": "2026-12-05T19:15:08.213308+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "gtx : HTTP 429", "ctx": {}}
 {"t": "2026-12-05T19:15:10.310757+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "gtx : HTTP 429", "ctx": {}}
+{"t": "2026-12-05T21:45:10.267802+01:00", "niveau": "info", "code": "sante_controle", "message": "13 anomalie(s)", "ctx": {"editions": "12", "alertes": "21"}}
