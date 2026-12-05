@@ -228,3 +228,5 @@
 {"t": "2026-12-05T10:05:27.844081+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
 {"t": "2026-12-05T10:08:57.517617+01:00", "niveau": "info", "code": "collecte_terminee", "message": "131 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2109", "rejetes": "23", "resolutions": "60", "resolutions_echec": "0"}}
 {"t": "2026-12-05T10:26:28.232803+01:00", "niveau": "info", "code": "edition_produite", "message": "2026-12-05-matin", "ctx": {"sujets": "25", "articles": "84", "modele": "gemini-flash-latest"}}
+{"t": "2026-12-05T18:57:00.889107+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-05T18:59:46.700230+01:00", "niveau": "info", "code": "collecte_terminee", "message": "121 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2111", "rejetes": "33", "resolutions": "48", "resolutions_echec": "0"}}
