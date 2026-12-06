@@ -1,0 +1,948 @@
+{
+ "version": 1,
+ "id": "2026-12-06-matin",
+ "date": "2026-12-06",
+ "edition": "matin",
+ "genere_le": "2026-12-06T10:20:09+01:00",
+ "modele": "gemini-3.8-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19731.37,
+   "variation_pct": -0.1,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-03"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3506,
+   "variation_pct": -0.14,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-03"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 91.63,
+   "variation_pct": -1.41,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-04"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "En Tunisie, le Conseil national des régions et des districts poursuit l'adoption du PLF 2027 en amendant plusieurs mesures fiscales, tandis que l'inflation s'est maintenue à 5,6 % en novembre.",
+   "articles": [
+    "4db098977e25",
+    "dbe14eb330a5",
+    "d02e2410810e",
+    "8617fcc6bc38",
+    "0ae82efbea96",
+    "4d89a30b5d7d",
+    "3d05fa53e117",
+    "ea6bc3d87b21",
+    "b89ecd2e2b49",
+    "7168761fa79a",
+    "94138d357bb9",
+    "7b7d3d486640",
+    "b5d8c57d6bb4",
+    "e819a9e56267",
+    "84b46493dafa",
+    "499d434fece1",
+    "6c92ea1ae217"
+   ]
+  },
+  {
+   "texte": "La Bourse de Tunis donne son accord de principe à l'introduction sur la Cote de Taysir Microfinance.",
+   "articles": [
+    "6fc8fec4741c",
+    "50a769ddfb94"
+   ]
+  },
+  {
+   "texte": "La Tunisie affiche un objectif de 4,8 milliards de dinars d'IDE pour 2027 et engage les études techniques de l'extension de l'aéroport Tunis-Carthage, estimée à 3 milliards de dinars.",
+   "articles": [
+    "83a0f5b60ddd",
+    "f4bf2af05112"
+   ]
+  },
+  {
+   "texte": "L'Afrique accélère sur ses infrastructures et industries lourdes avec une usine d'engrais en Angola et le projet ferroviaire Trans-Kalahari.",
+   "articles": [
+    "baa7f0e4ac0b",
+    "4ce191698776"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Examen du PLF 2027 par le CNRD",
+     "texte": "Le Conseil national des régions et des districts a voté la majorité des dispositions du projet de loi de finances 2027, adoptant notamment des suspensions de TVA mais rejetant deux articles, dont la baisse de taxe sur certains services.",
+     "articles": [
+      "4db098977e25",
+      "dbe14eb330a5",
+      "d02e2410810e",
+      "8617fcc6bc38",
+      "0ae82efbea96",
+      "4d89a30b5d7d",
+      "3d05fa53e117",
+      "ea6bc3d87b21",
+      "b89ecd2e2b49",
+      "7168761fa79a",
+      "94138d357bb9",
+      "499d434fece1"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Maintien des niveaux de TVA sur certains services après le rejet de l'article 66 par le CNRD."
+    },
+    {
+     "titre": "Stabilisation de l'inflation à 5,6 % en novembre",
+     "texte": "Selon l'INS, le taux d'inflation annuel s'est maintenu à 5,6 % en novembre 2026, restant inchangé par rapport au mois précédent. Cette stabilité globale masque toutefois une accélération de la hausse des prix sur le poste de l'alimentation.",
+     "articles": [
+      "7b7d3d486640",
+      "b5d8c57d6bb4",
+      "e819a9e56267",
+      "84b46493dafa",
+      "6c92ea1ae217"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Pression continue sur le budget des ménages en raison de la hausse des prix des produits alimentaires."
+    },
+    {
+     "titre": "Mesures de soutien au retour de la diaspora",
+     "texte": "Le ministère des Finances a réaffirmé son intention de mobiliser des mécanismes incitatifs pour faciliter l'installation et l'investissement des Tunisiens résidant à l'étranger.",
+     "articles": [
+      "437e5194c793",
+      "d97796e38d9f",
+      "5e9acf6a6377"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Études d'extension pour l'aéroport Tunis-Carthage",
+     "texte": "L'OACA a attribué au groupement franco-tunisien ARTELIA-SCET Tunisie le contrat d'études techniques et de faisabilité économique pour l'extension de l'aéroport international de Tunis-Carthage. Ce chantier d'infrastructure est estimé à environ 3 milliards de dinars.",
+     "articles": [
+      "83a0f5b60ddd"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Cible de 4,8 milliards de dinars d'IDE pour 2027",
+     "texte": "La direction de l'Instance tunisienne de l'investissement a annoncé viser un volume de 4,8 milliards de dinars d'investissements directs étrangers pour l'exercice 2027, afin de renforcer l'attractivité du pays.",
+     "articles": [
+      "f4bf2af05112"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-03",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19731.37,
+      "variation_pct": -0.1,
+      "variation_annee_pct": 46.7,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15085.17,
+      "variation_pct": -0.29,
+      "variation_annee_pct": 56.01,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "assad",
+      "libelle": "ASSAD",
+      "valeur": 2.65,
+      "variation_pct": 7.29,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "pltu",
+      "libelle": "PLACEMENTS DE TUNISIE - SICAF",
+      "valeur": 40.56,
+      "variation_pct": 4.48,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.3,
+      "variation_pct": 4.0,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "tinv",
+      "libelle": "TUNINVEST - SICAR",
+      "valeur": 45.0,
+      "variation_pct": -4.26,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 5.47,
+      "variation_pct": -4.2,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.73,
+      "variation_pct": -3.95,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Feu vert de principe pour l'IPO de Taysir Microfinance",
+     "texte": "La Bourse de Tunis a octroyé son accord de principe pour l'admission des titres de Taysir Microfinance sur son marché principal.",
+     "articles": [
+      "6fc8fec4741c",
+      "50a769ddfb94"
+     ]
+    },
+    {
+     "titre": "Perturbations d'exploitation chez Tunisair à Paris-Orly",
+     "texte": "De nombreux voyageurs ont subi de lourds retards et un manque de prise en charge à l'aéroport de Paris-Orly suite à de nouveaux dysfonctionnements opérationnels de Tunisair.",
+     "articles": [
+      "fafffcbda6bc"
+     ]
+    },
+    {
+     "titre": "Partenariat agricole entre Bayer Tunisie et Mabrouka",
+     "texte": "Bayer Tunisie et le groupe Mabrouka collaborent pour promouvoir des plants certifiés et l'usage encadré de produits phytosanitaires dès l'étape de la pépinière.",
+     "articles": [
+      "77d43a03a4de"
+     ]
+    },
+    {
+     "titre": "Renouvellement de certification ISO pour la FESG",
+     "texte": "La Faculté des sciences économiques et de gestion a obtenu le renouvellement de sa norme ISO 21001:2018 relative au management des organismes d'éducation.",
+     "articles": [
+      "9f2beadfe9ce",
+      "213481cbef5b"
+     ]
+    },
+    {
+     "titre": "Vente directe de viande à El Ouardia",
+     "texte": "La Société Ellouhoum a mis en place un point de distribution directe à son siège pour commercialiser des viandes sans intermédiaire et soulager les prix de détail.",
+     "articles": [
+      "00e9c9303783"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 91.63,
+      "unite": "USD le baril",
+      "variation_pct": -1.41,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.584,
+      "unite": "USD par MMBtu",
+      "variation_pct": -2.05,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3783.3,
+      "unite": "USD l'once",
+      "variation_pct": 0.33,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 584.5,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.85,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7297.07,
+      "unite": "points",
+      "variation_pct": -1.47,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6201.54,
+      "unite": "points",
+      "variation_pct": -0.31,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8347.4,
+      "unite": "points",
+      "variation_pct": -0.22,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.083,
+      "unite": "",
+      "variation_pct": 0.08,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3506,
+      "unite": "dinars",
+      "variation_pct": -0.14,
+      "au": "2026-12-03",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0681,
+      "unite": "dinars",
+      "variation_pct": 0.2,
+      "au": "2026-12-03",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Alerte sur les risques de valorisation de l'IA et dettes publiques",
+     "texte": "L'économiste Patrick Artus met en garde contre une potentielle crise financière couplée dans les pays développés, alimentée par la bulle d'investissement dans l'IA et les déséquilibres budgétaires souverains.",
+     "articles": [
+      "7a6483253688"
+     ]
+    },
+    {
+     "titre": "Ralentissement des recrutements dans la RSE",
+     "texte": "Le marché de l'emploi lié au développement durable en entreprise subit un net reflux, freiné par des arbitrages de rentabilité et la résurgence de discours climatosceptiques.",
+     "articles": [
+      "4e79c8391c50"
+     ]
+    },
+    {
+     "titre": "Grève des remorqueurs portuaires en France",
+     "texte": "Le mouvement social chez l'opérateur de remorquage Boluda paralyse les entrées et sorties de navires marchands dans plusieurs grands ports français, pesant sur les flux logistiques.",
+     "articles": [
+      "de8e7c8a632f"
+     ]
+    },
+    {
+     "titre": "Tensions budgétaires et risque de récession en France",
+     "texte": "Le gouvernement français cherche à faire voter son projet de budget d'ici la fin de l'année, dans un contexte de détérioration des finances publiques et d'activité économique en repli.",
+     "articles": [
+      "5f6757891622"
+     ]
+    },
+    {
+     "titre": "Déficit courant indien compensé par les entrées de capitaux",
+     "texte": "Le déficit du compte courant de l'Inde s'est élargi, mais les entrées nettes de capitaux en devises soutiennent l'équilibre de sa balance des paiements.",
+     "articles": [
+      "eb76f95ebcab"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Investissement de 2,6 milliards de dollars dans les engrais en Angola",
+     "texte": "L'Angola lance un projet d'usine de fertilisants d'un montant de 2,6 milliards de dollars afin de réduire sa dépendance aux approvisionnements extérieurs d'intrants agricoles.",
+     "articles": [
+      "baa7f0e4ac0b"
+     ]
+    },
+    {
+     "titre": "Opération majeure pour le groupe Dangote",
+     "texte": "Le groupe dirigé par le milliardaire Aliko Dangote prépare la conclusion d'une opération financière et industrielle de grande envergure pour consolider ses activités.",
+     "articles": [
+      "42590125e4aa"
+     ]
+    },
+    {
+     "titre": "Avancée du corridor ferroviaire Trans-Kalahari",
+     "texte": "La Namibie structure la réalisation d'une ligne ferroviaire de 1 850 kilomètres destinée à connecter le Botswana enclavé à ses installations portuaires sur l'Atlantique.",
+     "articles": [
+      "4ce191698776"
+     ]
+    },
+    {
+     "titre": "Afrique du Sud : valorisation locale des minerais critiques",
+     "texte": "Pretoria souhaite conditionner l'approvisionnement des pays européens en matières premières stratégiques à la création d'unités de transformation industrielle sur son territoire.",
+     "articles": [
+      "fd2f1213d238"
+     ]
+    },
+    {
+     "titre": "Exploration pétrolière conjointe entre Maurice et les Seychelles",
+     "texte": "Les autorités mauriciennes et seychelloises engagent les premières démarches techniques pour évaluer le potentiel en hydrocarbures de leur zone maritime commune.",
+     "articles": [
+      "6ba46b4ed62e"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Visa renforce sa présence sur les paiements tunisiens",
+     "texte": "Lors du forum Visa Connect Tunisia, le spécialiste du paiement numérique a réitéré son programme de modernisation et d'inclusion financière auprès des acteurs bancaires locaux.",
+     "articles": [
+      "df63f20496f7",
+      "bf1ea743bdd6",
+      "94b9dd158f0d"
+     ]
+    },
+    {
+     "titre": "Programme de diagnostic carbone pour des entreprises tunisiennes",
+     "texte": "Une dizaine d'entreprises locales bénéficieront d'un audit de leurs émissions et d'une feuille de route de décarbonation dans le cadre de la session CARBON IMPACT.",
+     "articles": [
+      "f21d149b1c2b",
+      "7d11754b1af7"
+     ]
+    },
+    {
+     "titre": "Enjeux stratégiques autour du déploiement de la 5G",
+     "texte": "Les réflexions sur la 5G en Tunisie soulignent l'importance des investissements d'infrastructure, de la cybersécurité des équipements et des opportunités d'intégration avec le marché libyen.",
+     "articles": [
+      "5c6079c2567e",
+      "8368293c259e"
+     ]
+    },
+    {
+     "titre": "Débat sur la surévaluation des technologies d'IA",
+     "texte": "Des analyses alertent sur les limites réelles et le décalage technologique de l'intelligence artificielle face aux valorisations records affichées par l'écosystème financier mondial.",
+     "articles": [
+      "294e7257755d"
+     ]
+    },
+    {
+     "titre": "Levée d'amorçage record de 1,2 milliard de dollars dans l'IA",
+     "texte": "La jeune pousse Discovery Loop a bouclé un tour de table d'amorçage de 1,2 milliard de dollars, confirmant la démesure des financements mobilisés dans l'intelligence artificielle.",
+     "articles": [
+      "0f7936b053e5"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "00e9c9303783": {
+   "titre": "Société Ellouhoum: ouverture d’un point de vente directe au consommateur à El Ouardia",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/societe-ellouhoum-ouverture-dun-point-de-vente-directe-au-consommateur-a-el-ouardia/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T13:04:27+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0ae82efbea96": {
+   "titre": "PLF 2027 : le CNRD rejette l'article 66 relatif à la réduction de la TVA sur les services...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20881628-plf-2027-le-cnrd",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T09:03:29.987647+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0f7936b053e5": {
+   "titre": "Discovery Loop lève 1,2 milliard de dollars : l’amorçage change de dimension dans l’IA",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/05/578714/discovery-loop-leve-12-milliard-de-dollars-lamorcage-change-de-dimension-dans-lia/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "213481cbef5b": {
+   "titre": "La FESG de nouveau certifiée ISO 21001:2018",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20882193-la-fesg-de-nouveau",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T09:03:29.987647+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "294e7257755d": {
+   "titre": "Le grand bluff de l’étiquetage des IA !",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/06/le-grand-bluff-de-letiquetage-des-ia/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T08:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3d05fa53e117": {
+   "titre": "PLF 2027 : mesures pour renforcer les ressources des caisses sociales",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/05/578716/plf-2027-mesures-pour-renforcer-les-ressources-des-caisses-sociales/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "42590125e4aa": {
+   "titre": "De vendeur de bonbons dans la cour d'école à l'homme le plus riche d'Afrique, Dangote conclut son plus grand accord à ce jour",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/schoolyard-sweets-trader-africas-richest-man-dangote-seals-biggest-deal-yet-2026-12-01/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T13:28:45+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "From schoolyard sweets trader to Africa's richest man, Dangote seals biggest deal yet"
+  },
+  "437e5194c793": {
+   "titre": "Le MF sonne la mobilisation générale pour le retour des TRE",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/mobilisation-des-moyens-necessaires-pour-faciliter-le-retour-des-tunisiens-residant-a-letranger-et-les-encourager-a-investir-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T19:38:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "499d434fece1": {
+   "titre": "Le CNRD entame l’examen et le vote des dispositions du PLF 2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-cnrd-entame-lexamen-et-le-vote-des-dispositions-du-plf-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T13:00:14+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4ce191698776": {
+   "titre": "Trans-Kalahari : la Namibie prépare un corridor ferroviaire de 1 850 km entre le Botswana et l'Atlantique",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/12137751420616/trans-kalahari-la-namibie-prepare-un-corridor-ferroviaire-de-1-850-km-entre-le-botswana-et-latlantique",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T13:00:25+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4d89a30b5d7d": {
+   "titre": "Loi de finances 2027 : ce que les députés ont retenu pour les ménages et les entreprises",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/05/578719/loi-de-finances-2027-ce-que-les-deputes-ont-retenu-pour-les-menages-et-les-entreprises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4db098977e25": {
+   "titre": "PLF 2027 : le CNRD valide de nouvelles mesures fiscales et rejette deux articles",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/06/plf-2027-le-cnrd-valide-de-nouvelles-mesures-fiscales-et-rejette-deux-articles/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T09:17:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4e79c8391c50": {
+   "titre": "Le retour en force des discours climatosceptiques fragilise les métiers du développement durable : « Les entreprises qui n’étaient pas gagnées à la cause ont vite retourné leur veste »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/05/le-retour-en-force-des-discours-climatosceptiques-fragilise-les-metiers-du-developpement-durable-les-entreprises-qui-n-etaient-pas-gagnees-a-la-cause-ont-vite-retourne-leur-veste_6818587_6768900.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T19:30:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "50a769ddfb94": {
+   "titre": "Taysir Microfinance obtient l’accord de principe pour s’introduire à la Bourse de Tunis",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/taysir-microfinance-obtient-laccord-de-principe-pour-sintroduire-a-la-bourse-de-tunis/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T13:30:13+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5c6079c2567e": {
+   "titre": "5G en Tunisie: coûts, sécurité, industrie… et si la Libye entrait dans l’équation ?",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/05/5g-en-tunisie-couts-securite-industrie-et-si-la-libye-entrait-dans-lequation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5e9acf6a6377": {
+   "titre": "Mobilisation des moyens nécessaires pour faciliter le retour des Tunisiens résidant à...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20880638-mobilisation-des",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5f6757891622": {
+   "titre": "Budget, réforme de l'État : comment la France peut-elle sortir de la crise ?",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9missions/la-semaine-de-l-%C3%A9co/20261205-budget-r%C3%A9forme-%C3%A9tat-comment-france-peut-sortir-crise",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T10:21:14+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6ba46b4ed62e": {
+   "titre": "Maurice et les Seychelles lancent une première étape d'exploration de leur potentiel pétrolier",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261206-maurice-et-les-seychelles-lancent-une-premi%C3%A8re-%C3%A9tape-d-exploration-de-leur-potentiel-p%C3%A9trolier",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T08:03:53+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6c92ea1ae217": {
+   "titre": "Indice des prix à la consommation, Novembre 2026",
+   "source": "INS",
+   "url": "https://www.ins.tn/publication/indice-des-prix-la-consommation-novembre-2026",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6fc8fec4741c": {
+   "titre": "Taysir Microfinance : feu vert de principe pour son introduction à la Bourse de Tunis",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/05/578725/taysir-microfinance-feu-vert-de-principe-pour-son-introduction-a-la-bourse-de-tunis/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7168761fa79a": {
+   "titre": "Le Conseil national des régions et des districts entame le vote article par article du projet de loi de finances pour l'exercice 2027",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20880859-le-conseil-national",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "77d43a03a4de": {
+   "titre": "Phytosanitaires et plants certifiés : Bayer Tunisie et Mabrouka sèment les bons réflexes, de la pépinière au verger",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/05/phytosanitaires-et-plants-certifies-bayer-tunisie-et-mabrouka-sement-les-bons-reflexes-de-la-pepiniere-au-verger/1432313/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T15:28:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7a6483253688": {
+   "titre": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T10:15:04+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "7b7d3d486640": {
+   "titre": "8 Economie INS : l’inflation se stabilise à 5,6 % en novembre Il y a 7 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/ins-linflation-se-stabilise-a-56-en-novembre/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7d11754b1af7": {
+   "titre": "Décarbonation : une dizaine d'entreprises tunisiennes bénéficieront d'un diagnostic...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20880049-décarbonation-une",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8368293c259e": {
+   "titre": "5G en Tunisie: pour la Suède, pas de croissance sans réseaux sûrs",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/05/5g-en-tunisie-pour-la-suede-pas-de-croissance-sans-reseaux-surs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "83a0f5b60ddd": {
+   "titre": "Extension de Tunis-Carthage : qui sont les deux bureaux d’études derrière le projet à 3 milliards de dinars ?",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/06/extension-de-tunis-carthage-qui-sont-les-deux-bureaux-detudes-derriere-le-projet-a-3-milliards-de-dinars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T09:40:47+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "84b46493dafa": {
+   "titre": "Au mois de novembre 2026, le taux d’inflation reste inchangé à 5,6%",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/au-mois-de-novembre-2026-le-taux-dinflation-reste-inchange-a-56/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T15:39:06+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8617fcc6bc38": {
+   "titre": "PLF 2027: le CNRD adopte 29 articles, en rejette deux",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20881949-plf-2027-le-cnrd",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T09:03:29.987647+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "94138d357bb9": {
+   "titre": "PLF 2027 : Les membres du CNRD plaident en faveur de la réalisation des projets et le...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20880354-plf-2027-les",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "94b9dd158f0d": {
+   "titre": "Paiements numériques : Visa réaffirme son engagement pour la modernisation du marché tunisien",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/paiements-numeriques-visa-reaffirme-son-engagement-pour-la-modernisation-du-marche-tunisien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T12:59:14+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9f2beadfe9ce": {
+   "titre": "La FESG de nouveau certifiée ISO 21001:2018",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20882193-la-fesg-de-nouveau",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T09:03:29.987647+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b5d8c57d6bb4": {
+   "titre": "INS: Au mois de novembre 2026, le taux d’inflation reste inchangé à 5,6%",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20880391-ins-au-mois-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b89ecd2e2b49": {
+   "titre": "PLF 2027 : La version adoptée par l’ARP comporte 100 articles",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/05/578713/plf-2027-la-version-adoptee-par-larp-comporte-100-articles/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "baa7f0e4ac0b": {
+   "titre": "Une usine d’engrais de 2,6 milliards de dollars en Angola pour réduire la dépendance aux importations",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/94113631293899/une-usine-d-engrais-de-2-6-milliards-de-dollars-en-angola-pour-reduire-la-dependance-aux-importations",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T18:15:01+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bf1ea743bdd6": {
+   "titre": "Paiements numériques : Visa réaffirme son engagement pour la modernisation du marché...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20879865-paiements",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d02e2410810e": {
+   "titre": "192 Actualités Le Conseil national des régions et des districts adopte les dispositions budgétaires du projet de loi de finances 2027",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/le-conseil-national-des-regions-et-des-districts-adopte-les-dispositions-budgetaires-du-projet-de-loi-de-finances-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T09:03:29.987647+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d97796e38d9f": {
+   "titre": "Tunisiens à l’étranger : quelles mesures pour faciliter le retour et stimuler l’investissement en Tunisie ?",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/05/tunisiens-a-letranger-quelles-mesures-pour-faciliter-le-retour-et-stimuler-linvestissement-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:58:40+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dbe14eb330a5": {
+   "titre": "PLF 2027: le CNRD adopte 29 articles, en rejette deux",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/plf-2027-le-cnrd-adopte-29-articles-en-rejette-deux/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T09:12:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "de8e7c8a632f": {
+   "titre": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T18:10:42+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "df63f20496f7": {
+   "titre": "Visa réaffirme son engagement en faveur de la modernisation des paiements en Tunisie",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/05/578727/visa-reaffirme-son-engagement-en-faveur-de-la-modernisation-des-paiements-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e819a9e56267": {
+   "titre": "Inflation : le taux atteint 5,6% en novembre 2026",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/05/inflation-le-taux-atteint-56-en-novembre-2026/1432340/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T16:13:19+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ea6bc3d87b21": {
+   "titre": "Tunisie : Le Parlement adopte le projet de loi de finances 2027 dans son intégralité",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/05/578708/tunisie-le-parlement-adopte-le-projet-de-loi-de-finances-2027-dans-son-integralite/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:56:23.199134+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eb76f95ebcab": {
+   "titre": "Le déficit du compte courant de l'Inde se creuse, les flux de dollars soutiennent la balance des paiements",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/india/india-current-account-deficit-widens-july-sept-balance-payment-surplus-dollar-2026-12-01/",
+   "url_traduite": null,
+   "publie_le": "2026-12-01T14:17:32+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "India current account deficit widens, dollar inflows lift balance of payments"
+  },
+  "f21d149b1c2b": {
+   "titre": "Décarbonation : une dizaine d’entreprises tunisiennes bénéficieront d’un diagnostic carbone personnalisé",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/decarbonation-une-dizaine-dentreprises-tunisiennes-beneficieront-dun-diagnostic-carbone-personnalise/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T09:28:24+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f4bf2af05112": {
+   "titre": "Jalel Tebib : « La Tunisie vise 4,8 milliards de dinars d’investissements étrangers en 2027 »",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/jalel-tebib-la-tunisie-vise-48-milliards-de-dinars-dinvestissements-etrangers-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T21:24:25+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fafffcbda6bc": {
+   "titre": "Tunisair : une nuit de chaos à Orly, des centaines de passagers livrés à eux-mêmes",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/05/tunisair-une-nuit-de-chaos-a-orly-des-centaines-de-passagers-livres-a-eux-memes/1432352/",
+   "url_traduite": null,
+   "publie_le": "2026-12-05T17:50:17+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fd2f1213d238": {
+   "titre": "L’Afrique du Sud veut tirer parti des besoins européens en minerais critiques pour développer son industrie",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/63837475583829/l-afrique-du-sud-veut-tirer-parti-des-besoins-europeens-en-minerais-critiques-pour-developper-son-industrie",
+   "url_traduite": null,
+   "publie_le": "2026-11-30T15:07:01+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
