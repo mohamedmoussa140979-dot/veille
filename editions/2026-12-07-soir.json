@@ -1,0 +1,980 @@
+{
+ "version": 1,
+ "id": "2026-12-07-soir",
+ "date": "2026-12-07",
+ "edition": "soir",
+ "genere_le": "2026-12-07T19:21:33+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19701.84,
+   "variation_pct": -0.15,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-04"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3506,
+   "variation_pct": -0.14,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-03"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 90.73,
+   "variation_pct": -0.98,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-07"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Le projet de loi de finances 2027 a été adopté en Tunisie dans un contexte d'endettement record des ménages, dont l'encours de crédits dépasse 31,1 milliards de dinars.",
+   "articles": [
+    "ace46d6ab586",
+    "14415606fd17",
+    "f4ccac4827c4",
+    "2ada7ac60f06",
+    "ad6fefbfc593",
+    "da87ef85c7ea",
+    "8701b8ae438a",
+    "be302be3e216",
+    "acc3fbc8b723",
+    "ccc0b2439222",
+    "49ac8364d592",
+    "49978db2689b",
+    "120355d90c62",
+    "8f17f4788409"
+   ]
+  },
+  {
+   "texte": "La Réserve fédérale s'oriente à nouveau vers un resserrement monétaire face à l'inflation aux États-Unis, tandis que l'UE révise ses règles de concurrence pour favoriser les fusions de groupes européens.",
+   "articles": [
+    "a2c10d468547",
+    "14131577cd2d",
+    "1d988f126dd7",
+    "33a582a0dce2",
+    "92aa7d1bc2ca",
+    "bafe516be530"
+   ]
+  },
+  {
+   "texte": "Les Émirats arabes unis annoncent 29 milliards de dollars d'investissements au Maroc, alors que Tunis perd sa place dans le classement des 30 villes africaines les plus attractives.",
+   "articles": [
+    "80d40f349e94",
+    "fe6d58fc3e18",
+    "cdd9fca88ac1"
+   ]
+  },
+  {
+   "texte": "Les levées de fonds des startups africaines atteignent 3,02 milliards de dollars en 2026, dont seulement 410 000 dollars sont captés par l'écosystème tunisien.",
+   "articles": [
+    "5743a60942ab"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Adoption intégrale du projet de loi de finances 2027 par le CNRD",
+     "texte": "Le Conseil national des régions et des districts a approuvé l'intégralité du projet de loi de finances pour 2027. Les dispositions adoptées comprennent l'amendement à 10 % des droits de douane sur l'importation des capteurs solaires et l'augmentation des ressources allouées à la diversification de la sécurité sociale.",
+     "articles": [
+      "ace46d6ab586",
+      "f4ccac4827c4",
+      "8701b8ae438a",
+      "be302be3e216",
+      "acc3fbc8b723",
+      "ccc0b2439222",
+      "49ac8364d592",
+      "49978db2689b",
+      "120355d90c62",
+      "8f17f4788409"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Réduction des taxes sur les capteurs solaires et soutien accru aux fonds sociaux."
+    },
+    {
+     "titre": "Niveau historique pour l'encours des crédits bancaires aux ménages",
+     "texte": "Selon la Banque centrale de Tunisie, l'encours des crédits non professionnels accordés aux ménages a atteint 31,137 milliards de dinars à la fin septembre 2026. Il s'inscrit en hausse par rapport aux 30,559 milliards de dinars comptabilisés à la fin décembre 2025.",
+     "articles": [
+      "14415606fd17",
+      "2ada7ac60f06",
+      "ad6fefbfc593",
+      "da87ef85c7ea"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Encours de crédits record atteignant 31,1 milliards de dinars pour les ménages."
+    },
+    {
+     "titre": "Progression des transferts de la diaspora tunisienne à fin novembre 2026",
+     "texte": "Les flux financiers transférés par les Tunisiens résidant à l'étranger ont dépassé les 8,2 milliards de dinars à la fin du mois de novembre 2026. Les autorités recherchent de nouveaux mécanismes pour inciter ces ressortissants à investir directement dans le pays.",
+     "articles": [
+      "e662cd74a91a",
+      "472dfa2bdf5b",
+      "f43b200c218a"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Maintien du taux d'inflation annuel à 5,6 % en novembre",
+     "texte": "L'indice de l'inflation en Tunisie s'est stabilisé à 5,6 % au cours du mois de novembre 2026. La persistance de ce niveau continue de peser sur le pouvoir d'achat des consommateurs.",
+     "articles": [
+      "3b46415ba923",
+      "cfe4d8d6bd4b"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Maintien du taux d'inflation à 5,6 % maintenant la pression sur les dépenses."
+    },
+    {
+     "titre": "Repli des réserves de change et accroissement des concours à l'État de la BCT",
+     "texte": "Les états financiers de la Banque centrale de Tunisie font état d'une baisse des avoirs en devises étrangères. En parallèle, les concours bancaires directs et le soutien apporté au budget de l'État continuent de progresser.",
+     "articles": [
+      "98f0514b1d11"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-04",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19701.84,
+      "variation_pct": -0.15,
+      "variation_annee_pct": 46.48,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15048.39,
+      "variation_pct": -0.24,
+      "variation_annee_pct": 55.63,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 12.42,
+      "variation_pct": 13.94,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 5.7,
+      "variation_pct": 4.2,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "pltu",
+      "libelle": "PLACEMENTS DE TUNISIE - SICAF",
+      "valeur": 42.0,
+      "variation_pct": 3.55,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "atb",
+      "libelle": "ARAB TUNISIAN BANK",
+      "valeur": 3.38,
+      "variation_pct": -3.43,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.71,
+      "variation_pct": -2.74,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "stpap",
+      "libelle": "SOTIPAPIER",
+      "valeur": 2.5,
+      "variation_pct": -2.34,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "La Bourse de Tunis se distingue par sa hausse mensuelle en octobre",
+     "texte": "Le marché boursier tunisien a été la seule place financière arabe à afficher une performance positive sur l'ensemble du mois d'octobre 2026. Cette progression surpasse les trajectoires observées sur d'autres indices boursiers internationaux comme le CAC 40 ou le FTSE 100.",
+     "articles": [
+      "26917914f36d",
+      "f202babcf2f1"
+     ]
+    },
+    {
+     "titre": "Orientation favorable du Tunindex en ouverture de séance",
+     "texte": "L'indice principal de la Bourse de Tunis a entamé ses transactions sur une note positive en début de journée.",
+     "articles": [
+      "1aca55f15748"
+     ]
+    },
+    {
+     "titre": "Réalisation d'une transaction de bloc sur l'action BIAT",
+     "texte": "Le titre de la Banque Internationale Arabe de Tunisie a enregistré l'exécution d'une transaction hors-cote de volume important à la Bourse de Tunis.",
+     "articles": [
+      "d22f6d1fda87"
+     ]
+    },
+    {
+     "titre": "Deux transactions de bloc enregistrées sur le titre Banque de Tunisie",
+     "texte": "Deux opérations financières d'envergure portant sur des blocs d'actions de la Banque de Tunisie ont été finalisées sur le marché.",
+     "articles": [
+      "70b62d4bf6a9"
+     ]
+    },
+    {
+     "titre": "Lancement d'un emprunt obligataire subordonné par la BH Bank",
+     "texte": "La BH Bank a ouvert la souscription à un nouvel emprunt obligataire subordonné afin de renforcer ses fonds propres réglementaires.",
+     "articles": [
+      "c8364ccaf205"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 90.73,
+      "unite": "USD le baril",
+      "variation_pct": -0.98,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.475,
+      "unite": "USD par MMBtu",
+      "variation_pct": -3.04,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3775.9,
+      "unite": "USD l'once",
+      "variation_pct": -0.2,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 580.5,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.68,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7219.48,
+      "unite": "points",
+      "variation_pct": -1.06,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6188.39,
+      "unite": "points",
+      "variation_pct": -0.21,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8346.75,
+      "unite": "points",
+      "variation_pct": -0.01,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0875,
+      "unite": "",
+      "variation_pct": 0.42,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3506,
+      "unite": "dinars",
+      "variation_pct": -0.14,
+      "au": "2026-12-03",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0681,
+      "unite": "dinars",
+      "variation_pct": 0.2,
+      "au": "2026-12-03",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Bruxelles assouplit les règles de concurrence pour encourager les fusions",
+     "texte": "La Commission européenne a dévoilé une révision de ses critères d'évaluation des concentrations d'entreprises qui s'appliquera au 1er janvier 2027. L'objectif est de faciliter l'émergence d'acteurs de taille mondiale tout en continuant de surveiller l'équilibre du marché.",
+     "articles": [
+      "a2c10d468547",
+      "92aa7d1bc2ca",
+      "bafe516be530"
+     ]
+    },
+    {
+     "titre": "Changement de cap attendu de la Fed vers un resserrement monétaire",
+     "texte": "Après des baisses qui avaient ramené les taux directeurs américains entre 3,50 % et 3,75 %, la montée des pressions inflationnistes pousse la Réserve fédérale à envisager un nouveau durcissement de ses conditions monétaires.",
+     "articles": [
+      "14131577cd2d",
+      "1d988f126dd7",
+      "33a582a0dce2"
+     ]
+    },
+    {
+     "titre": "Dépréciation de l'euro vers ses plus bas niveaux sur un an",
+     "texte": "La devise européenne évolue à un cours proche de ses plus bas historiques enregistrés depuis le mois de mars 2025 face aux autres grandes monnaies.",
+     "articles": [
+      "aac4665968a1"
+     ]
+    },
+    {
+     "titre": "Débat politique en Italie autour de l'impôt sur la fortune",
+     "texte": "La question d'une taxation sur la fortune suscite d'importantes divisions au sein de la coalition de centre-gauche italienne dans le cadre de la préparation des prochaines élections.",
+     "articles": [
+      "4779c2586f00"
+     ]
+    },
+    {
+     "titre": "Ford stoppe ses activités d'assemblage automobile en Allemagne",
+     "texte": "Le groupe américain Ford met fin à la production de véhicules sur ses sites allemands, achevant ainsi près d'un siècle d'implantation industrielle dans le pays.",
+     "articles": [
+      "be16aab5c7f2"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Annonce d'investissements émiratis de 29 milliards de dollars au Maroc",
+     "texte": "Les Émirats arabes unis ont engagé une enveloppe de 29 milliards de dollars pour financer plusieurs projets d'infrastructures et de développement sur le territoire marocain.",
+     "articles": [
+      "cdd9fca88ac1"
+     ]
+    },
+    {
+     "titre": "Mise en application du cadre de cybersécurité bancaire UMOA en 2027",
+     "texte": "Les établissements de crédit de la zone UMOA devront se conformer dès le mois de janvier 2027 à une nouvelle réglementation bancaire axée sur la gestion des risques cyber.",
+     "articles": [
+      "c34f43baab06"
+     ]
+    },
+    {
+     "titre": "Procès de Vincent Bolloré à Paris concernant des concessions au Togo",
+     "texte": "L'industriel français Vincent Bolloré fait face au tribunal correctionnel dans une procédure examinant les conditions d'attribution de concessions portuaires attribuées au Togo.",
+     "articles": [
+      "78071cf82472",
+      "78eb46c3c189",
+      "3bbc2170315e"
+     ]
+    },
+    {
+     "titre": "Attractivité des métropoles africaines en 2026 : Tunis sort du Top 30",
+     "texte": "Le dernier baromètre établi par Jeune Afrique désigne Rabat, Le Caire et Casablanca comme les villes les plus attractives du continent. En revanche, Tunis ne figure plus parmi les 30 premières métropoles du classement.",
+     "articles": [
+      "80d40f349e94",
+      "fe6d58fc3e18"
+     ]
+    },
+    {
+     "titre": "Pression des carences d'infrastructures sur les entreprises nigérianes",
+     "texte": "Malgré la reprise de l'activité et l'accalmie sur l'inflation au Nigeria, le déficit en infrastructures de base continue de générer des charges opérationnelles élevées pour le secteur privé.",
+     "articles": [
+      "ec61ef6c6a66"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Croissance des levées de fonds pour les startups en Afrique",
+     "texte": "Les jeunes pousses africaines ont collecté 3,02 milliards de dollars sur les dix premiers mois de 2026, soit une progression de 14,2 % sur un an. Les financements restent très concentrés et la Tunisie n'a capté que 410 000 dollars sur ce total.",
+     "articles": [
+      "5743a60942ab"
+     ]
+    },
+    {
+     "titre": "Orange Tunisie promeut l'IA lors de son Orange Summer Challenge",
+     "texte": "Orange Tunisie a clôturé la 16e édition de son programme d'innovation axé cette année sur l'utilisation de l'intelligence artificielle comme accélérateur de croissance pour répondre aux enjeux de l'entreprise.",
+     "articles": [
+      "07f5041cdfee",
+      "aaa80ff654e6",
+      "447da716afb0",
+      "ba4bdf3619c7"
+     ]
+    },
+    {
+     "titre": "La startup Viktor boucle une série B de 100 millions de dollars",
+     "texte": "La société d'intelligence artificielle Viktor s'est valorisée à 2 milliards de dollars à l'occasion d'un tour de table de 100 millions de dollars.",
+     "articles": [
+      "f66ccf67853b"
+     ]
+    },
+    {
+     "titre": "Revolut rejette les accusations concernant la gestion de ses équipes conformité",
+     "texte": "La fintech Revolut a démenti avoir écarté des collaborateurs à la suite d'alertes internes portant sur les dispositifs de lutte contre le blanchiment d'argent.",
+     "articles": [
+      "9fe88919627b"
+     ]
+    },
+    {
+     "titre": "L'Internet fixe sans fil sur réseau 5G frôle 500 000 abonnés en Tunisie",
+     "texte": "Le marché de l'Internet fixe sans fil basé sur les infrastructures 5G poursuit sa progression en Tunisie pour atteindre près de demi-million de souscriptions.",
+     "articles": [
+      "060545352a03"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "060545352a03": {
+   "titre": "5G en Tunisie : le marché de l’Internet fixe sans fil approche le demi-million d’abonnements",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/07/578842/5g-en-tunisie-le-marche-de-linternet-fixe-sans-fil-approche-le-demi-million-dabonnements/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T17:17:26.756508+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "07f5041cdfee": {
+   "titre": "Orange Tunisie met l’intelligence artificielle au service de ses enjeux métiers à l’occasion de la 16ème édition de Orange Summer Challenge",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/orange-tunisie-met-lintelligence-artificielle-au-service-de-ses-enjeux-metiers-a-loccasion-de-la-16eme-edition-de-orange-summer-challenge/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T11:21:58.754945+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "120355d90c62": {
+   "titre": "Le Conseil national des régions et des districts adopte le projet de loi de finances pour l’exercice 2027 dans son intégralité",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-conseil-national-des-regions-et-des-districts-adopte-le-projet-de-loi-de-finances-pour-lexercice-2027-dans-son-integralite/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T09:04:18+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "14131577cd2d": {
+   "titre": "Le revirement de la Fed : le resserrement monétaire revient face à la généralisation de l’inflation (Analyse QNB)",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/communiques-de-presse/le-revirement-de-la-fed-le-resserrement-monetaire-revient-face-a-la-generalisation-de-l-inflation",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T17:17:26.756508+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "14415606fd17": {
+   "titre": "Crédits aux ménages : un record de 31,1 milliards de dinars en Tunisie",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/07/578840/credits-aux-menages-un-record-de-311-milliards-de-dinars-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T17:17:26.756508+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1aca55f15748": {
+   "titre": "Bourse de Tunis : Le Tunindex commence l...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-le-tunindex-commence-la-semaine-en-leger-repli-0",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T17:17:26.756508+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1d988f126dd7": {
+   "titre": "La Fed change de cap: le resserrement monétaire revient face à la montée de l’inflation",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/07/la-fed-change-de-cap-le-resserrement-monetaire-revient-face-a-la-montee-de-linflation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T17:09:08+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "26917914f36d": {
+   "titre": "Bourse de Tunis : seule place arabe en h...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-seule-place-arabe-en-hausse-en-octobre-2026-129",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T11:21:58.754945+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2ada7ac60f06": {
+   "titre": "L’encours des crédits aux ménages dépasse 31 milliards de dinars à fin septembre 2026",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20885942-l-encours-des",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T13:39:13.472530+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "33a582a0dce2": {
+   "titre": "QNB Economics| Fed : retour au resserrement monétaire face à la généralisation de l’inflation",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/07/578818/qnb-economics-fed-retour-au-resserrement-monetaire-face-a-la-generalisation-de-linflation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T15:23:41.712402+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3b46415ba923": {
+   "titre": "Inflation à 5,6%: quand la stabilité des chiffres ne rime pas avec répit pour le consommateur",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/07/inflation-a-56-quand-la-stabilite-des-chiffres-ne-rime-pas-avec-repit-pour-le-consommateur/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T09:41:54.229968+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3bbc2170315e": {
+   "titre": "Vincent Bolloré : les dessous d’un empire portuaire africain",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261207-vincent-bollor%C3%A9-les-dessous-d-un-empire-portuaire-africain",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T10:01:27+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "447da716afb0": {
+   "titre": "Orange Tunisie met l’intelligence artificielle au service de ses enjeux métiers à l’occasion de la 16ème édition de Orange Summer Challenge",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/07/orange-tunisie-met-lintelligence-artificielle-au-service-de-ses-enjeux-metiers-a-loccasion-de-la-16eme-edition-de-orange-summer-challenge/1432573/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T10:26:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "472dfa2bdf5b": {
+   "titre": "Transferts de la diaspora : un soutien e...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/transferts-de-la-diaspora-un-soutien-exterieur-qui-perd-de-son-dynamisme",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T13:39:13.472530+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4779c2586f00": {
+   "titre": "Italie-L'impôt sur la fortune divise le centre-gauche avant les élections",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20886117-italie-l-impôt-sur",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T13:39:13.472530+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "49978db2689b": {
+   "titre": "10 A la une Tunisie : loi de finances 2027, l’ARP et le CNRD face à deux versions… quelles... Il y a 2 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-loi-de-finances-2027-larp-et-le-cnrd-face-a-deux-versions-quelles-issues-rapport/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T09:41:54.229968+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "49ac8364d592": {
+   "titre": "PLF 2027 : J’ai rêvé d’une loi de finances",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/07/578244/plf-2027-jai-reve-dune-loi-de-finances/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T09:41:54.229968+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5743a60942ab": {
+   "titre": "Startups : 3,02 milliards de dollars levés en Afrique, la Tunisie ne capte que 410 000 dollars",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/07/startups-302-milliards-de-dollars-leves-en-afrique-la-tunisie-ne-capte-que-410-000-dollars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T12:35:41+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "70b62d4bf6a9": {
+   "titre": "BT : Deux transactions de blocs réalisée...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/bt-deux-transactions-de-blocs-realisees-pour-58-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T17:17:26.756508+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "78071cf82472": {
+   "titre": "58 A la une Bolloré giflé au Tribunal avant les années de prison : Comme son ami Sarkozy il... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bollore-gifle-au-tribunal-avant-les-annees-de-prison-comme-son-ami-sarkozy-il-est-rattrape-par-lafrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T17:17:26.756508+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "78eb46c3c189": {
+   "titre": "Vincent Bolloré jugé à Paris pour corruption au Togo",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1868728/politique/vincent-bollore-juge-a-paris-pour-corruption-au-togo/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T10:55:19+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "80d40f349e94": {
+   "titre": "Le Maroc place trois villes dans le Top 30 africain, la Tunisie n’en place aucune",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/07/le-maroc-place-trois-villes-dans-le-top-30-africain-la-tunisie-nen-place-aucune/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T15:23:41.712402+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8701b8ae438a": {
+   "titre": "PLF 2027 : le CNRD adopte de nouvelles mesures fiscales et économiques",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/07/578765/plf-2027-le-cnrd-adopte-de-nouvelles-mesures-fiscales-et-economiques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T11:21:58.754945+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8f17f4788409": {
+   "titre": "Capteurs solaires : les droits de douane réduits à 10 %",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/capteurs-solaires-les-droits-de-douane-reduits-a-10/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T08:54:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "92aa7d1bc2ca": {
+   "titre": "L'UE revoit ses règles sur les fusions, en vue de créer des champions européens",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20886123-l-ue-revoit-ses",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T13:39:13.472530+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "98f0514b1d11": {
+   "titre": "Tunisie : avoirs en devises en baisse, concours à l’État en hausse : ce que montrent les comptes de la BCT",
+   "source": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/07/tunisie-avoirs-en-devises-en-baisse-concours-a-letat-en-hausse-ce-que-montrent-les-comptes-de-la-bct/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T10:30:44+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9fe88919627b": {
+   "titre": "Revolut nie avoir pushed vers la sortie des employés ayant signalé des inquiétudes sur le blanchiment d'argent",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/revolut-money-laundering-report-denies/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/revolut-money-laundering-report-denies/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-07T17:17:38+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Revolut denies pushing out staff for raising money laundering concerns"
+  },
+  "a2c10d468547": {
+   "titre": "La Commission européenne change les règles de fusions et acquisitions pour favoriser l’émergence de « champions mondiaux »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/07/la-commission-europeenne-change-les-regles-de-fusions-et-acquisitions-pour-favoriser-l-emergence-de-champions-mondiaux_6819143_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T17:48:57+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "aaa80ff654e6": {
+   "titre": "Orange Tunisie met l’IA au service de ses enjeux métiers à la 16e édition d’Orange Summer Challenge",
+   "source": "AGENCE ECOFIN",
+   "url": "https://www.agenceecofin.com/actualites-numerique/0712-144150-orange-tunisie-met-l-ia-au-service-de-ses-enjeux-metiers-a-la-16e-edition-d-orange-summer-challenge",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T10:32:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "aac4665968a1": {
+   "titre": "29 Actualités L’euro proche de son plus bas niveau depuis mars 2025 Il y a 39 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/leuro-proche-de-son-plus-bas-niveau-depuis-mars-2025/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T15:23:41.712402+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "acc3fbc8b723": {
+   "titre": "PLF 2027 : après l’ARP, le CNRD rétablit le budget de l’ISIE",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/07/578761/isie-le-cnrd-approuve-un-budget-de-577-millions-de-dinars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T11:21:58.754945+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ace46d6ab586": {
+   "titre": "21 A la une Budget 2027 : la commission paritaire entame ses travaux, l’issue d’un éventuel désaccord précisée (Déclaration) Il y a 36 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/budget-2027-la-commission-paritaire-entame-ses-travaux-lissue-dun-eventuel-desaccord-precisee-declaration/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T17:17:26.756508+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ad6fefbfc593": {
+   "titre": "L’encours des crédits aux ménages dépasse 31 milliards DT à fin septembre 2026",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/lencours-des-credits-aux-menages-depasse-31-milliards-dt-a-fin-septembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T13:00:23+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ba4bdf3619c7": {
+   "titre": "8 A la une Orange Tunisie met l’intelligence artificielle au service de ses enjeux métiers à l’occasion de la 16ème édition de Orange Summer Challenge Il y a 1 minute",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/orange-tunisie-met-lintelligence-artificielle-au-service-de-ses-enjeux-metiers-a-loccasion-de-la-16eme-edition-de-orange-summer-challenge/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T09:41:54.229968+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bafe516be530": {
+   "titre": "L’UE assouplit ses règles sur les fusions des entreprises pour faciliter l’émergence de « champions mondiaux »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/07/l-ue-assouplit-ses-regles-sur-les-fusions-des-entreprises-pour-faciliter-l-emergence-de-champions-mondiaux_6819098_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T11:26:40+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "be16aab5c7f2": {
+   "titre": "Ford met fin à près d’un siècle de production automobile en Allemagne",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/ford-met-fin-a-pres-dun-siecle-de-production-automobile-en-allemagne_66173",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T11:44:57+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "be302be3e216": {
+   "titre": "Loi de finances 2027 : les régions réclament une répartition équitable des investissements",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/07/578740/loi-de-finances-2027-les-regions-reclament-une-repartition-equitable-des-investissements/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T11:21:58.754945+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c34f43baab06": {
+   "titre": "UMOA : la nouvelle réglementation sur la cybersécurité bancaire entre en vigueur en janvier 2027",
+   "source": "AGENCE ECOFIN",
+   "url": "https://www.agenceecofin.com/actualites-finance/0412-144110-umoa-la-nouvelle-reglementation-sur-la-cybersecurite-bancaire-entre-en-vigueur-en-janvier-2027",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T15:10:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c8364ccaf205": {
+   "titre": "BH Bank émet un emprunt obligataire subo...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-emprunts-obligataires/bh-bank-emet-un-emprunt-obligataire-subordonne-de-70-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T17:17:26.756508+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ccc0b2439222": {
+   "titre": "PLF 2027: Adoption d’un article additionnel pour soutenir les fonds sociaux",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/plf-2027-adoption-dun-article-additionnel-pour-soutenir-les-fonds-sociaux/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T10:15:57+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cdd9fca88ac1": {
+   "titre": "Les Émirats arabes unis annoncent 29 milliards de dollars de projets au Maroc",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/les-emirats-arabes-unis-annoncent-29-milliards-de-dollars-de-projets-au-maroc_66166",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T09:08:15+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cfe4d8d6bd4b": {
+   "titre": "L'inflation reste à 5,6% en novembr...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/l-inflation-reste-a-56-en-novembre",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T09:41:54.229968+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d22f6d1fda87": {
+   "titre": "BIAT : Une transaction de bloc réalisée...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/biat-une-transaction-de-bloc-realisee-pour-18-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T17:17:26.756508+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "da87ef85c7ea": {
+   "titre": "Tunisie : les crédits aux ménages franchissent un seuil historique de 31 milliards de dinars",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/07/tunisie-les-credits-aux-menages-franchissent-un-seuil-historique-de-31-milliards-de-dinars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T12:25:42+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e662cd74a91a": {
+   "titre": "Les transferts des Tunisiens à l'étranger dépassent les 8,2 milliards de dinars à fin novembre 2026",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/les-transferts-des-tunisiens-a-l-etranger-depassent-les-8-2-milliards-de-dinars-a-fin-novembre-2026_66183",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T15:27:05+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ec61ef6c6a66": {
+   "titre": "Ce qu'il en coûte aux entreprises nigérianes pour pallier les carences d'infrastructures",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/07/nigerian-businesses-infrastructure-gaps/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/07/nigerian-businesses-infrastructure-gaps/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-07T18:05:26+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "What it costs Nigerian businesses to build around infrastructure gaps"
+  },
+  "f202babcf2f1": {
+   "titre": "FMA : La Bourse de Tunis, seule place arabe en hausse en octobre, devant le CAC 40 et le FTSE 100",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/fma-la-bourse-de-tunis-seule-place-arabe-en-hausse-en-octobre-devant-le-cac-40-et-le-ftse-100/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T09:41:54.229968+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f43b200c218a": {
+   "titre": "Tunisiens à l’étranger : l’État veut encourager le retour et l’investissement",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/07/578759/tunisiens-a-letranger-letat-veut-encourager-le-retour-et-linvestissement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T11:21:58.754945+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f4ccac4827c4": {
+   "titre": "20 A la une Entre commission paritaire et ministère des Finances : quel avenir pour les crédits de l’ISIE... Il y a 24 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/entre-commission-paritaire-et-ministere-des-finances-quel-avenir-pour-les-credits-de-lisie-en-2027-rapport/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T15:23:41.712402+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f66ccf67853b": {
+   "titre": "La startup d'IA Viktor lève 100 millions de dollars en série B à une valorisation de 2 milliards",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/viktor-ai-startup-funding-round/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-07T17:55:35+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "AI startup Viktor raises $100m Series B at $2bn valuation"
+  },
+  "fe6d58fc3e18": {
+   "titre": "Villes africaines les plus attractives en 2026 : Tunis perd sa place dans le Top 30 de Jeune Afrique",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/07/villes-africaines-les-plus-attractives-en-2026-tunis-perd-sa-place-dans-le-top-30-de-jeune-afrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T11:05:11+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
