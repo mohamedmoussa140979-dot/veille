@@ -1,0 +1,853 @@
+{
+ "version": 1,
+ "id": "2026-12-07-matin",
+ "date": "2026-12-07",
+ "edition": "matin",
+ "genere_le": "2026-12-07T09:15:52+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19731.37,
+   "variation_pct": -0.1,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-03"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3506,
+   "variation_pct": -0.14,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-03"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 92.86,
+   "variation_pct": 1.34,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-07"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "En Tunisie, le CNRD poursuit l'examen du projet de loi de finances 2027, alors que les réserves en devises s'établissent à 86 jours d'importation et l'inflation à 5,6 %.",
+   "articles": [
+    "33826f8d7631",
+    "7962784b1ba7",
+    "e76e5c97f8bb",
+    "f77026a72c75",
+    "eedc4dd25067",
+    "488940708f39",
+    "506ed99ce123",
+    "daa26030577e",
+    "9502746bd433",
+    "5858f91e2041",
+    "24716294859a",
+    "5150f67c4c1b",
+    "24c9d93b10c3"
+   ]
+  },
+  {
+   "texte": "Le dinar tunisien s'est apprécié de 2 % face à l'euro sur un an, et la Bourse de Tunis signe la seule performance positive des marchés arabes en octobre 2026.",
+   "articles": [
+    "d0d9f8c401d4",
+    "f2290167a4f3",
+    "ecefcd5549d5",
+    "da74edbad92a",
+    "8b3f22d78a10",
+    "94e8de73e066"
+   ]
+  },
+  {
+   "texte": "En Afrique, la raffinerie Dangote dégage 4,7 milliards de dollars de bénéfice, tandis que le Cameroun anticipe des besoins de financement de 6 milliards de dollars en 2027.",
+   "articles": [
+    "21e999ca02de",
+    "5339e281ebd7"
+   ]
+  },
+  {
+   "texte": "Les financements de startups dans la zone MENA rebondissent à 681 millions de dollars en novembre, portés par l'Arabie saoudite.",
+   "articles": [
+    "5f572cb44ea8"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Examen du projet de loi de finances 2027",
+     "texte": "Le Conseil national des régions et des districts poursuit l'examen du projet de loi de finances pour 2027. Il a approuvé la majorité des articles tout en rejetant des dispositions relatives à des indemnités et à certains avantages fiscaux.",
+     "articles": [
+      "33826f8d7631",
+      "7962784b1ba7",
+      "f77026a72c75",
+      "eedc4dd25067",
+      "488940708f39",
+      "506ed99ce123",
+      "daa26030577e",
+      "9502746bd433",
+      "5150f67c4c1b",
+      "24c9d93b10c3"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Baisse des réserves de devises",
+     "texte": "Les avoirs nets en devises de la Tunisie ont enregistré une baisse pour s'établir à un niveau équivalent à 86 jours d'importation.",
+     "articles": [
+      "e76e5c97f8bb",
+      "5858f91e2041"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Niveau de l'inflation et des prix alimentaires",
+     "texte": "Le taux d'inflation s'élève à 5,6 % en Tunisie, tiré principalement par la hausse des prix des produits alimentaires qui atteint 9 %.",
+     "articles": [
+      "24716294859a"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Prix alimentaires à +9 % : renchérissement du panier de consommation des ménages."
+    },
+    {
+     "titre": "Orientations et enjeux de la transition énergétique",
+     "texte": "Face à un taux d'indépendance énergétique de 32 % et un déficit commercial dédié de 9,7 milliards de dinars, la Tunisie cherche à intensifier le déploiement du solaire, de l'éolien et du biogaz.",
+     "articles": [
+      "beae164757e7",
+      "5c5bdbb5679c",
+      "c5064ca0544c"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Appréciation du dinar face à l'euro",
+     "texte": "La monnaie nationale s'est appréciée d'environ 2 % par rapport à l'euro sur une année. Le cours moyen de la monnaie européenne s'est établi à 3,3506 dinars au début du mois de décembre 2026.",
+     "articles": [
+      "d0d9f8c401d4",
+      "f2290167a4f3",
+      "8b3f22d78a10"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-03",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19731.37,
+      "variation_pct": -0.1,
+      "variation_annee_pct": 46.7,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15085.17,
+      "variation_pct": -0.29,
+      "variation_annee_pct": 56.01,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "assad",
+      "libelle": "ASSAD",
+      "valeur": 2.65,
+      "variation_pct": 7.29,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "pltu",
+      "libelle": "PLACEMENTS DE TUNISIE - SICAF",
+      "valeur": 40.56,
+      "variation_pct": 4.48,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.3,
+      "variation_pct": 4.0,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "tinv",
+      "libelle": "TUNINVEST - SICAR",
+      "valeur": 45.0,
+      "variation_pct": -4.26,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 5.47,
+      "variation_pct": -4.2,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.73,
+      "variation_pct": -3.95,
+      "au": "2026-12-03",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Progression de la Bourse de Tunis en octobre 2026",
+     "texte": "Le Tunindex a enregistré une hausse de 1,29 % durant le mois d'octobre 2026. La place tunisienne est la seule parmi treize marchés arabes à afficher un bilan positif sur cette période.",
+     "articles": [
+      "ecefcd5549d5",
+      "da74edbad92a",
+      "94e8de73e066"
+     ]
+    },
+    {
+     "titre": "Attribution du prix BOBST Inventor Award 2026",
+     "texte": "L'édition 2026 du prix BOBST Inventor Award a récompensé deux innovations techniques majeures.",
+     "articles": [
+      "ac9ccda978ac"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 92.86,
+      "unite": "USD le baril",
+      "variation_pct": 1.34,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.5,
+      "unite": "USD par MMBtu",
+      "variation_pct": -2.34,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3801.8,
+      "unite": "USD l'once",
+      "variation_pct": 0.49,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 583.75,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.13,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7297.07,
+      "unite": "points",
+      "variation_pct": -1.47,
+      "au": "2026-12-04",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6183.07,
+      "unite": "points",
+      "variation_pct": -0.3,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8333.89,
+      "unite": "points",
+      "variation_pct": -0.16,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0845,
+      "unite": "",
+      "variation_pct": 0.14,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3506,
+      "unite": "dinars",
+      "variation_pct": -0.14,
+      "au": "2026-12-03",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0681,
+      "unite": "dinars",
+      "variation_pct": 0.2,
+      "au": "2026-12-03",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Débats sur l'architecture et le rôle de l'euro",
+     "texte": "Des économistes s'expriment sur les limites du cadre monétaire européen. Les propositions oscillent entre une refonte des règles d'intégration et la création d'une union des marchés de capitaux.",
+     "articles": [
+      "23388fd517b6",
+      "b853f03399e9"
+     ]
+    },
+    {
+     "titre": "Repli du rand sud-africain",
+     "texte": "La devise d'Afrique du Sud a cédé 1 % dans un contexte d'attentisme lié aux données sur l'emploi américain et aux variations des cours des matières premières.",
+     "articles": [
+      "7058ffe2515e",
+      "ca869842347d"
+     ]
+    },
+    {
+     "titre": "Recul des cours mondiaux du blé",
+     "texte": "Les prix du blé ont atteint leur niveau le plus bas enregistré depuis près de dix mois sur les marchés internationaux.",
+     "articles": [
+      "7b78f8f6af00"
+     ]
+    },
+    {
+     "titre": "Appel de Donald Trump sur les taux de la Fed",
+     "texte": "Donald Trump réclame une assouplissement monétaire marqué et une nette baisse des taux d'intérêt de la Réserve fédérale américaine.",
+     "articles": [
+      "7c28277cbe77"
+     ]
+    },
+    {
+     "titre": "Baisse du cours de l'or",
+     "texte": "Les cotations de l'or se replient pour se rapprocher du seuil des 3 750 dollars l'once.",
+     "articles": [
+      "f31260dee05a"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Bénéfice important pour la raffinerie Dangote",
+     "texte": "La raffinerie nigériane Dangote affiche un résultat net de 4,7 milliards de dollars au terme des neuf premiers mois de l'année.",
+     "articles": [
+      "21e999ca02de"
+     ]
+    },
+    {
+     "titre": "Discussions sur la dette du Mozambique",
+     "texte": "Le gouvernement mozambicain indique progresser dans ses négociations avec le Club de Paris en vue d'un allègement de sa dette publique.",
+     "articles": [
+      "d002ef3495ea"
+     ]
+    },
+    {
+     "titre": "Hausse des besoins budgétaires du Cameroun en 2027",
+     "texte": "Le Cameroun prévoit un élargissement de son déficit budgétaire pour 2027. Les besoins globaux de financement de l'État atteignent 6 milliards de dollars.",
+     "articles": [
+      "5339e281ebd7"
+     ]
+    },
+    {
+     "titre": "Analyse du secteur minier marocain",
+     "texte": "Selon l'expert Didier Julienne, le Maroc se distingue sur le continent africain par la mise en place d'une doctrine minière structurée.",
+     "articles": [
+      "927f6bbbb1cd"
+     ]
+    },
+    {
+     "titre": "Obstacles à l'industrie pharmaceutique en Afrique",
+     "texte": "La production locale de médicaments sur le continent africain reste freinée par de multiples contraintes structurelles et réglementaires.",
+     "articles": [
+      "ace47c7e2414"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Hausse des valorisations dans la deeptech",
+     "texte": "Une étude met en évidence une progression de plus de 50 % des valorisations des jeunes entreprises de la deeptech au stade de l'amorçage.",
+     "articles": [
+      "4d5e320a70a0"
+     ]
+    },
+    {
+     "titre": "Rebond du financement des startups en région MENA",
+     "texte": "Après un ralentissement, les levées de fonds des startups de la région MENA sont remontées à 681,1 millions de dollars en novembre 2026 via 55 opérations, sous la poussée du marché saoudien.",
+     "articles": [
+      "5f572cb44ea8"
+     ]
+    },
+    {
+     "titre": "Tensions technologiques entre les États-Unis et la Chine",
+     "texte": "Les affaires touchant aux semi-conducteurs et à Nvidia illustrent le renforcement des rivalités d'intelligence et d'espionnage technologique entre Washington et Pékin.",
+     "articles": [
+      "665297894f67"
+     ]
+    },
+    {
+     "titre": "Projets IA lors de l'Orange Summer Challenge",
+     "texte": "L'Orange Summer Challenge a mis en avant des solutions fondées sur l'intelligence artificielle pour répondre aux problématiques d'Orange Tunisie.",
+     "articles": [
+      "cf6f27f38bff"
+     ]
+    },
+    {
+     "titre": "Développement des centres de données en France",
+     "texte": "Un état des lieux analyse le nombre et la dynamique d'implantation des datacenters sur le territoire français.",
+     "articles": [
+      "b562051977cc"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "21e999ca02de": {
+   "titre": "Nigeria : la raffinerie Dangote affiche 4,7 milliards de dollars de bénéfice sur 9 mois",
+   "source": "AGENCE ECOFIN",
+   "url": "https://www.agenceecofin.com/actualites-finance/0612-144125-nigeria-la-raffinerie-dangote-affiche-4-7-milliards-de-dollars-de-benefice-sur-9-mois",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T09:54:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "23388fd517b6": {
+   "titre": "« Au lieu de réfléchir aux défauts de l’euro, on s’en prend aux fonctionnaires, aux pauvres et à la protection sociale »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/06/au-lieu-de-reflechir-aux-defauts-de-l-euro-on-s-en-prend-aux-fonctionnaires-aux-pauvres-et-a-la-protection-sociale_6818801_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T12:00:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "24716294859a": {
+   "titre": "Tunisie : inflation à 5,6 %, les prix alimentaires à +9 %",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/06/578776/tunisie-inflation-a-56-les-prix-alimentaires-a-9/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T17:56:04.340955+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "24c9d93b10c3": {
+   "titre": "Avocats et photovoltaïque : deux mesures fiscales adoptées par l’ARP rejetées par le Conseil des régions",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/06/avocats-et-photovoltaique-deux-mesures-fiscales-adoptees-par-larp-rejetees-par-le-conseil-des-regions/1432430/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T14:42:49+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "33826f8d7631": {
+   "titre": "66 Actualités Le Conseil national des régions et des districts adopte le PLF 2027 Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/le-conseil-national-des-regions-et-des-districts-adopte-le-plf-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T07:53:22.918578+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "488940708f39": {
+   "titre": "13 Actualités Projet de loi de finances 2027 : le Conseil national des régions et des districts... Il y a 22 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/projet-de-loi-de-finances-2027-le-conseil-national-des-regions-et-des-districts-adopte-25-articles/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T17:56:04.340955+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4d5e320a70a0": {
+   "titre": "Exclusif : Les valorisations de la deeptech en amorçage bondissent de plus de 50 % cette année, selon un rapport",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/early-stage-deeptech-valuations-soaring-report/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/early-stage-deeptech-valuations-soaring-report/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-07T06:00:04+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Exclusive: Early-stage deeptech valuations soar more than 50% this year, report finds"
+  },
+  "506ed99ce123": {
+   "titre": "PLF 2027 : Une commission paritaire examinera les points de divergence entre l’ARP et le...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20882777-plf-2027-une",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T17:56:04.340955+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5150f67c4c1b": {
+   "titre": "Tunisie-PLF 2027 : Avantage fiscal pour les installations photovoltaïques domestiques",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisie-plf-2027-avantage-fiscal-pour-les-installations-photovoltaiques-domestiques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T16:40:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5339e281ebd7": {
+   "titre": "Le Cameroun prévoit un déficit budgétaire accru en 2027, les besoins de financement grimpent à 6 milliards de dollars",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/cameroon-projects-wider-2027-budget-deficit-financing-needs-rise-6-billion-2026-12-03/",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T18:59:35+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Cameroon projects wider 2027 budget deficit, financing needs rise to $6 billion"
+  },
+  "5858f91e2041": {
+   "titre": "Les réserves de devises reculent à 86 jo...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-devises/les-reserves-de-devises-reculent-a-86-jours-d-importation",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T17:56:04.340955+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5c5bdbb5679c": {
+   "titre": "Ayant élu domicile à l’Insti Solaire, éolien et biogaz: La Tunisie accélère la cadence pour atteindre ses objectifs",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/06/ayant-elu-domicile-a-linsti-solaire-eolien-et-biogaz-la-tunisie-accelere-la-cadence-pour-atteindre-ses-objectifs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T17:57:04+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5f572cb44ea8": {
+   "titre": "Les financements de startups en MENA bondissent à 681 millions de dollars, tirés par l'Arabie saoudite",
+   "source": "Wamda",
+   "url": "https://www.wamda.com/2026/12/mena-startup-funding-surges-681-million-saudi-arabia-drives-recovery",
+   "url_traduite": "https://www-wamda-com.translate.goog/2026/12/mena-startup-funding-surges-681-million-saudi-arabia-drives-recovery?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-06T23:26:31+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "MENA startup funding surges to $681 million as Saudi Arabia drives recovery"
+  },
+  "665297894f67": {
+   "titre": "Derrière l’affaire Nvidia, la bataille de l’espionnage s’accentue entre les Etats-Unis et la Chine",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/06/derriere-l-affaire-nvidia-la-bataille-de-l-espionnage-s-accentue-entre-les-etats-unis-et-la-chine_6818827_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T16:06:46+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "7058ffe2515e": {
+   "titre": "Le rand sud-africain recule de 1 % par prudence avant les chiffres de l'emploi américain",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/south-african-rand-slides-1-caution-ahead-us-jobs-data-2026-12-04/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T07:58:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "South African rand slides 1% on caution ahead of US jobs data"
+  },
+  "7962784b1ba7": {
+   "titre": "Le Conseil national des régions et des districts adopte le projet de loi de finances pour...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20884109-le-conseil-national",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T07:53:22.918578+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7b78f8f6af00": {
+   "titre": "20 agriculture Le blé à son plus bas niveau en près de dix mois Il y a 7 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/le-ble-a-son-plus-bas-niveau-en-pres-de-dix-mois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T07:53:22.918578+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7c28277cbe77": {
+   "titre": "56 Actualités États-Unis : Donald Trump réclame une forte baisse des taux d’intérêt à la Fed Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/etats-unis-donald-trump-reclame-une-forte-baisse-des-taux-dinteret-a-la-fed/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T07:53:22.918578+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8b3f22d78a10": {
+   "titre": "Appréciation de la valeur du dinar tunisien de 2% face à l’euro, sur une période d’une année",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/appreciation-de-la-valeur-du-dinar-tunisien-de-2-face-a-leuro-sur-une-periode-dune-annee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T15:57:04+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "927f6bbbb1cd": {
+   "titre": "Didier Julienne : « Seul le Maroc s’est doté de doctrine minière »",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/35621465460562/didier-julienne-seul-le-maroc-s-est-dote-de-doctrine-miniere",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T07:00:03+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "94e8de73e066": {
+   "titre": "La Bourse de Tunis, seule performance positive, en octobre 2026, contre un repli de 13 marchés arabes",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-bourse-de-tunis-seule-performance-positive-en-octobre-2026-contre-un-repli-de-13-marches-arabes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T15:55:06+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9502746bd433": {
+   "titre": "Projet de loi de finances 2027 :Le CNRD adopte 25 articles et rejette 2 articles qui prévoient une indemnité au profit des agents de l’ARP",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20883295-projet-de-loi-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T17:56:04.340955+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ac9ccda978ac": {
+   "titre": "Le prix « BOBST Inventor Award 2026 » récompense deux innovations majeures",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/le-prix-bobst-inventor-award-2026-recompense-deux-innovations-majeures/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T07:53:22.918578+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ace47c7e2414": {
+   "titre": "Afrique économie - Production de médicaments en Afrique, des freins encore trop nombreux",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261206-production-de-m%C3%A9dicaments-en-afrique-des-freins-encore-trop-nombreux",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b562051977cc": {
+   "titre": "La France compte-t-elle beaucoup de data centers ?",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/07/la-france-compte-t-elle-beaucoup-de-data-centers_6819081_6717263.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T08:00:08+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "b853f03399e9": {
+   "titre": "« Plutôt que de critiquer l’existence de l’euro ou sa gestion, il serait préférable de compléter son architecture »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/06/plutot-que-de-critiquer-l-existence-de-l-euro-ou-sa-gestion-il-serait-preferable-de-completer-son-architecture_6818799_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T11:00:06+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "beae164757e7": {
+   "titre": "Investissements et sécurité énergétique: Accélérer le passage à l’action",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/06/investissements-et-securite-energetique-accelerer-le-passage-a-laction/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T17:59:06+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c5064ca0544c": {
+   "titre": "Énergies renouvelables L’heure des choix",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/06/energies-renouvelables-lheure-des-choix/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T17:55:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ca869842347d": {
+   "titre": "Le rand sud-africain s'effrite avec la reprise du pétrole et le repli de l'or",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/south-african-rand-slips-oil-rebounds-gold-softens-2026-12-02/",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T08:08:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "South African rand slips as oil rebounds and gold softens"
+  },
+  "cf6f27f38bff": {
+   "titre": "Orange Summer Challenge : Quand l'IA s'attaque aux défis quotidiens d'Orange Tunisie",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/orange-summer-challenge-quand-l-ia-s-attaque-aux-defis-quotidiens-d-orange-tunisie_66164",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T08:09:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d002ef3495ea": {
+   "titre": "Le Mozambique annonce des discussions avancées de rééchelonnement de dette avec le Club de Paris",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/mozambique-says-debt-relief-talks-with-paris-club-creditors-an-advanced-stage-2026-12-04/",
+   "url_traduite": null,
+   "publie_le": "2026-12-04T14:40:04+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Mozambique says debt relief talks with Paris Club creditors at an advanced stage"
+  },
+  "d0d9f8c401d4": {
+   "titre": "94 Actualités Change : le dinar tunisien gagne près de 2 % face à l’euro Il y a 5 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/change-le-dinar-tunisien-gagne-pres-de-2-face-a-leuro/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T17:56:04.340955+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "da74edbad92a": {
+   "titre": "Marchés financiers : La Bourse de Tunis, seule performance positive, en octobre 2026, ...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20882349-marchés-financiers",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T17:56:04.340955+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "daa26030577e": {
+   "titre": "Projet de loi de finances 2027 :Le CNRD adopte 25 articles et rejette 2 articles qui prévoient une indemnité au profit des agents de l’ARP",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20883295-projet-de-loi-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T17:56:04.340955+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e76e5c97f8bb": {
+   "titre": "56 Actualités Tunisie: Les réserves en devises reculent à 86 jours d’importation Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-les-reserves-en-devises-reculent-a-86-jours-dimportation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T07:53:22.918578+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ecefcd5549d5": {
+   "titre": "24 Economie La Bourse de Tunis, seule place financière arabe en hausse en octobre 2026 Il y a 37 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/la-bourse-de-tunis-seule-place-financiere-arabe-en-hausse-en-octobre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T17:56:04.340955+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eedc4dd25067": {
+   "titre": "PLF 2027 | L’autre Interview : « Nous avons pensé à tout, reste à trouver comment le financer ! »",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/06/578243/plf-2027-lautre-interview-nous-avons-pense-a-tout-reste-a-trouver-comment-le-financer/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T17:56:04.340955+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f2290167a4f3": {
+   "titre": "Monétique: Appréciation de la valeur du dinar tunisien de 2% face à l'euro, sur une...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20882471-monétique",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T17:56:04.340955+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f31260dee05a": {
+   "titre": "84 Economie L’or recule vers 3 750 dollars l’once Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/lor-recule-vers-3-750-dollars-lonce/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T07:53:22.918578+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f77026a72c75": {
+   "titre": "PLF 2027 :Le CNRD rejette 2 articles qui prévoient une indemnité au profit des agents de l’ARP",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/06/plf-2027-le-cnrd-rejette-2-articles-qui-prevoient-une-indemnite-au-profit-des-agents-de-larp/",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T18:46:22+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
