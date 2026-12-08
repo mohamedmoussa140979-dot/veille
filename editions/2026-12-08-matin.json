@@ -1,0 +1,769 @@
+{
+ "version": 1,
+ "id": "2026-12-08-matin",
+ "date": "2026-12-08",
+ "edition": "matin",
+ "genere_le": "2026-12-08T08:55:35+01:00",
+ "modele": "gemini-3-flash-preview",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19701.84,
+   "variation_pct": -0.15,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-04"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3544,
+   "variation_pct": 0.11,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-04"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 90.09,
+   "variation_pct": 0.22,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-08"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "L'inflation en Tunisie se stabilise à 5,6 % en novembre alors que le projet de loi de finances 2027 entre en phase d'arbitrage paritaire.",
+   "articles": [
+    "800c66698277",
+    "bd857e81b3e5",
+    "76b41aefa95d",
+    "4e695dfa84b2",
+    "b876f0d1e4c5",
+    "4893f9449ba8"
+   ]
+  },
+  {
+   "texte": "La BCE conditionne son soutien à la France à un plan budgétaire rigoureux et prévoit une hausse des taux d'intérêt mi-décembre.",
+   "articles": [
+    "a49a5481918d"
+   ]
+  },
+  {
+   "texte": "L'Union européenne retire l'Algérie de sa liste des pays à haut risque en matière de lutte contre le blanchiment d'argent.",
+   "articles": [
+    "828f6fd4f104"
+   ]
+  },
+  {
+   "texte": "La Tunisie et la Chine explorent de nouveaux partenariats stratégiques dans l'économie verte, l'IA et les investissements industriels.",
+   "articles": [
+    "f8e94c0baaf5",
+    "d22323fed126",
+    "7bd53ddd84d9",
+    "9ec3221ac0e2"
+   ]
+  },
+  {
+   "texte": "La fintech émiratie Sarwa lève 40 millions de dollars, illustrant le dynamisme des plateformes d'investissement au Moyen-Orient.",
+   "articles": [
+    "9d1ab88a7573"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Arbitrage législatif pour le PLF 2027",
+     "texte": "Une commission paritaire composée de membres de l'ARP et du CNRD a été formée pour résoudre les points de divergence sur le projet de loi de finances 2027. Les discussions portent sur l'alignement des dispositions fiscales avec l'intérêt national et l'amélioration des services publics.",
+     "articles": [
+      "800c66698277",
+      "76b41aefa95d",
+      "4e695dfa84b2",
+      "b876f0d1e4c5",
+      "4893f9449ba8"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Stagnation de l'inflation en novembre",
+     "texte": "Le taux d'inflation en Tunisie s'est maintenu à 5,6 % au cours du mois de novembre, marquant une stabilité par rapport au mois précédent selon les dernières données statistiques.",
+     "articles": [
+      "bd857e81b3e5"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Stagnation de l'inflation : le rythme de hausse des prix des produits de consommation reste inchangé par rapport au mois précédent."
+    },
+    {
+     "titre": "Perspectives bancaires 2027 de S&P",
+     "texte": "L'agence S&P Global souligne la résilience des secteurs bancaires au Moyen-Orient et en Afrique malgré la persistance de risques économiques globaux pour l'horizon 2027.",
+     "articles": [
+      "9728fe5e8ee4"
+     ],
+     "rubrique": "notations",
+     "impact_menage": null
+    },
+    {
+     "titre": "Renforcement de la coopération Tunisie-Chine",
+     "texte": "Des délégations tunisienne et chinoise ont échangé sur le développement de partenariats dans les secteurs de l'économie verte, du tourisme et de l'intelligence artificielle. La Tunisie cherche à attirer davantage d'investissements chinois pour accélérer sa croissance technologique.",
+     "articles": [
+      "f8e94c0baaf5",
+      "d22323fed126",
+      "7bd53ddd84d9",
+      "9ec3221ac0e2"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Évolution des cours du dinar",
+     "texte": "Les derniers indicateurs de la Banque Centrale de Tunisie détaillent les taux de change actuels du dinar face aux principales devises de référence.",
+     "articles": [
+      "4d471f26ce8b"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-04",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19701.84,
+      "variation_pct": -0.15,
+      "variation_annee_pct": 46.48,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15048.39,
+      "variation_pct": -0.24,
+      "variation_annee_pct": 55.63,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 12.42,
+      "variation_pct": 13.94,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 5.7,
+      "variation_pct": 4.2,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "pltu",
+      "libelle": "PLACEMENTS DE TUNISIE - SICAF",
+      "valeur": 42.0,
+      "variation_pct": 3.55,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "atb",
+      "libelle": "ARAB TUNISIAN BANK",
+      "valeur": 3.38,
+      "variation_pct": -3.43,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.71,
+      "variation_pct": -2.74,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "stpap",
+      "libelle": "SOTIPAPIER",
+      "valeur": 2.5,
+      "variation_pct": -2.34,
+      "au": "2026-12-04",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Partenariat commercial UBCI et BNP Paribas",
+     "texte": "L'UBCI et BNP Paribas ont officialisé un accord de partenariat commercial visant à renforcer leur collaboration technique et opérationnelle.",
+     "articles": [
+      "8cdaa8534a3e"
+     ]
+    },
+    {
+     "titre": "Dynamique du marché boursier tunisien",
+     "texte": "La Bourse de Tunis affiche une tendance où l'enrichissement de la cote, via de nouvelles opérations, progresse plus rapidement que les volumes de transactions effectifs.",
+     "articles": [
+      "58fbf74c2c73"
+     ]
+    },
+    {
+     "titre": "Baisse du Tunindex en séance",
+     "texte": "L'indice de référence de la Bourse de Tunis a reculé de 0,15 % pour s'établir à 19 672,14 points, avec un volume d'échanges totalisant 15,4 millions de dinars.",
+     "articles": [
+      "499d1db90332"
+     ]
+    },
+    {
+     "titre": "Action sociale d'Ooredoo Tunisie",
+     "texte": "L'opérateur Ooredoo Tunisie a octroyé un don de 10 000 dinars à l'Association Tunisienne d’Assistance aux Malades du Cancer du Sein suite à sa campagne solidaire.",
+     "articles": [
+      "a25973408efc"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 90.09,
+      "unite": "USD le baril",
+      "variation_pct": 0.22,
+      "au": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.564,
+      "unite": "USD par MMBtu",
+      "variation_pct": 2.5,
+      "au": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3801.7,
+      "unite": "USD l'once",
+      "variation_pct": 0.45,
+      "au": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 585.0,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.91,
+      "au": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7222.54,
+      "unite": "points",
+      "variation_pct": -1.02,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6188.39,
+      "unite": "points",
+      "variation_pct": -0.21,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8346.75,
+      "unite": "points",
+      "variation_pct": -0.01,
+      "au": "2026-12-07",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0868,
+      "unite": "",
+      "variation_pct": -0.03,
+      "au": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3544,
+      "unite": "dinars",
+      "variation_pct": 0.11,
+      "au": "2026-12-04",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0769,
+      "unite": "dinars",
+      "variation_pct": 0.29,
+      "au": "2026-12-04",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Rebond du dollar avant la Fed",
+     "texte": "Le dollar américain s'apprécie sur les marchés de change alors que les investisseurs anticipent les prochaines décisions de la Réserve fédérale sur les taux d'intérêt.",
+     "articles": [
+      "8b75c1fd8ce9"
+     ]
+    },
+    {
+     "titre": "Position de la BCE sur la France et les taux",
+     "texte": "Le chef économiste de la BCE, Philip Lane, exclut toute intervention de soutien à la France sans un plan budgétaire solide. Il confirme également qu'une hausse des taux d'intérêt est probable pour la réunion du 17 décembre.",
+     "articles": [
+      "a49a5481918d"
+     ]
+    },
+    {
+     "titre": "Niveau historiquement bas des réserves pétrolières US",
+     "texte": "Aux États-Unis, les réserves stratégiques de pétrole ont chuté à leur niveau le plus bas enregistré depuis 1982.",
+     "articles": [
+      "106f7c169220"
+     ]
+    },
+    {
+     "titre": "Menaces de Trump sur l'aide étrangère",
+     "texte": "Donald Trump menace de suspendre l'aide internationale et de retirer des troupes américaines si une paralysie budgétaire survient aux États-Unis.",
+     "articles": [
+      "1b9fdf62a2e7"
+     ]
+    },
+    {
+     "titre": "Analyse de la fiscalité des hauts revenus",
+     "texte": "Une étude s'interroge sur la réalité du lien entre l'augmentation de la fiscalité des plus riches et leur départ effectif vers l'étranger.",
+     "articles": [
+      "c72f35b56aa6"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Sortie de l'Algérie de la liste grise de l'UE",
+     "texte": "L'Union européenne a officiellement retiré l'Algérie de sa liste des pays tiers à haut risque concernant le blanchiment d'argent et le financement du terrorisme.",
+     "articles": [
+      "828f6fd4f104"
+     ]
+    },
+    {
+     "titre": "Risques liés à la dette locale en Afrique",
+     "texte": "Les experts recommandent aux États africains de ne plus considérer systématiquement la dette émise localement comme une option sans risque financier.",
+     "articles": [
+      "319d1a5d0512"
+     ]
+    },
+    {
+     "titre": "Défis économiques à Djibouti",
+     "texte": "Malgré une croissance économique robuste, Djibouti doit gérer l'équation complexe entre développement et soutenabilité de sa dette publique.",
+     "articles": [
+      "e2abf66788e6"
+     ]
+    },
+    {
+     "titre": "Avancée budgétaire en Côte d'Ivoire",
+     "texte": "Le Sénat ivoirien a adopté en commission deux projets de loi essentiels pour la structuration du budget de l'État.",
+     "articles": [
+      "61e1f15777c2"
+     ]
+    },
+    {
+     "titre": "Concurrence chinoise sur l'automobile au Maroc",
+     "texte": "Le secteur automobile marocain analyse les menaces potentielles que représente l'arrivée des véhicules chinois sur ses parts de marché.",
+     "articles": [
+      "72189abf2d8c"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Cyberattaque sur le paiement mobile en Corée",
+     "texte": "Une application de paiement sud-coréenne a été la cible d'une cyberattaque affectant les données personnelles de 5,7 millions d'utilisateurs.",
+     "articles": [
+      "3a85be2148a1"
+     ]
+    },
+    {
+     "titre": "Actualités technologiques et bancaires en Afrique",
+     "texte": "Le secteur est marqué par une course au capital des banques kenyanes, des retards dans la politique d'IA en Afrique du Sud et une levée de fonds de Shekel Mobility.",
+     "articles": [
+      "15e1e30a8dd2"
+     ]
+    },
+    {
+     "titre": "Sécurité des systèmes et accès Internet",
+     "texte": "Des experts suggèrent que des coupures temporaires d'Internet pourraient être nécessaires pour protéger les infrastructures critiques en cas de vulnérabilités majeures.",
+     "articles": [
+      "eca78b06bdbd"
+     ]
+    },
+    {
+     "titre": "Levée de fonds de 40 millions de dollars pour Sarwa",
+     "texte": "La plateforme d'investissement émiratie Sarwa a clôturé un tour de table de série C de 40 millions de dollars mené par Portage, avec le soutien de Tencent.",
+     "articles": [
+      "9d1ab88a7573"
+     ]
+    },
+    {
+     "titre": "Évolution de la réglementation LEI",
+     "texte": "D'ici 2026, le cadre réglementaire entourant l'Identifiant d'Entité Juridique (LEI) devrait progresser plus rapidement que son adoption par les entreprises.",
+     "articles": [
+      "66c41fae31e2"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "106f7c169220": {
+   "titre": "41 Actualités États-Unis : les réserves stratégiques de pétrole tombent à leur plus bas niveau depuis 1982 Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/etats-unis-les-reserves-strategiques-de-petrole-tombent-a-leur-plus-bas-niveau-depuis-1982/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T07:38:26.737998+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "15e1e30a8dd2": {
+   "titre": "TechCabal Quotidien – Bâtisseurs, rassemblez-vous !",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/08/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-builders-assemble/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/08/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-builders-assemble/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-08T07:05:28+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "👨🏿‍🚀TechCabal Daily – Builders, assemble!"
+  },
+  "1b9fdf62a2e7": {
+   "titre": "Trump menace de retirer des troupes américaines à travers le monde et de suspendre l'aide étrangère en cas de paralysie budgétaire",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20888500-trump-menace-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T07:38:26.737998+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "319d1a5d0512": {
+   "titre": "Les États africains doivent cesser de confondre dette locale et dette sûre",
+   "source": "AGENCE ECOFIN",
+   "url": "https://www.agenceecofin.com/edito/0612-144126-les-etats-africains-doivent-cesser-de-confondre-dette-locale-et-dette-sure",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T16:18:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3a85be2148a1": {
+   "titre": "Corée: cyberattaque contre une application de paiement, 5,7 millions d'utilisateurs touchés",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20888583-corée-cyberattaque",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T07:38:26.737998+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4893f9449ba8": {
+   "titre": "Loi de finances 2027 : une commission paritaire chargée de trancher les différends entre les deux chambres",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/07/loi-de-finances-2027-une-commission-paritaire-chargee-de-trancher-les-differends-entre-les-deux-chambres/1432666/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T19:07:16+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "499d1db90332": {
+   "titre": "Bourse de Tunis: Le tunindex clôture la séance dans le rouge",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/bourse-de-tunis-le-tunindex-cloture-la-seance-dans-le-rouge-7/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T18:58:45+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4d471f26ce8b": {
+   "titre": "18 Actualités Taux de change du dinar tunisien : Cours des principales devises Il y a 29 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/taux-de-change-du-dinar-tunisien-cours-des-principales-devises-10/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T07:38:26.737998+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4e695dfa84b2": {
+   "titre": "PLF 2027 : la commission paritaire examine les points de divergence entre l'ARP et le CNRD",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20887273-plf-2027-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T20:39:12.363151+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "58fbf74c2c73": {
+   "titre": "119 Economie Bourse de Tunis : un marché qui s’enrichit plus vite qu’il ne s’échange Il y a 10 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bourse-de-tunis-un-marche-qui-senrichit-plus-vite-quil-ne-sechange/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T07:38:26.737998+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "61e1f15777c2": {
+   "titre": "Côte d'Ivoire : deux projets de loi budgétaires adoptés en commission par le Sénat",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20888572-côte-d-ivoire",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T07:38:26.737998+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "66c41fae31e2": {
+   "titre": "L'identifiant d'entité juridique (LEI) en 2026 : la réglementation devance l'adoption",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/blogposting/33689/the-lei-in-2026-regulation-moves-ahead-of-adoption",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T21:49:20+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "The LEI in 2026: regulation moves ahead of adoption"
+  },
+  "72189abf2d8c": {
+   "titre": "Afrique économie - La production automobile du Maroc est-elle menacée par les voitures chinoises?",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261207-la-production-automobile-du-maroc-est-elle-menac%C3%A9e-par-les-voitures-chinoises",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "76b41aefa95d": {
+   "titre": "PLF 2027 : la commission paritaire met l’accent sur l’intérêt national pour surmonter les...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20887531-plf-2027-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T20:39:12.363151+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7bd53ddd84d9": {
+   "titre": "Tunisie-Chine : vers un renforcement des investissements et des partenariats dans les...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20887832-tunisie-chine",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T07:38:26.737998+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "800c66698277": {
+   "titre": "Tunisie – PLF 2027 | Un Etat au service du peuple ou un peuple au service d’un Etat ?",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/08/tunisie-plf-2027-un-etat-au-service-du-peuple-ou-un-peuple-au-service-dun-etat/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T08:04:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "828f6fd4f104": {
+   "titre": "22 Actualités Blanchiment d’argent : l’UE retire l’Algérie et quatre autres pays de sa liste à haut... Il y a 35 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/blanchiment-dargent-lue-retire-lalgerie-et-quatre-autres-pays-de-sa-liste-a-haut-risque/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T07:38:26.737998+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8b75c1fd8ce9": {
+   "titre": "47 Actualités Le dollar rebondit à l’approche de la décision de la Fed sur les taux d’intérêt Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/le-dollar-rebondit-a-lapproche-de-la-decision-de-la-fed-sur-les-taux-dinteret/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T07:38:26.737998+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8cdaa8534a3e": {
+   "titre": "L’UBCI et BNP Paribas renforcent leur coopération à travers un Partenariat commercial",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/lubci-et-bnp-paribas-renforcent-leur-cooperation-a-travers-un-partenariat-commercial_66196",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T07:27:22+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9728fe5e8ee4": {
+   "titre": "Perspectives bancaires mondiales 2027 - Eurasie centrale émergente, Moyen-Orient et Afrique : résilience face aux risques persistants",
+   "source": "S&P Global",
+   "url": "https://www.spglobal.com/ratings/en/regulatory/article/global-banking-outlook-2027-emerging-central-eurasia-middle-east-and-africa-resilience-amid-persistent-risks-s101712446",
+   "url_traduite": "https://www-spglobal-com.translate.goog/ratings/en/regulatory/article/global-banking-outlook-2027-emerging-central-eurasia-middle-east-and-africa-resilience-amid-persistent-risks-s101712446?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-07T17:52:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Global Banking Outlook 2027 - Emerging Central Eurasia, Middle East, And Africa: Resilience Amid Persistent Risks"
+  },
+  "9d1ab88a7573": {
+   "titre": "La plateforme d'investissement émiratie Sarwa lève 40 millions de dollars",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48867/uae-investment-platform-sarwa-raises-40m",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T01:01:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "UAE investment platform Sarwa raises $40m"
+  },
+  "9ec3221ac0e2": {
+   "titre": "Investissements, commerce, technologie: que prépare la Chine pour renforcer sa coopération avec la Tunisie ?",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/07/investissements-commerce-technologie-que-prepare-la-chine-pour-renforcer-sa-cooperation-avec-la-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T18:31:41+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a25973408efc": {
+   "titre": "Octobre Rose : Ooredoo Tunisie concrétise son engagement solidaire avec un don de 10.000 dinars à l’ATAMCS",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/07/octobre-rose-ooredoo-tunisie-concretise-son-engagement-solidaire-avec-un-don-de-10-000-dinars-a-latamcs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T22:44:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a49a5481918d": {
+   "titre": "« Une intervention de la Banque centrale européenne ne se justifie pas en cas d’absence de plan budgétaire solide en France », estime Philip Lane, chef économiste de la BCE",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/08/une-intervention-de-la-banque-centrale-europeenne-ne-se-justifie-pas-en-cas-d-absence-de-plan-budgetaire-solide-en-france-estime-philip-lane-chef-economiste-de-la-bce_6819427_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T06:30:33+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "b876f0d1e4c5": {
+   "titre": "PLF 2027 : la commission paritaire met l’accent sur l’intérêt national pour surmonter les...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20887531-plf-2027-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T20:39:12.363151+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bd857e81b3e5": {
+   "titre": "L'inflation fait du surplace en novembre à 5,6 %",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/l-inflation-fait-du-surplace-en-novembre-a-5-6-_66194",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T21:20:18+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c72f35b56aa6": {
+   "titre": "Taxer les riches les fait-il vraiment fuir à l’étranger ?",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/08/taxer-les-riches-les-fait-il-vraiment-fuir-a-l-etranger_6819424_4355770.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T06:30:22+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "d22323fed126": {
+   "titre": "129 Actualités La Tunisie mise sur l’expertise chinoise pour accélérer son développement et attirer de nouveaux investissements",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/la-tunisie-mise-sur-lexpertise-chinoise-pour-accelerer-son-developpement-et-attirer-de-nouveaux-investissements/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T07:38:26.737998+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e2abf66788e6": {
+   "titre": "À Djibouti, entre forte croissance et poids de la dette, l’équation est délicate",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1857823/economie-entreprises/a-djibouti-entre-forte-croissance-et-poids-de-la-dette-lequation-est-delicate/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T08:30:00+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "eca78b06bdbd": {
+   "titre": "« Une coupure temporaire d’Internet pourrait devoir être envisagée si trop de systèmes essentiels étaient déclarés vulnérables »",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/08/une-coupure-temporaire-d-internet-pourrait-devoir-etre-envisagee-si-trop-de-systemes-essentiels-etaient-declares-vulnerables_6819431_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T07:00:03+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "f8e94c0baaf5": {
+   "titre": "16 Actualités Économie verte, tourisme et IA au menu des échanges tuniso-chinois Il y a 7 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/economie-verte-tourisme-et-ia-au-menu-des-echanges-tuniso-chinois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T07:38:26.737998+00:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
