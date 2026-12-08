@@ -320,3 +320,5 @@
 {"t": "2026-12-07T21:40:16.050779+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
 {"t": "2026-12-07T21:41:33.827564+01:00", "niveau": "info", "code": "collecte_terminee", "message": "54 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2112", "rejetes": "17", "resolutions": "19", "resolutions_echec": "0"}}
 {"t": "2026-12-07T21:51:33.817255+01:00", "niveau": "info", "code": "sante_controle", "message": "14 anomalie(s)", "ctx": {"editions": "12", "alertes": "20"}}
+{"t": "2026-12-08T08:39:12.658660+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-08T08:41:35.094203+01:00", "niveau": "info", "code": "collecte_terminee", "message": "83 nouveau(x), 1 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2110", "rejetes": "11", "resolutions": "29", "resolutions_echec": "0"}}
