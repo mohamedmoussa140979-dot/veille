@@ -1,0 +1,1141 @@
+{
+ "version": 1,
+ "id": "2026-12-08-soir",
+ "date": "2026-12-08",
+ "edition": "soir",
+ "genere_le": "2026-12-08T19:14:17+01:00",
+ "modele": "gemini-3.5-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19672.14,
+   "variation_pct": -0.15,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-07"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3544,
+   "variation_pct": 0.11,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-04"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 89.96,
+   "variation_pct": 0.08,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-08"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Le projet de loi de finances 2027 en Tunisie fait l'objet de négociations au sein d'une commission paritaire pour résoudre neuf points de désaccord entre l'ARP et le CNRD.",
+   "articles": [
+    "d79d6239784e",
+    "0797079c9402",
+    "49a8ecef5ec1",
+    "102c51e5d409",
+    "dc7ebc35932a",
+    "d7a67504e8d6",
+    "7937ab9e2a94",
+    "2bead9f282ce",
+    "5b9948984b2c"
+   ]
+  },
+  {
+   "texte": "Le secteur tunisien des assurances a affiché une hausse de 11,07 % de son chiffre d'affaires en 2025 et une progression de 26,67 % de ses bénéfices.",
+   "articles": [
+    "d2167f60f793",
+    "88f772cd3e78",
+    "b5f4fa8e2731",
+    "0016968b104b",
+    "2bf4af0982a1",
+    "9dd0ae206dcb"
+   ]
+  },
+  {
+   "texte": "L'IATA anticipe une baisse de 36 % des bénéfices des compagnies aériennes mondiales en 2027, pénalisées par le coût du kérosène malgré la hausse du trafic.",
+   "articles": [
+    "8d883b8201fc",
+    "8dd25d76f7bf",
+    "141422ed1ea1",
+    "a30b8ef4e5d2",
+    "27bd4dafaf0c",
+    "d32f2e8b09fc",
+    "3a5bc17dbe81"
+   ]
+  },
+  {
+   "texte": "Les prix des véhicules retenus dans le programme tunisien « Une voiture pour chaque famille » devraient baisser de 5 000 à 10 000 dinars.",
+   "articles": [
+    "60cca76bd306",
+    "f5a5d15a5a40",
+    "7e599838b004"
+   ]
+  },
+  {
+   "texte": "Sur le marché de la microfinance et de la banque, Taysir prépare son introduction à la Bourse de Tunis tandis que Coris Bank Bénin a clôturé son OPV sur la BRVM en 77 minutes.",
+   "articles": [
+    "168b1bf202b2",
+    "ecb570bc0c6a",
+    "bef2c7e00f06",
+    "c4a1961b5002"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Divergences entre l'ARP et le CNRD sur le projet de loi de finances 2027",
+     "texte": "La commission paritaire réunit les membres des deux chambres législatives pour trouver un compromis sur neuf points de désaccord du PLF 2027. Les discussions portent notamment sur les incitations fiscales du photovoltaïque et le barème d'attribution des bourses universitaires.",
+     "articles": [
+      "d79d6239784e",
+      "0797079c9402",
+      "49a8ecef5ec1",
+      "102c51e5d409",
+      "dc7ebc35932a",
+      "d7a67504e8d6",
+      "7937ab9e2a94",
+      "2bead9f282ce",
+      "5b9948984b2c"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Croissance de 11,07 % et forte hausse des bénéfices de l'assurance en 2025",
+     "texte": "Le marché tunisien des assurances a atteint un chiffre d'affaires global de 4,24 milliards de dinars en 2025. La Fédération tunisienne des sociétés d'assurances fait également état d'une augmentation de 26,67 % des bénéfices du secteur.",
+     "articles": [
+      "d2167f60f793",
+      "88f772cd3e78",
+      "b5f4fa8e2731",
+      "0016968b104b",
+      "2bf4af0982a1",
+      "9dd0ae206dcb"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Organisation du forum Destination Canada Mobilité en Tunisie",
+     "texte": "L'ambassade du Canada en Tunisie organise les 10 et 11 décembre le forum « Destination Canada Mobilité ». L'événement a pour objectif d'informer sur les opportunités d'emploi et de promouvoir les investissements canadiens en Tunisie.",
+     "articles": [
+      "ee033aed0e22",
+      "46f45da883a6",
+      "1b6805a34543"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Baisse des prix prévue pour le dispositif « Une voiture pour chaque famille »",
+     "texte": "La Chambre nationale des concessionnaires automobiles indique que les prix des véhicules du programme « Une voiture pour chaque famille » diminueront de 5 000 à 10 000 dinars. L'avantage fiscal lié au PLF 2027 reste réservé aux achats effectués auprès des concessionnaires agréés.",
+     "articles": [
+      "60cca76bd306",
+      "f5a5d15a5a40",
+      "7e599838b004"
+     ],
+     "rubrique": "presse",
+     "impact_menage": "Une voiture pour chaque famille : baisse de 5 000 à 10 000 dinars sur les véhicules neufs éligibles."
+    },
+    {
+     "titre": "Prospection des entreprises tunisiennes du secteur énergétique en Libye",
+     "texte": "La Chambre de commerce et d'industrie de Sfax conduit la délégation tunisienne au Salon international du pétrole, de l'électricité et de l'énergie à Tripoli. La mission permet de promouvoir le savoir-faire national auprès des acteurs économiques libyens.",
+     "articles": [
+      "8b1a4f404e67",
+      "0f3f4b73b77b",
+      "12668f815818"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-07",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19672.14,
+      "variation_pct": -0.15,
+      "variation_annee_pct": 46.26,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15043.25,
+      "variation_pct": -0.03,
+      "variation_annee_pct": 55.57,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "sits",
+      "libelle": "SITS",
+      "valeur": 5.0,
+      "variation_pct": 45.35,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "atb",
+      "libelle": "ARAB TUNISIAN BANK",
+      "valeur": 3.49,
+      "variation_pct": 3.25,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.73,
+      "variation_pct": 2.82,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "sokna",
+      "libelle": "ESSOUKNA",
+      "valeur": 4.91,
+      "variation_pct": -4.47,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tinv",
+      "libelle": "TUNINVEST - SICAR",
+      "valeur": 43.0,
+      "variation_pct": -4.44,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tair",
+      "libelle": "TUNISAIR",
+      "valeur": 0.3,
+      "variation_pct": -3.23,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Taysir Microfinance prépare son entrée à la Bourse de Tunis",
+     "texte": "Taysir Microfinance a obtenu le visa du CMF pour son document de référence dans le cadre de sa future introduction en Bourse. Cette démarche intervient après une révision à la baisse de ses taux imposée par l'Autorité de contrôle de la microfinance.",
+     "articles": [
+      "168b1bf202b2",
+      "ecb570bc0c6a"
+     ]
+    },
+    {
+     "titre": "Le Tunindex entame la semaine en léger repli",
+     "texte": "La Bourse de Tunis a clôturé la séance en baisse de 0,15 % avec un Tunindex établi à 19 672,14 points. Le volume total des transactions s'est élevé à 7,7 millions de dinars, porté principalement par le titre SFBT.",
+     "articles": [
+      "8c676cf82e51",
+      "cb660a351cdd",
+      "e2399231f525",
+      "f5d0dfc99681",
+      "a443045cd3de"
+     ]
+    },
+    {
+     "titre": "Restructuration de l'actionnariat de contrôle chez City Cars",
+     "texte": "Un bloc représentant 4,7 % du capital de la société City Cars a fait l'objet d'une cession hors marché pour un montant de 15,4 millions de dinars. L'actionnaire principal repasse sous le seuil des deux tiers au profit d'un autre actionnaire du groupe.",
+     "articles": [
+      "9ec5475e9434",
+      "15822310701f",
+      "8ef6a7be2bd9"
+     ]
+    },
+    {
+     "titre": "Nomination d'un nouveau DGA chez Attijari Bank Tunisie",
+     "texte": "Slim Khanfir est nommé directeur général adjoint chargé de la Stratégie et de la Performance durable au sein d'Attijari Bank Tunisie. Il a rejoint l'établissement bancaire en 2009.",
+     "articles": [
+      "db6476362e28",
+      "b41f1b101785",
+      "640356e6def1"
+     ]
+    },
+    {
+     "titre": "Daewoong annonce son entrée sur le marché pharmaceutique tunisien",
+     "texte": "Le laboratoire sud-coréen Daewoong a planifié le lancement de la commercialisation de ses produits pharmaceutiques en Tunisie pour l'année 2027.",
+     "articles": [
+      "5704e796822f"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 89.96,
+      "unite": "USD le baril",
+      "variation_pct": 0.08,
+      "au": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.618,
+      "unite": "USD par MMBtu",
+      "variation_pct": 4.06,
+      "au": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3796.1,
+      "unite": "USD l'once",
+      "variation_pct": 0.3,
+      "au": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 578.5,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.22,
+      "au": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7249.26,
+      "unite": "points",
+      "variation_pct": 0.37,
+      "au": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6173.87,
+      "unite": "points",
+      "variation_pct": -0.23,
+      "au": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8310.46,
+      "unite": "points",
+      "variation_pct": -0.43,
+      "au": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.087,
+      "unite": "",
+      "variation_pct": -0.01,
+      "au": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3544,
+      "unite": "dinars",
+      "variation_pct": 0.11,
+      "au": "2026-12-04",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0769,
+      "unite": "dinars",
+      "variation_pct": 0.29,
+      "au": "2026-12-04",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "L'IATA prévoie une baisse de 36 % des bénéfices du secteur aérien mondial en 2027",
+     "texte": "Les profits cumulés des compagnies aériennes internationales devraient fléchir à 13,9 milliards de dollars en 2027. Selon l'IATA, cette compression des marges s'explique principalement par le renchérissement du prix du kérosène.",
+     "articles": [
+      "8d883b8201fc",
+      "8dd25d76f7bf",
+      "141422ed1ea1",
+      "a30b8ef4e5d2",
+      "27bd4dafaf0c",
+      "d32f2e8b09fc",
+      "3a5bc17dbe81"
+     ]
+    },
+    {
+     "titre": "Le pétrole Brent repasse en dessous de 90 dollars",
+     "texte": "Le cours du baril de Brent a perdu un dollar pour revenir sous la barre des 90 dollars. La prévision d'un retour à un excédent d'approvisionnement pèse sur les cours malgré les risques géopolitiques au Moyen-Orient.",
+     "articles": [
+      "6f2ac06ca760",
+      "c36c64d9bbcc"
+     ]
+    },
+    {
+     "titre": "Mise à jour des prix mondiaux de l'huile d'olive à l'origine",
+     "texte": "Les indicateurs de prix sur le marché international de l'huile d'olive à la production ont été publiés pour le début du mois de décembre 2026.",
+     "articles": [
+      "d0575532ca26"
+     ]
+    },
+    {
+     "titre": "Creusement du déficit commercial de la France à un niveau record",
+     "texte": "Les données de la balance commerciale française mettent en évidence un déficit au plus haut depuis deux ans.",
+     "articles": [
+      "ea24fb0f7499"
+     ]
+    },
+    {
+     "titre": "Rebond de la technologie à Wall Street avant les annonces de la Fed",
+     "texte": "Les indices boursiers américains ont ouvert en hausse soutenus par le secteur technologique. Les investisseurs restent prudents dans l'attente des décisions de politique monétaire de la Réserve fédérale.",
+     "articles": [
+      "0697431f7ef7"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Accélération des engagements économiques de la Turquie en Afrique",
+     "texte": "La Turquie intensifie ses partenariats économiques et commerciaux sur le continent africain, en ciblant notamment le Sahel, la Libye et la Corne de l'Afrique.",
+     "articles": [
+      "c9a8be3b9b23",
+      "fb85649bcde5"
+     ]
+    },
+    {
+     "titre": "Performances des exportateurs d'arachides en Afrique de l'Ouest",
+     "texte": "Une étude fait le point sur la structure des exportations d'arachides en recensant les quatre principaux pays leaders de la sous-région ouest-africaine.",
+     "articles": [
+      "5bfe97dacde8",
+      "54e7eba38760"
+     ]
+    },
+    {
+     "titre": "Souscription record pour l'OPV de Coris Bank Bénin sur la BRVM",
+     "texte": "L'offre publique de vente d'actions menée par Coris Bank Bénin s'est bouclée en 77 minutes. L'afflux d'ordres a entraîné un ralentissement temporaire sur la plateforme de la BRVM.",
+     "articles": [
+      "bef2c7e00f06",
+      "c4a1961b5002"
+     ]
+    },
+    {
+     "titre": "Le Gabon lève 21,6 milliards FCFA sur le marché financier régional",
+     "texte": "L'État gabonais a obtenu 21,6 milliards de francs CFA lors de sa dernière sortie obligataire, sur un objectif initial fixé à 55 milliards. Le gouvernement prépare de nouvelles interventions pour compléter son financement.",
+     "articles": [
+      "e88ae9d3462b",
+      "04c6f2c95eb1"
+     ]
+    },
+    {
+     "titre": "Partenariat entre l'Algérie et le Bénin dans le secteur électrique",
+     "texte": "Outre l'attribution de la construction d'une centrale de 40 MW, le Bénin collabore avec l'Algérie pour créer une unité industrielle de fabrication de compteurs électriques.",
+     "articles": [
+      "f859f34f2040",
+      "ca2f1ec2b0cf"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Lancement confirmé de huit réacteurs nucléaires EPR2 en France",
+     "texte": "La France valide la construction de huit nouveaux réacteurs nucléaires EPR2 confiée à EDF. Les installations seront réparties sur les sites de Chinon, Nogent-sur-Seine, du Blayais et de Creys-Malville.",
+     "articles": [
+      "8614b34a24ee",
+      "da456a25d389"
+     ]
+    },
+    {
+     "titre": "Prédominance du financement par la dette dans les startups d'Afrique francophone",
+     "texte": "En 2026, l'absence de méga-levées de capitaux supérieurs à 100 millions de dollars en Afrique francophone a poussé les créateurs d'entreprises à recourir davantage à l'endettement pour se financer.",
+     "articles": [
+      "bb034f28f431"
+     ]
+    },
+    {
+     "titre": "Levée de fonds de 60 millions de dollars pour la startup White Circle",
+     "texte": "La jeune pousse White Circle, spécialisée dans la sécurité liée à l'intelligence artificielle, a réalisé un tour de table de 60 millions de dollars, la valorisant à 500 millions de dollars.",
+     "articles": [
+      "dd9818214c07"
+     ]
+    },
+    {
+     "titre": "Accélération des opérations de croissance externe pour MTN et Vodacom",
+     "texte": "Au cours de l'année 2026, les deux géants africains des télécommunications MTN et Vodacom ont réorienté leur stratégie d'expansion vers le rachat d'actifs et d'opérateurs du secteur.",
+     "articles": [
+      "3e14e286f2f2"
+     ]
+    },
+    {
+     "titre": "Partenariat entre Fiserv et Walmart pour le paiement en temps réel",
+     "texte": "Fiserv a déployé une fonctionnalité Pay by Bank pour les enseignes Walmart, permettant aux clients d'effectuer leurs règlements en prélevant directement leur compte bancaire en temps réel.",
+     "articles": [
+      "c14852e3ef1d"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0016968b104b": {
+   "titre": "Marché tunisien des assurances : une croissance de 11,07 % en 2025 et des bénéfices en hausse de 26,67 %",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20888949-marché-tunisien-des",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T09:27:40.768657+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "04c6f2c95eb1": {
+   "titre": "Gabon : Après avoir échoué à mobiliser 17,5 milliards FCFA, Libreville repart à",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/gabon-apres-avoir-echoue-a-mobiliser-17-5-milliards-fcfa-libreville-repart-a-la-quete-de-55-milliards-fcfa-sur-le-marche-des-titres-publics_66094",
+   "url_traduite": null,
+   "publie_le": "2026-12-02T15:40:21+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0697431f7ef7": {
+   "titre": "Wall Street ouvre en légère hausse, rebond de la \"tech\" avant la Fed",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20890760-wall-street-ouvre",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T17:23:09.837730+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0797079c9402": {
+   "titre": "17 A la une PLF 2027 : la lecture de Maher Ketari met la révision des codes des changes et de l’investissement au premier plan (Déclaration) Il y a 16 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/plf-2027-la-lecture-de-maher-ketari-met-la-revision-des-codes-des-changes-et-de-linvestissement-au-premier-plan-declaration/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T15:21:11.807803+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0f3f4b73b77b": {
+   "titre": "Tunisie-Libye : La CCIS emmène les entreprises à la conquête du secteur énergétique",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-libye-la-ccis-emmene-les-entreprises-a-la-conquete-du-secteur-energetique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T11:13:49.891676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "102c51e5d409": {
+   "titre": "Bourses étudiantes : l’UGET dénonce le retrait d’une mesure du PLF 2027",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/08/578863/bourses-etudiantes-luget-denonce-le-retrait-dune-mesure-du-plf-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T11:13:49.891676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "12668f815818": {
+   "titre": "La Tunisie expose son savoir-faire au Salon de Tripoli",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-tunisie-expose-son-savoir-faire-au-salon-de-tripoli/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T08:56:12+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "141422ed1ea1": {
+   "titre": "Transport aérien : les profits mondiaux...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international/transport-aerien-les-profits-mondiaux-plongent-face-a-la-flambee-historique-du-carburant",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T15:21:11.807803+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "15822310701f": {
+   "titre": "City Cars : 15,4 MDT de restructuration entre actionnaires",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/city-cars-154-mdt-de-restructuration-entre-actionnaires/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T14:09:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "168b1bf202b2": {
+   "titre": "Taysir Microfinance obtient le visa du CMF pour s’introduire en Bourse",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/taysir-microfinance-obtient-le-visa-du-cmf-pour-sintroduire-en-bourse_66224",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T17:21:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1b6805a34543": {
+   "titre": "Destination Canada Forum Mobilité revient en Tunisie",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/destination-canada-forum-mobilite-revient-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T11:13:49.891676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "27bd4dafaf0c": {
+   "titre": "Transport aérien mondial : Les bénéfices des compagnies devraient chuter de 36 % en 2027 (IATA)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20889396-transport-aérien",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T13:35:38.919033+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2bead9f282ce": {
+   "titre": "PLF 2027 | A Carthage : le jour où le Sénat débattit des finances de la République",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/08/578246/plf-2027-a-carthage-le-jour-ou-le-senat-debattit-des-finances-de-la-republique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T09:27:40.768657+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2bf4af0982a1": {
+   "titre": "Marché tunisien des assurances : une croissance de 11,07 % en 2025 et des bénéfices en...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20888949-marché-tunisien-des",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T09:27:40.768657+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3a5bc17dbe81": {
+   "titre": "Les bénéfices des compagnies aériennes s'effondrent avec la flambée des prix du kérosène-IATA",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20889194-les-bénéfices-des",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T11:13:49.891676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3e14e286f2f2": {
+   "titre": "2026 : l'année où les deux géants africains des télécoms sont partis en emplettes",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/08/mtn-and-vodacom-reshaped-telecoms-in-2026/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/08/mtn-and-vodacom-reshaped-telecoms-in-2026/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-08T15:14:16+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "2026: The year Africa’s two telecoms giants went shopping"
+  },
+  "46f45da883a6": {
+   "titre": "Le Canada cherche à recruter des Tunisiens désireux d’y vivre et travailler",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-canada-cherche-a-recruter-des-tunisiens-desireux-dy-vivre-et-travailler/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T13:59:41+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "49a8ecef5ec1": {
+   "titre": "65 Actualités parlementaires Loi de finances 2027 : deux conseils face à neuf points de désaccord Il y a 4 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-deux-conseils-face-a-neuf-points-de-desaccord/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T13:35:38.919033+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "54e7eba38760": {
+   "titre": "Arachides : les 4 principaux pays exportateurs en Afrique de l’Ouest",
+   "source": "AGENCE ECOFIN",
+   "url": "https://www.agenceecofin.com/actualites-agro/0612-144122-arachides-les-4-principaux-pays-exportateurs-en-afrique-de-l-ouest",
+   "url_traduite": null,
+   "publie_le": "2026-12-06T03:33:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5704e796822f": {
+   "titre": "Le sud-coréen Daewoong commercialisera ses médicaments en Tunisie en 2027",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/le-sud-coreen-daewoong-commercialisera-ses-medicaments-en-tunisie-en-2027_66220",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T15:49:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5b9948984b2c": {
+   "titre": "Photovoltaïque : le Conseil des régions rejette l’avantage fiscal sur les panneaux solaires, jugé inéquitable",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/08/photovoltaique-le-conseil-des-regions-rejette-lavantage-fiscal-sur-les-panneaux-solaires-juge-inequitable/1432713/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T09:03:22+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5bfe97dacde8": {
+   "titre": "Quels pays africains exportent le plus d’arachides ?",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/08/quels-pays-africains-exportent-le-plus-darachides/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T09:27:40.768657+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "60cca76bd306": {
+   "titre": "Voiture familiale : Ibrahim Debache défend l’achat chez les concessionnaires et évoque un quota dédié",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/08/voiture-familiale-ibrahim-debache-defend-lachat-chez-les-concessionnaires-et-evoque-un-quota-dedie/1432799/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T14:57:45+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "640356e6def1": {
+   "titre": "Slim Khanfir nommé DGA Stratégie et Performance Durable d'Attijari bank",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/slim-khanfir-nomme-dga-strategie-et-performance-durable-d-attijari-bank_66197",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T08:23:32+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6f2ac06ca760": {
+   "titre": "Le pétrole chute de 1 dollar en raison de perspectives mitigées sur l’offre",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-petrole-chute-de-1-dollar-en-raison-de-perspectives-mitigees-sur-loffre/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T08:45:53+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7937ab9e2a94": {
+   "titre": "Bourses universitaires : deux organisations estudiantines contre le retrait d’une proposition d’élargissement des bénéficiaires",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/bourses-universitaires-deux-organisations-estudiantines-contre-le-retrait-dune-proposition-delargissement-des-beneficiaires/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T09:46:45+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7e599838b004": {
+   "titre": "« Une voiture pour chaque famille » : Une baisse des prix prévue!",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/une-voiture-pour-chaque-famille-une-baisse-des-prix-prevue/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T13:40:45+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8614b34a24ee": {
+   "titre": "Nucléaire : les sites choisis pour huit futurs chantiers d’EPR2 annoncés par Emmanuel Macron, coup d’accélérateur à la relance du secteur",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-les-sites-choisis-pour-huit-futurs-chantiers-d-epr2-annonces-par-emmanuel-macron-coup-d-accelerateur-a-la-relance-du-secteur_6819490_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T15:06:55+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "88f772cd3e78": {
+   "titre": "Assurances: une hausse de 26.67% des bénéfices",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/08/assurances-une-hausse-de-26-67-des-benefices/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T11:47:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8b1a4f404e67": {
+   "titre": "Énergie : les entreprises tunisiennes à la conquête du marché libyen",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/08/578859/energie-les-entreprises-tunisiennes-a-la-conquete-du-marche-libyen/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T11:13:49.891676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8c676cf82e51": {
+   "titre": "Bourse Tunis : nouvelle séance de baisse, SFBT en tête des échanges",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/08/578905/bourse-tunis-nouvelle-seance-de-baisse-sfbt-en-tete-des-echanges/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T17:23:09.837730+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8d883b8201fc": {
+   "titre": "Le lobby du transport aérien alerte sur la « grande compression des marges » en cours dans le secteur",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/08/le-lobby-du-transport-aerien-alerte-sur-la-grande-compression-des-marges-en-cours-dans-le-secteur_6819499_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T16:00:07+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "8dd25d76f7bf": {
+   "titre": "Compagnies aériennes : pourquoi les bénéfices devraient reculer de 36 % en 2027 ?",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/08/578890/compagnies-aeriennes-pourquoi-les-benefices-devraient-reculer-de-36-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T15:21:11.807803+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8ef6a7be2bd9": {
+   "titre": "City Cars : L'actionnaire de référence cède 4,7 % du capital et passe sous le seuil des deux tiers",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/city-cars-l-actionnaire-de-reference-cede-4-7-du-capital-et-passe-sous-le-seuil-des-deux-tiers_66209",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T09:40:19+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9dd0ae206dcb": {
+   "titre": "Marché tunisien des assurances : une croissance de 11,07 % en 2025 et des bénéfices en...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20888949-marché-tunisien-des",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T09:27:40.768657+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9ec5475e9434": {
+   "titre": "City Cars : L'actionnaire de référe...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-fusions-acquisitions/city-cars-l-actionnaire-de-reference-descend-sous-les-deux-tiers-dans-le-capital",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T17:23:09.837730+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a30b8ef4e5d2": {
+   "titre": "Transport aérien mondial : Une chute des bénéfices de 36% prévue en 2027",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/08/transport-aerien-mondial-une-chute-des-benefices-de-36-prevue-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T14:36:03+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a443045cd3de": {
+   "titre": "La SFBT quasiment inchangée et l’UBCI à l’équilibre",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-sfbt-quasiment-inchangee-et-lubci-a-lequilibre/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T08:41:14+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b41f1b101785": {
+   "titre": "Slim Khanfir nommé DGA stratégie et performance durable d’Attijari bank Tunisie",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/08/slim-khanfir-nomme-dga-strategie-et-performance-durable-dattijari-bank-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T11:13:49.891676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b5f4fa8e2731": {
+   "titre": "Marché tunisien des assurances : une croissance de 11,07 % en 2025 et des bénéfices en hausse de 26,67 %",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/marche-tunisien-des-assurances-une-croissance-de-1107-en-2025-et-des-benefices-en-hausse-de-2667/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T10:20:41+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bb034f28f431": {
+   "titre": "En 2026, les startups francophones se sont tournées vers la dette alors que les plus gros chèques d'Afrique allaient ailleurs",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/08/african-startup-funding-2026-francophone-africa/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/08/african-startup-funding-2026-francophone-africa/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-08T17:45:50+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "In 2026, Francophone startups turned to debt as Africa’s biggest cheques went elsewhere"
+  },
+  "bef2c7e00f06": {
+   "titre": "BRVM : L'OPV de Coris Bank Bénin freine la dynamique de reprise du marché",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/brvm-l-opv-de-coris-bank-benin-freine-la-dynamique-de-reprise-du-marche_66188",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T16:14:39+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c14852e3ef1d": {
+   "titre": "Fiserv lance le paiement par compte bancaire Pay by Bank pour Walmart",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111891/fiserv-launches-pay-by-bank-for-walmart",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T15:04:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Fiserv launches Pay by Bank for Walmart"
+  },
+  "c36c64d9bbcc": {
+   "titre": "Le Brent repasse sous les 90 dollars malgré les tensions dans le Golfe",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/le-brent-repasse-sous-les-90-dollars-malgre-les-tensions-dans-le-golfe_66198",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T08:04:32+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c4a1961b5002": {
+   "titre": "Coris Bank Bénin pulvérise les délais de souscription, son OPV bouclée en seulement 77 minutes",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/coris-bank-benin-pulverise-les-delais-de-souscription-son-opv-bouclee-en-seulement-77-minutes_66172",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T10:36:50+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c9a8be3b9b23": {
+   "titre": "La Turquie à l’heure de l’Afrique",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/dossiers/la-turquie-a-lheure-de-lafrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T14:48:09+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "ca2f1ec2b0cf": {
+   "titre": "Électricité : Le Bénin confie à l’Algérie la construction d’une centrale de 40 MW",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/electricite-le-benin-confie-a-lalgerie-la-construction-dune-centrale-de-40-mw_66168",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T09:07:49+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cb660a351cdd": {
+   "titre": "Le TUNINDEX clôture la séance en baisse de 0,32 %",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20890777-le-tunindex-clôture",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T17:23:09.837730+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d0575532ca26": {
+   "titre": "32 Actualités Cours mondial de l’huile d’olive à l’origine au 6 décembre 2026 Il y a 38 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/cours-mondial-de-lhuile-dolive-a-lorigine-au-6-decembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T17:23:09.837730+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d2167f60f793": {
+   "titre": "Marché tunisien des assurances : 4,24 milliards de dinars en 2025",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/08/578881/marche-tunisien-des-assurances-424-milliards-de-dinars-en-2025/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T13:35:38.919033+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d32f2e8b09fc": {
+   "titre": "Transport aérien mondial : Les bénéfices des compagnies devraient chuter de 36 % en 2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/transport-aerien-mondial-les-benefices-des-compagnies-devraient-chuter-de-36-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T12:34:45+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d79d6239784e": {
+   "titre": "PLF 2027 : ARP et Conseil des régions tentent de rapprocher leurs positions, l’Isie au cœur des débats",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/08/plf-2027-arp-et-conseil-des-regions-tentent-de-rapprocher-leurs-positions-lisie-au-coeur-des-debats/1432834/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T16:10:09+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d7a67504e8d6": {
+   "titre": "La commission paritaire met l’accent sur l’intérêt national pour surmonter les divergences",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-commission-paritaire-met-laccent-sur-linteret-national-pour-surmonter-les-divergences/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T09:48:10+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "da456a25d389": {
+   "titre": "Emmanuel Macron veut faire du nucléaire l'un des grands héritages de sa présidence",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261208-emmanuel-macron-veut-faire-du-nucl%C3%A9aire-l-un-des-grands-h%C3%A9ritages-de-sa-pr%C3%A9sidence",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T10:46:18+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "db6476362e28": {
+   "titre": "Attijari Bank Tunisie : Slim Khanfir nommé DGA chargé de la Stratégie et de la Performance durable",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/08/attijari-bank-tunisie-slim-khanfir-nomme-dga-charge-de-la-strategie-et-de-la-performance-durable/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T12:04:19+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dc7ebc35932a": {
+   "titre": "PLF 2027 en Tunisie : l’ARP et le CNRD examinent leurs points de divergence",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/08/578852/plf-2027-en-tunisie-larp-et-le-cnrd-examinent-leurs-points-de-divergence/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T11:13:49.891676+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dd9818214c07": {
+   "titre": "La startup de sécurité de l'IA White Circle lève 60 millions de dollars pour une valorisation de 500 millions de dollars",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-08T16:36:40+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "AI safety startup White Circle raises $60m at $500m valuation"
+  },
+  "e2399231f525": {
+   "titre": "Bourse de Tunis : Le Tunindex subit un n...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-le-tunindex-subit-un-nouveau-repli-de-032",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T17:23:09.837730+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e88ae9d3462b": {
+   "titre": "Gabon : Seulement 21,6 milliards FCFA levés sur 55 milliards recherchés, les inv",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/gabon-seulement-21-6-milliards-fcfa-leves-sur-55-milliards-recherches-les-investisseurs-boudent-les-titres-publics-gabonais_66178",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T12:31:57+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ea24fb0f7499": {
+   "titre": "72 Actualités France : le déficit commercial atteint son plus haut niveau en deux ans Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/france-le-deficit-commercial-atteint-son-plus-haut-niveau-en-deux-ans/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T17:23:09.837730+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ecb570bc0c6a": {
+   "titre": "Taysir : Une Horchani en retrait et un rendement bridé",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/taysir-horchani-en-retrait-un-rendement-bride/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T14:05:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ee033aed0e22": {
+   "titre": "Bilaudo: Le défi actuel consiste à encourager les entreprises canadiennes à investir en Tunisie",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/bilaudo-le-defi-actuel-consiste-a-encourager-les-entreprises-canadiennes-a-investir-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T16:32:28+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f5a5d15a5a40": {
+   "titre": "Voiture pour chaque famille : une baisse des prix qui oscille entre 5 000 et 10 000 dinars",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/08/voiture-pour-chaque-famille-une-baisse-des-prix-qui-oscille-entre-5-000-et-10-000-dinars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T14:38:01+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f5d0dfc99681": {
+   "titre": "Bourse de Tunis : le marché clôture en baisse à 19 672 points",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/07/578845/bourse-de-tunis-le-marche-cloture-en-baisse-a-19-672-points/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T09:27:40.768657+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f859f34f2040": {
+   "titre": "Bénin : en plus d’une centrale électrique de 40 MW, l’Algérie prépare une usine de compteurs",
+   "source": "AGENCE ECOFIN",
+   "url": "https://www.agenceecofin.com/actualites-industries/0712-144152-benin-en-plus-d-une-centrale-electrique-de-40-mw-l-algerie-prepare-une-usine-de-compteurs",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T10:54:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fb85649bcde5": {
+   "titre": "Libye, Sahel, Corne de l’Afrique… L’accélération africaine de la Turquie",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1858352/politique/libye-sahel-corne-de-lafrique-lacceleration-africaine-de-la-turquie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T08:53:53+01:00",
+   "langue": "fr",
+   "payant": true
+  }
+ }
+}
