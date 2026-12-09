@@ -383,3 +383,6 @@
 {"t": "2026-12-08T21:19:50.950672+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
 {"t": "2026-12-08T21:21:08.583950+01:00", "niveau": "info", "code": "collecte_terminee", "message": "69 nouveau(x), 1 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2113", "rejetes": "6", "resolutions": "12", "resolutions_echec": "0"}}
 {"t": "2026-12-08T21:50:16.586800+01:00", "niveau": "info", "code": "sante_controle", "message": "14 anomalie(s)", "ctx": {"editions": "12", "alertes": "22"}}
+{"t": "2026-12-09T09:08:01.149720+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-09T09:09:12.012332+01:00", "niveau": "avertissement", "code": "gnews_resolution_echec", "message": "page d'article inexploitable (HTTP 429)", "ctx": {"lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU0QwaDhJUmx6VVZPd2VCQ2pxYWh"}}
+{"t": "2026-12-09T09:10:46.738216+01:00", "niveau": "info", "code": "collecte_terminee", "message": "108 nouveau(x), 1 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2106", "rejetes": "23", "resolutions": "41", "resolutions_echec": "1"}}
