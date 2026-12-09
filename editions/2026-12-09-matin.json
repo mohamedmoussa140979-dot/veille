@@ -1,0 +1,819 @@
+{
+ "version": 1,
+ "id": "2026-12-09-matin",
+ "date": "2026-12-09",
+ "edition": "matin",
+ "genere_le": "2026-12-09T09:35:27+01:00",
+ "modele": "gemini-3.7-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19672.14,
+   "variation_pct": -0.15,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-07"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3557,
+   "variation_pct": 0.04,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-07"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 88.78,
+   "variation_pct": 0.5,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-09"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La Tunisie poursuit le remboursement intégral de sa dette extérieure grâce aux ressources internes, dans un contexte de tensions budgétaires et de désaccords parlementaires sur les mesures fiscales.",
+   "articles": [
+    "a41fdc1bb548",
+    "991ea9aac516",
+    "493039978ddc",
+    "f486c73cd619",
+    "6dad74203ea8",
+    "b33fc6040971",
+    "9203ff776162"
+   ]
+  },
+  {
+   "texte": "Le marché financier tunisien s'élargit avec le visa accordé à Taysir Microfinance pour son introduction en Bourse, tandis que le Tunindex cède 0,32 % dans un marché attentiste.",
+   "articles": [
+    "01ef28f38f2c",
+    "cd7d665a6bf9",
+    "156ddf1d5d90",
+    "91d90319a70e",
+    "37672b5a819a",
+    "4f4c41440caf",
+    "75cb15a49129"
+   ]
+  },
+  {
+   "texte": "Aux États-Unis, le spectre d'une paralysie budgétaire ressurgit au Congrès alors que les poursuites judiciaires s'intensifient autour de circuits clandestins de puces Nvidia vers la Chine.",
+   "articles": [
+    "05da5006c5da",
+    "253de3a7c001",
+    "0c1c3480a83b"
+   ]
+  },
+  {
+   "texte": "En Afrique de l'Ouest, l'agence Fitch maintient la notation souveraine de la Côte d'Ivoire à « BB » avec perspective stable, tandis que la BRVM affiche une dynamique positive tirée par ses grandes capitalisations.",
+   "articles": [
+    "dfaac1c4baf0",
+    "68bebbcf0257",
+    "47ee3dda7714",
+    "94583a440009"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Remboursement de la dette extérieure tunisienne",
+     "texte": "La Tunisie a continué d'honorer régulièrement les échéances de sa dette extérieure ces dernières années sans recourir à un programme du FMI. Ce service a été assuré par la mobilisation accrue des ressources intérieures de l'État.",
+     "articles": [
+      "a41fdc1bb548",
+      "f486c73cd619",
+      "b33fc6040971",
+      "9203ff776162"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Discussions autour du projet de loi de finances",
+     "texte": "Des divergences apparaissent entre l'ARP et le Conseil national des régions et des districts lors de l'examen budgétaire. Les désaccords portent notamment sur l'octroi d'avantages fiscaux pour le secteur solaire.",
+     "articles": [
+      "991ea9aac516",
+      "6dad74203ea8"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Débat sur la trajectoire macroéconomique tunisienne",
+     "texte": "Les récentes prévisions du FMI suscitent des inquiétudes quant au ralentissement de la croissance, aux pressions inflationnistes et à un ratio de dette publique approchant 91 % du PIB.",
+     "articles": [
+      "493039978ddc"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Achats d'huile d'olive par l'Office national de l'huile",
+     "texte": "L'ONH a engagé des opérations d'approvisionnement direct en huile d'olive auprès des petits exploitants agricoles.",
+     "articles": [
+      "f28aee3ff51a"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Marché des changes du dinar tunisien",
+     "texte": "Mise à jour des cours de référence de la monnaie nationale face aux principales devises étrangères sur le marché interbancaire.",
+     "articles": [
+      "24180f0d64d0"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-07",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19672.14,
+      "variation_pct": -0.15,
+      "variation_annee_pct": 46.26,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15043.25,
+      "variation_pct": -0.03,
+      "variation_annee_pct": 55.57,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "sits",
+      "libelle": "SITS",
+      "valeur": 5.0,
+      "variation_pct": 45.35,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "atb",
+      "libelle": "ARAB TUNISIAN BANK",
+      "valeur": 3.49,
+      "variation_pct": 3.25,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.73,
+      "variation_pct": 2.82,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "sokna",
+      "libelle": "ESSOUKNA",
+      "valeur": 4.91,
+      "variation_pct": -4.47,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tinv",
+      "libelle": "TUNINVEST - SICAR",
+      "valeur": 43.0,
+      "variation_pct": -4.44,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tair",
+      "libelle": "TUNISAIR",
+      "valeur": 0.3,
+      "variation_pct": -3.23,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Visa du CMF pour l'introduction en Bourse de Taysir Microfinance",
+     "texte": "Le Conseil du Marché Financier a approuvé le prospectus d'admission de Taysir Microfinance sur le marché principal de la BVMT. L'opération s'articule autour d'une offre à prix ouvert et d'un placement global.",
+     "articles": [
+      "01ef28f38f2c",
+      "156ddf1d5d90",
+      "91d90319a70e",
+      "75cb15a49129"
+     ]
+    },
+    {
+     "titre": "Repli du Tunindex dans un marché attentiste",
+     "texte": "L'indice boursier a reculé de 0,32 % à 19 609,49 points pour un volume d'échanges de 7,3 millions de dinars. Les valeurs bancaires et le titre SFBT ont pesé sur la séance en amont des publications trimestrielles.",
+     "articles": [
+      "cd7d665a6bf9",
+      "37672b5a819a",
+      "4f4c41440caf"
+     ]
+    },
+    {
+     "titre": "Lancement de la plateforme Kridi’Bclic par BTK Bank",
+     "texte": "BTK Bank a déployé une nouvelle interface digitale consacrée à la souscription de crédits pour fluidifier les démarches des emprunteurs.",
+     "articles": [
+      "400de0e28a86"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 88.78,
+      "unite": "USD le baril",
+      "variation_pct": 0.5,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.588,
+      "unite": "USD par MMBtu",
+      "variation_pct": -0.53,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3788.1,
+      "unite": "USD l'once",
+      "variation_pct": -0.24,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 578.5,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.22,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7257.08,
+      "unite": "points",
+      "variation_pct": 0.48,
+      "au": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6196.3,
+      "unite": "points",
+      "variation_pct": 0.36,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8357.3,
+      "unite": "points",
+      "variation_pct": 0.56,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0866,
+      "unite": "",
+      "variation_pct": -0.01,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3557,
+      "unite": "dinars",
+      "variation_pct": 0.04,
+      "au": "2026-12-07",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0713,
+      "unite": "dinars",
+      "variation_pct": -0.18,
+      "au": "2026-12-07",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Poursuites aux États-Unis sur des exportations détournées de puces",
+     "texte": "La justice américaine a inculpé un intermédiaire lié au réseau Megaspeed pour contournement des restrictions sur l'envoi de composants avancés vers la Chine. Les autorités précisent que le fabricant Nvidia lui-même n'est pas mis en cause.",
+     "articles": [
+      "253de3a7c001",
+      "0c1c3480a83b"
+     ]
+    },
+    {
+     "titre": "Menace de paralysie budgétaire aux États-Unis",
+     "texte": "Faute d'accord parlementaire de dernière minute, les administrations fédérales risquent un arrêt de leurs financements. Républicains et démocrates négocient sous pression avant la date butoir.",
+     "articles": [
+      "05da5006c5da"
+     ]
+    },
+    {
+     "titre": "Résilience attendue des banques d'Europe centrale, du Moyen-Orient et d'Afrique",
+     "texte": "Selon une analyse de S&P Global Ratings, le secteur bancaire des marchés émergents de la zone CEMEA devrait maintenir sa solidité en 2027.",
+     "articles": [
+      "1db3ec9c418f"
+     ]
+    },
+    {
+     "titre": "Prévisions de la CNUCED sur le commerce mondial",
+     "texte": "L'organisation onusienne table sur un volume d'échanges internationaux atteignant 41 000 milliards de dollars à l'horizon 2026.",
+     "articles": [
+      "c9643d13320e"
+     ]
+    },
+    {
+     "titre": "Recul marqué des exportations allemandes",
+     "texte": "Les livraisons de marchandises d'Allemagne à l'international ont enregistré une contraction plus importante qu'anticipé au mois d'octobre.",
+     "articles": [
+      "8d78f19ee66d"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Maintien de la note souveraine de la Côte d'Ivoire par Fitch",
+     "texte": "L'agence Fitch Ratings a renouvelé la note de crédit ivoirienne à « BB » avec perspective stable, validant la solidité du cadre macroéconomique du pays.",
+     "articles": [
+      "47ee3dda7714"
+     ]
+    },
+    {
+     "titre": "Orientation haussière à la BRVM",
+     "texte": "Le marché financier régional ouest-africain progresse, soutenu successivement par les performances de Solibra, Coris Bank BF et Sonatel.",
+     "articles": [
+      "dfaac1c4baf0",
+      "68bebbcf0257",
+      "94583a440009"
+     ]
+    },
+    {
+     "titre": "Approvisionnement gazier du Maroc",
+     "texte": "Analyse des alternatives d'approvisionnement et de la recomposition de la stratégie énergétique marocaine après l'arrêt des flux gaziers algériens.",
+     "articles": [
+      "9789de821ac2"
+     ]
+    },
+    {
+     "titre": "Échéances de remboursement de la République du Congo",
+     "texte": "Brazzaville doit honorer un service de la dette de 617 milliards de francs CFA pour finaliser le bouclage de son programme financier.",
+     "articles": [
+      "56b6cf57b6e7"
+     ]
+    },
+    {
+     "titre": "Marché de la sécurité privée dans les métropoles africaines",
+     "texte": "Panorama économique des acteurs et entreprises dominant l'industrie de la protection et du gardiennage privé à Lagos, Johannesburg et Kinshasa.",
+     "articles": [
+      "34781cd681f7"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Innovations dans les paiements transfrontaliers et par agents d'IA",
+     "texte": "Clea s'enregistre au Canada comme entreprise de services monétaires pour déployer ses paiements internationaux. Parallèlement, Self Labs dévoile une solution autorisant les agents d'intelligence artificielle à exécuter des transactions par carte.",
+     "articles": [
+      "e3a318ab0d54",
+      "f374833847b9"
+     ]
+    },
+    {
+     "titre": "Actualité de l'écosystème tech africain",
+     "texte": "L'Afrique du Sud relance le débat sur la contribution des grandes plateformes au financement des réseaux télécoms, sur fond de mouvements capitalistiques et de gouvernance dans les startups du continent.",
+     "articles": [
+      "380af55a9451"
+     ]
+    },
+    {
+     "titre": "Capital-risque : investissements dans les nouveaux matériaux",
+     "texte": "Les investisseurs européens mettent en avant une sélection de jeunes pousses spécialisées dans le développement de matériaux innovants.",
+     "articles": [
+      "c0ed3b641101"
+     ]
+    },
+    {
+     "titre": "Consortium sur la cryptographie post-quantique pour la blockchain",
+     "texte": "Le réseau de paiement Tempo, soutenu par Stripe, réunit des acteurs comme Coinbase et BitGo pour anticiper les risques de rupture cryptographique liés à l'informatique quantique et à l'IA.",
+     "articles": [
+      "4bc115a0d65e"
+     ]
+    },
+    {
+     "titre": "Intégration d'agents d'IA conformes dans la messagerie client",
+     "texte": "La plateforme LeapXpert 4.0 autorise les institutions à déployer des agents conversationnels automatisés et encadrés sur WhatsApp et SMS pour leurs relations d'affaires.",
+     "articles": [
+      "2260608b14a1"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "01ef28f38f2c": {
+   "titre": "Taysir Microfinance obtient le visa du CMF pour s’introduire en Bourse",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/taysir-microfinance-obtient-le-visa-du-cmf-pour-sintroduire-en-bourse/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T08:07:14.821903+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "05da5006c5da": {
+   "titre": "La paralysie budgétaire guette à nouveau les États-Unis",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-paralysie-budgetaire-guette-a-nouveau-les-etats-unis/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T08:57:36+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0c1c3480a83b": {
+   "titre": "Affaire Nvidia : un intermédiaire de Megaspeed inculpé aux Etats-Unis pour contrebande de puces vers la Chine",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/08/affaire-nvidia-un-intermediaire-de-megaspeed-inculpe-aux-etats-unis-pour-contrebande-de-puces-vers-la-chine_6819550_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T20:19:45+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "156ddf1d5d90": {
+   "titre": "Taysir Microfinance obtient le visa du CMF pour s’introduire en Bourse",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/09/taysir-microfinance-obtient-le-visa-du-cmf-pour-sintroduire-en-bourse/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T08:02:01+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1db3ec9c418f": {
+   "titre": "Économie émiratie : les banques émergentes de la zone CEMEA devraient rester résilientes en 2027, selon S&P",
+   "source": "Gulf Daily News (Bahrain)",
+   "url": "https://www.gdnonline.com/Details/1415340",
+   "url_traduite": "https://www-gdnonline-com.translate.goog/Details/1415340?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-09T08:25:12+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "UAE Business: Emerging CEMEA banks set to remain resilient in 2027: S&P"
+  },
+  "2260608b14a1": {
+   "titre": "LeapXpert intègre des agents d'IA régulés dans les conversations WhatsApp et SMS avec les clients",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111904/leapxpert-brings-governed-ai-agents-into-client-whatsapp-and-sms-conversations",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T21:50:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "LeapXpert brings governed AI agents into client WhatsApp and SMS conversations"
+  },
+  "24180f0d64d0": {
+   "titre": "38 Actualités Taux de change du dinar tunisien : Cours des principales devises Il y a 58 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/taux-de-change-du-dinar-tunisien-cours-des-principales-devises-11/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T08:07:14.821903+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "253de3a7c001": {
+   "titre": "Affaire Nvidia : l’inculpation aux Etats-Unis d’un Chinois lié à Megaspeed précise les contours du trafic de puces vers la Chine",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/09/affaire-nvidia-l-inculpation-aux-etats-unis-d-un-chinois-lie-a-megaspeed-precise-les-contours-du-trafic-de-puces-vers-la-chine_6819586_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T00:44:30+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "34781cd681f7": {
+   "titre": "Lagos, Joburg, Kinshasa… Qui sont les rois du business de la sécurité privée ?",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1861887/economie-entreprises/lagos-joburg-kinshasa-qui-sont-les-rois-du-business-de-la-securite-privee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T18:34:39+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "37672b5a819a": {
+   "titre": "Le TUNINDEX clôture la séance en baisse de 0,32 %",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-tunindex-cloture-la-seance-en-baisse-de-032/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T20:13:21+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "380af55a9451": {
+   "titre": "Le Quotidien TechCabal – Les coulisses de la « Builders’ List »",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/09/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-the-making-of-builders-list/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/09/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-the-making-of-builders-list/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-09T07:08:50+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "👨🏿‍🚀TechCabal Daily – The making of Builders’ List"
+  },
+  "400de0e28a86": {
+   "titre": "BTK Bank annonce le lancement de Kridi’Bclic, sa nouvelle plateforme digitale de crédit",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/08/btk-bank-annonce-le-lancement-de-kridibclic-sa-nouvelle-plateforme-digitale-de-credit/1432899/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T20:53:54+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "47ee3dda7714": {
+   "titre": "Fitch confirme la note ‘’BB’’ de la Côte d’Ivoire, avec une perspective stable",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/fitch-confirme-la-note-bb-de-la-cote-divoire-avec-une-perspective-stable_66174",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T10:48:05+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "493039978ddc": {
+   "titre": "Tribune – Tunisie : Croissance en recul, inflation en hausse et dette publique proche de 91 % du PIB… Où allons-nous ?",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/08/tribune-tunisie-croissance-en-recul-inflation-en-hausse-et-dette-publique-proche-de-91-du-pib-ou-allons-nous/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T21:30:59+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4bc115a0d65e": {
+   "titre": "Tempo, blockchain soutenue par Stripe, lance un groupe de sécurité post-quantique",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48874/stripe-backed-blockchain-tempo-launches-post-quantum-security-group",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T01:01:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Stripe-backed blockchain Tempo launches post-quantum security group"
+  },
+  "4f4c41440caf": {
+   "titre": "SFBT lâche du terrain, Amen Bank glisse et Biat s’effrite",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/sfbt-lache-du-terrain-amen-bank-glisse-et-biat-seffrite/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T20:07:58+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "56b6cf57b6e7": {
+   "titre": "Le Congo fait face à un remboursement de 617 milliards FCFA pour boucler son pro",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/le-congo-fait-face-a-un-remboursement-de-617-milliards-fcfa-pour-boucler-son-programme-annuel-de-service-de-la-dette_66234",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T21:12:58+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "68bebbcf0257": {
+   "titre": "BRVM : Le marché reprend l'ascendant, Coris Bank BF en figure de proue",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/premium/brvm-le-marche-reprend-l-ascendant-coris-bank-bf-en-figure-de-proue_66171",
+   "url_traduite": null,
+   "publie_le": "2026-12-07T10:58:39+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6dad74203ea8": {
+   "titre": "81 A la une Projet de loi de finances 2027 : pourquoi l’avantage fiscal pour le solaire divise les... Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/projet-de-loi-de-finances-2027-pourquoi-lavantage-fiscal-pour-le-solaire-divise-les-deux-chambres/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T20:19:06.728291+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "75cb15a49129": {
+   "titre": "TAYSIR MICROFINANCE (Hors Cote) - Visa du Conseil du Marché Financier",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/taysir-microfinance-hors-cote-visa-du-conseil-du-march%C3%A9-financier-08-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8d78f19ee66d": {
+   "titre": "Allemagne-Baisse plus forte que prévu des exportations en octobre",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20892746-allemagne-baisse",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T08:07:14.821903+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "91d90319a70e": {
+   "titre": "Taysir Microfinance obtient le visa du CMF pour s’introduire en Bourse",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/08/taysir-microfinance-obtient-le-visa-du-cmf-pour-sintroduire-en-bourse/1432916/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T22:16:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9203ff776162": {
+   "titre": "Tunisie : la dette extérieure remboursée malgré l’absence d’un accord avec le FMI",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/08/dette-exterieure-comment-la-tunisie-a-honore-ses-echeances-sans-accord-avec-le-fmi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T19:30:54+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "94583a440009": {
+   "titre": "BRVM : L'élan haussier se prolonge sous l'impulsion de Sonatel",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/brvm-l-elan-haussier-se-prolonge-sous-l-impulsion-de-sonatel_66122",
+   "url_traduite": null,
+   "publie_le": "2026-12-03T16:32:12+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9789de821ac2": {
+   "titre": "Le Maroc a-t-il vraiment tourné la page du gaz algérien ?",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1869190/economie-entreprises/le-maroc-a-t-il-vraiment-tourne-la-page-du-gaz-algerien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T08:28:00+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "991ea9aac516": {
+   "titre": "Loi de finances 2027 : L’intérêt national au-dessus des divergences",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/08/loi-de-finances-2027-linteret-national-au-dessus-des-divergences/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T22:00:01+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a41fdc1bb548": {
+   "titre": "53 Actualités Tunisie : le pays honore ses engagements financiers extérieurs malgré l’absence d’accord avec le FMI",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-le-pays-honore-ses-engagements-financiers-exterieurs-malgre-labsence-daccord-avec-le-fmi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T08:07:14.821903+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b33fc6040971": {
+   "titre": "Dette extérieure : la Tunisie a honore ses engagements malgré l’ absence de programme avec le FMI",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/dette-exterieure-la-tunisie-a-honore-ses-engagements-malgre-l-absence-de-programme-avec-le-fmi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T20:18:37+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c0ed3b641101": {
+   "titre": "Neuf startups des nouveaux matériaux à suivre, selon les investisseurs en capital-risque",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/new-materials-startups-to-watch/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/new-materials-startups-to-watch/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-09T06:00:23+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "9 new materials startups to watch, according to VCs"
+  },
+  "c9643d13320e": {
+   "titre": "La CNUCED prévoit un commerce mondial à 41.000 milliards de dollars en 2026",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-cnuced-prevoit-un-commerce-mondial-a-41000-milliards-de-dollars-en-2026_66235",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T08:11:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cd7d665a6bf9": {
+   "titre": "85 Economie Marché boursier : Une séance en mode prudence Il y a 10 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/marche-boursier-une-seance-en-mode-prudence/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T08:07:14.821903+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dfaac1c4baf0": {
+   "titre": "BRVM : Solibra soutient un marché en quête d'élan",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/brvm-solibra-soutient-un-marche-en-quete-d-elan_66226",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T16:39:03+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e3a318ab0d54": {
+   "titre": "Clea obtient son enregistrement au Canada pour développer ses paiements transfrontaliers",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/09/clea-money-service-business-canada/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/09/clea-money-service-business-canada/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-09T08:06:32+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Clea secures Canadian registration as it expands cross-border payments"
+  },
+  "f28aee3ff51a": {
+   "titre": "27 Actualités L’ONH entame aujourd’hui l’achat d’huile d’olive directement auprès des petits agriculteurs Il y a 26 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/lonh-entame-aujourdhui-lachat-dhuile-dolive-directement-aupres-des-petits-agriculteurs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T08:07:14.821903+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f374833847b9": {
+   "titre": "Self Labs présente Agent Vault",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111902/self-labs-introduces-agent-vault",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T20:42:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Self Labs introduces Agent Vault"
+  },
+  "f486c73cd619": {
+   "titre": "Dette extérieure : la Tunisie a honore ses engagements malgre l’ absence de programme...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20891122-dette-extérieure",
+   "url_traduite": null,
+   "publie_le": "2026-12-08T20:19:06.728291+00:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
