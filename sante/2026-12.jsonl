@@ -421,3 +421,4 @@
 {"t": "2026-12-09T19:50:49.501604+01:00", "niveau": "info", "code": "edition_produite", "message": "2026-12-09-soir", "ctx": {"sujets": "25", "articles": "61", "modele": "gemini-flash-latest"}}
 {"t": "2026-12-09T21:36:31.808791+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
 {"t": "2026-12-09T21:37:26.454744+01:00", "niveau": "info", "code": "collecte_terminee", "message": "43 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2106", "rejetes": "13", "resolutions": "7", "resolutions_echec": "0"}}
+{"t": "2026-12-09T22:04:12.443973+01:00", "niveau": "info", "code": "sante_controle", "message": "18 anomalie(s)", "ctx": {"editions": "12", "alertes": "16"}}
