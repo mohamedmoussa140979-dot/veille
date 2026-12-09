@@ -1,0 +1,1069 @@
+{
+ "version": 1,
+ "id": "2026-12-09-soir",
+ "date": "2026-12-09",
+ "edition": "soir",
+ "genere_le": "2026-12-09T19:36:30+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19672.14,
+   "variation_pct": -0.15,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-07"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3557,
+   "variation_pct": 0.04,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-07"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 87.79,
+   "variation_pct": -0.62,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-09"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Le projet de loi de finances 2027 en Tunisie fait face à une impasse institutionnelle en commission paritaire et à une vive contestation de l'UGTT.",
+   "articles": [
+    "b7c3a0e08040",
+    "d90fbdf54cdf",
+    "49d3b999a7e5",
+    "10576fb95a7a",
+    "b382b0590390",
+    "ad98e50c609b",
+    "4363ee795e88",
+    "ec766a37d072",
+    "66cce91863c5"
+   ]
+  },
+  {
+   "texte": "La Tunisie et la Libye relancent conjointement l'appel d'offres pour l'exploitation du gisement offshore transfrontalier de Zarat.",
+   "articles": [
+    "d3db51232723",
+    "9c4b0f81a8da"
+   ]
+  },
+  {
+   "texte": "La France revoit nettement à la baisse ses perspectives de croissance économique pour 2026 et 2027.",
+   "articles": [
+    "fa75a12a1a87",
+    "f89436c41ea0"
+   ]
+  },
+  {
+   "texte": "La BCE précise les contours de l'euro numérique en prévoyant un plafond d'environ 3 000 euros par compte individuel.",
+   "articles": [
+    "5c4a4a6a0305"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Impasse paritaire sur le projet de loi de finances 2027",
+     "texte": "La commission paritaire entre l'ARP et le CNRD a clos ses discussions sans parvenir à un compromis sur le texte budgétaire. La version préalablement votée par l'ARP sera par conséquent transmise au président de la République.",
+     "articles": [
+      "d90fbdf54cdf",
+      "49d3b999a7e5",
+      "10576fb95a7a",
+      "4363ee795e88",
+      "ec766a37d072",
+      "66cce91863c5"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Incertitude prolongée sur l'entrée en vigueur des dispositions fiscales et des mesures sociales pour 2027."
+    },
+    {
+     "titre": "L'UGTT s'oppose vivement au budget 2027",
+     "texte": "La centrale syndicale rejette le projet de loi de finances 2027, dénonçant un fardeau fiscal disproportionné pesant sur les salariés par le biais de retenues et de contributions. L'organisation appelle à une journée de protestation le 17 décembre.",
+     "articles": [
+      "b7c3a0e08040",
+      "b382b0590390",
+      "ad98e50c609b"
+     ],
+     "rubrique": "presse",
+     "impact_menage": "Les mesures fiscales contestées prévoient de nouvelles retenues sur les salaires et pensions, pesant directement sur le revenu disponible."
+    },
+    {
+     "titre": "Remboursement de la dette extérieure tunisienne hors FMI",
+     "texte": "La Tunisie poursuit l'exécution de ses engagements financiers externes en honorant ses échéances d'emprunts. Ce désendettement est réalisé sans le soutien d'un programme de financement du FMI.",
+     "articles": [
+      "9d0350b9e347",
+      "dc0876f98c79",
+      "814765a89bc1"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Relance de l'exploitation pétrolière de Zarat avec la Libye",
+     "texte": "Tunis et Tripoli réactivent les démarches pour développer le champ pétrolier et gazier offshore commun de Zarat via un nouvel appel d'offres international. Ce projet d'envergure porte sur des investissements estimés à plusieurs milliards de dinars.",
+     "articles": [
+      "d3db51232723",
+      "9c4b0f81a8da"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Dynamique d'échanges aux Rencontres d'affaires tuniso-africaines",
+     "texte": "La 4ème édition des Rencontres d'affaires tuniso-africaines s'est ouverte à Tunis pour stimuler le commerce intra-africain et le cadre de la ZLECAf. Plusieurs milliers d'entretiens d'affaires y ciblent l'accélération des partenariats commerciaux, notamment avec le Sénégal.",
+     "articles": [
+      "fc79f6a3ce6c",
+      "8d70ffa3b499",
+      "e3f5f38a90e7",
+      "4e8a3c115302",
+      "5fb951a02aed",
+      "43094c2762ac",
+      "64b361cd4a39",
+      "ed24f4126b89"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-07",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19672.14,
+      "variation_pct": -0.15,
+      "variation_annee_pct": 46.26,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15043.25,
+      "variation_pct": -0.03,
+      "variation_annee_pct": 55.57,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "sits",
+      "libelle": "SITS",
+      "valeur": 5.0,
+      "variation_pct": 45.35,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "atb",
+      "libelle": "ARAB TUNISIAN BANK",
+      "valeur": 3.49,
+      "variation_pct": 3.25,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.73,
+      "variation_pct": 2.82,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "sokna",
+      "libelle": "ESSOUKNA",
+      "valeur": 4.91,
+      "variation_pct": -4.47,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tinv",
+      "libelle": "TUNINVEST - SICAR",
+      "valeur": 43.0,
+      "variation_pct": -4.44,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tair",
+      "libelle": "TUNISAIR",
+      "valeur": 0.3,
+      "variation_pct": -3.23,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Émission obligataire de 70 millions de dinars par la BH Bank",
+     "texte": "La BH Bank a lancé une nouvelle levée de fonds sur le marché obligataire tunisien d'un montant de 70 millions de dinars afin de renforcer ses ressources.",
+     "articles": [
+      "2e89427caa4a"
+     ]
+    },
+    {
+     "titre": "Action de la BIAT pour la décarbonation des entreprises",
+     "texte": "La BIAT a réuni des dirigeants d'entreprises à Tunis, Sousse et Sfax lors de rencontres dédiées aux enjeux de compétitivité liés à la transition énergétique. L'établissement vise à accompagner ses clients professionnels dans leur transition durable.",
+     "articles": [
+      "c2bf7d2831f9",
+      "31a720d00394",
+      "e653eaeaec34",
+      "79bef0a3ebad",
+      "76f7db9e27b2",
+      "a4d4a265c7a1",
+      "41cb6d0603e1"
+     ]
+    },
+    {
+     "titre": "Perspectives de cotation boursière pour Taysir Microfinance",
+     "texte": "La direction générale de Taysir Microfinance a abordé ses projets de développement, évoquant notamment l'opportunité d'une introduction sur le marché boursier.",
+     "articles": [
+      "404903127310",
+      "860ff17efdcd",
+      "7a45bd1a91db"
+     ]
+    },
+    {
+     "titre": "BTK Bank digitalise l'octroi de crédits avec Kridi’Bclic",
+     "texte": "L'établissement bancaire BTK Bank a déployé Kridi’Bclic, une nouvelle solution en ligne destinée à dématérialiser les demandes de financement.",
+     "articles": [
+      "fee2904daa3c",
+      "6a63e1adb55f",
+      "f7d67fa68993"
+     ]
+    },
+    {
+     "titre": "Modernisation de la plateforme de négociation de la BVMT",
+     "texte": "La Bourse de Tunis a mis en exploitation une version actualisée de sa technologie de cotation électronique Optiq.",
+     "articles": [
+      "b297cb96530b",
+      "af2d3371727d"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 87.79,
+      "unite": "USD le baril",
+      "variation_pct": -0.62,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.675,
+      "unite": "USD par MMBtu",
+      "variation_pct": 1.89,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3800.8,
+      "unite": "USD l'once",
+      "variation_pct": 0.1,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 569.5,
+      "unite": "cents le boisseau",
+      "variation_pct": -1.77,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7247.15,
+      "unite": "points",
+      "variation_pct": -0.14,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6210.3,
+      "unite": "points",
+      "variation_pct": 0.59,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8375.78,
+      "unite": "points",
+      "variation_pct": 0.79,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0873,
+      "unite": "",
+      "variation_pct": 0.06,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3557,
+      "unite": "dinars",
+      "variation_pct": 0.04,
+      "au": "2026-12-07",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0713,
+      "unite": "dinars",
+      "variation_pct": -0.18,
+      "au": "2026-12-07",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Plafonnement des encours pour le futur euro numérique",
+     "texte": "La présidente de la Banque centrale européenne a indiqué que les détentions individuelles en portefeuille d'euro numérique seraient limitées à environ 3 000 euros. Cette mesure vise à préserver la stabilité des dépôts bancaires traditionnels.",
+     "articles": [
+      "5c4a4a6a0305"
+     ]
+    },
+    {
+     "titre": "Bruxelles prépare des instruments de défense commerciale",
+     "texte": "La Commission européenne a présenté trois initiatives législatives afin de répliquer plus fermement et rapidement aux perturbations du commerce mondial et aux mesures hostiles de pays tiers.",
+     "articles": [
+      "9abc48724c9f"
+     ]
+    },
+    {
+     "titre": "Le baril de Brent franchit le seuil des 90 dollars",
+     "texte": "Les cours de l'or noir se sont raffermis sur les marchés internationaux, portant la cotation du baril de Brent au-dessus des 90 dollars.",
+     "articles": [
+      "cab105b85207"
+     ]
+    },
+    {
+     "titre": "Priorités 2027 de l'IATA pour le fret aérien",
+     "texte": "L'IATA a désigné la sécurité, la sûreté et la digitalisation comme chantiers stratégiques majeurs pour les transporteurs de fret en 2027. Ces orientations s'inscrivent dans un contexte de recomposition des flux mondiaux et de tensions géopolitiques.",
+     "articles": [
+      "06f13db39775",
+      "2baf007a774f",
+      "39f0f90d9e52",
+      "3a98c333a5c2"
+     ]
+    },
+    {
+     "titre": "Abaissement des prévisions de croissance en France",
+     "texte": "Le gouvernement français a révisé ses prévisions de PIB à 0,2 % pour 2026 et à 0,5 % pour 2027, réduisant de moitié ses projections antérieures pour l'exercice suivant.",
+     "articles": [
+      "fa75a12a1a87",
+      "f89436c41ea0"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Projet de troisième raffinerie Dangote en Égypte",
+     "texte": "Le conglomérat Dangote prévoit d'implanter en Égypte sa troisième grande raffinerie de pétrole sur le continent africain.",
+     "articles": [
+      "627dc8eef08c"
+     ]
+    },
+    {
+     "titre": "Appels libyens à un partenariat commercial accru avec Tunis",
+     "texte": "Des responsables économiques libyens plaident pour la formation d'un pôle bilatéral avec la Tunisie en vue d'accéder aux marchés de l'Afrique subsaharienne, s'appuyant sur l'expérience commerciale des exportateurs tunisiens.",
+     "articles": [
+      "f2c0e45fbffb",
+      "40b9a6213aab"
+     ]
+    },
+    {
+     "titre": "Potentiel d'hydrogène décarboné estimé à 40 TWh en Algérie",
+     "texte": "L'Algérie a évalué sa capacité théorique de production d'hydrogène propre à plus de 40 TWh par an pour soutenir ses perspectives énergétiques.",
+     "articles": [
+      "04118d7a945a"
+     ]
+    },
+    {
+     "titre": "Plan d'extension de la flotte d'Air Algérie",
+     "texte": "Les autorités algériennes ont annoncé un programme d'acquisition de 46 avions supplémentaires pour renforcer la flotte de la compagnie nationale Air Algérie à l'horizon 2036.",
+     "articles": [
+      "8281c3d77142"
+     ]
+    },
+    {
+     "titre": "Enjeux financiers du Sommet USA-Afrique",
+     "texte": "Les mécanismes de distribution d'une enveloppe de 1 446 millions de dollars destinée aux États africains suscitent des interrogations quant aux contreparties économiques et stratégiques attendues.",
+     "articles": [
+      "d8e131f40fcb"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Interrogations financières autour de la valorisation de l'IA",
+     "texte": "Les marchés débattent de la durabilité des investissements dans l'intelligence artificielle face aux craintes récurrentes de formation d'une bulle spéculative.",
+     "articles": [
+      "5e16ead967ba"
+     ]
+    },
+    {
+     "titre": "Inauguration d'une unité de valorisation de déchets à Djerba",
+     "texte": "Une unité pilote de méthanisation a débuté ses opérations à Djerba afin de transformer les déchets organiques issus des hôtels en énergie renouvelable.",
+     "articles": [
+      "5622683afb1a",
+      "494fc1e11e67",
+      "71aea9c270c4",
+      "12313864ab00"
+     ]
+    },
+    {
+     "titre": "Défis posés par les progrès de l'IA pour le chiffrement",
+     "texte": "Les capacités croissantes des grands modèles d'intelligence artificielle suscitent des inquiétudes sur la robustesse future des protocoles de chiffrement et de cybersécurité.",
+     "articles": [
+      "ca36d56e96ed"
+     ]
+    },
+    {
+     "titre": "Renforcement de l'évaluation des modèles d'IA en France",
+     "texte": "La France développe des dispositifs techniques et réglementaires accrus afin d'évaluer les risques associés aux nouveaux modèles d'intelligence artificielle.",
+     "articles": [
+      "32297ef879a9"
+     ]
+    },
+    {
+     "titre": "Anchorage Digital annonce l'émission du stablecoin adiUSD",
+     "texte": "Anchorage Digital s'est associée à la fondation ADI pour émettre l'adiUSD, un cyberactif adossé au dollar conçu pour répondre aux normes réglementaires américaines de paiement.",
+     "articles": [
+      "c2647d5514e3"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "04118d7a945a": {
+   "titre": "27 Actualités Hydrogène propre : l’Algérie affiche un potentiel de plus de 40 TWh par an Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/hydrogene-propre-lalgerie-affiche-un-potentiel-de-plus-de-40-twh-par-an/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T17:45:43.462746+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "06f13db39775": {
+   "titre": "Fret aérien mondial : les trois priorités de l’IATA pour 2027",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/09/578955/fret-aerien-mondial-les-trois-priorites-de-liata-pour-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T13:57:51.622133+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "10576fb95a7a": {
+   "titre": "PLF 2027 : la commission paritaire achève ses travaux sans accord, le texte adopté par...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20895171-plf-2027-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T17:45:43.462746+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "12313864ab00": {
+   "titre": "Après Sousse et Béja, Djerba se dote d’une unité de valorisation des déchets organiques",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/09/djerba-inaugure-une-unite-de-valorisation-des-dechets-organiques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T10:07:46.585514+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2baf007a774f": {
+   "titre": "Fret aérien : l’IATA mise sur la sécurité et le numérique pour relever les défis de 2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/fret-aerien-liata-mise-sur-la-securite-et-le-numerique-pour-relever-les-defis-de-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T11:07:25+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2e89427caa4a": {
+   "titre": "BH Bank émet un emprunt obligataire de 70 millions de dinars",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/bh-bank-emet-un-emprunt-obligataire-de-70-millions-de-dinars_66254",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T17:05:07+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "31a720d00394": {
+   "titre": "La BIAT organise une série d’évènements pour accompagner la transition énergétique des entreprises",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/09/la-biat-organise-une-serie-devenements-pour-accompagner-la-transition-energetique-des-entreprises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T12:02:33+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "32297ef879a9": {
+   "titre": "Face aux dangers de l’IA, la France renforce sa capacité d’évaluation des nouveaux modèles",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/09/face-aux-dangers-de-l-ia-la-france-renforce-sa-capacite-d-evaluation-des-nouveaux-modeles_6819824_4408996.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T18:30:07+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "39f0f90d9e52": {
+   "titre": "Fret aérien : l’IATA mise sur la sécurité et le numérique pour relever les défis de 2027",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20893081-fret-aérien",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T10:07:46.585514+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3a98c333a5c2": {
+   "titre": "Fret aérien : l’IATA mise sur la sécurité et le numérique pour relever les défis de 2027",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20893081-fret-aérien",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T10:07:46.585514+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "404903127310": {
+   "titre": "Taysir Microfinance : Une belle signatur...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-introductions/taysir-microfinance-une-belle-signature-a-sa-juste-valeur-selon-tera-finances",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T17:45:43.462746+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "40b9a6213aab": {
+   "titre": "La Libye mise sur l’expertise de la Tunisie, selon un responsable libyen",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/commerce-en-afrique-la-libye-mise-sur-lexpertise-de-la-tunisie-selon-un-responsable-libyen/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T15:26:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "41cb6d0603e1": {
+   "titre": "La BIAT mobilise les entreprises autour de la transition énergétique",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-biat-mobilise-les-entreprises-autour-de-la-transition-energetique_66242",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T11:43:37+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "43094c2762ac": {
+   "titre": "Abid s’engage à renforceront la Tunisie en Afrique",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/abid-nous-renforceront-la-presence-des-entreprises-tunisiennes-sur-les-marches-africains/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T11:55:19+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4363ee795e88": {
+   "titre": "19 A la une Loi de finances 2027 : les mesures sociales ajoutées par les députés et adoptées par... Il y a 37 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-les-mesures-sociales-ajoutees-par-les-deputes-et-adoptees-par-les-deux-chambres-rapport/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T15:55:11.002702+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "494fc1e11e67": {
+   "titre": "Début de méthanisation des déchets hôteliers, à Djerba",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/medenine-entree-en-service-dune-unite-pilote-de-methanisation-des-dechets-organiques-hoteliers/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T12:25:28+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "49d3b999a7e5": {
+   "titre": "PLF 2027 : la commission paritaire achève ses travaux sans accord, le texte adopté par l'ARP sera transmis au chef de l'État",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20895171-plf-2027-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T17:45:43.462746+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4e8a3c115302": {
+   "titre": "Bochra Lajmi : Nous sommes déterminés à réaliser le projet « Porte de l’Afrique »",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/bochra-lajmi-nous-sommes-determines-a-realiser-le-projet-porte-de-lafrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T13:26:08+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5622683afb1a": {
+   "titre": "27 Actualités Djerba : inauguration d’une unité pilote de transformation des déchets organiques en énergie renouvelable Il y a 51 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/djerba-inauguration-dune-unite-pilote-de-transformation-des-dechets-organiques-en-energie-renouvelable/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T15:55:11.002702+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5c4a4a6a0305": {
+   "titre": "La présidente de la BCE Lagarde indique que les comptes en euro numérique seront plafonnés à 3 000 €",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48878/ecb-president-lagarde-says-digital-euro-accounts-will-be-capped-at-3000",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T16:25:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "ECB president Lagarde says digital euro accounts will be capped at €3000"
+  },
+  "5e16ead967ba": {
+   "titre": "Après le « boom » de l’IA vient la « bulle » : retour sur une métaphore financière qui annonce le pire",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/09/apres-le-boom-de-l-ia-vient-la-bulle-retour-sur-une-metaphore-financiere-qui-annonce-le-pire_6819759_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T10:00:11+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "5fb951a02aed": {
+   "titre": "Rencontres B 2B tuniso-africaines à Tunis",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/rencontres-daffaires-tuniso-africaines-la-tunisie-reaffirme-son-choix-douverture-sur-lafrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T12:34:14+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "627dc8eef08c": {
+   "titre": "Dangote oriente sa troisième grande raffinerie africaine vers l'Égypte",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/dangote-oriente-sa-troisieme-grande-raffinerie-africaine-vers-l-egypte_66236",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T09:48:42+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "64b361cd4a39": {
+   "titre": "Tunisia Africa Business Meetings : la Tunisie et le Sénégal veulent accélérer leurs échanges économiques",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/09/tunisia-africa-business-meetings-la-tunisie-et-le-senegal-veulent-accelerer-leurs-echanges-economiques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T11:53:10.465518+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "66cce91863c5": {
+   "titre": "20 A la une Tunisie : le projet de loi de finances 2027 à l’épreuve des 48 heures décisives (Rapport) Il y a 37 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-le-projet-de-loi-de-finances-2027-a-lepreuve-des-48-heures-decisives-rapport/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T10:07:46.585514+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6a63e1adb55f": {
+   "titre": "BTK Bank annonce le lancement de Kridi’Bclic, sa nouvelle plateforme digitale de crédit",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/btk-bank-annonce-le-lancement-de-kridibclic-sa-nouvelle-plateforme-digitale-de-credit/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T10:07:46.585514+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "71aea9c270c4": {
+   "titre": "Djerba : une nouvelle unité de méthanisation valorise les déchets hôteliers",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/09/578918/djerba-une-nouvelle-unite-de-methanisation-valorise-les-dechets-hoteliers/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T10:07:46.585514+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "76f7db9e27b2": {
+   "titre": "La BIAT organise une série d’évènements pour accompagner la transition énergétique des entreprises",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-biat-organise-une-serie-devenements-pour-accompagner-la-transition-energetique-des-entreprises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T11:53:10.465518+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "79bef0a3ebad": {
+   "titre": "La BIAT organise une série d’évènements pour accompagner la transition énergétique des entreprises",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/09/578939/la-biat-organise-une-serie-devenements-pour-accompagner-la-transition-energetique-des-entreprises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T11:53:10.465518+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7a45bd1a91db": {
+   "titre": "Forum de discussion Général, Tayssir finance",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/forums/343588_tayssir-finance",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T08:40:16+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "814765a89bc1": {
+   "titre": "Tunisie : Remboursement de la dette exté...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/tunisie-remboursement-de-la-dette-exterieure-assure-malgre-l-absence-d-accord-avec-le-fmi",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T10:07:46.585514+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8281c3d77142": {
+   "titre": "L’Algérie annonce l’acquisition de 46 avions supplémentaires !",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/lalgerie-annonce-lacquisition-de-46-avions-supplementaires/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T15:55:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "860ff17efdcd": {
+   "titre": "Slah Gafsia, Directeur Général de Taysir Microfinance : « Entrer en Bourse, c’es",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/slah-gafsia-directeur-general-de-taysir-microfinance--entrer-en-bourse-cest-donner-une-nouvelle-dimension-a-notre-mission-sociale-_66244",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T12:03:42+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8d70ffa3b499": {
+   "titre": "La Tunisie plus que jamais rivée à son ouverture sur l’Afrique !",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-tunisie-plus-que-jamais-rivee-a-son-ouverture-sur-lafrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T15:58:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9abc48724c9f": {
+   "titre": "Stéphane Séjourné, vice-président de la Commission : « Face aux menaces commerciales, l’Union européenne veut pouvoir parler le langage de la force »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/09/stephane-sejourne-vice-president-de-la-commission-face-aux-menaces-commerciales-l-union-europeenne-veut-pouvoir-parler-le-langage-de-la-force_6819797_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T14:30:12+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "9c4b0f81a8da": {
+   "titre": "Champ de Zarat : Tunis et Tripoli relancent un projet pétrolier de plusieurs milliards de dinars",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/09/champ-de-zarat-tunis-et-tripoli-relancent-un-projet-petrolier-de-plusieurs-milliards-de-dinars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T13:47:36+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9d0350b9e347": {
+   "titre": "Dette extérieure : la Tunisie a honore ses engagements malgre l’ absence de programme avec le FMI (étude)",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/09/578912/dette-exterieure-la-tunisie-a-honore-ses-engagements-malgre-l-absence-de-programme-avec-le-fmi-etude/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T10:07:46.585514+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a4d4a265c7a1": {
+   "titre": "La BIAT organise une série d’évènements pour accompagner la transition énergétique des entreprises",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/09/la-biat-organise-une-serie-devenements-pour-accompagner-la-transition-energetique-des-entreprises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T11:53:10.465518+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ad98e50c609b": {
+   "titre": "L’UGTT rejette le PLF 2027 et appelle à manifester le 17 décembre",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/09/lugtt-rejette-le-plf-2027-et-appelle-a-manifester-le-17-decembre/1433053/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T16:27:19+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "af2d3371727d": {
+   "titre": "MISE EN PRODUCTION DE LA NOUVELLE VERSION DU SYSTEME DE COTATION ELECTRONIQUE OPTIQ®",
+   "source": "BVMT · Avis et décisions",
+   "url": "https://tunis-stockexchange.com/mise-en-production-de-la-nouvelle-version-du-systeme-de-cotation-electronique-optiq%C2%AE",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b297cb96530b": {
+   "titre": "La Bourse de Tunis déploie la nouvelle v...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/la-bourse-de-tunis-deploie-la-nouvelle-version-de-son-systeme-de-cotation-electronique-le-14",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T15:55:11.002702+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b382b0590390": {
+   "titre": "L’UGTT rejette le projet de loi de finances 2027",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20895007-l-ugtt-rejette-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T17:45:43.462746+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b7c3a0e08040": {
+   "titre": "L’UGTT rejette le projet de loi de finances 2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/lugtt-rejette-le-projet-de-loi-de-finances-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T18:33:27+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c2647d5514e3": {
+   "titre": "Anchorage Digital va émettre le stablecoin de la fondation ADI",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111916/anchorage-digital-to-issue-adi-foundation-stablecoin",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T16:45:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Anchorage Digital to issue ADI Foundation stablecoin"
+  },
+  "c2bf7d2831f9": {
+   "titre": "La BIAT accompagne la transition énergétique desentreprises",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-biat-accompagne-la-transition-energetique-desentreprises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T15:50:30+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ca36d56e96ed": {
+   "titre": "Le chiffrement sur internet en danger",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261209-le-chiffrement-sur-internet-en-danger",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T18:43:54+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cab105b85207": {
+   "titre": "Pétrole : le Brent à plus de 90 dollars le baril",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20894195-pétrole-le-brent",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T13:57:51.622133+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d3db51232723": {
+   "titre": "La Tunisie et la Libye relancent l'appel d'offres pour un gisement offshore à 1 milliard de dollars",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-tunisie-et-la-libye-relancent-l-appel-d-offres-pour-un-gisement-offshore-a-1-milliard-de-dollars_66252",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T15:50:51+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d8e131f40fcb": {
+   "titre": "18 A la une Sommet USA-Afrique : Quels pays encaisseront les 1446 millions $ et qu’est-ce que Trump leur prendra? Il y a 22 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/sommet-usa-afrique-quels-pays-encaisseront-les-1446-millions-et-quest-ce-que-trump-leur-prendra/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T15:55:11.002702+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d90fbdf54cdf": {
+   "titre": "Loi de finances 2027 : la commission paritaire échoue à trouver un compromis",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/09/loi-de-finances-2027-la-commission-paritaire-echoue-a-trouver-un-compromis-la-version-de-larp-retenue/1433062/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T18:22:41+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dc0876f98c79": {
+   "titre": "Dette extérieure : La Tunisie rembourse sans le FMI",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/dette-exterieure-la-tunisie-rembourse-sans-le-fmi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T10:07:46.585514+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e3f5f38a90e7": {
+   "titre": "36 Economie Rencontres d’affaires tuniso-africaines : plus de 4 000 rendez-vous B2B pour renforcer les échanges commerciaux Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/rencontres-daffaires-tuniso-africaines-plus-de-4-000-rendez-vous-b2b-pour-renforcer-les-echanges-commerciaux/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T15:55:11.002702+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e653eaeaec34": {
+   "titre": "La Biat organise une série d’évènements pour accompagner la transition énergétique des entreprises",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/09/la-biat-organise-une-serie-devenements-pour-accompagner-la-transition-energetique-des-entreprises/1432991/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T11:54:43+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ec766a37d072": {
+   "titre": "62 A la une Projet de loi de finances 2027 : l’ISIE et l’aide solaire cristallisent les désaccords Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/projet-de-loi-de-finances-2027-lisie-et-laide-solaire-cristallisent-les-desaccords/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T15:55:11.002702+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ed24f4126b89": {
+   "titre": "Rencontres d’affaires tuniso-africaines : La Tunisie réaffirme son choix d’ouverture sur...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20893596-rencontres",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T11:53:10.465518+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f2c0e45fbffb": {
+   "titre": "Un conseiller libyen propose la création d’un bloc économique tuniso-libyen pour conquérir l’Afrique",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/un-conseiller-libyen-propose-la-creation-dun-bloc-economique-tuniso-libyen-pour-conquerir-lafrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T17:19:06+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f7d67fa68993": {
+   "titre": "BTK Bank annonce le lancement de Kridi'Bclic, sa nouvelle plateforme digitale de crédit",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/communiques-de-presse/btk-bank-annonce-le-lancement-de-kridi-bclic-sa-nouvelle-plateforme-digitale-de-credit",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T10:07:46.585514+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f89436c41ea0": {
+   "titre": "Le gouvernement français divise par deux sa prévision de croissance pour 2027, à 0,5 %, contre 1 % prévu initialement",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/09/le-gouvernement-francais-divise-par-deux-sa-prevision-de-croissance-pour-2027-a-0-5-contre-1-prevu-initialement_6819756_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T09:58:47+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "fa75a12a1a87": {
+   "titre": "La France abaisse ses prévisions de croissance économique pour 2026 et 2027",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20893447-la-france-abaisse",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T11:53:10.465518+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fc79f6a3ce6c": {
+   "titre": "Rencontres d’affaires tuniso-africaines: La Tunisie réaffirme son choix d’ouverture sur l’Afrique",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/09/rencontres-daffaires-tuniso-africaines-la-tunisie-reaffirme-son-choix-douverture-sur-lafrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T18:11:58+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fee2904daa3c": {
+   "titre": "34 Economie BTK Bank annonce le lancement de Kridi’Bclic, sa nouvelle plateforme digitale de crédit Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/btk-bank-annonce-le-lancement-de-kridibclic-sa-nouvelle-plateforme-digitale-de-credit/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T10:07:46.585514+00:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
