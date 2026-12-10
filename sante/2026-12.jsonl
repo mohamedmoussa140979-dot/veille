@@ -441,3 +441,6 @@
 {"t": "2026-12-10T10:40:52.573215+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 0, \"gdelt\": 7, \"flux\": 0}", "ctx": {}}
 {"t": "2026-12-10T12:57:14.413612+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
 {"t": "2026-12-10T12:59:49.377890+01:00", "niveau": "info", "code": "collecte_terminee", "message": "138 nouveau(x), 2 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2111", "rejetes": "16", "resolutions": "40", "resolutions_echec": "0"}}
+{"t": "2026-12-10T15:06:27.640137+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-10T15:07:03.638053+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 403", "ctx": {"source": "france24-eco"}}
+{"t": "2026-12-10T15:08:35.211170+01:00", "niveau": "info", "code": "collecte_terminee", "message": "84 nouveau(x), 1 alerte(s)", "ctx": {"sources_ok": "48", "sources_en_erreur": "1", "lus": "2086", "rejetes": "12", "resolutions": "19", "resolutions_echec": "0"}}
