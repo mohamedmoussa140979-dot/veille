@@ -1,0 +1,875 @@
+{
+ "version": 1,
+ "id": "2026-12-10-matin",
+ "date": "2026-12-10",
+ "edition": "matin",
+ "genere_le": "2026-12-10T09:47:03+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19672.14,
+   "variation_pct": -0.15,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-07"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3527,
+   "variation_pct": -0.09,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-08"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 89.67,
+   "variation_pct": -0.03,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-10"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La Réserve fédérale américaine rehausse ses taux d'intérêt dans une fourchette de 4 % à 4,25 % et anticipe d'autres relèvements en 2027 pour contenir l'inflation.",
+   "articles": [
+    "912315df2591",
+    "e7e674983266",
+    "56606d2c744a",
+    "c9e02b76f333",
+    "d0f0c819555a"
+   ]
+  },
+  {
+   "texte": "En Tunisie, les parlementaires échouent à s'accorder sur une version commune du budget 2027, alors que les réserves de devises remontent à 87 jours d'importation et que la dette extérieure a été remboursée à temps.",
+   "articles": [
+    "04b7421220f6",
+    "b837f9c95ab0",
+    "bddf92bb3aa0",
+    "cefa60e99759",
+    "ee146a79a23d",
+    "f30d537305c3",
+    "b0e995ab6b63",
+    "74bfb360828e"
+   ]
+  },
+  {
+   "texte": "L'Union européenne prépare l'introduction de l'euro numérique à l'horizon 2029 pour proposer une solution alternative aux réseaux de paiement nord-américains.",
+   "articles": [
+    "64c739aa49b6"
+   ]
+  },
+  {
+   "texte": "Sur les marchés et dans le secteur de la technologie, TF1 entame des démarches pour acquérir M6, tandis que la rémunération du patron de Nvidia est abaissée de manière symbolique.",
+   "articles": [
+    "97dc85365688",
+    "7ae50ce9f622",
+    "1890f037883f"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Absence d'accord paritaire sur le budget tunisien 2027",
+     "texte": "Les travaux de la commission paritaire regroupant l'Assemblée des représentants du peuple et le Conseil national des régions s'est achevée sans parvenir à finaliser un projet unifié de loi de finances pour 2027.",
+     "articles": [
+      "04b7421220f6",
+      "b837f9c95ab0",
+      "bddf92bb3aa0",
+      "cefa60e99759",
+      "ee146a79a23d",
+      "74bfb360828e"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Progression des avoirs en devises en Tunisie",
+     "texte": "Les réserves de change du pays se sont consolidées pour atteindre l'équivalent de 87 jours d'importation.",
+     "articles": [
+      "f30d537305c3"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Respect des échéances de paiement de la dette extérieure",
+     "texte": "Les autorités tunisiennes ont indiqué que l'ensemble des engagements au titre de la dette extérieure avait été réglé dans les délais prévus.",
+     "articles": [
+      "b0e995ab6b63"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Analyse de la trajectoire financière tunisienne hors FMI",
+     "texte": "Une étude menée par Aephel Research évalue les implications financières et les coûts associés au choix de la Tunisie d'évoluer sans programme de soutien du FMI.",
+     "articles": [
+      "792121479956"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Appel à une restructuration des caisses de retraite",
+     "texte": "Afin de parer à un risque d'interruption du versement des pensions à compter de l'été 2027, une révision globale du fonctionnement des caisses sociales tunisiennes s'avère nécessaire.",
+     "articles": [
+      "21c974424105"
+     ],
+     "rubrique": "presse",
+     "impact_menage": "Incertitude sur la régularité du paiement des pensions de retraite dès l'été 2027 en cas de retard des réformes"
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-07",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19672.14,
+      "variation_pct": -0.15,
+      "variation_annee_pct": 46.26,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 15043.25,
+      "variation_pct": -0.03,
+      "variation_annee_pct": 55.57,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "sits",
+      "libelle": "SITS",
+      "valeur": 5.0,
+      "variation_pct": 45.35,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "atb",
+      "libelle": "ARAB TUNISIAN BANK",
+      "valeur": 3.49,
+      "variation_pct": 3.25,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.73,
+      "variation_pct": 2.82,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "sokna",
+      "libelle": "ESSOUKNA",
+      "valeur": 4.91,
+      "variation_pct": -4.47,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tinv",
+      "libelle": "TUNINVEST - SICAR",
+      "valeur": 43.0,
+      "variation_pct": -4.44,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tair",
+      "libelle": "TUNISAIR",
+      "valeur": 0.3,
+      "variation_pct": -3.23,
+      "au": "2026-12-07",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Projet de rapprochement télévisuel entre TF1 et M6",
+     "texte": "TF1 est entré en négociations exclusives avec l'intention de racheter M6 pour ériger une plateforme française majeure de streaming gratuit d'ici 2028.",
+     "articles": [
+      "1890f037883f"
+     ]
+    },
+    {
+     "titre": "Repli modéré du Tunindex à la Bourse de Tunis",
+     "texte": "Le marché boursier tunisien a clôturé en légère baisse avec un indice Tunindex à 19 558,59 points et des volumes de transactions s'élevant à 9,5 millions de dinars.",
+     "articles": [
+      "8ad3349b7c97",
+      "06d1c0111ef4",
+      "845fd454d0fa"
+     ]
+    },
+    {
+     "titre": "Ajustement de la rémunération du dirigeant de Nvidia",
+     "texte": "De retour à la direction générale de Nvidia, Jensen Huang a consenti à ramener son salaire fixe annuel à un dollar et à suspendre l'attribution d'actions jusqu'en 2028.",
+     "articles": [
+      "97dc85365688",
+      "7ae50ce9f622"
+     ]
+    },
+    {
+     "titre": "Orientation stratégique centrée sur la R&D chez Sanofi",
+     "texte": "La nouvelle directrice générale de Sanofi a présenté un plan d'action destiné à accélérer la recherche et le développement dans les domaines des vaccins, des maladies rares et de l'immunologie.",
+     "articles": [
+      "a7b5d2aece62"
+     ]
+    },
+    {
+     "titre": "Munich Re communique ses prévisions pour 2027",
+     "texte": "Le réassureur allemand projette de réaliser un résultat net de 6,4 milliards d'euros au terme de l'exercice 2027.",
+     "articles": [
+      "2db188463f20"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 89.67,
+      "unite": "USD le baril",
+      "variation_pct": -0.03,
+      "au": "2026-12-10",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.608,
+      "unite": "USD par MMBtu",
+      "variation_pct": -1.1,
+      "au": "2026-12-10",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3793.6,
+      "unite": "USD l'once",
+      "variation_pct": -0.22,
+      "au": "2026-12-10",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 574.25,
+      "unite": "cents le boisseau",
+      "variation_pct": 1.55,
+      "au": "2026-12-10",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7258.07,
+      "unite": "points",
+      "variation_pct": 0.01,
+      "au": "2026-12-09",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6175.32,
+      "unite": "points",
+      "variation_pct": -0.56,
+      "au": "2026-12-10",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8351.57,
+      "unite": "points",
+      "variation_pct": -0.29,
+      "au": "2026-12-10",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0852,
+      "unite": "",
+      "variation_pct": -0.4,
+      "au": "2026-12-10",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3527,
+      "unite": "dinars",
+      "variation_pct": -0.09,
+      "au": "2026-12-08",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0612,
+      "unite": "dinars",
+      "variation_pct": -0.33,
+      "au": "2026-12-08",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Relèvement du taux directeur de la Réserve fédérale",
+     "texte": "La Fed a augmenté ses taux d'un quart de point, fixant la fourchette entre 4 % et 4,25 %, et prévient que la lutte contre l'inflation imposera probablement de nouvelles hausses en 2027.",
+     "articles": [
+      "912315df2591",
+      "e7e674983266",
+      "56606d2c744a",
+      "c9e02b76f333",
+      "d0f0c819555a"
+     ]
+    },
+    {
+     "titre": "Encadrement renforcé de l'automobile chinoise aux États-Unis",
+     "texte": "La Chambre des représentants a approuvé un projet de loi visant à restreindre la vente de véhicules électriques et de composants technologiques venus de Chine sur le sol américain.",
+     "articles": [
+      "4da9989d79e0"
+     ]
+    },
+    {
+     "titre": "Difficultés persistantes du secteur sidérurgique européen",
+     "texte": "Malgré la fixation de barrières tarifaires par l'Union européenne, la production d'acier demeure à des niveaux très bas, souffrant notamment en Italie d'un coût élevé de l'électricité.",
+     "articles": [
+      "1f1c0348cdd4",
+      "c0c10c217c13"
+     ]
+    },
+    {
+     "titre": "Niveau record des sinistres climatiques en France",
+     "texte": "L'indemnisation des catastrophes naturelles a atteint un sommet inédit de 7,3 milliards d'euros en 2026 en France, en grande partie sous l'effet des dégâts causés par la sécheresse sur le bâti.",
+     "articles": [
+      "85458ed58231",
+      "508d0afb6713"
+     ]
+    },
+    {
+     "titre": "Mise en veille d'un site chimique majeur en Belgique",
+     "texte": "Touché par le coût des approvisionnements énergétiques et par les importations chinoises, l'industriel Inovyn a mis à l'arrêt l'unité d'électrolyse de son usine belge de PVC.",
+     "articles": [
+      "617e342bbc7e"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Recherche d'efficacité logistique au port de Lomé",
+     "texte": "Le port togolais de Lomé cherche à moderniser sa plateforme logistique pour préserver sa compétitivité dans les échanges maritimes régionaux.",
+     "articles": [
+      "3bbb5d41893e"
+     ]
+    },
+    {
+     "titre": "Projet de coopération énergétique d'Oxy Petroleum en Algérie",
+     "texte": "Le groupe pétrolier américain Oxy Petroleum manifeste la volonté d'accroître son partenariat d'exploitation avec l'Algérie dans le secteur extractif.",
+     "articles": [
+      "153c2183ecda"
+     ]
+    },
+    {
+     "titre": "Recommandations pour l'aviation civile en Afrique",
+     "texte": "L'IATA préconise d'accentuer les efforts de sécurité, d'abaisser les charges opérationnelles et de faciliter le rapatriement des devises des compagnies aériennes du continent.",
+     "articles": [
+      "1f3ae469d7e8"
+     ]
+    },
+    {
+     "titre": "Bilan des investissements annoncés au Sommet Afrique-France",
+     "texte": "Un point d'étape analyse l'avancement et le décaissement effectif de la somme de 23 milliards d'euros promise lors de la réunion de Nairobi.",
+     "articles": [
+      "4b608eadf4e7"
+     ]
+    },
+    {
+     "titre": "Tensions de trésorerie majeures à Johannesburg",
+     "texte": "La municipalité de Johannesburg se retrouve dans une impasse financière avec des réserves de trésorerie réduites à six jours de fonctionnement.",
+     "articles": [
+      "217fc3a98cb2"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Feu vert au développement de l'euro numérique",
+     "texte": "L'Union européenne formalise les étapes en vue du déploiement en 2029 d'une monnaie numérique souveraine dédiée aux paiements quotidiens et au commerce électronique.",
+     "articles": [
+      "64c739aa49b6"
+     ]
+    },
+    {
+     "titre": "Integration de l'intelligence artificielle dans le secteur bancaire",
+     "texte": "JPMorgan ouvre une structure consacrée au développement de modèles d'IA financiers, tandis que Jack Henry met au point des assistants d'IA pour documenter les déclarations de soupçon.",
+     "articles": [
+      "3faced0ac830",
+      "ff6142767adf",
+      "3233e0d10584"
+     ]
+    },
+    {
+     "titre": "Volume des capitaux levés par l'écosystème startup en Afrique",
+     "texte": "Les entreprises technologiques africaines sont parvenues à réunir 3,28 milliards de dollars lors de 539 transactions conclues sur les onze premiers mois de l'année.",
+     "articles": [
+      "d430fa27dba1"
+     ]
+    },
+    {
+     "titre": "Nouveau véhicule financier pour Bullhound Capital",
+     "texte": "Bullhound Capital a finalisé une collecte de 320 millions d'euros destinés à financer la croissance d'entreprises technologiques.",
+     "articles": [
+      "ac8974dd55a7"
+     ]
+    },
+    {
+     "titre": "Mise en service d'une unité de biogaz à Djerba",
+     "texte": "L'ANGed a démarré l'exploitation d'une unité pilote de biométhanisation traitant les déchets organiques issus des établissements hôteliers djerbiens.",
+     "articles": [
+      "6fb84097893f"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "04b7421220f6": {
+   "titre": "Loi de finances 2027 : faute de compromis entre les deux chambres, quelle suite pour le texte ?",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/10/loi-de-finances-2027-faute-de-compromis-entre-les-deux-chambres-quelle-suite-pour-le-texte/1433155/",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:56:18+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "06d1c0111ef4": {
+   "titre": "Bourse de Tunis : le Tunindex clôture la séance dans le rouge",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/09/578975/bourse-de-tunis-le-tunindex-cloture-la-seance-dans-le-rouge-9/",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:17:39.258015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "153c2183ecda": {
+   "titre": "40 Actualités Hydrocarbures: La société américaine Oxy Petroleum souhaite renforcer sa cooptation avec l’Algérie",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/hydrocarbures-la-societe-americaine-oxy-petroleum-souhaite-renforcer-sa-cooptation-avec-lalgerie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:17:39.258015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1890f037883f": {
+   "titre": "Le groupe TF1 ouvre des négociations exclusives pour racheter M6, quatre ans après une première tentative de rapprochement avortée",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-tf1-ouvre-des-negociations-exclusives-pour-racheter-m6-quatre-ans-apres-une-premiere-tentative-de-rapprochement-avortee_6819856_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T00:24:55+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "1f1c0348cdd4": {
+   "titre": "En Europe, le secteur de l’acier reste fragilisé malgré les mesures de protection de l’UE",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/10/en-europe-le-secteur-de-l-acier-reste-fragilise-malgre-les-mesures-de-protection-de-l-ue_6820222_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T06:00:41+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "1f3ae469d7e8": {
+   "titre": "Afrique-Transport aérien : Renforcervla sécurité, réduire les coûts et débloquer les fonds des transporteurs, recommandations de l'IATA pour développr le secteur (Responsable)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20896936-afrique-transport",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:17:39.258015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "217fc3a98cb2": {
+   "titre": "En Afrique du Sud, la décrépitude de Johannesburg, qui ne possède plus que six jours de trésorerie",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/09/en-afrique-du-sud-la-decrepitude-de-johannesburg-qui-ne-possede-plus-que-six-jours-de-tresorerie_6819828_3212.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T19:00:09+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "21c974424105": {
+   "titre": "Caisses sociales : L’urgence d’une réforme en profondeur",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/09/caisses-sociales-lurgence-dune-reforme-en-profondeur/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T20:45:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2db188463f20": {
+   "titre": "Munich Re vise un bénéfice net de 6,4 mds d'euros en 2027",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20897112-munich-re-vise-un",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:17:39.258015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3233e0d10584": {
+   "titre": "Jack Henry introduit la génération assistée par IA de récits de déclarations de soupçon dans Financial Crimes Defender",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111919/jack-henry-introduces-ai-assisted-sar-narratives-in-financial-crimes-defender",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T20:16:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Jack Henry introduces AI-assisted SAR narratives in Financial Crimes Defender"
+  },
+  "3bbb5d41893e": {
+   "titre": "Au Togo, le port de Lomé confronté à l’épreuve de la compétitivité logistique",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1869532/economie-entreprises/au-togo-le-port-de-lome-confronte-a-lepreuve-de-la-competitivite-logistique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:29:26+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "3faced0ac830": {
+   "titre": "JPMorgan crée un laboratoire d'IA pour développer des modèles fondateurs pour les marchés financiers",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48880/jpmorgan-creates-ai-lab-to-develop-foundation-models-for-financial-markets",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T01:01:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "JPMorgan creates AI lab to develop foundation models for financial markets"
+  },
+  "4b608eadf4e7": {
+   "titre": "Afrique économie - Sommet Afrique-France: que sont devenus les 23 milliards d'euros annoncés à Nairobi?",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261209-sommet-afrique-france-que-sont-devenus-les-23-milliards-d-euros-annonc%C3%A9s-%C3%A0-nairobi",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T00:01:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4da9989d79e0": {
+   "titre": "Les Etats-Unis font un pas vers l’interdiction des voitures chinoises sur leur territoire",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/10/les-etats-unis-font-un-pas-vers-l-interdiction-des-voitures-chinoises-sur-leur-territoire_6820049_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T03:30:44+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "508d0afb6713": {
+   "titre": "France: Le coût des catastrophes naturelles atteint un record de 7,3 milliards d’euros en 2026",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20895868-france-le-coût-des",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T20:35:40.410274+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "56606d2c744a": {
+   "titre": "La Fed relève ses taux pour contrer l’inflation, Donald Trump dénonce une volonté de « tuer l’économie » américaine",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/10/la-fed-releve-ses-taux-pour-contrer-l-inflation-donald-trump-denonce-une-volonte-de-tuer-l-economie-americaine_6819857_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T00:36:19+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "617e342bbc7e": {
+   "titre": "En Belgique, la mise en sommeil du géant européen du PVC",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/10/en-belgique-la-mise-en-sommeil-du-geant-europeen-du-pvc_6820247_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T06:30:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "64c739aa49b6": {
+   "titre": "Euro numérique : l’UE ouvre la voie au lancement du concurrent européen de Visa et Mastercard",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/10/euro-numerique-l-union-europeenne-ouvre-la-voie-au-lancement-du-concurrent-europeen-de-visa-et-mastercard_6820285_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:22:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "6fb84097893f": {
+   "titre": "Économie circulaire | Une unité de biométhanisation pilote à Djerba",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/10/economie-circulaire-une-unite-de-biomethanisation-pilote-a-djerba/",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T01:57:40+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "74bfb360828e": {
+   "titre": "La commission paritaire achève ses travaux sans parvenir à un accord sur le projet de loi de finances 2027",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/la-commission-paritaire-acheve-ses-travaux-sans-parvenir-a-un-accord-sur-le-projet-de-loi-de-finances-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T20:35:40.410274+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "792121479956": {
+   "titre": "La facture cachée du « sans FMI » : La dette tunisienne sous le regard d'Aephel Research",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-facture-cachee-du-sans-fmi--la-dette-tunisienne-sous-le-regard-d-aephel-research_66259",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:08:18+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7ae50ce9f622": {
+   "titre": "Jensen Huang consent à réduire son salaire à 1 dollar par an, après son retour chez Nvidia",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/10/jensen-huang-consent-a-reduire-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_6819916_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T01:18:05+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "845fd454d0fa": {
+   "titre": "103 Economie Bourse de Tunis : l’euphorie annuelle résiste à la pression des prises de bénéfices Il y a 10 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bourse-de-tunis-leuphorie-annuelle-resiste-a-la-pression-des-prises-de-benefices/",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:17:39.258015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "85458ed58231": {
+   "titre": "Les catastrophes naturelles n’ont jamais autant coûté à la France qu’en 2026",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/09/les-catastrophes-naturelles-n-ont-jamais-autant-coute-a-la-france-qu-en-2026_6819845_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T21:29:38+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "8ad3349b7c97": {
+   "titre": "Amen perd, BNA s’effrite et Biat reste stable",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/amen-perd-bna-seffrite-et-biat-reste-stable/",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:56:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "912315df2591": {
+   "titre": "La Fed relève ses taux directeurs face à l’inflation",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-fed-releve-ses-taux-directeurs-face-a-linflation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T09:12:12+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "97dc85365688": {
+   "titre": "Nvidia : le salaire de Jensen Huang réduit à un dollar par an",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261210-nvidia-jensen-huang-reduit-salaire-1-dollar-renonce-189-millions-dollars-actions",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T03:16:06+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a7b5d2aece62": {
+   "titre": "Sanofi : la nouvelle directrice générale, Belén Garijo, veut « reconstruire la capacité à innover » du groupe",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/10/sanofi-la-nouvelle-directrice-generale-belen-garijo-veut-reconstruire-la-capacite-a-innover-du-groupe_6820286_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:26:54+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "ac8974dd55a7": {
+   "titre": "Bullhound Capital, investisseur de Revolut, boucle un nouveau fonds de 320 millions d'euros",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/bullhound-capital-e320m-fund/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/bullhound-capital-e320m-fund/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-10T06:00:11+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Revolut-backer Bullhound Capital closes €320m for new fund – here’s what it’s after"
+  },
+  "b0e995ab6b63": {
+   "titre": "38 A la une Dette extérieure : la Tunisie a honoré tous ses engagements dans les délais, affirme le... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/dette-exterieure-la-tunisie-a-honore-tous-ses-engagements-dans-les-delais-affirme-le-gouverneur-de-la-bct/",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:17:39.258015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b837f9c95ab0": {
+   "titre": "11 A la une Loi de finances 2027 en Tunisie : la commission paritaire échoue à trouver un accord,... Il y a 21 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-en-tunisie-la-commission-paritaire-echoue-a-trouver-un-accord-quel-sort-pour-le-projet-declaration/",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:17:39.258015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bddf92bb3aa0": {
+   "titre": "38 A la une Loi de finances 2027 : après l’échec de la commission paritaire, quelle version s’appliquera ? Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-finances-2027-tunisie-apres-commission-paritaire-promulgation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:17:39.258015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c0c10c217c13": {
+   "titre": "En Italie, le secteur de l’acier à l’arrêt à cause du prix de l’électricité",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/10/en-italie-le-secteur-de-l-acier-a-l-arret-a-cause-du-prix-de-l-electricite_6820216_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T06:00:27+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "c9e02b76f333": {
+   "titre": "La Fed relève à nouveau ses taux, laisse entendre que d'autres hausses suivront",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20895755-la-fed-relève-à",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T20:35:40.410274+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cefa60e99759": {
+   "titre": "PLF 2027 : la commission paritaire achève ses travaux sans texte unifié sur le budget de...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20895985-plf-2027-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:17:39.258015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d0f0c819555a": {
+   "titre": "États-Unis : la Fed relève ses taux face à l'inflation, indifférente aux pressions de Donald Trump",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261209-%C3%A9tats-unis-la-fed-rel%C3%A8ve-ses-taux-face-%C3%A0-l-inflation-indiff%C3%A9rente-aux-pressions-de-donald-trump",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T01:37:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d430fa27dba1": {
+   "titre": "Les startups africaines lèvent 3,28 milliards de dollars en 11 mois",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/10/african-startups-raise-3-28-billion-in-11-months/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-10T08:22:45+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "African startups raise $3.28 billion in 11 months"
+  },
+  "e7e674983266": {
+   "titre": "49 Actualités Etats-Unis: La Fed relève ses taux pour contrer l’inflation et prévoit de nouvelles hausses en 2027, malgré la pression de Trump",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/etats-unis-la-fed-releve-ses-taux-pour-contrer-linflation-et-prevoit-de-nouvelles-hausses-en-2027-malgre-la-pression-de-trump/",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:17:39.258015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ee146a79a23d": {
+   "titre": "PLF 2027 : les avantages fiscaux liés au solaire et le régime de l'industrie automobile...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20895899-plf-2027-les",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:17:39.258015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f30d537305c3": {
+   "titre": "Tunisie : les réserves de change remontent à 87 jours d’importation",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/09/579004/tunisie-les-reserves-de-change-remontent-a-87-jours-dimportation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-10T08:17:39.258015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ff6142767adf": {
+   "titre": "Jack Henry intègre la rédaction assistée par IA des déclarations de soupçon dans Financial Crimes Defender",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111919/jack-henry-introduces-i-assisted-sar-narratives-in-financial-crimes-defender",
+   "url_traduite": null,
+   "publie_le": "2026-12-09T20:16:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Jack Henry introduces I-assisted SAR narratives in Financial Crimes Defender"
+  }
+ }
+}
