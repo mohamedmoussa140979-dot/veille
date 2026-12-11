@@ -1,0 +1,924 @@
+{
+ "version": 1,
+ "id": "2026-12-11-soir",
+ "date": "2026-12-11",
+ "edition": "soir",
+ "genere_le": "2026-12-11T19:42:30+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19412.09,
+   "variation_pct": -0.75,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-10"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.355,
+   "variation_pct": 0.07,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-09"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 83.37,
+   "variation_pct": -5.44,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-11"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La loi de finances 2027 a été promulguée et publiée au JORT, tandis que le gouvernement tunisien a fixé un objectif de croissance économique de 3,1 % pour 2027.",
+   "articles": [
+    "d0e642669f04",
+    "48f35bfb85bb",
+    "50ba41091bed",
+    "81ca43802d58",
+    "17cc1ede6b54",
+    "35bfaf52f61c",
+    "5b3663bb83c9",
+    "eaa0248b2471",
+    "866a5de3fef2",
+    "ad7daab5b503",
+    "ce629621c311",
+    "0375ef079a9c"
+   ]
+  },
+  {
+   "texte": "Le ministère des Finances alerte sur de vives tensions de trésorerie dans les caisses sociales, menaçant le paiement des pensions de retraite à l'été 2027.",
+   "articles": [
+    "2ba585d31a86"
+   ]
+  },
+  {
+   "texte": "L'Algérie redevient le premier exportateur de gaz vers l'Espagne et relance ses forages en Libye, tandis que les échanges entre le Maroc et les États-Unis ont bondi de 28,2 % en 2026.",
+   "articles": [
+    "6d6e4d36c908",
+    "5d0335368735",
+    "d1b7b1669ef6"
+   ]
+  },
+  {
+   "texte": "Aux États-Unis, la FDIC finalise le cadre réglementaire du GENIUS Act sur les stablecoins et octroie une charte bancaire au spécialiste du paiement fractionné Affirm.",
+   "articles": [
+    "62f497e66c01",
+    "229718715967"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Objectif de croissance de 3,1 % pour 2027",
+     "texte": "La cheffe du gouvernement Sara Zaafrani Zanzri a annoncé viser un taux de croissance de 3,1 % en 2027. Elle a mis en avant la résilience affichée par l'économie tunisienne en 2026 face aux contraintes climatiques et énergétiques.",
+     "articles": [
+      "50ba41091bed",
+      "17cc1ede6b54",
+      "35bfaf52f61c",
+      "eaa0248b2471",
+      "866a5de3fef2",
+      "ad7daab5b503",
+      "ce629621c311",
+      "0375ef079a9c"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Promulgation de la loi de finances 2027 au JORT",
+     "texte": "Le président de la République a promulgué la loi de finances pour 2027, publiée au JORT le 11 décembre 2026. Cette parution fait suite à la clôture des débats parlementaires sans texte consensuel entre l'ARP et le CNRD, confirmant la version votée par l'Assemblée.",
+     "articles": [
+      "d0e642669f04",
+      "48f35bfb85bb",
+      "81ca43802d58",
+      "5b3663bb83c9"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Projet de révision globale du système d'investissement",
+     "texte": "L'exécutif prépare une refonte en profondeur du cadre régissant l'investissement en Tunisie. Le chantier a été confirmé par la cheffe du gouvernement.",
+     "articles": [
+      "7692641d99ae"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Risque d'interruption du versement des retraites à l'été 2027",
+     "texte": "La ministre des Finances a averti que les caisses sociales pourraient manquer de liquidités pour honorer le paiement des pensions durant l'été 2027. Des défaillances de trésorerie sont redoutées dès les mois de juin ou juillet.",
+     "articles": [
+      "2ba585d31a86"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Risque de retards ou de blocages dans le paiement des pensions de retraite durant l'été 2027."
+    },
+    {
+     "titre": "Refonte du cadre des marchés publics attendue début 2027",
+     "texte": "Un nouveau texte régissant la passation et l'exécution des marchés publics sera examiné en Conseil des ministres au début de l'année 2027. Cette réforme vise à réviser en profondeur les procédures actuelles.",
+     "articles": [
+      "966dd5802006"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-10",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19412.09,
+      "variation_pct": -0.75,
+      "variation_annee_pct": 44.33,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14827.72,
+      "variation_pct": -0.83,
+      "variation_annee_pct": 53.34,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "scb",
+      "libelle": "CIMENTS DE BIZERTE",
+      "valeur": 0.65,
+      "variation_pct": 4.84,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tair",
+      "libelle": "TUNISAIR",
+      "valeur": 0.3,
+      "variation_pct": 3.45,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.72,
+      "variation_pct": 2.86,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.22,
+      "variation_pct": -4.69,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "umed",
+      "libelle": "UNIMED",
+      "valeur": 8.65,
+      "variation_pct": -2.7,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "spdit",
+      "libelle": "SPDIT - SICAF",
+      "valeur": 16.0,
+      "variation_pct": -1.84,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Amen Bank déploie la solution de paiement Amen Pay’APP",
+     "texte": "Amen Bank lance Amen Pay’APP, un dispositif basé sur la technologie SoftPOS permettant d'utiliser un smartphone Android NFC comme terminal d'encaissement. Le service s'adresse aux professionnels et commerçants pour faciliter l'acceptation des paiements.",
+     "articles": [
+      "5be655abb1e0",
+      "7a89fcd76e72",
+      "cbfdc94dd09f",
+      "0701ab245c18",
+      "2982c20131f3"
+     ]
+    },
+    {
+     "titre": "Franchissements de seuils au capital de Placements de Tunisie-SICAF",
+     "texte": "La Bourse de Tunis a enregistré plusieurs déclarations de franchissements de seuils directs (10 % à la baisse, 10 % et 20 % à la hausse) sur Placements de Tunisie-SICAF. Des transactions significatives ont été réalisées par Delta Finance et Windy Investiss et Participations.",
+     "articles": [
+      "80a48661384f",
+      "07185a0da052",
+      "ef0ff2f0b6eb",
+      "9043bda0f80c"
+     ]
+    },
+    {
+     "titre": "Léger gain de 0,07 % pour le Tunindex",
+     "texte": "L'indice de référence de la Bourse de Tunis a clôturé sa séance sur une progression marginale de 0,07 %. Le marché enchaîne ainsi une deuxième semaine consécutive d'ajustements.",
+     "articles": [
+      "2b35778a84b1",
+      "f1de088194e7",
+      "1d4474819ea8"
+     ]
+    },
+    {
+     "titre": "Acquisition de cinq rames de train par la SNCFT",
+     "texte": "La Société nationale des chemins de fer tunisiens a commandé cinq nouvelles rames d'origine chinoise destinées au métro du Sahel. Leur réception interviendra de manière échelonnée entre juillet et novembre 2028.",
+     "articles": [
+      "b511c16433d7",
+      "48eeae808739"
+     ]
+    },
+    {
+     "titre": "La Poste tunisienne cible son expansion en Afrique",
+     "texte": "L'opérateur postal public tunisien élabore une stratégie de développement tournée vers les marchés africains. Le déploiement s'appuiera sur les services financiers, les offres numériques et la logistique.",
+     "articles": [
+      "29b0666fb526"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 83.37,
+      "unite": "USD le baril",
+      "variation_pct": -5.44,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 4.044,
+      "unite": "USD par MMBtu",
+      "variation_pct": 1.76,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3745.4,
+      "unite": "USD l'once",
+      "variation_pct": -0.01,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 562.5,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.75,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7108.76,
+      "unite": "points",
+      "variation_pct": 0.88,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6075.43,
+      "unite": "points",
+      "variation_pct": -0.74,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8230.29,
+      "unite": "points",
+      "variation_pct": -0.37,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0783,
+      "unite": "",
+      "variation_pct": 0.13,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.355,
+      "unite": "dinars",
+      "variation_pct": 0.07,
+      "au": "2026-12-09",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0612,
+      "unite": "dinars",
+      "variation_pct": 0.0,
+      "au": "2026-12-09",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Lancement du label Finance Europe au 1er janvier 2027",
+     "texte": "Le label Finance Europe sera instauré début 2027 pour flécher l'épargne vers le financement des entreprises européennes. L'initiative coïncide toutefois avec des divergences réglementaires au sein de l'UE sur le degré de protection des investisseurs particuliers.",
+     "articles": [
+      "8fb3c5940c58"
+     ]
+    },
+    {
+     "titre": "Repli du dollar face aux devises de référence",
+     "texte": "Le cours du dollar américain a affiché une tendance baissière sur le marché des changes face aux principales monnaies internationales.",
+     "articles": [
+      "5adfe81daa1a"
+     ]
+    },
+    {
+     "titre": "Adoption par la FDIC de la règle d'application du GENIUS Act",
+     "texte": "La FDIC a approuvé la version définitive de la réglementation mettant en œuvre le GENIUS Act aux États-Unis. Ce texte fixe le cadre prudentiel applicable aux stablecoins adossés aux réserves bancaires.",
+     "articles": [
+      "229718715967"
+     ]
+    },
+    {
+     "titre": "Hausse de la fiscalité européenne sur le tabac et le vapotage en 2028",
+     "texte": "Les ministres des Finances de l'Union européenne ont validé une réforme fiscale augmentant les taxes sur le tabac et intégrant le vapotage dès juillet 2028. Ce nouveau dispositif actualise des règles inchangées depuis 2011.",
+     "articles": [
+      "8649e5d0905e"
+     ]
+    },
+    {
+     "titre": "Nouvelles prises de position de Donald Trump sur le commerce avec la Chine",
+     "texte": "Le président élu Donald Trump a évoqué de nouvelles orientations concernant les relations commerciales et économiques entre les États-Unis et la Chine.",
+     "articles": [
+      "020067d7b956"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Diversification du groupe Dangote vers le secteur minier",
+     "texte": "Après s'être implanté dans la cimenterie et le raffinage pétrolier, le conglomérat d'Aliko Dangote engage des investissements majeurs dans les ressources minières sur le continent africain.",
+     "articles": [
+      "5800d6d15211"
+     ]
+    },
+    {
+     "titre": "Hausse de 28,2 % du commerce bilatéral entre le Maroc et les États-Unis",
+     "texte": "Les flux de marchandises entre le Maroc et les États-Unis ont totalisé 8,01 milliards de dollars sur les dix premiers mois de 2026, contre 6,25 milliards sur la même période en 2025. Cette progression représente une hausse de 28,2 % sur un an.",
+     "articles": [
+      "6d6e4d36c908"
+     ]
+    },
+    {
+     "titre": "L'Algérie redevient le premier fournisseur de gaz naturel de l'Espagne",
+     "texte": "L'Algérie a couvert 34,7 % des importations gazières de l'Espagne en novembre 2026, reprenant la tête des approvisionnements devant les États-Unis et la Russie.",
+     "articles": [
+      "5d0335368735"
+     ]
+    },
+    {
+     "titre": "Bilan du capital-risque africain avec 383 levées en 2026",
+     "texte": "Les startups africaines ont concrétisé 383 levées de fonds et enregistré 40 opérations de sortie sur l'ensemble de l'exercice 2026.",
+     "articles": [
+      "50c805d70e5a"
+     ]
+    },
+    {
+     "titre": "Reprise des forages d'exploration de Sonatrach en Libye",
+     "texte": "Sonatrach prévoit de lancer un puits d'exploration fin décembre 2026 dans le bassin de Ghadamès, en Libye. Le groupe pétrolier algérien va également évaluer une précédente découverte d'hydrocarbures sur le même bloc.",
+     "articles": [
+      "d1b7b1669ef6"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Débats sur les avancées de communication et d'autonomie de l'IA",
+     "texte": "Microsoft a mis en garde contre le développement d'un langage incompréhensible pour l'homme entre agents intelligents, le « neuralese ». Parallèlement, Anthropic estime que les performances de l'IA pourraient dépasser l'ensemble des capacités humaines d'ici la fin 2028.",
+     "articles": [
+      "69a57b9087c9",
+      "359cc6a4b5ab"
+     ]
+    },
+    {
+     "titre": "L'Algérie prévoit l'extension de sa dorsale numérique africaine",
+     "texte": "Le gouvernement algérien a annoncé un plan d'interconnexion visant à relier six nouveaux pays africains à son infrastructure de fibre optique et de télécommunications.",
+     "articles": [
+      "090daedf9519"
+     ]
+    },
+    {
+     "titre": "Recherche de capitaux pour une nouvelle startup de puces IA",
+     "texte": "Le cofondateur de Graphcore est engagé dans une levée de fonds destinée à structurer une nouvelle entreprise spécialisée dans la conception de semi-conducteurs dédiés à l'intelligence artificielle.",
+     "articles": [
+      "a71138e9f6f5"
+     ]
+    },
+    {
+     "titre": "Agrément bancaire accordé à Affirm par la FDIC",
+     "texte": "L'autorité fédérale américaine d'assurance des dépôts (FDIC) a validé la demande du groupe de paiement différé Affirm pour obtenir le statut de banque industrielle.",
+     "articles": [
+      "62f497e66c01"
+     ]
+    },
+    {
+     "titre": "Partenariats accrus des startups tunisiennes vers les marchés africains",
+     "texte": "L'écosystème technologique tunisien intensifie ses passerelles avec les principaux hubs économiques du continent africain pour faciliter l'expansion régionale de ses jeunes pousses.",
+     "articles": [
+      "1a21c721a7e9"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "020067d7b956": {
+   "titre": "États-Unis – Chine : Trump annonce la pr...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international-usa-canada/etats-unis-%E2%80%93-chine-trump-annonce-la-prolongation-de-la-treve-commerciale",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:47:57.436006+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0375ef079a9c": {
+   "titre": "Zenzri : La Tunisie vise une croissance de 3,1 % en 2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/zenzri-la-tunisie-vise-une-croissance-de-31-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:20:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0701ab245c18": {
+   "titre": "AMEN BANK enrichit son offre digitale av...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-communiques-de-presse/amen-bank-enrichit-son-offre-digitale-avec-amen-pay-app-sa-nouvelle-solution-softpos-qui-transforme",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T10:00:18.914087+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "07185a0da052": {
+   "titre": "PLACEMENTS DE TUNISIE-SICAF - Déclaration de Franchissement du seuil à la Baisse de 10% directement.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/placements-de-tunisie-sicaf-d%C3%A9claration-de-franchissement-du-seuil-%C3%A0-la-baisse-de-10-11-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "090daedf9519": {
+   "titre": "Internet en Afrique : l’Algérie veut élargir sa dorsale numérique à six nouveaux pays",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/11/internet-en-afrique-lalgerie-veut-elargir-sa-dorsale-numerique-a-six-nouveaux-pays/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T17:47:33.785534+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "17cc1ede6b54": {
+   "titre": "IACE | Journées de l’Entreprise 2026 : une croissance économique de 3,1 % attendue en 2027",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/11/579144/iace-journees-de-lentreprise-2026-une-croissance-economique-de-31-attendue-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T13:57:01.352466+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1a21c721a7e9": {
+   "titre": "Startups: la Tunisie se rapproche des marchés qui comptent en Afrique",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/11/startups-la-tunisie-se-rapproche-des-marches-qui-comptent-en-afrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:50:41.552069+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1d4474819ea8": {
+   "titre": "Bourse de Tunis: Le Tunindex clôture la séance sur un gain(+0,07%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20903656-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:50:41.552069+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "229718715967": {
+   "titre": "Le conseil d'administration de la FDIC approuve la règle finale d'application du Genius Act",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111946/fdic-board-approves-final-rule-implementing-genius-act",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T14:14:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "FDIC board approves final rule implementing Genius Act"
+  },
+  "2982c20131f3": {
+   "titre": "AMEN BANK enrichit son offre digitale avec AMEN Pay’APP, sa nouvelle solution SoftPOS",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/amen-bank-enrichit-son-offre-digitale-avec-amen-payapp-sa-nouvelle-solution-softpos_66284",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T09:07:06+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "29b0666fb526": {
+   "titre": "Services financiers, digital, logistique: la Poste tunisienne vise l’Afrique",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/11/services-financiers-digital-logistique-la-poste-tunisienne-vise-lafrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:50:41.552069+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2b35778a84b1": {
+   "titre": "Bourse de Tunis : Deuxième semaine de re...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-deuxieme-semaine-de-repli-pour-le-tunindex-141",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T17:47:33.785534+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2ba585d31a86": {
+   "titre": "Les retraités face au risque de non-versement de leurs pensions l’été prochain?",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/11/les-retraites-face-au-risque-de-non-versement-de-leurs-pensions-lete-prochain/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T12:31:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "359cc6a4b5ab": {
+   "titre": "L’IA pourrait surpasser les capacités humaines d’ici fin 2028, selon Anthropic",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/11/lia-pourrait-surpasser-les-capacites-humaines-dici-fin-2028-selon-anthropic/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T10:45:39+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "35bfaf52f61c": {
+   "titre": "Le gouvernement table sur une croissance...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/le-gouvernement-table-sur-une-croissance-de-31-en-2027",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T13:57:01.352466+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "48eeae808739": {
+   "titre": "Métro du Sahel : cinq nouvelles rames en service à partir de 2028",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/11/metro-du-sahel-cinq-nouvelles-rames-en-service-a-partir-de-2028/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T10:10:09+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "48f35bfb85bb": {
+   "titre": "Loi de finances 2027 : le texte promulgué et publié au Jort",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/11/loi-de-finances-2027-le-texte-promulgue-et-publie-au-jort/1433476/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T16:55:57+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "50ba41091bed": {
+   "titre": "La Tunisie vise une croissance de 3,1% en 2027",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-tunisie-vise-une-croissance-de-31-en-2027-2/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:50:41.552069+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "50c805d70e5a": {
+   "titre": "383 levées de fonds et 40 exits effectués par les startups africaines en 2026",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/11/383-levees-de-fonds-et-40-exits-effectues-par-les-startups-africaines-en-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:47:57.436006+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5800d6d15211": {
+   "titre": "« On le comparera peut-être à Rio Tinto » : après le ciment et le pétrole, Aliko Dangote cible les mines africaines",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1870454/economie-entreprises/on-le-comparera-peut-etre-a-rio-tinto-apres-le-ciment-et-le-petrole-aliko-dangote-cible-les-mines-africaines/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T17:40:36+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "5adfe81daa1a": {
+   "titre": "Monnaies: le dollar en recule face aux principales devises",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20903516-monnaies-le-dollar",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:50:41.552069+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5b3663bb83c9": {
+   "titre": "Budget 2027: Clôture des débats sans adoption d’une loi de finances consensuelle",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/11/budget-2027-cloture-des-debats-sans-adoption-dune-loi-de-finances-consensuelle/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T12:33:08+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5be655abb1e0": {
+   "titre": "41 Finance & économie AMEN BANK enrichit son offre digitale avec AMEN Pay’APP, sa nouvelle solution SoftPOS qui transforme... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/amen-bank-enrichit-son-offre-digitale-avec-amen-payapp-sa-nouvelle-solution-softpos-qui-transforme-le-smartphone-du-commercant-en-terminal-dencaissement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:47:57.436006+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5d0335368735": {
+   "titre": "L’Algérie retrouve sa position de premier fournisseur de gaz naturel de l’Espagne",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/lalgerie-retrouve-sa-position-de-premier-fournisseur-de-gaz-naturel-de-lespagne/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:59:48+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "62f497e66c01": {
+   "titre": "Le spécialiste du BNPL Affirm obtient le feu vert de la FDIC pour créer une banque",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T16:56:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "BNPL provider Affirm gets FDIC approval to establish a bank"
+  },
+  "69a57b9087c9": {
+   "titre": "Neuralese, le langage secret des IA",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9missions/tech-24/20261211-neuralese-le-langage-secret-des-ia",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:11:07+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6d6e4d36c908": {
+   "titre": "Maroc-Etats-Unis: Les échanges de marchandises s’envolent de 28,2 %",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/maroc-etats-unis-les-echanges-de-marchandises-senvolent-de-282/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T16:28:50+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7692641d99ae": {
+   "titre": "Vers la révision globale du système d'investissement (Cheffe du gouvernement)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20902938-vers-la-révision",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T13:57:01.352466+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7a89fcd76e72": {
+   "titre": "Amen Bank enrichit son offre digitale avec Amen Pay’APP, sa nouvelle solution SoftPOS",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/11/amen-bank-enrichit-son-offre-digitale-avec-amen-payapp-sa-nouvelle-solution-softpos/1433413/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:45:15+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "80a48661384f": {
+   "titre": "PLACEMENTS DE TUNISIE-SICAF - Déclaration de Franchissement du seuil à la Hausse de 10% et 20% directement.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/placements-de-tunisie-sicaf-d%C3%A9claration-de-franchissement-du-seuil-%C3%A0-la-hausse-de-10-et-11-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "81ca43802d58": {
+   "titre": "31 A la une Tunisie : la loi de finances 2027 promulguée et publiée au JORT Il y a 34 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-la-loi-de-finances-2027-promulguee-et-publiee-au-jort/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:50:41.552069+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8649e5d0905e": {
+   "titre": "L’UE relève les taxes sur le tabac et en instaure sur le vapotage et d’autres produits nicotiniques, à partir de juillet 2028",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/11/l-union-europeenne-releve-les-taxes-sur-le-tabac-et-en-instaure-sur-le-vapotage-et-d-autres-produits-nicotiniques-a-partir-de-juillet-2028_6820705_3224.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T13:15:27+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "866a5de3fef2": {
+   "titre": "Tunisie: la cheffe du gouvernement annonce un objectif de croissance de 3,1 % en 2027",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/11/tunisie-la-cheffe-du-gouvernement-annonce-un-objectif-de-croissance-de-31-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:47:57.436006+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8fb3c5940c58": {
+   "titre": "L’Europe cible l’épargne des ménages, mais peine à les protéger davantage",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/11/l-europe-cible-l-epargne-des-menages-mais-peine-a-les-proteger-davantage_6820720_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T16:30:01+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "9043bda0f80c": {
+   "titre": "PLACEMENTS DE TUNISIE-SICAF - Déclaration des opérations significatives par la société WINDY INVESTISS ET PARTICIPATIONS.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/placements-de-tunisie-sicaf-d%C3%A9claration-des-op%C3%A9rations-significatives-par-la-soci%C3%A9t%C3%A9-11-12-26-0",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "966dd5802006": {
+   "titre": "Marchés publics : un nouveau texte juridique attendu début 2027",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/11/marches-publics-un-nouveau-texte-juridique-attendu-debut-2027/1433358/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T09:42:22+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a71138e9f6f5": {
+   "titre": "Le cofondateur de Graphcore recherche des fonds pour une nouvelle startup de puces IA, selon des informations de presse",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/graphcore-nigel-toon-founder-new-startup/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/graphcore-nigel-toon-founder-new-startup/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-11T17:06:07+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Graphcore cofounder seeks funds for new AI chip startup — reports"
+  },
+  "ad7daab5b503": {
+   "titre": "La Tunisie s'attend à réaliser un taux de croissance économique d'environ 3,1 % en 2027 (Cheffe du gouvernement)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20902798-la-tunisie-s-attend",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:47:57.436006+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b511c16433d7": {
+   "titre": "La SNCFT commande 5 nouveaux trains chinois",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-sncft-commande-5-nouveaux-trains-chinois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T10:17:06+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cbfdc94dd09f": {
+   "titre": "AMEN BANK enrichit son offre digitale avec AMEN Pay’APP, sa nouvelle solution SoftPOS qui transforme le smartphone du commerçant en terminal d’encaissement",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/amen-bank-enrichit-son-offre-digitale-avec-amen-payapp-sa-nouvelle-solution-softpos-qui-transforme-le-smartphone-du-commercant-en-terminal-dencaissement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T10:53:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ce629621c311": {
+   "titre": "La Tunisie s'attend à réaliser un taux de croissance économique d'environ 3,1 % en 2027...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20902798-la-tunisie-s-attend",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:47:57.436006+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d0e642669f04": {
+   "titre": "La loi de finances 2027 publiée au JORT",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-loi-de-finances-2027-publiee-au-jort/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T18:40:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d1b7b1669ef6": {
+   "titre": "Hydrocarbures: L’Algérie relance ses forages d’exploration en Libye",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/hydrocarbures-lalgerie-relance-ses-forages-dexploration-en-libye/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T09:53:27+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eaa0248b2471": {
+   "titre": "Zenzri mise sur une « étape charnière » pour relancer la croissance à 3,1 %",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/zenzri-mise-sur-une-etape-charniere-pour-relancer-la-croissance-a-31/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T12:13:58+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ef0ff2f0b6eb": {
+   "titre": "PLACEMENTS DE TUNISIE-SICAF - Déclaration des opérations significatives par la société DELTA FINANCE.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/placements-de-tunisie-sicaf-d%C3%A9claration-des-op%C3%A9rations-significatives-par-la-soci%C3%A9t%C3%A9-11-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f1de088194e7": {
+   "titre": "Bourse de Tunis: Le Tunindex clôture la séance sur un gain(+0,07%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20903656-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:50:41.552069+00:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
