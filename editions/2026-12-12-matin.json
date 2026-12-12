@@ -1,0 +1,1144 @@
+{
+ "version": 1,
+ "id": "2026-12-12-matin",
+ "date": "2026-12-12",
+ "edition": "matin",
+ "genere_le": "2026-12-12T10:51:49+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19412.09,
+   "variation_pct": -0.75,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-10"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.357,
+   "variation_pct": 0.06,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-10"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 83.04,
+   "variation_pct": -5.82,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-11"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La loi de finances 2027 a été promulguée et publiée au JORT, tandis que le gouvernement tunisien affiche un objectif de croissance économique de 3,1 % pour cet exercice.",
+   "articles": [
+    "f4e6c83cc32b",
+    "5ffc691c07fd",
+    "9a2799b1c19e",
+    "b5f88b55272e",
+    "a8bc089b0ed8",
+    "5ea1126f9d9d",
+    "d0e642669f04",
+    "48f35bfb85bb",
+    "81ca43802d58",
+    "50ba41091bed",
+    "6f3841fad5e1",
+    "17cc1ede6b54",
+    "35bfaf52f61c",
+    "5b3663bb83c9",
+    "eaa0248b2471",
+    "866a5de3fef2",
+    "ad7daab5b503",
+    "ce629621c311",
+    "0375ef079a9c"
+   ]
+  },
+  {
+   "texte": "L'Ordre des experts-comptables de Tunisie met en garde contre une pression fiscale record et déplore le manque d'incitations à l'investissement dans la loi de finances 2027.",
+   "articles": [
+    "19a70a5741a3",
+    "e421428a3c11"
+   ]
+  },
+  {
+   "texte": "La CIL a mobilisé 50 millions de dinars sur le marché obligataire, dans une semaine boursière marquée par un repli de 1,4 % du Tunindex.",
+   "articles": [
+    "9ac45dce2477",
+    "0cc59df63025",
+    "2d78c0878771",
+    "2b35778a84b1",
+    "366ac8b0f083"
+   ]
+  },
+  {
+   "texte": "Les prix du pétrole chutent à leur plus bas niveau depuis août sur fond d'espoirs de détente géopolitique, tandis que le Congrès américain a validé son budget pour éviter la paralysie de l'État fédéral.",
+   "articles": [
+    "f693a711bd01",
+    "fab8bd627875",
+    "5bde1251b3c9"
+   ]
+  },
+  {
+   "texte": "Le déploiement des centres de données se heurte à des goulets d'étranglement énergétiques en Europe et à de nouvelles restrictions américaines en Asie du Sud-Est.",
+   "articles": [
+    "053f34188058",
+    "7f64353fc22f",
+    "0187b2130c91"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Promulgation et publication au JORT de la loi de finances 2027",
+     "texte": "Le président de la République a promulgué la loi de finances 2027, publiée au Journal officiel pour une application au 1er janvier 2027. Le texte retenu correspond à la version adoptée par l'Assemblée des représentants du peuple, suite à l'absence de compromis paritaire avec le Conseil national des régions et des districts.",
+     "articles": [
+      "f4e6c83cc32b",
+      "5ffc691c07fd",
+      "9a2799b1c19e",
+      "b5f88b55272e",
+      "a8bc089b0ed8",
+      "5ea1126f9d9d",
+      "d0e642669f04",
+      "48f35bfb85bb",
+      "81ca43802d58",
+      "6f3841fad5e1",
+      "5b3663bb83c9"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": "Les conditions d'octroi de l'avantage fiscal pour l'acquisition d'un véhicule par famille sont officialisées."
+    },
+    {
+     "titre": "Objectif gouvernemental d'une croissance de 3,1 % en 2027",
+     "texte": "La cheffe du gouvernement a fixé à 3,1 % la prévision de croissance économique pour l'année 2027. Elle a rappelé la résistance de l'activité en 2026 face aux chocs climatiques, hydriques et énergétiques.",
+     "articles": [
+      "50ba41091bed",
+      "17cc1ede6b54",
+      "35bfaf52f61c",
+      "eaa0248b2471",
+      "866a5de3fef2",
+      "ad7daab5b503",
+      "ce629621c311",
+      "0375ef079a9c"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Adoption par le CMF de chartes d'enquêtes et d'inspection",
+     "texte": "Le Conseil du Marché Financier a rendu publiques ses chartes régissant les enquêtes et les inspections de contrôle. Le dispositif vise à garantir la transparence des interventions et à préciser les droits et obligations des entités auditées.",
+     "articles": [
+      "bc01834caa91",
+      "4eb4ba41996b",
+      "a46b847eba4a",
+      "9764986611b7"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Intégration du port d'Enfidha au plan de développement 2026-2030",
+     "texte": "Le projet de port en eaux profondes d'Enfidha a été retenu au sein du plan quinquennal de développement 2026-2030. La cheffe du gouvernement a également indiqué l'achèvement du chantier de dématérialisation des démarches du Registre national des entreprises.",
+     "articles": [
+      "d71741edef01",
+      "7b3498fbef46"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Critiques de l'OECT sur la fiscalité et l'investissement",
+     "texte": "Le président de l'Ordre des experts-comptables de Tunisie a souligné que le pays présente le taux de pression fiscale le plus élevé du continent africain. Il déplore la multiplication de mesures ponctuelles au détriment d'une réforme globale et d'un soutien franc à l'investissement.",
+     "articles": [
+      "19a70a5741a3",
+      "e421428a3c11"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-10",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19412.09,
+      "variation_pct": -0.75,
+      "variation_annee_pct": 44.33,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14827.72,
+      "variation_pct": -0.83,
+      "variation_annee_pct": 53.34,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "scb",
+      "libelle": "CIMENTS DE BIZERTE",
+      "valeur": 0.65,
+      "variation_pct": 4.84,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tair",
+      "libelle": "TUNISAIR",
+      "valeur": 0.3,
+      "variation_pct": 3.45,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.72,
+      "variation_pct": 2.86,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.22,
+      "variation_pct": -4.69,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "umed",
+      "libelle": "UNIMED",
+      "valeur": 8.65,
+      "variation_pct": -2.7,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "spdit",
+      "libelle": "SPDIT - SICAF",
+      "valeur": 16.0,
+      "variation_pct": -1.84,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Préparatifs de migration vers la plateforme Optiq à la BVMT",
+     "texte": "La Bourse de Tunis finalise les dispositions techniques requises en vue de la bascule vers le nouveau système de négociation Optiq.",
+     "articles": [
+      "26669bda1c18"
+     ]
+    },
+    {
+     "titre": "Levée obligataire de 50 MD par la Compagnie Internationale de Leasing",
+     "texte": "La Compagnie Internationale de Leasing a clôturé avec succès un emprunt obligataire d'un montant de 50 millions de dinars sur le marché financier tunisien.",
+     "articles": [
+      "366ac8b0f083"
+     ]
+    },
+    {
+     "titre": "Repli hebdomadaire du Tunindex de 1,4 %",
+     "texte": "L'indice de référence de la Bourse de Tunis a enregistré une baisse de 1,4 % sur l'ensemble de la semaine, confirmant un deuxième recul hebdomadaire consécutif. Le titre Wifack International Bank s'est pour sa part illustré par la meilleure hausse de la cote.",
+     "articles": [
+      "9ac45dce2477",
+      "0cc59df63025",
+      "2d78c0878771",
+      "2b35778a84b1"
+     ]
+    },
+    {
+     "titre": "Condamnation pénale d'un ancien dirigeant de la CPG",
+     "texte": "L'ancien directeur central de la production de la Compagnie des phosphates de Gafsa a écopé d'une peine de cinq ans de prison ferme prononcée par le Tribunal de première instance de Tunis. La condamnation porte sur un dossier de malversations financières et administratives.",
+     "articles": [
+      "7f771edbee1e",
+      "b2794adff2d4",
+      "38ef37ea6542"
+     ]
+    },
+    {
+     "titre": "Lancement d'une solution d'encaissement SoftPOS par Amen Bank",
+     "texte": "Amen Bank a dévoilé son application AMEN Pay’APP, qui permet de transformer un téléphone intelligent Android doté de la technologie NFC en terminal d'encaissement direct. L'offre s'adresse aux professionnels et aux commerçants pour simplifier l'acceptation des paiements.",
+     "articles": [
+      "5be655abb1e0",
+      "7a89fcd76e72",
+      "cbfdc94dd09f"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 83.04,
+      "unite": "USD le baril",
+      "variation_pct": -5.82,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.971,
+      "unite": "USD par MMBtu",
+      "variation_pct": -0.08,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3743.7,
+      "unite": "USD l'once",
+      "variation_pct": -0.06,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 560.25,
+      "unite": "cents le boisseau",
+      "variation_pct": -1.15,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7066.17,
+      "unite": "points",
+      "variation_pct": 0.28,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6075.43,
+      "unite": "points",
+      "variation_pct": -0.74,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8230.29,
+      "unite": "points",
+      "variation_pct": -0.37,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0791,
+      "unite": "",
+      "variation_pct": 0.2,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.357,
+      "unite": "dinars",
+      "variation_pct": 0.06,
+      "au": "2026-12-10",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0606,
+      "unite": "dinars",
+      "variation_pct": -0.02,
+      "au": "2026-12-10",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Chute des cours pétroliers au plus bas depuis l'été",
+     "texte": "Les cours mondiaux du pétrole ont touché leur plancher depuis le mois d'août. Cette détente est alimentée par l'anticipation d'une désescalade géopolitique concernant l'Iran suite aux derniers développements politiques dans la région.",
+     "articles": [
+      "5bde1251b3c9"
+     ]
+    },
+    {
+     "titre": "Accord budgétaire au Congrès américain pour éviter le shutdown",
+     "texte": "Le Congrès des États-Unis a entériné un compromis de financement fédéral, prévenant la fermeture des administrations publiques avant les fêtes de fin d'année.",
+     "articles": [
+      "f693a711bd01",
+      "fab8bd627875"
+     ]
+    },
+    {
+     "titre": "Repositionnement stratégique des banques en ligne",
+     "texte": "Sous la pression de la concurrence des banques traditionnelles et des nouveaux acteurs low-cost, les banques en ligne font évoluer leur modèle vers des services payants orientés haut de gamme.",
+     "articles": [
+      "76dcd02e492f"
+     ]
+    },
+    {
+     "titre": "Mobilisation de l'épargne européenne et protection des épargnants",
+     "texte": "Les initiatives institutionnelles européennes, dont la création d'un label Finance Europe prévu pour début 2027, visent à diriger l'épargne vers le tissu productif local. Le rejet d'un cadre réglementaire dédié soulève cependant des incertitudes sur les garanties apportées aux investisseurs particuliers.",
+     "articles": [
+      "8fb3c5940c58"
+     ]
+    },
+    {
+     "titre": "Fléchissement du dollar sur le marché des devises",
+     "texte": "La devise américaine a affiché une baisse généralisée par rapport aux principales monnaies mondiales lors des dernières séances.",
+     "articles": [
+      "5adfe81daa1a"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Partenariat pharmaceutique entre la Tunisie et le Nigéria",
+     "texte": "La Tunisie et le Nigéria préparent un plan d'action commun centré sur la production pharmaceutique, les biotechnologies et la santé numérique, prévoyant également des échanges d'expertise technique.",
+     "articles": [
+      "f65c418fed69",
+      "c35621a6d355",
+      "59f78fe57237"
+     ]
+    },
+    {
+     "titre": "Plan d'action bilatéral 2027 entre la Tunisie et le Sénégal",
+     "texte": "Un plan stratégique commercial a été défini pour 2027 dans le but de dynamiser les exportations vers le Sénégal, deuxième partenaire de la Tunisie en Afrique subsaharienne.",
+     "articles": [
+      "b021f9c41d4c",
+      "863282ad7f01"
+     ]
+    },
+    {
+     "titre": "Défis de l'endettement pour la transition énergétique sénégalaise",
+     "texte": "Le niveau des engagements de dette souveraine au Sénégal constitue une contrainte majeure pour mobiliser les ressources nécessaires à la transition énergétique nationale.",
+     "articles": [
+      "48d76efe8c42"
+     ]
+    },
+    {
+     "titre": "Tractations commerciales Maroc-UE et actualités régionales",
+     "texte": "Les relations économiques africaines sont animées par les discussions industrielles entre le Maroc et l'Union européenne sur le secteur automobile, ainsi que par l'actualité judiciaire touchant le groupe Bolloré.",
+     "articles": [
+      "d7ecfb8db6d3"
+     ]
+    },
+    {
+     "titre": "Réorientation des flux commerciaux sud-africains vers la Chine",
+     "texte": "L'Afrique du Sud a enregistré 480 millions de dollars de recettes commerciales sur trois mois avec la Chine, compensant les barrières douanières mises en place par Washington.",
+     "articles": [
+      "bafff95d4624"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Enjeux d'autonomie et de supervision des modèles d'IA",
+     "texte": "L'avènement d'agents d'intelligence artificielle autonomes et les prévisions de dépassement des compétences humaines accentuent les défis de gouvernance, de coût d'utilisation et d'intégration opérationnelle en entreprise.",
+     "articles": [
+      "03342b1222de",
+      "1ddf980f72f7",
+      "69a57b9087c9",
+      "700122cb3521",
+      "31053b96f03c",
+      "359cc6a4b5ab"
+     ]
+    },
+    {
+     "titre": "Intégration bancaire et monétaire des stablecoins",
+     "texte": "Les solutions en stablecoins renforcent leurs liens avec le système financier traditionnel grâce au déploiement de cartes corporate mondiales et à des passerelles directes de transfert avec les comptes bancaires.",
+     "articles": [
+      "dba8b4579b34",
+      "41b7f2f390b9",
+      "a1f5e3339e89"
+     ]
+    },
+    {
+     "titre": "Saturation électrique des centres de données en Europe",
+     "texte": "Les limites des réseaux de transport électrique au Royaume-Uni et en Scandinavie contraignent les opérateurs de centres de données à suspendre leurs investissements face aux risques de déstabilisation du réseau.",
+     "articles": [
+      "053f34188058",
+      "7f64353fc22f"
+     ]
+    },
+    {
+     "titre": "Ralentissement des centres de données en Asie du Sud-Est",
+     "texte": "Les restrictions américaines ciblant les équipements informatiques avancés pèsent sur l'expansion des infrastructures numériques en Malaisie, à Singapour, en Thaïlande et en Indonésie.",
+     "articles": [
+      "0187b2130c91"
+     ]
+    },
+    {
+     "titre": "Audit de sécurité cyber et IA des administrations américaines",
+     "texte": "Une évaluation globale de la résilience cybernétique et des risques associés à l'intelligence artificielle a été lancée sur l'ensemble des réseaux gouvernementaux américains.",
+     "articles": [
+      "15b021c0d17b"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0187b2130c91": {
+   "titre": "L’affaire Nvidia-Megaspeed ralentit l’essor des data centers en Asie du sud-Est",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T06:00:30+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "03342b1222de": {
+   "titre": "L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de l’avenir",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/12/l-ia-et-le-rapt-du-futur-comment-les-geants-de-la-tech-imposent-au-monde-leur-vision-de-l-avenir_6821116_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T06:00:36+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "0375ef079a9c": {
+   "titre": "Zenzri : La Tunisie vise une croissance de 3,1 % en 2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/zenzri-la-tunisie-vise-une-croissance-de-31-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:20:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "053f34188058": {
+   "titre": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T07:00:11+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "0cc59df63025": {
+   "titre": "Bourse de Tunis : Wifack International Bank signe la meilleure performance",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/11/579163/bourse-de-tunis-wifack-international-bank-signe-la-meilleure-performance/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T09:36:03.082436+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "15b021c0d17b": {
+   "titre": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/international/article/2026/12/12/cyberattaques-et-ia-donald-trump-ordonne-un-audit-des-risques-sur-les-systemes-federaux-americains_6821005_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T04:16:38+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "17cc1ede6b54": {
+   "titre": "IACE | Journées de l’Entreprise 2026 : une croissance économique de 3,1 % attendue en 2027",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/11/579144/iace-journees-de-lentreprise-2026-une-croissance-economique-de-31-attendue-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T13:57:01.352466+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "19a70a5741a3": {
+   "titre": "Walid Ben Salah : La pression fiscale en Tunisie est la plus élevée d’Afrique",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/walid-ben-salah-la-pression-fiscale-en-tunisie-est-la-plus-elevee-dafrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T14:25:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1ddf980f72f7": {
+   "titre": "Déployer des agents IA en pratique : garde-fous, dépenses en jetons et démonstration de valeur",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/deploying-ai-agents-in-practice-brnd/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/deploying-ai-agents-in-practice-brnd/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-11T17:04:09+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Deploying AI agents in practice: guardrails, token spend, and proving value"
+  },
+  "26669bda1c18": {
+   "titre": "Bourse de Tunis : ce qu’il faut savoir avant la migration du système Optiq",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/11/579170/bourse-de-tunis-ce-quil-faut-savoir-avant-la-migration-du-systeme-optiq/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T20:37:47.870684+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2b35778a84b1": {
+   "titre": "Bourse de Tunis : Deuxième semaine de re...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-deuxieme-semaine-de-repli-pour-le-tunindex-141",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T17:47:33.785534+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2d78c0878771": {
+   "titre": "Bourse de Tunis: Le Tunindex clôture la semaine boursière sur une note baissière(-1,4%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20904304-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T20:37:47.870684+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "31053b96f03c": {
+   "titre": "Singularité de l’intelligence artificielle : le véritable risque est de subir une révolution que l’on ne sait pas gouverner",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/11/singularite-de-lintelligence-artificielle-le-veritable-risque-est-de-subir-une-revolution-que-lon-ne-sait-pas-gouverner/1433387/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:49:26+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "359cc6a4b5ab": {
+   "titre": "L’IA pourrait surpasser les capacités humaines d’ici fin 2028, selon Anthropic",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/11/lia-pourrait-surpasser-les-capacites-humaines-dici-fin-2028-selon-anthropic/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T10:45:39+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "35bfaf52f61c": {
+   "titre": "Le gouvernement table sur une croissance...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/le-gouvernement-table-sur-une-croissance-de-31-en-2027",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T13:57:01.352466+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "366ac8b0f083": {
+   "titre": "La CIL lève 50 MD sur le marché obligata...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-emprunts-obligataires/cil-la-cil-leve-50-md-sur-le-marche-obligataire",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:50:41.552069+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "38ef37ea6542": {
+   "titre": "Cinq ans de prison pour l’ancien directeur central de la production de la CPG, Rafâa Nsib",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/11/cinq-ans-de-prison-pour-lancien-directeur-central-de-la-production-de-la-cpg-rafaa-nsib/1433446/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T13:51:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "41b7f2f390b9": {
+   "titre": "Reap et Mosta lancent des cartes professionnelles en stablecoins dans 160 pays",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111949/reap-and-mosta-to-lunch-stabelcoin-business-cards-in-160-countries",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T16:25:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Reap and Mosta to lunch stabelcoin business cards in 160 countries"
+  },
+  "48d76efe8c42": {
+   "titre": "Sénégal : la dette, principal obstacle à la transition énergétique ?",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1870323/economie-entreprises/senegal-la-dette-principal-obstacle-a-la-transition-energetique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T10:15:09+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "48f35bfb85bb": {
+   "titre": "Loi de finances 2027 : le texte promulgué et publié au Jort",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/11/loi-de-finances-2027-le-texte-promulgue-et-publie-au-jort/1433476/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T16:55:57+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4eb4ba41996b": {
+   "titre": "Marché financier tunisien : le CMF publie deux nouvelles chartes de contrôle",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/11/579137/marche-financier-tunisien-le-cmf-publie-deux-nouvelles-chartes-de-controle/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T13:57:01.352466+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "50ba41091bed": {
+   "titre": "La Tunisie vise une croissance de 3,1% en 2027",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-tunisie-vise-une-croissance-de-31-en-2027-2/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:50:41.552069+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "59f78fe57237": {
+   "titre": "Tunisie-Nigéria : vers un programme de travail conjoint dans l’industrie pharmaceutique et la biotechnologie",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisie-nigeria-vers-un-programme-de-travail-conjoint-dans-lindustrie-pharmaceutique-et-la-biotechnologie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T13:54:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5adfe81daa1a": {
+   "titre": "Monnaies: le dollar en recule face aux principales devises",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20903516-monnaies-le-dollar",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:50:41.552069+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5b3663bb83c9": {
+   "titre": "Budget 2027: Clôture des débats sans adoption d’une loi de finances consensuelle",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/11/budget-2027-cloture-des-debats-sans-adoption-dune-loi-de-finances-consensuelle/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T12:33:08+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5bde1251b3c9": {
+   "titre": "Les cours du pétrole à leur plus bas niveau depuis août",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/les-cours-du-petrole-a-leur-plus-bas-niveau-depuis-aout/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T00:53:27+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5be655abb1e0": {
+   "titre": "41 Finance & économie AMEN BANK enrichit son offre digitale avec AMEN Pay’APP, sa nouvelle solution SoftPOS qui transforme... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/amen-bank-enrichit-son-offre-digitale-avec-amen-payapp-sa-nouvelle-solution-softpos-qui-transforme-le-smartphone-du-commercant-en-terminal-dencaissement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:47:57.436006+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5ea1126f9d9d": {
+   "titre": "La loi de finances 2027 officiellement promulguée et publiée au JORT",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/11/la-loi-de-finances-2027-officiellement-promulguee-et-publiee-au-jort/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T20:36:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5ffc691c07fd": {
+   "titre": "L’essentiel de la loi de finances 2027 (...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/l-essentiel-de-la-loi-de-finances-2027-par-anis-wahabi-associe-awt",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T09:36:03.082436+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "69a57b9087c9": {
+   "titre": "Neuralese, le langage secret des IA",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9missions/tech-24/20261211-neuralese-le-langage-secret-des-ia",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:11:07+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6f3841fad5e1": {
+   "titre": "9 A la une « Une voiture pour chaque famille » : les conditions de l’avantage fiscal précisées (Déclaration) Il y a 22 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/une-voiture-pour-chaque-famille-les-conditions-de-lavantage-fiscal-precisees-declaration/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T13:57:01.352466+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "700122cb3521": {
+   "titre": "30 Economie Tunisie : l’algorithme prend place dans le bureau du DRH Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-lalgorithme-prend-place-dans-le-bureau-du-drh/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T13:57:01.352466+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "76dcd02e492f": {
+   "titre": "Banques en ligne, l’âge de la maturité",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/12/banques-en-ligne-l-age-de-la-maturite_6821124_1657007.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T06:30:11+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "7a89fcd76e72": {
+   "titre": "Amen Bank enrichit son offre digitale avec Amen Pay’APP, sa nouvelle solution SoftPOS",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/11/amen-bank-enrichit-son-offre-digitale-avec-amen-payapp-sa-nouvelle-solution-softpos/1433413/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:45:15+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7b3498fbef46": {
+   "titre": "Port d’Enfidha : le gouvernement accélère pour 2026-2030",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/port-denfidha-le-gouvernement-accelere-pour-2026-2030/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:35:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7f64353fc22f": {
+   "titre": "L’Europe du Nord met un coup de frein sur les data centers",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T06:30:17+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "7f771edbee1e": {
+   "titre": "CPG: 5 ans de prison pour un haut responsable",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/cpg-5-ans-de-prison-pour-un-haut-responsable/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T16:25:07+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "81ca43802d58": {
+   "titre": "31 A la une Tunisie : la loi de finances 2027 promulguée et publiée au JORT Il y a 34 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-la-loi-de-finances-2027-promulguee-et-publiee-au-jort/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:50:41.552069+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "863282ad7f01": {
+   "titre": "Tunisie-Sénégal : un plan d’action 2027 pour renforcer les échanges commerciaux",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/11/579069/tunisie-senegal-un-plan-daction-2027-pour-renforcer-les-echanges-commerciaux/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T10:00:18.914087+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "866a5de3fef2": {
+   "titre": "Tunisie: la cheffe du gouvernement annonce un objectif de croissance de 3,1 % en 2027",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/11/tunisie-la-cheffe-du-gouvernement-annonce-un-objectif-de-croissance-de-31-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:47:57.436006+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8fb3c5940c58": {
+   "titre": "L’Europe cible l’épargne des ménages, mais peine à les protéger davantage",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/11/l-europe-cible-l-epargne-des-menages-mais-peine-a-les-proteger-davantage_6820720_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T16:30:01+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "9764986611b7": {
+   "titre": "Le CMF publie ses Chartes des enquêtes et de l’inspection",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-cmf-publie-ses-chartes-des-enquetes-et-de-linspection-pour-davantage-de-transparence-dans-lexercice-de-ses-missions/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:11:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9a2799b1c19e": {
+   "titre": "46 Actualités Tunisie : la loi de finances 2027 entre en vigueur le 1er janvier",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-la-loi-de-finances-2027-entre-en-vigueur-le-1er-janvier/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T20:37:47.870684+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9ac45dce2477": {
+   "titre": "Bourse de Tunis : le Tunindex recule de 1,4 % sur la semaine",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/11/579169/bourse-de-tunis-le-tunindex-recule-de-14-sur-la-semaine/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T09:36:03.082436+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a1f5e3339e89": {
+   "titre": "MoonPay connecte les soldes en USDe d'Ethena Pay aux banques",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111947/moonpay-connects-ethena-pays-usde-balances-to-banks",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:32:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "MoonPay connects Ethena Pay's USDe balances to banks"
+  },
+  "a46b847eba4a": {
+   "titre": "Le CMF publie ses Chartes des enquêtes et de l’inspection pour davantage de transparence et une meilleure lisibilité des droits et obligations des parties...",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/le-cmf-publie-ses-chartes-des-enquetes-et-de-linspection-pour-davantage-de-transparence-et-une-meilleure-lisibilite-des-droits-et-obligations-des-parties-concernees/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T13:57:01.352466+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a8bc089b0ed8": {
+   "titre": "La loi de finances 2027 publiée au JORT (Développement)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20904229-la-loi-de-finances",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T20:37:47.870684+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ad7daab5b503": {
+   "titre": "La Tunisie s'attend à réaliser un taux de croissance économique d'environ 3,1 % en 2027 (Cheffe du gouvernement)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20902798-la-tunisie-s-attend",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:47:57.436006+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b021f9c41d4c": {
+   "titre": "Sénégal, 2e marché de la Tunisie en Afrique subsaharienne, le plan d’action 2027 permettra-t-il d’en tirer davantage ?",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/senegal-2e-marche-de-la-tunisie-en-afrique-subsaharienne-le-plan-daction-2027-permettra-t-il-den-tirer-davantage/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:47:57.436006+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b2794adff2d4": {
+   "titre": "44 Société Tunisie : cinq ans de prison pour un ancien directeur de la CPG Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-cinq-ans-de-prison-pour-un-ancien-directeur-de-la-cpg/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T13:57:01.352466+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b5f88b55272e": {
+   "titre": "Tunisie: la loi de finances 2027 publiée au Journal officiel",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/11/tunisie-la-loi-de-finances-2027-publiee-au-journal-officiel/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T20:37:47.870684+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bafff95d4624": {
+   "titre": "26 A la une Trump ferme sa porte à la 1e économie africaine, la Chine ouvre : Pretoria gagne 480 millions $ en 3 mois Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/trump-ferme-sa-porte-a-la-1e-economie-africaine-la-chine-ouvre-pretoria-gagne-480-millions-en-3-mois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T20:37:47.870684+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bc01834caa91": {
+   "titre": "Tunisie : le CMF publie ses chartes des enquêtes et inspections",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/11/579158/tunisie-le-cmf-publie-ses-chartes-des-enquetes-et-inspections/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T17:47:33.785534+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c35621a6d355": {
+   "titre": "Tunisie-Nigéria : vers un programme de travail conjoint dans l'industrie pharmaceutique et la biotechnologie",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20903128-tunisie-nigéria",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T13:57:01.352466+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cbfdc94dd09f": {
+   "titre": "AMEN BANK enrichit son offre digitale avec AMEN Pay’APP, sa nouvelle solution SoftPOS qui transforme le smartphone du commerçant en terminal d’encaissement",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/amen-bank-enrichit-son-offre-digitale-avec-amen-payapp-sa-nouvelle-solution-softpos-qui-transforme-le-smartphone-du-commercant-en-terminal-dencaissement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T10:53:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ce629621c311": {
+   "titre": "La Tunisie s'attend à réaliser un taux de croissance économique d'environ 3,1 % en 2027...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20902798-la-tunisie-s-attend",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T11:47:57.436006+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d0e642669f04": {
+   "titre": "La loi de finances 2027 publiée au JORT",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-loi-de-finances-2027-publiee-au-jort/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T18:40:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d71741edef01": {
+   "titre": "GRANDS CHANTIERS | Tunisie : le port en eaux profondes d’Enfidha inscrit au plan de développement 2026-2030",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/11/579152/grands-chantiers-tunisie-le-port-en-eaux-profondes-denfidha-inscrit-au-plan-de-developpement-2026-2030/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T15:50:41.552069+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d7ecfb8db6d3": {
+   "titre": "Procès Bolloré, le Maroc face à l’UE sur l’automobile, le CSE de Tiani au Niger… Les 5 infos qu’il ne fallait pas manquer",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1870152/politique/proces-bollore-le-maroc-face-a-lue-sur-lautomobile-le-cse-de-tiani-au-niger-les-5-infos-quil-ne-fallait-pas-manquer/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T08:35:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "dba8b4579b34": {
+   "titre": "Les stablecoins en 2027 : cinq éléments que le secteur des paiements devrait surveiller",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/blogposting/33736/stablecoins-in-2027-five-things-the-payments-industry-should-be-watching",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T16:43:26+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Stablecoins in 2027, Five things the Payments Industry Should be Watching"
+  },
+  "e421428a3c11": {
+   "titre": "Walid Ben Salah : plus de 1.200 mesures fiscales depuis 2011, mais toujours pas de réforme globale",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/11/walid-ben-salah-plus-de-1-200-mesures-fiscales-depuis-2011-mais-toujours-pas-de-reforme-globale/1433378/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T10:34:36+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eaa0248b2471": {
+   "titre": "Zenzri mise sur une « étape charnière » pour relancer la croissance à 3,1 %",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/zenzri-mise-sur-une-etape-charniere-pour-relancer-la-croissance-a-31/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T12:13:58+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f4e6c83cc32b": {
+   "titre": "Tunisie : la loi de finances 2027 publiée au Journal officiel",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/11/579168/tunisie-la-loi-de-finances-2027-publiee-au-journal-officiel/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T09:36:03.082436+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f65c418fed69": {
+   "titre": "Tunisie-Nigeria : un partenariat renforcé dans les industries pharmaceutiques",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/11/579156/tunisie-nigeria-un-partenariat-renforce-dans-les-industries-pharmaceutiques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T17:47:33.785534+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f693a711bd01": {
+   "titre": "38 International États-Unis: le Congrès adopte un budget et évite la paralysie de l’État fédéral avant Noël Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/etats-unis-le-congres-adopte-un-budget-et-evite-la-paralysie-de-letat-federal-avant-noel/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T09:36:03.082436+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fab8bd627875": {
+   "titre": "Le Sénat américain pressé d’éviter une paralysie budgétaire avant Noël",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-senat-americain-presse-deviter-une-paralysie-budgetaire-avant-noel/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T00:56:01+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
