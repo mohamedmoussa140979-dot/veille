@@ -509,3 +509,10 @@
 {"t": "2026-12-12T19:25:56.203472+01:00", "niveau": "avertissement", "code": "gnews_resolution_echec", "message": "page d'article inexploitable (HTTP 429)", "ctx": {"lien": "https://news.google.com/rss/articles/CBMiggZBVV95cUxOaTdtbUFGZ0s4NkxXdzhoZGpXbzA"}}
 {"t": "2026-12-12T19:26:06.760400+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 0, \"gdelt\": 2, \"flux\": 0}", "ctx": {}}
 {"t": "2026-12-12T21:56:51.746865+01:00", "niveau": "info", "code": "sante_controle", "message": "17 anomalie(s)", "ctx": {"editions": "11", "alertes": "10"}}
+{"t": "2026-12-13T10:17:57.853364+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-13T10:19:01.396177+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-13T10:19:38.912145+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-13T10:20:18.888801+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-13T10:20:58.065050+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-13T10:22:22.011152+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-13T10:22:26.159896+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 0, \"gdelt\": 6, \"flux\": 0}", "ctx": {}}
