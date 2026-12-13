@@ -1,0 +1,856 @@
+{
+ "version": 1,
+ "id": "2026-12-13-matin",
+ "date": "2026-12-13",
+ "edition": "matin",
+ "genere_le": "2026-12-13T10:59:32+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19412.09,
+   "variation_pct": -0.75,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-10"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.357,
+   "variation_pct": 0.06,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-10"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 83.04,
+   "variation_pct": -5.82,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-11"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Le déficit commercial de la Tunisie a bondi de 30,7 % sur les onze premiers mois de 2026 pour dépasser 26,3 milliards de dinars, tandis que les réserves de change ont reculé à 87 jours d'importation.",
+   "articles": [
+    "97d3e2821c1f",
+    "cdada86eeda2",
+    "fd34a5aed8bf",
+    "5e0e607eaf5a",
+    "b9d0e9927323",
+    "62f0eadfdc94",
+    "1f4f08ba6a9a"
+   ]
+  },
+  {
+   "texte": "Le gouverneur de la BCT invite les banques à privilégier l'investissement à long terme face à l'essor des crédits de trésorerie, tout en soulignant qu'une hausse d'un dollar du baril coûte 176 millions de dinars à l'économie nationale.",
+   "articles": [
+    "ab13b6e765b7",
+    "53ff10bc5cce",
+    "6ddba8782b2b",
+    "94f7f00781e2",
+    "19fcb137deb7",
+    "acdb3a4d8a23",
+    "262269f35ff4",
+    "dc5d0a046f68",
+    "602829456615"
+   ]
+  },
+  {
+   "texte": "La SONEDE prévoit de déployer un plan d'investissement de 1,4 milliard de dinars sur cinq ans, intégrant le déploiement de compteurs intelligents et d'énergie solaire.",
+   "articles": [
+    "2f45317ec850",
+    "2ae35b922e91",
+    "1612d0315f9b"
+   ]
+  },
+  {
+   "texte": "Le Forum économique mondial prévoit un solde net positif de 89 millions d'emplois dans le monde à l'horizon 2032, porté par la transformation technologique.",
+   "articles": [
+    "2d96bc770726",
+    "17236c1ea081"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Appel de la BCT à réorienter les financements bancaires vers l'investissement",
+     "texte": "Le gouverneur de la Banque centrale de Tunisie a appelé les banques à privilégier le financement de l'investissement et de la production face à une croissance des crédits de trésorerie deux fois et demie plus rapide. Il propose également la création d'un cadre permanent de concertation réunissant institutions financières et organisations professionnelles.",
+     "articles": [
+      "53ff10bc5cce",
+      "6ddba8782b2b",
+      "94f7f00781e2",
+      "19fcb137deb7",
+      "acdb3a4d8a23",
+      "602829456615"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Aggravation du déficit commercial tunisien à fin novembre 2026",
+     "texte": "Le déficit commercial de la Tunisie a atteint 26 358,2 millions de dinars au terme des onze premiers mois de 2026, marquant un creusement de 30,7 %. Malgré une hausse de 7,5 % des exportations à 62 277,8 millions de dinars, les importations ont progressé plus rapidement, enregistrant une augmentation de 13,5 %.",
+     "articles": [
+      "cdada86eeda2",
+      "b9d0e9927323",
+      "62f0eadfdc94",
+      "1f4f08ba6a9a"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Repli des réserves de change à 87 jours d'importation",
+     "texte": "Les avoirs nets en devises de la Tunisie se sont établis à 23 101 millions de dinars au 11 décembre 2026, selon les statistiques de la Banque centrale. Cette trésorerie extérieure permet de couvrir 87 jours d'importation.",
+     "articles": [
+      "97d3e2821c1f",
+      "fd34a5aed8bf",
+      "5e0e607eaf5a"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Débats autour des dispositions de la loi de finances 2027",
+     "texte": "Des analyses de la loi de finances 2027 soulignent les ajustements fiscaux prévus pour les entreprises et les particuliers. Des experts mettent en avant un manque de préparation juridique et d'orientations économiques approfondies dans certaines mesures.",
+     "articles": [
+      "aba156fadf1d",
+      "0dad4ab69501"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Impact budgétaire du prix du pétrole et de la consommation d'énergie",
+     "texte": "Chaque dollar supplémentaire sur le cours du baril de pétrole entraîne une charge annuelle de 176 millions de dinars pour la Tunisie. À l'opposé, une réduction pérenne de 10 % de la demande d'énergie permettrait de générer une économie d'environ 2,2 milliards de dinars par an.",
+     "articles": [
+      "ab13b6e765b7",
+      "262269f35ff4",
+      "dc5d0a046f68"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-10",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19412.09,
+      "variation_pct": -0.75,
+      "variation_annee_pct": 44.33,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14827.72,
+      "variation_pct": -0.83,
+      "variation_annee_pct": 53.34,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "scb",
+      "libelle": "CIMENTS DE BIZERTE",
+      "valeur": 0.65,
+      "variation_pct": 4.84,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tair",
+      "libelle": "TUNISAIR",
+      "valeur": 0.3,
+      "variation_pct": 3.45,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.72,
+      "variation_pct": 2.86,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.22,
+      "variation_pct": -4.69,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "umed",
+      "libelle": "UNIMED",
+      "valeur": 8.65,
+      "variation_pct": -2.7,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "spdit",
+      "libelle": "SPDIT - SICAF",
+      "valeur": 16.0,
+      "variation_pct": -1.84,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Programme quinquennal de 1,4 milliard de dinars pour la SONEDE",
+     "texte": "La Société Nationale d'Exploitation et de Distribution des Eaux projette un plan d'investissement de 1,4 milliard de dinars sur cinq ans destiné à moderniser ses infrastructures et freiner les fuites. Ce plan intègre l'installation de près de 500 000 compteurs intelligents et le développement de 125 MW en énergie solaire.",
+     "articles": [
+      "2f45317ec850",
+      "2ae35b922e91",
+      "1612d0315f9b"
+     ]
+    },
+    {
+     "titre": "Mouvement de repli généralisé à la Bourse de Tunis",
+     "texte": "La place boursière tunisienne a enregistré une correction touchant la quasi-totalité des valeurs au terme de la semaine.",
+     "articles": [
+      "042aa72422bd"
+     ]
+    },
+    {
+     "titre": "Renforcement des partenariats industriels tuniso-italiens dans l'automobile",
+     "texte": "Le CEPEX s'attache à dynamiser les relations d'affaires et la coopération industrielle entre acteurs économiques tunisiens et italiens au sein de la filière automobile.",
+     "articles": [
+      "65c1083fb9d3"
+     ]
+    },
+    {
+     "titre": "Évolution de l'actionnariat chez Placements de Tunisie SICAF",
+     "texte": "Des transferts et participations croisées ont été enregistrés récemment au sein de la structure capitalistique de la SICAF Placements de Tunisie.",
+     "articles": [
+      "1dda9a0b00dc"
+     ]
+    },
+    {
+     "titre": "Classement défavorable pour Tunisair et l'aéroport de Tunis-Carthage",
+     "texte": "Une évaluation sectorielle internationale place le transporteur national Tunisair ainsi que la plateforme de Tunis-Carthage parmi les moins bien notés à l'échelle mondiale.",
+     "articles": [
+      "1182e430861b"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 83.04,
+      "unite": "USD le baril",
+      "variation_pct": -5.82,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.971,
+      "unite": "USD par MMBtu",
+      "variation_pct": -0.08,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3743.7,
+      "unite": "USD l'once",
+      "variation_pct": -0.06,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 560.25,
+      "unite": "cents le boisseau",
+      "variation_pct": -1.15,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7066.17,
+      "unite": "points",
+      "variation_pct": 0.28,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6075.43,
+      "unite": "points",
+      "variation_pct": -0.74,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8230.29,
+      "unite": "points",
+      "variation_pct": -0.37,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0791,
+      "unite": "",
+      "variation_pct": 0.2,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.357,
+      "unite": "dinars",
+      "variation_pct": 0.06,
+      "au": "2026-12-10",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0606,
+      "unite": "dinars",
+      "variation_pct": -0.02,
+      "au": "2026-12-10",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Création nette de 89 millions d'emplois mondiaux d'ici 2032 selon le WEF",
+     "texte": "Le rapport sur l'avenir de l'emploi du Forum économique mondial anticipe 217 millions de postes créés contre 128 millions supprimés à l'horizon 2032 sous l'effet des technologies. Le solde net attendu représente une expansion de 6 % du volume global de l'emploi.",
+     "articles": [
+      "2d96bc770726",
+      "17236c1ea081"
+     ]
+    },
+    {
+     "titre": "Signature d'un accord de libre-échange entre le Canada et l'Inde",
+     "texte": "Ottawa et New Delhi ont scellé un partenariat commercial destiné à doubler leurs flux d'échanges bilatéraux. Cet accord concrétise une reprise des relations diplomatiques après les tensions de 2023.",
+     "articles": [
+      "900cc21b79c3"
+     ]
+    },
+    {
+     "titre": "Émissions obligataires en yuans par le Brésil",
+     "texte": "Le Brésil a émis des Panda bonds sur le marché chinois afin de lever des financements libellés en yuans. L'opération vise à diversifier ses sources d'emprunt et à amoindrir sa dépendance vis-à-vis des États-Unis.",
+     "articles": [
+      "af577e0450eb"
+     ]
+    },
+    {
+     "titre": "Débats sur les fondements économiques et la viabilité du bitcoin",
+     "texte": "Des analyses économiques soulignent les limites du bitcoin, le comparant à des bulles historiques en l'absence de retombées économiques tangibles. D'autres observateurs relèvent le paradoxe d'un actif contraint de s'adosser à des structures institutionnelles pour assurer sa pérennité.",
+     "articles": [
+      "c011839f0fc1",
+      "d18c23c15256"
+     ]
+    },
+    {
+     "titre": "Progression de l'allemand OHB sur le marché des satellites",
+     "texte": "Le constructeur de satellites OHB renforce ses capacités sous la conduite de Marco Fuchs. L'entreprise s'affirme comme un acteur clé du rattrapage industriel de l'Allemagne face au secteur spatial français.",
+     "articles": [
+      "6335f4d243ff"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Difficultés de régulation de l'orpaillage clandestin au Sahel",
+     "texte": "Les dispositifs publics instaurés par les pays sahéliens peinent à endiguer l'exploitation aurifère informelle et ses circuits économiques parallèles.",
+     "articles": [
+      "1f3351b41702"
+     ]
+    },
+    {
+     "titre": "Persistance de la fermeture de la frontière entre le Niger et le Bénin",
+     "texte": "La frontière terrestre commune reste inaccessible côté nigérien malgré les ouvertures formulées par Cotonou pour rétablir les corridors d'échanges.",
+     "articles": [
+      "483dd35ccee4"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Enjeux géopolitiques autour des processeurs pour l'intelligence artificielle",
+     "texte": "Les tensions sur les technologies de pointe mettent en lumière la stratégie américaine fondée sur la puissance économique pour préserver l'avantage dans l'IA. Pour l'Europe, les équipements de fabrication de semi-conducteurs représentent un levier stratégique dans ce rapport de force.",
+     "articles": [
+      "19d3785ea797"
+     ]
+    },
+    {
+     "titre": "Partage de l'expérience tunisienne des start-up avec sept pays africains",
+     "texte": "La Tunisie a présenté son dispositif d'accompagnement et son cadre légal dédié aux jeunes entreprises innovantes à une délégation de sept pays du continent.",
+     "articles": [
+      "32ab0f332ba4",
+      "3a1d9917d014"
+     ]
+    },
+    {
+     "titre": "Cyberattaques contre des administrations économiques françaises",
+     "texte": "La direction générale du Trésor ainsi que les ministères de la Santé et du Travail ont subi des attaques informatiques qui n'ont pas entraîné de fuite de données. Ces incidents font suite à une mise en demeure récente visant la gestion des données de l'administration fiscale.",
+     "articles": [
+      "7911558ffa1c",
+      "778840c506f2"
+     ]
+    },
+    {
+     "titre": "Appel à candidatures pour l'AfricaTech Prize 2027",
+     "texte": "L'initiative continentale AfricaTech Prize a officiellement ouvert les soumissions à l'intention des jeunes pousses technologiques d'Afrique pour son édition 2027.",
+     "articles": [
+      "e434273fe521"
+     ]
+    },
+    {
+     "titre": "Partenariat pour le développement de l'énergie solaire en Tunisie",
+     "texte": "L'Ordre des ingénieurs tunisiens a conclu un accord cadre destiné à promouvoir l'expertise technique et le déploiement de projets dans la filière photovoltaïque.",
+     "articles": [
+      "eec0f9486bd6"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "042aa72422bd": {
+   "titre": "2 Economie Semaine boursière : Une correction presque générale Il y a 2 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/semaine-boursiere-une-correction-presque-generale/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T09:54:53.440552+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0dad4ab69501": {
+   "titre": "La LF 2027 pèche par un « manque de logistique juridique », selon un expert-comptable",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-lf-2027-peche-par-un-manque-de-logistique-juridique-selon-un-expert-comptable/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T08:27:55+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1182e430861b": {
+   "titre": "Tunisair et Tunis-Carthage: derniers au monde",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/12/tunisair-et-tunis-carthage-derniers-au-monde/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T18:12:42.490658+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1612d0315f9b": {
+   "titre": "93 Actualités SONEDE : 1,4 milliard de dinars d’investissements sur cinq ans pour moderniser les réseaux d’eau",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/sonede-14-milliard-de-dinars-dinvestissements-sur-cinq-ans-pour-moderniser-les-reseaux-deau/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T18:12:42.490658+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "17236c1ea081": {
+   "titre": "89 millions d’emplois attendus d’ici 2032 dans le monde",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/89-millions-de-postes-supplementaires-attendus-dici-2032-sur-le-marche-mondial-de-lemploi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T11:09:24+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "19d3785ea797": {
+   "titre": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T10:00:06+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "19fcb137deb7": {
+   "titre": "Le gouverneur de la BCT appelle les banques à orienter leurs ressources financières vers le financement de l’investissement et de la production",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20906721-le-gouverneur-de-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T18:12:42.490658+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1dda9a0b00dc": {
+   "titre": "Mouvements d’actionnariat croisés autour de Placements de Tunisie SICAF",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/12/mouvements-dactionnariat-croises-autour-de-placements-de-tunisie-sicaf/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T18:12:42.490658+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1f3351b41702": {
+   "titre": "Orpaillage clandestin au Sahel : pourquoi les réponses des États restent inefficaces",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1868849/economie-entreprises/orpaillage-clandestin-au-sahel-pourquoi-les-reponses-des-etats-restent-inefficaces/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T10:35:24+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "1f4f08ba6a9a": {
+   "titre": "Commerce Extérieur aux prix courants, Novembre 2026",
+   "source": "INS",
+   "url": "https://www.ins.tn/publication/commerce-exterieur-aux-prix-courants-novembre-2026",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "262269f35ff4": {
+   "titre": "23 A la une Fethi Zouhaier Nouri à la clôture des Journées de l’entreprise: Chaque dollar supplémentaire sur le baril coûte 176 MD à la Tunisie Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/fethi-zouhaier-nouri-a-la-cloture-des-journees-de-lentreprise-chaque-dollar-supplementaire-sur-le-baril-coute-176-md-a-la-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T18:12:42.490658+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2ae35b922e91": {
+   "titre": "23 Société SONEDE : produire 125 MW d’énergie solaire et installer près de 500 000 compteurs intelligents... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/sonede-produire-125-mw-denergie-solaire-et-installer-pres-de-500-000-compteurs-intelligents-dici-2030/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T18:12:42.490658+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2d96bc770726": {
+   "titre": "Marché du travail : l’IA va transformer les emplois d’ici 2032, selon le WEF",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/12/579210/marche-du-travail-lia-va-transformer-les-emplois-dici-2032-selon-le-wef/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T18:12:42.490658+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2f45317ec850": {
+   "titre": "La SONEDE prévoit de lancer un programme d’investissement de 1,4 milliard DT",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-sonede-prevoit-de-lancer-un-programme-dinvestissement-de-14-milliard-dt/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T10:33:36+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "32ab0f332ba4": {
+   "titre": "Start-up : la Tunisie partage son expérience avec sept pays africains",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20908276-start-up-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T09:54:53.440552+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3a1d9917d014": {
+   "titre": "Start-up : la Tunisie partage son expérience avec sept pays africains",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20908276-start-up-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T09:54:53.440552+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "483dd35ccee4": {
+   "titre": "Bénin-Niger : la main tendue de Cotonou se heurte à une frontière close",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1870445/politique/benin-niger-la-main-tendue-de-cotonou-se-heurte-a-une-frontiere-close/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T15:25:51+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "53ff10bc5cce": {
+   "titre": "Nouri plaide en faveur de l’instauration d’un espace permanent de dialogue avec les professionnels",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/nouri-plaide-en-faveur-de-linstauration-dun-espace-permanent-de-dialogue-avec-les-professionnels/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T10:25:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5e0e607eaf5a": {
+   "titre": "BCT: Les avoirs nets en devises reculent à 23,1 milliards de dinars",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20908228-bct-les-avoirs",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T09:54:53.440552+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "602829456615": {
+   "titre": "Fethi Zouhaier Nouri : « La stabilité de la monnaie se joue désormais en mégawatts et en mètres cubes »",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/fethi-zouhaier-nouri--la-stabilite-de-la-monnaie-se-joue-desormais-en-megawatts-et-en-metres-cubes-_66310",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T15:09:32+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "62f0eadfdc94": {
+   "titre": "Le déficit commercial se creuse de 30,7% et dépasse les 26 milliards de dinars à fin novembre",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/12/le-deficit-commercial-se-creuse-de-307-et-depasse-les-26-milliards-de-dinars-a-fin-novembre/1433569/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T21:28:10+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6335f4d243ff": {
+   "titre": "Marco Fuchs, le PDG du fabricant de satellites OHB, symbole de la montée en puissance de l’Allemagne dans l’industrie spatiale",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/13/marco-fuchs-le-pdg-du-fabricant-de-satellites-ohb-symbole-de-la-montee-en-puissance-de-l-allemagne-dans-l-industrie-spatiale_6821357_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T08:00:06+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "65c1083fb9d3": {
+   "titre": "Industrie automobile : le CEPEX veut renforcer les partenariats tuniso-italiens",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/12/579216/industrie-automobile-le-cepex-veut-renforcer-les-partenariats-tuniso-italiens/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T18:12:42.490658+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6ddba8782b2b": {
+   "titre": "Nouri appelle les banques à orienter vers le financement de l’investissement et de la production",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/nouri-appelle-les-banques-a-orienter-vers-le-financement-de-linvestissement-et-de-la-production/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T10:19:26+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "778840c506f2": {
+   "titre": "La direction générale du Trésor à son tour visée par une cyberattaque, annonce le ministère de l’économie",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T18:30:22+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "7911558ffa1c": {
+   "titre": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T21:39:54+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "900cc21b79c3": {
+   "titre": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T00:12:42+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "94f7f00781e2": {
+   "titre": "Fethi Zouhaier Nouri aux banques : « Nous finançons le quotidien. Il est temps de financer l’avenir »",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/12/fethi-zouhaier-nouri-aux-banques-nous-financons-le-quotidien-il-est-temps-de-financer-lavenir/1433562/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T19:08:59+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "97d3e2821c1f": {
+   "titre": "BCT: les réserves en devises couvrent 87 jours d’importation",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/13/bct-les-reserves-en-devises-couvrent-87-jours-dimportation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T09:57:50+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ab13b6e765b7": {
+   "titre": "Chaque augmentation d’un dollar du prix du baril coûte à l’économie tunisienne environ 176 millions DT",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/chaque-augmentation-dun-dollar-du-prix-du-baril-coute-a-leconomie-tunisienne-environ-176-millions-dt/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T10:30:34+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "aba156fadf1d": {
+   "titre": "Loi de Finances 2027 : Ce qui change vraiment pour les entreprises et les ménages",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/loi-de-finances-2027-ce-qui-change-vraiment-pour-les-entreprises-et-les-menages_66315",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T09:51:04+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "acdb3a4d8a23": {
+   "titre": "Entreprises : Le gouverneur de la BCT plaide en faveur de l'instauration d'un espace...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20906616-entreprises-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T18:12:42.490658+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "af577e0450eb": {
+   "titre": "Avec les « Panda bonds », le Brésil emprunte en yuans pour réduire sa dépendance aux Etats-Unis",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T17:30:07+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "b9d0e9927323": {
+   "titre": "hausse de 7,5% des exportations tunisiennes",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/hausse-de-75-des-exportations-tunisiennes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T08:35:47+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c011839f0fc1": {
+   "titre": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-pourrait-devoir-s-appuyer-sur-des-mecanismes-de-coordination-qu-il-avait-voulu-depasser_6821191_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T18:30:13+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "cdada86eeda2": {
+   "titre": "101 Actualités Commerce extérieur : les exportations tunisiennes progressent de 7,5 %, mais le déficit commercial se creuse",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/commerce-exterieur-les-exportations-tunisiennes-progressent-de-75-mais-le-deficit-commercial-se-creuse/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T09:54:53.440552+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d18c23c15256": {
+   "titre": "« Le bitcoin n’a tenu aucune de ses promesses profondes, l’effondrement ne fait que commencer »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-n-a-tenu-aucune-de-ses-promesses-profondes-l-effondrement-ne-fait-que-commencer_6821179_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T16:00:09+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "dc5d0a046f68": {
+   "titre": "Chaque augmentation d'un dollar du prix du baril de pétrole coûte à l'économie tunisienne...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20906493-chaque-augmentation",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T18:12:42.490658+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e434273fe521": {
+   "titre": "AfricaTech Prize 2027 : les start-up africaines invitées à candidater",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/12/579243/africatech-prize-2027-les-start-up-africaines-invitees-a-candidater/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T09:54:53.440552+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eec0f9486bd6": {
+   "titre": "Energie solaire : Signature d'une convention entre l'Ordre des ingénieurs tunisiens à...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20908205-energie-solaire",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T09:54:53.440552+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fd34a5aed8bf": {
+   "titre": "BCT: Les avoirs nets en devises reculent à 23,1 milliards de dinars",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20908228-bct-les-avoirs",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T09:54:53.440552+00:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
