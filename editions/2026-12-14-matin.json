@@ -1,0 +1,859 @@
+{
+ "version": 1,
+ "id": "2026-12-14-matin",
+ "date": "2026-12-14",
+ "edition": "matin",
+ "genere_le": "2026-12-14T10:07:00+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19412.09,
+   "variation_pct": -0.75,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-10"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.357,
+   "variation_pct": 0.06,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-10"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 83.83,
+   "variation_pct": 0.95,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-14"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Le déficit commercial de la Tunisie a dépassé 26 milliards de dinars à fin novembre 2026, fortement alourdi par un déficit énergétique supérieur à 13 milliards de dinars.",
+   "articles": [
+    "7242696d29cd",
+    "a5c4004a39b0",
+    "a3a295fe8d29",
+    "5052c2c1755d",
+    "05571902ba14"
+   ]
+  },
+  {
+   "texte": "La Banque centrale de Tunisie préconise de réorienter son refinancement vers les projets de transition énergétique et de gestion des ressources hydriques.",
+   "articles": [
+    "2060cf77c936",
+    "498950a6e24d",
+    "cfebdead5ddd"
+   ]
+  },
+  {
+   "texte": "Le Registre National des Entreprises accorde une amnistie de six mois sur les pénalités de retard pour inciter les opérateurs à régulariser leur dossier.",
+   "articles": [
+    "160f88d35fc9",
+    "ca4ea042fa89",
+    "5e7a5f665cd1",
+    "0e1c536f41eb",
+    "17e092526640",
+    "a6c81b5c698c",
+    "5c9f7f09eecd",
+    "37090a4d15da"
+   ]
+  },
+  {
+   "texte": "Les filières automobiles tunisienne et marocaine s'inquiètent du projet de loi européen instaurant une préférence communautaire dans l'industrie.",
+   "articles": [
+    "f380356727dd"
+   ]
+  },
+  {
+   "texte": "La banque centrale du Kenya a placé ABC Bank sous administration judiciaire à la suite de retraits massifs et d'une accumulation de créances douteuses.",
+   "articles": [
+    "4ab7d0acd5aa"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Amnistie exceptionnelle sur les pénalités de retard du RNE",
+     "texte": "Le Registre National des Entreprises a ouvert une période de six mois permettant aux entreprises et professionnels libéraux de régulariser leur situation pour des frais réduits de 10 ou 25 dinars via Mobile ID. Plus de 100 000 bénéficiaires sont concernés avant le déclenchement de suspensions et de poursuites judiciaires.",
+     "articles": [
+      "160f88d35fc9",
+      "ca4ea042fa89",
+      "5e7a5f665cd1",
+      "0e1c536f41eb",
+      "17e092526640",
+      "a6c81b5c698c",
+      "5c9f7f09eecd",
+      "37090a4d15da"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": "Les professionnels et artisans peuvent régulariser leur inscription légale sans pénalités pour un coût forfaitaire modique."
+    },
+    {
+     "titre": "Creusement du déficit commercial tunisien à fin novembre 2026",
+     "texte": "La balance commerciale affiche un déficit de 26,36 milliards de dinars sur les onze premiers mois de 2026, contre 20,17 milliards un an plus tôt. La progression des importations (+13,5 %) a nettement dépassé celle des exportations (+7,5 %).",
+     "articles": [
+      "7242696d29cd",
+      "a5c4004a39b0",
+      "5052c2c1755d",
+      "05571902ba14"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "La BCT oriente ses refinancements vers l'eau et l'énergie",
+     "texte": "Lors des Journées de l'entreprise, le gouverneur de la Banque centrale de Tunisie a appelé à nouer un pacte de financement pour soutenir les entreprises face aux chocs exogènes. L'institut d'émission souhaite privilégier le refinancement des investissements liés à la transition énergétique et hydrique.",
+     "articles": [
+      "2060cf77c936",
+      "498950a6e24d",
+      "cfebdead5ddd"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Le déficit énergétique tunisien dépasse 13 milliards de dinars",
+     "texte": "Le déficit de la balance énergétique de la Tunisie a franchi la barre des 13 milliards de dinars. Ce déséquilibre pèse lourdement sur la détérioration globale des comptes extérieurs.",
+     "articles": [
+      "a3a295fe8d29"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Inquiétudes de l'industrie automobile face au « made in Europe »",
+     "texte": "Les commissions du Parlement européen examinent un texte favorisant la préférence continentale pour contrer les concurrents américain et chinois. Cette initiative suscite de vives craintes en Tunisie et au Maroc, dont les secteurs de la sous-traitance automobile dépendent du marché européen.",
+     "articles": [
+      "f380356727dd"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-10",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19412.09,
+      "variation_pct": -0.75,
+      "variation_annee_pct": 44.33,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14827.72,
+      "variation_pct": -0.83,
+      "variation_annee_pct": 53.34,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "scb",
+      "libelle": "CIMENTS DE BIZERTE",
+      "valeur": 0.65,
+      "variation_pct": 4.84,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tair",
+      "libelle": "TUNISAIR",
+      "valeur": 0.3,
+      "variation_pct": 3.45,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.72,
+      "variation_pct": 2.86,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.22,
+      "variation_pct": -4.69,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "umed",
+      "libelle": "UNIMED",
+      "valeur": 8.65,
+      "variation_pct": -2.7,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "spdit",
+      "libelle": "SPDIT - SICAF",
+      "valeur": 16.0,
+      "variation_pct": -1.84,
+      "au": "2026-12-10",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Avis favorable pour l'introduction de Taysir Microfinance",
+     "texte": "L'intermédiaire boursier Union Capital a émis une recommandation positive de souscription concernant l'introduction sur la cote de l'institution Taysir Microfinance.",
+     "articles": [
+      "f5fdee0472af"
+     ]
+    },
+    {
+     "titre": "Quatre transactions de blocs pour 34,6 MDT à la BVMT",
+     "texte": "La Bourse de Tunis a enregistré quatre opérations de blocs portant sur deux valeurs financières, pour un montant global de 34,6 millions de dinars. La Banque de Tunisie a notamment totalisé 9,26 millions de dinars lors de cette séance.",
+     "articles": [
+      "ca5d194bb3c6"
+     ]
+    },
+    {
+     "titre": "Reprise de la production au GCT de Mdhilla",
+     "texte": "Les unités industrielles du Groupe Chimique Tunisien à Mdhilla ont repris leurs activités après une interruption de plus de trois semaines. Ce redémarrage a été rendu possible par l'arrivée d'une cargaison de matière première importée.",
+     "articles": [
+      "f299d71704cb",
+      "6386950aa0a6"
+     ]
+    },
+    {
+     "titre": "Implantation en Suisse pour un acteur tunisien du véhicule électrique",
+     "texte": "Une société tunisienne spécialisée dans la filière automobile électrique a initié une expansion à l'international à travers une implantation sur le marché suisse.",
+     "articles": [
+      "73373a2a64e3"
+     ]
+    },
+    {
+     "titre": "Progression de l'activité de Nouvelair en 2025",
+     "texte": "La compagnie aérienne privée Nouvelair a enregistré une amélioration de son chiffre d'affaires et de sa marge opérationnelle sur l'exercice 2025. Ces performances se traduisent par la distribution de dividendes au bénéfice de ses actionnaires, dont Tuninvest Sicar.",
+     "articles": [
+      "0e3e215ce48a"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 83.83,
+      "unite": "USD le baril",
+      "variation_pct": 0.95,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.924,
+      "unite": "USD par MMBtu",
+      "variation_pct": -1.18,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3714.1,
+      "unite": "USD l'once",
+      "variation_pct": -0.79,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 557.75,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.45,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7066.17,
+      "unite": "points",
+      "variation_pct": 0.28,
+      "au": "2026-12-11",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6094.53,
+      "unite": "points",
+      "variation_pct": 0.31,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8262.26,
+      "unite": "points",
+      "variation_pct": 0.39,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0767,
+      "unite": "",
+      "variation_pct": -0.22,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.357,
+      "unite": "dinars",
+      "variation_pct": 0.06,
+      "au": "2026-12-10",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0606,
+      "unite": "dinars",
+      "variation_pct": -0.02,
+      "au": "2026-12-10",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Repli de l'or vers 3 700 dollars l'once",
+     "texte": "Le cours de l'once d'or a fléchi pour s'établir aux alentours de 3 700 dollars. Les tensions persistantes sur les taux directeurs aux États-Unis limitent l'attrait pour le métal précieux.",
+     "articles": [
+      "5c2916c4a6c6"
+     ]
+    },
+    {
+     "titre": "Montée en puissance des ETF à gestion active",
+     "texte": "Les ETF actifs captent des parts de marché face aux fonds de placement traditionnels grâce à une structure de frais plus compétitive. Leur capacité à maintenir une surperformance sur le long terme reste toutefois à confirmer.",
+     "articles": [
+      "6eeef10e00a9"
+     ]
+    },
+    {
+     "titre": "Compromis fiscal sur le budget 2027 en France",
+     "texte": "Le gouvernement français a échappé à une motion de censure en scellant un accord sur le maintien partiel d'un abattement fiscal pour les retraités dans le cadre du projet de budget 2027.",
+     "articles": [
+      "53ac6f4dead4"
+     ]
+    },
+    {
+     "titre": "Progression de près de 2 % pour le Nikkei",
+     "texte": "La Bourse de Tokyo a clôturé sur une tendance positive, l'indice vedette Nikkei inscrivant un gain de 1,94 % à l'issue des échanges.",
+     "articles": [
+      "7bc53fa76be0"
+     ]
+    },
+    {
+     "titre": "TotalEnergies monte au capital de Casa dos Ventos",
+     "texte": "Le groupe énergétique français a relevé sa participation à hauteur de 49 % dans l'entreprise renouvelable Casa dos Ventos afin d'accélérer son déploiement éolien et solaire.",
+     "articles": [
+      "d6cd2039d1d6"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Prospections américaines dans les hydrocarbures algériens",
+     "texte": "Des acteurs énergétiques américains évaluent de nouvelles opportunités d'investissement pour renforcer leur présence dans le secteur gazier et pétrolier en Algérie.",
+     "articles": [
+      "0d8ad697e79f",
+      "f0f752e2f630"
+     ]
+    },
+    {
+     "titre": "Mise sous tutelle de la banque kényane ABC Bank",
+     "texte": "La Banque centrale du Kenya a placé African Banking Corporation sous administration judiciaire. L'établissement subissait d'importantes fuites de dépôts combinées à une forte dégradation de son portefeuille de prêts.",
+     "articles": [
+      "4ab7d0acd5aa"
+     ]
+    },
+    {
+     "titre": "Implantation commerciale de Carrefour en Éthiopie",
+     "texte": "Le distributeur international Carrefour a réussi son entrée sur le marché éthiopien en adaptant sa chaîne d'approvisionnement et ses partenariats locaux aux spécificités de cette économie.",
+     "articles": [
+      "2e473021ba3c"
+     ]
+    },
+    {
+     "titre": "Repositionnement stratégique américain en Afrique de l'Ouest",
+     "texte": "Les États-Unis réajustent leurs initiatives d'investissement et de coopération commerciale en Afrique de l'Ouest, avec pour objectif de contrecarrer le poids croissant de la Chine et de la Russie dans la zone.",
+     "articles": [
+      "5e35ef1381bc"
+     ]
+    },
+    {
+     "titre": "Forte hausse du trafic aérien africain mais rentabilité fragile",
+     "texte": "En 2026, les compagnies aériennes africaines ont enregistré une croissance soutenue de leur trafic passagers, tout en continuant d'afficher des marges bénéficiaires particulièrement faibles en raison de coûts d'exploitation élevés.",
+     "articles": [
+      "d446e87debc3"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Incertitudes financières autour d'OpenAI",
+     "texte": "Le secteur technologique s'interroge sur la viabilité économique d'OpenAI face à la persistance de lourdes pertes opérationnelles. Les marchés restent prudents quant à sa trajectoire de monétisation avant une éventuelle entrée en bourse.",
+     "articles": [
+      "1a6c392515d0"
+     ]
+    },
+    {
+     "titre": "Mise en service du câble sous-marin Medusa prévue mi-2027",
+     "texte": "Le ministère algérien des Télécommunications a annoncé que l'infrastructure de fibre optique sous-marine Medusa reliera directement le pays à l'Europe à la fin du premier semestre 2027.",
+     "articles": [
+      "e9f25447eeaa"
+     ]
+    },
+    {
+     "titre": "Ralentissement et friches de data centers en Chine",
+     "texte": "En Chine, de nombreux centres de données provinciaux construits avec des processeurs obsolètes ou d'entrée de gamme se retrouvent inexploités, ne pouvant satisfaire les exigences techniques des modèles d'intelligence artificielle.",
+     "articles": [
+      "7e8baa657319"
+     ]
+    },
+    {
+     "titre": "Tensions sur le capital-risque européen spécialisé dans le SaaS",
+     "texte": "Les déboires de Dawn Capital illustrent les turbulences subies par les éditeurs de logiciels en mode SaaS et envoient un signal d'alerte aux fonds de capital-risque ciblant les phases de croissance intermédiaire.",
+     "articles": [
+      "538e36b25180"
+     ]
+    },
+    {
+     "titre": "Menace cyber accrue sur l'économie sud-africaine",
+     "texte": "L'Afrique du Sud fait face à une vague croissante de cyberattaques ciblant ses infrastructures critiques et ses institutions financières, engendrant des perturbations économiques notables.",
+     "articles": [
+      "bc90592cdd4a"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "05571902ba14": {
+   "titre": "La balance commerciale vissée à un déficit",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-balance-commerciale-vissee-a-un-deficit/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T17:01:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0d8ad697e79f": {
+   "titre": "103 Economie Algérie: les États-Unis étudient le renforcement de leur implantation dans le secteur des hydrocarbures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/algerie-les-etats-unis-etudient-le-renforcement-de-leur-implantation-dans-le-secteur-des-hydrocarbures/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T08:43:57.952775+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0e1c536f41eb": {
+   "titre": "24 Actualités Adel Chouari, DG du RNE : plus de 100 000 bénéficiaires potentiels de l’amnistie exceptionnelle... Il y a 42 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/adel-chouari-dg-du-rne-plus-de-100-000-beneficiaires-potentiels-de-lamnistie-exceptionnelle-du-rne-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T18:11:15.587208+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0e3e215ce48a": {
+   "titre": "Nouvelair, dividendes sonnants et chiffres muets",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/nouvelair-dividendes-sonnants-et-chiffres-muets/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T17:05:41+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "160f88d35fc9": {
+   "titre": "171 A la une Adel Chouari, DG du RNE : plus de 100 000 bénéficiaires potentiels de l’amnistie exceptionnelle... Il y a 15 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/adel-chouari-dg-du-rne-plus-de-100-000-beneficiaires-potentiels-de-lamnistie-exceptionnelle-du-rne-en-2027-video/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T08:43:57.952775+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "17e092526640": {
+   "titre": "25 Economie RNE : suspensions et transmission au ministère public, Adel Chouari annonce une nouvelle phase dès... Il y a 49 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/rne-sanctions-juillet-2027-suspension-ministere-public/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T18:11:15.587208+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1a6c392515d0": {
+   "titre": "OpenAI fragilisé par les doutes des marchés financiers sur son modèle économique",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/14/openai-fragilise-par-les-doutes-des-marches-financiers-sur-son-modele-economique_6821504_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T05:00:16+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "2060cf77c936": {
+   "titre": "Fethi Zouhair Nouri: “La BCT veut réorienter son refinancement vers l’énergie et l’eau”",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/14/128189/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T08:43:57.952775+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2e473021ba3c": {
+   "titre": "Comment Carrefour a réussi à pénétrer le marché éthiopien",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1870280/economie-entreprises/comment-carrefour-a-reussi-a-penetrer-le-marche-ethiopien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T08:31:36+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "37090a4d15da": {
+   "titre": "Amnistie des pénalités de retard relatives au Registre National des Entreprises",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/amnistie-des-penalites-de-retard-relatives-au-registre-national-des-entreprises_66318",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T16:29:24+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "498950a6e24d": {
+   "titre": "Clôture de la 40e édition des Journées de l’entreprise de l’IACE: Le plaidoyer de Fethi Zouhaier Nouri pour un financement tourné vers l’avenir",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/13/cloture-de-la-40e-edition-des-journees-de-lentreprise-de-liace-le-plaidoyer-de-fethi-zouhaier-nouri-pour-un-financement-tourne-vers-lavenir/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T17:59:33+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4ab7d0acd5aa": {
+   "titre": "Le Kenya place ABC Bank sous administration judiciaire après des semaines de pénurie de liquidités",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/14/kenya-abc-bank-two-weeks-cash-turmoil/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/14/kenya-abc-bank-two-weeks-cash-turmoil/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-14T08:56:51+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Kenya puts ABC Bank into receivership after weeks of cash shortages"
+  },
+  "5052c2c1755d": {
+   "titre": "Le déficit commercial tunisien dépasse 26 milliards de dinars à fin novembre 2026",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/le-deficit-commercial-tunisien-depasse-26-milliards-de-dinars-a-fin-novembre-2026_66319",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T20:07:36+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "538e36b25180": {
+   "titre": "Dawn Capital : victime de la SaaSpocalypse ou avertissement pour les fonds de capital-risque de taille intermédiaire ?",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/dawn-capital-saaspocalyse-mid-size/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/dawn-capital-saaspocalyse-mid-size/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-14T06:00:18+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Dawn Capital: a SaaSpocalypse victim — or a warning for mid-stage VCs?"
+  },
+  "53ac6f4dead4": {
+   "titre": "Budget 2027 : le gouvernement évite la censure grâce à un compromis sur l’abattement fiscal des retraités",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-le-gouvernement-evite-la-censure-grace-a-un-compromis-sur-l-abattement-fiscal-des-retraites_6820774_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-11T21:30:48+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "5c2916c4a6c6": {
+   "titre": "67 Actualités L’or recule vers les 3 700 dollars l’once sous la pression des taux d’intérêt américains",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/lor-recule-vers-les-3-700-dollars-lonce-sous-la-pression-des-taux-dinteret-americains/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T08:43:57.952775+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5c9f7f09eecd": {
+   "titre": "18 Economie RNE : six mois pour se régulariser avant l’application des sanctions Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/amnistie-rne-2027-adel-chouari-regularisation-sanctions/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T18:11:15.587208+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5e35ef1381bc": {
+   "titre": "Face à la Chine et à la Russie, comment Donald Trump repositionne les États-Unis en Afrique de l’Ouest",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1867974/politique/face-a-la-chine-et-a-la-russie-comment-donald-trump-repositionne-les-etats-unis-en-afrique-de-louest/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T08:09:58+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "5e7a5f665cd1": {
+   "titre": "17 Economie RNE : 10 ou 25 dinars pour régulariser sa situation sans pénalités de retard Il y a 34 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/rne-2027-tarifs-inscription-10-25-dinars-amnistie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T18:11:15.587208+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6386950aa0a6": {
+   "titre": "9 Economie Mdhilla : le Groupe chimique tunisien reprend ses activités après plus de trois semaines d’arrêt Il y a 9 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/mdhilla-le-groupe-chimique-tunisien-reprend-ses-activites-apres-plus-de-trois-semaines-darret/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T08:43:57.952775+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6eeef10e00a9": {
+   "titre": "Bourse : les ETF actifs tirent leur épingle du jeu grâce à leurs frais réduits",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/14/bourse-les-etf-actifs-tirent-leur-epingle-du-jeu-grace-a-leurs-frais-reduits_6821515_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T06:00:32+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "7242696d29cd": {
+   "titre": "Tunisie – INS : Les exportations progressent de 7,5% et les importations de 13,5%",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-ins-les-exportations-progressent-de-75-et-les-importations-de-135/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T08:43:57.952775+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "73373a2a64e3": {
+   "titre": "8 Actualités Automobile électrique: Une entreprise tunisienne s’implante en Suisse Il y a 6 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/automobile-electrique-une-entreprise-tunisienne-simplante-en-suisse/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T08:43:57.952775+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7bc53fa76be0": {
+   "titre": "BOURSE-Le Nikkei finit en hausse de 1,94%",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20910895-bourse-le-nikkei",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T08:43:57.952775+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7e8baa657319": {
+   "titre": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-chine-les-data-centers-abandonnes-ou-fonctionnant-en-sous-regime-se-multiplient_6821523_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T07:00:23+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "a3a295fe8d29": {
+   "titre": "16 Actualités Le déficit de la balance énergétique de la Tunisie dépasse les 13 milliards de dinars... Il y a 47 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/le-deficit-de-la-balance-energetique-de-la-tunisie-depasse-les-13-milliards-de-dinars-a-fin-novembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T08:43:57.952775+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a5c4004a39b0": {
+   "titre": "Exportations tunisiennes: le Maghreb à rebours de la croissance",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/14/exportations-tunisiennes-le-maghreb-a-rebours-de-la-croissance/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T08:43:57.952775+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a6c81b5c698c": {
+   "titre": "28 Economie Médecins, avocats, commerçants et artisans : êtes-vous en règle avec le RNE ? Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/rne-inscription-obligatoire-medecins-avocats-commercants-artisans/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T18:11:15.587208+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bc90592cdd4a": {
+   "titre": "Les cybercriminels ouvrent des brèches dans l'économie sud-africaine",
+   "source": "Bloomberg.com",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/cybercrime-exposes-holes-across-south-africa-s-economy",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T02:01:54+01:00",
+   "langue": "en",
+   "payant": true,
+   "titre_origine": "Cyber Criminals Poke Holes Across South Africa’s Economy"
+  },
+  "ca4ea042fa89": {
+   "titre": "15 Economie RNE : comment régulariser sa situation en ligne avec Mobile ID ? Il y a 19 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/rne-regularisation-en-ligne-mobile-id-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T18:11:15.587208+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ca5d194bb3c6": {
+   "titre": "4 blocs pour 34,6 MDT, au cours et sous le cours",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/4-blocs-pour-346-mdt-au-cours-et-sous-le-cours/",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T17:07:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cfebdead5ddd": {
+   "titre": "Le Gouverneur de la BCT appelle Ã un pacte pour financer l'entreprise 40es JournÃ©es de l'Entreprise | DÃ©cembre 2026",
+   "source": "BCT",
+   "url": "https://www.bct.gov.tn/bct/siteprod/actualites.jsp?id=1297",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d446e87debc3": {
+   "titre": "Afrique économie - Le secteur aérien africain en forte croissance en 2026, mais peu rentable",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261213-le-secteur-a%C3%A9rien-africain-en-forte-croissance-en-2026-mais-peu-rentable",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T00:34:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d6cd2039d1d6": {
+   "titre": "TotalEnergies porte sa participation dans Casa dos Ventos à 49%",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20910779-totalenergies-porte",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T08:43:57.952775+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e9f25447eeaa": {
+   "titre": "Algérie : le câble sous-marin Medusa actif mi-2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/algerie-le-cable-sous-marin-medusa-actif-mi-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T09:36:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f0f752e2f630": {
+   "titre": "Algérie: les États-Unis étudient le renforcement de leur implantation dans le secteur des hydrocarbures",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261213-alg%C3%A9rie-les-%C3%A9tats-unis-%C3%A9tudient-le-renforcement-de-leur-implantation-dans-le-secteur-des-hydrocarbures",
+   "url_traduite": null,
+   "publie_le": "2026-12-13T11:36:26+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f299d71704cb": {
+   "titre": "Le GCT de Mdhilla redémarre après trois semaines à l’arrêt",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-gct-de-mdhilla-redemarre-apres-trois-semaines-a-larret/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T09:29:29+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f380356727dd": {
+   "titre": "Le Maroc et la Tunisie, victimes collatérales de la loi sur le « made in Europe » dans le secteur automobile",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/14/le-maroc-et-la-tunisie-victimes-collaterales-de-la-loi-sur-le-made-in-europe-dans-le-secteur-automobile_6821521_3212.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T07:00:15+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "f5fdee0472af": {
+   "titre": "Union Capital recommande de souscrire à l'introduction en Bourse de Taysir Microfinance",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/union-capital-recommande-de-souscrire-a-l-introduction-en-bourse-de-taysir-microfinance_66321",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T08:32:00+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
