@@ -1,0 +1,1046 @@
+{
+ "version": 1,
+ "id": "2026-12-14-soir",
+ "date": "2026-12-14",
+ "edition": "soir",
+ "genere_le": "2026-12-14T19:51:55+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19424.99,
+   "variation_pct": 0.07,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-11"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.357,
+   "variation_pct": 0.06,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-10"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 85.38,
+   "variation_pct": 0.72,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-14"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La loi de finances 2027 a été officialisée avec de nouvelles mesures fiscales et sociales, dans un contexte où la BCT rappelle la forte vulnérabilité des comptes publics aux fluctuations du baril de brut.",
+   "articles": [
+    "06f4374c00e5",
+    "5e8771279adf",
+    "7374d1c28747",
+    "2a325fad238d",
+    "18f34e50ca16",
+    "9f3693009edc",
+    "edb97124288c",
+    "953a918c097b",
+    "348dade7d869"
+   ]
+  },
+  {
+   "texte": "Les tensions sur les routes maritimes d'hydrocarbures après des incidents miniers dans le détroit d'Ormuz accompagnent un rebond des cours du pétrole brut au-delà de 85 dollars.",
+   "articles": [
+    "672b9b0d9f7c",
+    "7f76813125ab"
+   ]
+  },
+  {
+   "texte": "La BAD mobilise 154 millions d'euros pour le rail tunisien tandis que le CMF autorise l'introduction boursière de Taysir Microfinance et que Fitch révise favorablement le leasing.",
+   "articles": [
+    "424cd4d98d58",
+    "97b9e23d7b69",
+    "2b29432016d6",
+    "9317fb66e3d8",
+    "571273dce009",
+    "0b5377d96343"
+   ]
+  },
+  {
+   "texte": "Au niveau des entreprises tunisiennes, Tunisair clôture 2024 sur une perte de 333,7 millions de dinars, tandis que la startup automobile Bako Motors ouvre sa première concession en Suisse.",
+   "articles": [
+    "540d1231d914",
+    "96cc915545f3",
+    "730fe92e6e60",
+    "43f94f30599b",
+    "c1ed37c80ed8",
+    "bd54494bae63",
+    "33dc56fec1db",
+    "5c6cd1ed36bc"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Publication de la loi de finances 2027 au Journal officiel",
+     "texte": "Le texte définitif de la loi de finances 2027 a été publié, actant plusieurs ajustements sociaux dont le retour d'une contribution de solidarité de 1 % et des augmentations de salaires. Il prévoit également des dispositifs de financement et des incitations destinés aux PME, aux startups et au logement.",
+     "articles": [
+      "06f4374c00e5",
+      "5e8771279adf",
+      "7374d1c28747",
+      "18f34e50ca16",
+      "9f3693009edc"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Retour d'une contribution sociale de solidarité de 1 % prélevée sur les revenus et hausses salariales obligatoires prévues."
+    },
+    {
+     "titre": "La BAD investit 154 millions d'euros dans le réseau ferroviaire tunisien",
+     "texte": "La Banque africaine de développement engage un financement de 154 millions d'euros dédié à la modernisation du tronçon de chemin de fer reliant Tunis à Bizerte.",
+     "articles": [
+      "571273dce009"
+     ],
+     "rubrique": "presse",
+     "impact_menage": "Amélioration future de la qualité et de la régularité des liaisons de transport collectif ferroviaire vers le nord du pays."
+    },
+    {
+     "titre": "L'huile d'olive porte l'excédent commercial agricole tunisien",
+     "texte": "Grâce à des recettes oléicoles ayant franchi les quatre milliards de dinars, l'huile d'olive a représenté 61 % des exportations agroalimentaires à la fin du troisième trimestre 2026. Cette performance permet à la balance commerciale alimentaire d'afficher un excédent de 919,8 millions de dinars.",
+     "articles": [
+      "dbf67f6536fe",
+      "180a75d97624",
+      "a6c6d464c79b",
+      "581d019da5b0",
+      "14387f50de10"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Fitch évalue plusieurs sociétés de leasing tunisiennes",
+     "texte": "L'agence Fitch a relevé la note nationale d'Arab Tunisian Lease à « A-(tun) ». Dans le même temps, les notes d'Attijari Leasing à « A-(tun) », de CIL à « BBB-(tun) » et de BTK Leasing à « BB(tun) » ont toutes été confirmées avec des perspectives stables.",
+     "articles": [
+      "424cd4d98d58",
+      "97b9e23d7b69",
+      "2b29432016d6",
+      "9317fb66e3d8"
+     ],
+     "rubrique": "notations",
+     "impact_menage": null
+    },
+    {
+     "titre": "Chaque dollar de hausse du baril pèse 176 millions de dinars sur le budget tunisien",
+     "texte": "Le gouverneur de la Banque centrale de Tunisie a souligné qu'une augmentation d'un dollar sur le baril de pétrole génère une charge additionnelle de 176 millions de dinars par an. Ce paramètre accentue l'exposition budgétaire du pays aux évolutions des marchés mondiaux de l'énergie.",
+     "articles": [
+      "2a325fad238d",
+      "edb97124288c",
+      "953a918c097b",
+      "348dade7d869"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Risque accru de révision à la hausse des prix des carburants à la pompe en cas de flambée prolongée des cours pétroliers."
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-11",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19424.99,
+      "variation_pct": 0.07,
+      "variation_annee_pct": 44.42,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14875.64,
+      "variation_pct": 0.32,
+      "variation_annee_pct": 53.84,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "wifak",
+      "libelle": "WIFAK INT BANK",
+      "valeur": 6.79,
+      "variation_pct": 2.88,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.25,
+      "variation_pct": 2.46,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tinv",
+      "libelle": "TUNINVEST - SICAR",
+      "valeur": 44.0,
+      "variation_pct": 2.33,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 11.5,
+      "variation_pct": -7.18,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.69,
+      "variation_pct": -4.17,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mnp",
+      "libelle": "MONOPRIX",
+      "valeur": 11.26,
+      "variation_pct": -4.01,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Tunisair enregistre une perte nette de 333,7 millions de dinars en 2024",
+     "texte": "La compagnie aérienne nationale a dévoilé ses états financiers annuels relatifs à l'exercice 2024. Ses comptes font ressortir un résultat déficitaire de 333,7 millions de dinars.",
+     "articles": [
+      "540d1231d914",
+      "c1ed37c80ed8",
+      "bd54494bae63",
+      "33dc56fec1db",
+      "5c6cd1ed36bc"
+     ]
+    },
+    {
+     "titre": "Feu vert du CMF pour l'introduction de Taysir Microfinance en Bourse",
+     "texte": "L'autorité du marché financier a délivré son visa pour l'opération d'introduction de la société Taysir Microfinance sur la cote tunisienne.",
+     "articles": [
+      "0b5377d96343"
+     ]
+    },
+    {
+     "titre": "Le constructeur de véhicules électriques Bako Motors s'implante en Suisse",
+     "texte": "L'entreprise technologique tunisienne Bako Motors a inauguré son premier point de vente international à Montreux. Cette démarche concrétise l'exportation de ses véhicules utilitaires électriques légers répondant aux normes européennes.",
+     "articles": [
+      "96cc915545f3",
+      "730fe92e6e60",
+      "43f94f30599b"
+     ]
+    },
+    {
+     "titre": "Meliá relance son exploitation hôtelière à Tabarka",
+     "texte": "L'opérateur espagnol Meliá Hotels International effectue son retour dans le secteur touristique tunisien en rouvrant un établissement hôtelier situé à Tabarka.",
+     "articles": [
+      "dbe206676070",
+      "dd006b0d6fec"
+     ]
+    },
+    {
+     "titre": "Modernisation de la plateforme de négociation Optiq à la BVMT",
+     "texte": "La Bourse de Tunis a procédé à la mise à niveau technique de sa solution de cotation Optiq, déployant sa toute dernière version opérationnelle.",
+     "articles": [
+      "f322a53c0f69"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 85.38,
+      "unite": "USD le baril",
+      "variation_pct": 0.72,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.929,
+      "unite": "USD par MMBtu",
+      "variation_pct": -1.06,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3691.5,
+      "unite": "USD l'once",
+      "variation_pct": -1.39,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 554.75,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.98,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7043.9,
+      "unite": "points",
+      "variation_pct": -0.32,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6075.15,
+      "unite": "points",
+      "variation_pct": -0.0,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8216.08,
+      "unite": "points",
+      "variation_pct": -0.17,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0747,
+      "unite": "",
+      "variation_pct": -0.41,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.357,
+      "unite": "dinars",
+      "variation_pct": 0.06,
+      "au": "2026-12-10",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0606,
+      "unite": "dinars",
+      "variation_pct": -0.02,
+      "au": "2026-12-10",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Échanges économiques sino-américains lors du sommet du G20",
+     "texte": "Réunis en Floride dans le cadre du G20, les dirigeants américain et chinois ont mis en avant leur volonté de préserver des canaux de coopération économique. Les discussions commerciales restent néanmoins encadrées par de fortes divergences structurelles.",
+     "articles": [
+      "a000d3d76102",
+      "ec47c215385e"
+     ]
+    },
+    {
+     "titre": "Obligation du lieu de règlement dans les transactions financières européennes",
+     "texte": "La réglementation de l'Union européenne impose désormais l'indication obligatoire du lieu de règlement lors de l'exécution des ordres de compensation. L'association FIX standardise les pratiques de marché pour se conformer à cette nouvelle exigence.",
+     "articles": [
+      "605c462731e3"
+     ]
+    },
+    {
+     "titre": "Rebond du cours du pétrole Brent à 85,91 dollars",
+     "texte": "Les cours de l'or noir ont amorcé une reprise sur les marchés internationaux, le baril de Brent se fixant à 85,91 dollars.",
+     "articles": [
+      "672b9b0d9f7c"
+     ]
+    },
+    {
+     "titre": "L'agence KBRA envisage d'abaisser la notation souveraine française",
+     "texte": "Face aux dérives budgétaires et aux difficultés de consolidation des finances publiques, l'agence KBRA a placé sous surveillance négative la note souveraine de la France.",
+     "articles": [
+      "e016dea9051e"
+     ]
+    },
+    {
+     "titre": "Incidents touchant des pétroliers dans le détroit d'Ormuz",
+     "texte": "Les forces maritimes iraniennes ont indiqué que cinq navires citernes ont été touchés par des mines dans le détroit stratégique d'Ormuz. Ces explosions ravivent les craintes de perturbations logistiques sur les approvisionnements en brut.",
+     "articles": [
+      "7f76813125ab"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Enquête de la BRVM sur des opérations de trésorerie de Coris Bank",
+     "texte": "Le gendarme du marché financier régional ouest-africain a diligenté des vérifications portant sur les conditions de réalisation de plusieurs placements rapides attribués à Coris Bank.",
+     "articles": [
+      "ebda0f0d7507"
+     ]
+    },
+    {
+     "titre": "Compétition industrielle maghrébine dans les batteries électriques",
+     "texte": "Le Maroc et l'Algérie accélèrent leurs projets respectifs pour capter les flux d'investissements et bâtir une filière de fabrication de batteries pour véhicules électriques.",
+     "articles": [
+      "9e240f502f65"
+     ]
+    },
+    {
+     "titre": "Récolte céréalière record en Algérie réduisant les besoins d'importations",
+     "texte": "Selon des données confirmées par Washington, l'Algérie enregistre une production céréalière historique. Cette performance agricole devrait alléger de façon notable les dépenses d'importation de blé auprès des fournisseurs russes et ukrainiens.",
+     "articles": [
+      "353b976309d1"
+     ]
+    },
+    {
+     "titre": "Appui budgétaire de 120 millions d'euros de la BAD à la Côte d'Ivoire",
+     "texte": "La Banque africaine de développement alloue une enveloppe financière approchant les 120 millions d'euros pour soutenir les programmes de réformes de l'économie ivoirienne.",
+     "articles": [
+      "70cba0cfc640"
+     ]
+    },
+    {
+     "titre": "L'Algérie intensifie sa prospection de gisements d'hydrocarbures",
+     "texte": "Les autorités algériennes amplifient les campagnes de recherche et d'exploration pétrolière et gazière afin de reconstituer les réserves exploitables du pays.",
+     "articles": [
+      "580dc7f5b85b"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "La néobanque Monzo valorisée 9,4 milliards de dollars",
+     "texte": "L'établissement numérique britannique Monzo a bouclé une levée de fonds de 500 millions de dollars. Cette opération hisse sa valorisation globale à 9,4 milliards de dollars, en nette progression par rapport à ses derniers tours de table.",
+     "articles": [
+      "b7a49749dbd6",
+      "6eaae3f43cfe"
+     ]
+    },
+    {
+     "titre": "Multiplication des financements pour les jeunes pousses technologiques",
+     "texte": "D'anciens cadres de Ledger ont réuni 8 millions de dollars pour lancer une structure de cybersécurité, pendant que le fonds B Capital fait ses débuts aux Émirats avec AIREV. En Égypte, develoPPP Ventures, Flat6Labs et Standard Chartered lancent des programmes de dotation en faveur des startups innovantes.",
+     "articles": [
+      "c0e8c404e236",
+      "97ff0519b18b",
+      "0f1c6e4d2f9a",
+      "01ec2af553e6"
+     ]
+    },
+    {
+     "titre": "Multiplication des cyberattaques et riposte internationale contre Akira",
+     "texte": "Une vaste opération policière internationale a ciblé le groupe de rançongiciels Akira, accusé de plus de 355 millions d'euros d'extorsion. Parallèlement, des brèches de données ont été signalées chez le courtier britannique AJ Bell ainsi qu'auprès de plusieurs fintechs au Nigeria.",
+     "articles": [
+      "b43ce0ffb7c6",
+      "23cda64647ed",
+      "2ff275030a41"
+     ]
+    },
+    {
+     "titre": "Enjeux juridiques et financiers liés aux agents autonomes d'IA dans la banque",
+     "texte": "L'intégration croissante d'agents autonomes dans les services bancaires suscite des interrogations sur l'imputation des responsabilités juridiques et la dérive des coûts opérationnels. En réponse à ces besoins, le cabinet de conseil Klarus crée une structure spécialisée dédiée aux institutions financières.",
+     "articles": [
+      "40939f423267",
+      "22eb1180ae3e",
+      "5841dbb51ba2"
+     ]
+    },
+    {
+     "titre": "Intégration d'infrastructures de données et d'automatisation agentique dans la finance",
+     "texte": "LMAX Group a lancé une solution permettant aux agents d'IA de consommer ses flux de marché institutionnels en temps réel. Dans le même secteur, Palindrome et Curo s'associent pour automatiser intégralement les processus de gestion privée.",
+     "articles": [
+      "59a0282cf65a",
+      "252fbb83efdd"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "01ec2af553e6": {
+   "titre": "develoPPP Ventures et Flat6Labs lancent un programme de financement pour les startups technologiques égyptiennes",
+   "source": "Wamda",
+   "url": "https://www.wamda.com/2026/12/developpp-ventures-flat6labs-launche-funding-programme-egyptian-tech-startups",
+   "url_traduite": "https://www-wamda-com.translate.goog/2026/12/developpp-ventures-flat6labs-launche-funding-programme-egyptian-tech-startups?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-14T12:43:32+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "develoPPP Ventures, Flat6Labs launche funding programme for Egyptian tech startups"
+  },
+  "06f4374c00e5": {
+   "titre": "Loi de finances 2027 – Badr Smaoui appelle à évaluer les effets des prêts sociaux",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/14/579312/loi-de-finances-2027-badr-smaoui-appelle-a-evaluer-les-effets-des-prets-sociaux/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T17:49:02.695022+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0b5377d96343": {
+   "titre": "Introduction en Bourse : Taysir Microfinance obtient le visa du CMF",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/14/579282/introduction-en-bourse-taysir-microfinance-obtient-le-visa-du-cmf/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T12:04:41.558302+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0f1c6e4d2f9a": {
+   "titre": "Standard Chartered accorde 35 000 dollars à trois startups dirigées par des femmes en Égypte",
+   "source": "Wamda",
+   "url": "https://www.wamda.com/2026/12/standard-chartered-awards-35000-women-led-startups-egypt",
+   "url_traduite": "https://www-wamda-com.translate.goog/2026/12/standard-chartered-awards-35000-women-led-startups-egypt?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-14T13:04:20+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Standard Chartered awards $35,000 to three women-led startups in Egypt"
+  },
+  "14387f50de10": {
+   "titre": "Six salons internationaux au programme de promotion des produits agricoles tunisiens en...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20911601-six-salons",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T14:08:33.612369+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "180a75d97624": {
+   "titre": "26 Economie Tunisie : l’excédent commercial alimentaire atteint 919,8 millions de dinars, en hausse de 48 % Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-lexcedent-commercial-alimentaire-atteint-9198-millions-de-dinars-en-hausse-de-48/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T17:49:02.695022+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "18f34e50ca16": {
+   "titre": "27 A la une Loi de finances 2027 : startups, PME, logement… qui bénéficiera des nouveaux financements et avantages... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-startups-pme-logement-qui-beneficiera-des-nouveaux-financements-et-avantages-fiscaux/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T12:04:41.558302+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "22eb1180ae3e": {
+   "titre": "La facture d'agents que personne n'avait budgétisée : qui doit assumer le risque de coût de l'IA agentique dans la banque ?",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/blogposting/33762/the-agent-bill-nobody-budgeted-for-who-should-carry-the-cost-risk-of-agentic-ai-in-banking",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T14:26:50+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "The Agent Bill Nobody Budgeted For: Who Should Carry the Cost Risk of Agentic AI in Banking?"
+  },
+  "23cda64647ed": {
+   "titre": "AJ Bell signale une violation de données clients",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48892/aj-bell-reports-customer-data-breach",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T14:53:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "AJ Bell reports customer data breach"
+  },
+  "252fbb83efdd": {
+   "titre": "Palindrome s'intègre à Curo pour automatiser les processus de gestion de patrimoine",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111955/palindrome-integrates-with-curo-to-automate-wealth-management-workflows",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T14:18:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Palindrome integrates with Curo to automate wealth management workflows"
+  },
+  "2a325fad238d": {
+   "titre": "Chaque dollar de hausse du baril coûte 176 millions de dinars par an à la Tunisie, selon le gouverneur de la BCT",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/chaque-dollar-de-hausse-du-baril-coute-176-millions-de-dinars-par-an-a-la-tunisie-selon-le-gouverneur-de-la-bct/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T14:08:33.612369+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2b29432016d6": {
+   "titre": "Fitch relève la note nationale d'Arab Tunisian Lease à « A-(tun) »",
+   "source": "Traders Union",
+   "url": "https://tradersunion.com/news/institutions/show/4697816-fitch-arab-tunisian-lease-rating-upgrade/",
+   "url_traduite": "https://tradersunion-com.translate.goog/news/institutions/show/4697816-fitch-arab-tunisian-lease-rating-upgrade/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-14T17:21:36+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Fitch raises Arab Tunisian Lease’s national rating to A-(tun)"
+  },
+  "2ff275030a41": {
+   "titre": "The Next Wave : Les fintechs nigérianes victimes de piratages",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/14/the-next-wave-nigerias-fintechs-are-getting-hacked/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/14/the-next-wave-nigerias-fintechs-are-getting-hacked/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-14T14:40:40+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "The Next Wave: Nigeria’s fintechs are getting hacked"
+  },
+  "33dc56fec1db": {
+   "titre": "TUNISAIR - Etats Financiers Annuels Consolidés au titre de l'année 2024",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/tunisair-etats-financiers-annuels-consolid%C3%A9s-au-titre-de-lann%C3%A9e-2024",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "348dade7d869": {
+   "titre": "Un dollar de plus sur le baril coûte 176...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/un-dollar-de-plus-sur-le-baril-coute-176-mdt-par-a-la-tunisie-selon-le-gouverneur-de-la-bct",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T12:04:41.558302+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "353b976309d1": {
+   "titre": "1 A la une Algérie : Washington confirme la récolte céréalière record, il y aura moins de chèques pour la Russie et l’Ukraine Il y a 1 minute",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/algerie-washington-confirme-la-recolte-cerealiere-record-il-y-aura-moins-de-cheques-pour-la-russie-et-lukraine/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T12:04:41.558302+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "40939f423267": {
+   "titre": "Qui paie lorsqu'un agent IA dérape ? La responsabilité dans la banque automatisée",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/blogposting/33765/who-pays-when-an-ai-agent-goes-rogue-liability-in-automated-banking",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T16:16:12+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Who Pays When an AI Agent Goes Rogue? Liability in Automated Banking"
+  },
+  "424cd4d98d58": {
+   "titre": "Fitch confirme la note « A-(tun) » d’Attijari Leasing avec perspective stable",
+   "source": "Traders Union",
+   "url": "https://tradersunion.com/news/institutions/show/4697974-fitch-attijari-leasing-rating-outlook/",
+   "url_traduite": "https://tradersunion-com.translate.goog/news/institutions/show/4697974-fitch-attijari-leasing-rating-outlook/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-14T17:25:54+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Fitch affirms Attijari Leasing’s A-(tun) rating with stable outlook"
+  },
+  "43f94f30599b": {
+   "titre": "La startup tunisienne Bako Motors inaugure sa première concession à Montreux en Suisse",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-startup-tunisienne-bako-motors-inaugure-sa-premiere-concession-a-montreux-en-suisse/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T10:20:33+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "540d1231d914": {
+   "titre": "Tunisair : Une perte de 333,7 MD en 2024",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-bilans/tunisair-une-perte-de-3337-md-en-2024",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T16:02:21.133941+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "571273dce009": {
+   "titre": "Tunisie : la Banque africaine de développement investit 154 millions d’euros pour moderniser la ligne ferroviaire Tunis–Bizerte",
+   "source": "African Development Bank Group",
+   "url": "https://www.afdb.org/fr/news-and-events/press-releases/tunisie-banque-africaine-developpement-investit-99394",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T14:18:34+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "580dc7f5b85b": {
+   "titre": "L’Algérie cherche de nouveaux gisements pour préserver sa puissance énergétique",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/14/lalgerie-cherche-de-nouveaux-gisements-pour-preserver-sa-puissance-energetique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T12:04:41.558302+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "581d019da5b0": {
+   "titre": "Six salons internationaux au programme de promotion des produits agricoles tunisiens en...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20911601-six-salons",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T14:08:33.612369+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5841dbb51ba2": {
+   "titre": "Le cabinet de conseil tech Klarus lance une division services financiers et assurance",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111954/tech-consultancy-klarus-launches-fs-and-insurance-practice",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T14:17:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Tech consultancy Klarus launches FS and insurance practice"
+  },
+  "59a0282cf65a": {
+   "titre": "LMAX Group apporte les données de marché institutionnelles à la finance agentique",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111959/lmax-group-brings-institutional-market-data-to-agentic-finance",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T16:08:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Lmax Group brings institutional market data to agentic finance"
+  },
+  "5c6cd1ed36bc": {
+   "titre": "TUNISAIR - Etats Financiers Annuels Individuels au titre de l'année 2024",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/tunisair-etats-financiers-annuels-individuels-au-titre-de-lann%C3%A9e-2024",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5e8771279adf": {
+   "titre": "Loi de finances 2027 : principaux développements en droit du travail et en sécurité sociale",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/loi-de-finances-2027-principaux-developpements-en-droit-du-travail-et-en-securite-sociale/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T15:24:03+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "605c462731e3": {
+   "titre": "FIX définit une approche commune alors que le lieu de règlement devient obligatoire dans le traitement des règlements de l'UE",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111957/fix-sets-out-common-approach-as-place-of-settlement-becomes-mandatory-in-eu-settlement-processing",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T15:48:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "FIX sets out common approach as place of settlement becomes mandatory in EU settlement processing"
+  },
+  "672b9b0d9f7c": {
+   "titre": "Pétrole: Le Brent rebondit à 85,91 dollars",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20912071-pétrole-le-brent",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T14:08:33.612369+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6eaae3f43cfe": {
+   "titre": "Monzo lève 500 millions de dollars sur une valorisation de 9,4 milliards de dollars",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/monzo-funding-round-500/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/monzo-funding-round-500/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-14T12:27:36+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Monzo raises $500m at $9.4bn valuation"
+  },
+  "70cba0cfc640": {
+   "titre": "Côte d’Ivoire: la BAD mobilise près de 120 millions d’euros pour accompagner les réformes économiques",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/14/cote-divoire-la-bad-mobilise-pres-de-120-millions-deuros-pour-accompagner-les-reformes-economiques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T12:04:41.558302+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "730fe92e6e60": {
+   "titre": "Industrie automobile : La startup tunisienne Bako Motors inaugure sa première concession...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20910966-industrie",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T12:04:41.558302+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7374d1c28747": {
+   "titre": "20 Economie Par Amine Ben Gamra : Principales dispositions de la loi de finances 2027 Il y a 42 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/principales-dispositions-loi-finances-2027-tunisie-amine-ben-gamra/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T14:08:33.612369+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7f76813125ab": {
+   "titre": "Détroit d’Ormuz : cinq pétroliers touchés par des mines marines, selon l’Iran",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/14/detroit-dormuz-cinq-petroliers-touches-par-des-mines-marines-selon-liran/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T11:24:34+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9317fb66e3d8": {
+   "titre": "Fitch confirme la note « BB(tun) » de BTK Leasing avec perspective stable",
+   "source": "Traders Union",
+   "url": "https://tradersunion.com/news/companies/show/4697806-fitch-btk-leasing-bb-tun-rating/",
+   "url_traduite": "https://tradersunion-com.translate.goog/news/companies/show/4697806-fitch-btk-leasing-bb-tun-rating/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-14T17:20:48+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Fitch affirms BTK Leasing’s BB(tun) rating with stable outlook"
+  },
+  "953a918c097b": {
+   "titre": "La Semaine ECO | Le Brent baisse : Combien de jours la Tunisie peut-elle gagner à Radès ?",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/14/579292/tunisie-reformes-economiques-brent-port-rades/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T12:04:41.558302+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "96cc915545f3": {
+   "titre": "Bako Motors, premier constructeur électrique de Tunisie homologué ECE, ouvre sa première concession en Suisse",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/bako-motors-premier-constructeur-electrique-de-tunisie-homologue-ece-ouvre-sa-premiere-concession-en-suisse/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T14:08:33.612369+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "97b9e23d7b69": {
+   "titre": "Fitch confirme la note « BBB-(tun) » du loueur tunisien CIL avec perspective stable",
+   "source": "Traders Union",
+   "url": "https://tradersunion.com/news/companies/show/4697930-fitch-cil-rating-tunisia-stable-outlook/",
+   "url_traduite": "https://tradersunion-com.translate.goog/news/companies/show/4697930-fitch-cil-rating-tunisia-stable-outlook/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-14T17:23:52+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Fitch affirms Tunisian lessor CIL’s BBB-(tun) rating with stable outlook"
+  },
+  "97ff0519b18b": {
+   "titre": "B Capital réalise son premier investissement aux Émirats arabes unis avec AIREV",
+   "source": "Wamda",
+   "url": "https://www.wamda.com/2026/12/b-capital-makes-uae-investment-debut-airev",
+   "url_traduite": "https://www-wamda-com.translate.goog/2026/12/b-capital-makes-uae-investment-debut-airev?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-14T16:14:56+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "B Capital makes UAE investment debut with AIREV"
+  },
+  "9e240f502f65": {
+   "titre": "Entre le Maroc et l’Algérie, qui a pris l’avantage dans la course aux batteries électriques ?",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1870542/economie-entreprises/entre-le-maroc-et-lalgerie-qui-a-pris-lavantage-dans-la-course-aux-batteries-electriques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T12:36:21+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "9f3693009edc": {
+   "titre": "58 Actualités parlementaires La loi de finances 2027 publiée au Journal officiel : consultez le texte intégral Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/la-loi-de-finances-2027-publiee-au-journal-officiel-consultez-le-texte-integral/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T12:04:41.558302+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a000d3d76102": {
+   "titre": "G20 : Xi et Trump affichent leur volonté de rapprochement, sans dissiper les tensions sino-américaines",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/14/g20-trump-et-xi-affichent-leur-volonte-de-rapprochement-sans-dissiper-les-tensions-sino-americaines/1433792/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T18:40:51+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a6c6d464c79b": {
+   "titre": "Agriculture : l’huile d’olive tire les exportations et dope l’excédent alimentaire",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/14/agriculture-lhuile-dolive-tire-les-exportations-et-dope-lexcedent-alimentaire/1433741/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T15:21:41+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b43ce0ffb7c6": {
+   "titre": "Cybercriminalité : vaste opération internationale contre le groupe de pirates Akira, soupçonné d’avoir extorqué plus de 355 millions d’euros",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/14/cybercriminalite-vaste-operation-internationale-contre-le-groupe-de-pirates-akira-soupconne-d-avoir-extorque-plus-de-355-millions-d-euros_6821610_4408996.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T18:28:49+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "b7a49749dbd6": {
+   "titre": "Monzo atteint une valorisation de 9,4 milliards de dollars après une levée de 500 millions de dollars",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48893/monzo-hits-94bn-valuation-on-500m-raise",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T15:08:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Monzo hits $9.4bn valuation on $500m raise"
+  },
+  "bd54494bae63": {
+   "titre": "GROUPE Sté. TUNISIENNE DE L'AIR - TUNISAIR - – Etats financiers consolidés au 31/12 2024",
+   "source": "CMF · États financiers",
+   "url": "https://www.cmf.tn/sites/default/files/pdfs/emetteurs/informations/consultations/efc_2024_tunisair.pdf",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c0e8c404e236": {
+   "titre": "Exclusif : Des vétérans de Ledger lèvent 8 millions de dollars pour une nouvelle startup de cybersécurité",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/exclusive-ledger-execs-raise-8m-round-for-cybersecurity-startup/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/exclusive-ledger-execs-raise-8m-round-for-cybersecurity-startup/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-14T17:07:32+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Exclusive: Ledger veterans raise $8m round for new cybersecurity startup"
+  },
+  "c1ed37c80ed8": {
+   "titre": "Sté. TUNISIENNE DE L'AIR - TUNISAIR - – Etats financiers au 31/12 2024",
+   "source": "CMF · États financiers",
+   "url": "https://www.cmf.tn/sites/default/files/pdfs/emetteurs/informations/consultations/efd_2024_tunisair.pdf",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dbe206676070": {
+   "titre": "Le groupe espagnol Meliá signe son retour à Tabarka avec la réouverture d’un hôtel",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/14/le-groupe-espagnol-melia-signe-son-retour-a-tabarka-avec-la-reouverture-dun-hotel/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T12:04:41.558302+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dbf67f6536fe": {
+   "titre": "Tunisie – L’huile d’olive a représenté 61 % des exportations alimentaires à fin septembre 2026",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/14/579310/tunisie-lhuile-dolive-a-represente-61-des-exportations-alimentaires-a-fin-septembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T17:49:02.695022+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dd006b0d6fec": {
+   "titre": "Le géant espagnol de l'hôtellerie Meliá concrétise son retour en Tunisie à Tabarka",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/le-geant-espagnol-de-l-hotellerie-meli%C3%A1-concretise-son-retour-en-tunisie-a-tabarka_66329",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T11:17:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e016dea9051e": {
+   "titre": "Budget : l’agence KBRA menace à son tour d’abaisser la note de la France",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/14/budget-l-agence-kbra-menace-a-son-tour-d-abaisser-la-note-de-la-france_6821565_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T14:04:28+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "ebda0f0d7507": {
+   "titre": "BRVM : pourquoi le régulateur enquête sur les placements éclair de Coris Bank",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1870923/economie-entreprises/brvm-pourquoi-le-regulateur-enquete-sur-les-placements-eclair-de-coris-bank/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T18:27:31+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "ec47c215385e": {
+   "titre": "Sommet du G20 : le commerce au cœur des...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international/sommet-du-g20-le-commerce-au-coeur-des-priorites-de-donald-trump-sur-fond-de-tensions-autour-de-l",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T17:49:02.695022+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "edb97124288c": {
+   "titre": "IACE | Journées de l’Entreprise 2026 : chaque dollar supplémentaire du baril coûte 176 MD par an",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/14/579225/iace-journees-de-lentreprise-2026-chaque-dollar-supplementaire-du-baril-coute-176-md-par-an/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T12:04:41.558302+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f322a53c0f69": {
+   "titre": "Bvmt: le système de cotation Optiq passe à sa nouvelle version",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/14/bvmt-le-systeme-de-cotation-optiq-passe-a-sa-nouvelle-version/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T14:08:33.612369+00:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
