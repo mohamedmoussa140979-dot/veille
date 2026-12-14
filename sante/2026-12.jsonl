@@ -532,3 +532,10 @@
 {"t": "2026-12-14T09:44:43.807113+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
 {"t": "2026-12-14T09:47:50.489382+01:00", "niveau": "info", "code": "collecte_terminee", "message": "117 nouveau(x), 1 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2111", "rejetes": "27", "resolutions": "45", "resolutions_echec": "0"}}
 {"t": "2026-12-14T10:11:57.576087+01:00", "niveau": "info", "code": "edition_produite", "message": "2026-12-14-matin", "ctx": {"sujets": "25", "articles": "39", "modele": "gemini-flash-latest"}}
+{"t": "2026-12-14T10:56:46.516196+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-14T10:57:21.226233+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-14T10:57:54.197502+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-14T10:58:46.420326+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-14T10:59:19.901583+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-14T10:59:53.480451+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-14T10:59:59.864904+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 0, \"gdelt\": 6, \"flux\": 0}", "ctx": {}}
