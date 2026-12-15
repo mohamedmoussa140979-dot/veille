@@ -558,3 +558,10 @@
 {"t": "2026-12-14T22:10:50.017187+01:00", "niveau": "info", "code": "sante_controle", "message": "13 anomalie(s)", "ctx": {"editions": "11", "alertes": "14"}}
 {"t": "2026-12-15T09:44:33.690509+01:00", "niveau": "avertissement", "code": "gemini_modele_echec", "message": "gemini-flash-latest : HTTP None POST generativelanguage.googleapis.com : ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)", "ctx": {"tour": "1"}}
 {"t": "2026-12-15T09:46:56.216296+01:00", "niveau": "info", "code": "edition_produite", "message": "2026-12-15-matin", "ctx": {"sujets": "12", "articles": "12", "modele": "gemini-3.8-flash"}}
+{"t": "2026-12-15T10:32:03.955523+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gnews"}}
+{"t": "2026-12-15T10:35:47.251278+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-15T10:37:07.512164+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-15T10:37:46.378733+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-15T10:38:24.529588+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-15T10:39:00.918507+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-15T10:39:05.265539+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 1, \"gdelt\": 5, \"flux\": 0}", "ctx": {}}
