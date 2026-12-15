@@ -1,0 +1,492 @@
+{
+ "version": 1,
+ "id": "2026-12-15-matin",
+ "date": "2026-12-15",
+ "edition": "matin",
+ "genere_le": "2026-12-15T09:38:47+01:00",
+ "modele": "gemini-3.8-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19424.99,
+   "variation_pct": 0.07,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-11"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.357,
+   "variation_pct": 0.06,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-10"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 84.24,
+   "variation_pct": -0.64,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-15"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Tunisair voit son déficit se creuser à 333 millions de dinars en 2024 malgré une reprise d'activité, dans un marché boursier quasi stagnant.",
+   "articles": [
+    "74a77e44f8fb",
+    "be599be1b4c7"
+   ]
+  },
+  {
+   "texte": "Fitch Ratings maintient la note nationale « A(tun) » de l'institution de microfinance Enda Tamweel avec perspective stable.",
+   "articles": [
+    "2bc704a88514"
+   ]
+  },
+  {
+   "texte": "La loi de finances 2027 prévoit un droit de timbre de 20 dinars sur l'enregistrement Sajalni des téléphones mobiles importés.",
+   "articles": [
+    "f551a0d5079f"
+   ]
+  },
+  {
+   "texte": "Sur les marchés mondiaux, le baril de Brent se raffermit à 85,91 dollars tandis que le dollar américain atteint un sommet depuis mars 2025.",
+   "articles": [
+    "654406785c8e",
+    "ec8bcc9a8738"
+   ]
+  },
+  {
+   "texte": "En finance numérique, Plaid prépare une entrée en Bourse valorisée à 15 milliards de dollars, alors que l'EPI s'associe à l'Alliance FIDO.",
+   "articles": [
+    "2a0525c472af",
+    "8e2bc46b36e2"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Coopération industrielle : l'UTICA plaide pour le « Made with Europe »",
+     "texte": "La centrale patronale tunisienne appelle à faire évoluer la relation économique avec les partenaires européens vers un modèle de coproduction intégrée.",
+     "articles": [
+      "a7ff17300573"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Parlement : neuf projets de loi prioritaires examinés avant fin 2026",
+     "texte": "L'Assemblée des représentants du peuple doit traiter un calendrier législatif d'urgence comprenant neuf textes de loi d'ici le terme de l'année 2026.",
+     "articles": [
+      "d98c6a16dc8a"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Microfinance : Fitch confirme la note « A(tun) » d'Enda Tamweel",
+     "texte": "L'agence Fitch Ratings a renouvelé la note de long terme sur échelle nationale d'Enda Tamweel à « A(tun) », assortie d'une perspective stable.",
+     "articles": [
+      "2bc704a88514"
+     ],
+     "rubrique": "notations",
+     "impact_menage": null
+    },
+    {
+     "titre": "Dispositif Sajalni : droit de timbre de 20 dinars sur les téléphones importés dès 2027",
+     "texte": "L'article 78 du projet de loi de finances 2027 institue un droit de 20 dinars pour enregistrer un terminal importé sur le réseau national à partir du 1er janvier 2027. Le texte prévoit toutefois une dispense pour la première inscription.",
+     "articles": [
+      "f551a0d5079f"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": "Coût supplémentaire de 20 dinars pour l'enregistrement de chaque téléphone mobile importé au-delà du premier appareil."
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-11",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19424.99,
+      "variation_pct": 0.07,
+      "variation_annee_pct": 44.42,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14875.64,
+      "variation_pct": 0.32,
+      "variation_annee_pct": 53.84,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "wifak",
+      "libelle": "WIFAK INT BANK",
+      "valeur": 6.79,
+      "variation_pct": 2.88,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "cell",
+      "libelle": "CELLCOM",
+      "valeur": 1.25,
+      "variation_pct": 2.46,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tinv",
+      "libelle": "TUNINVEST - SICAR",
+      "valeur": 44.0,
+      "variation_pct": 2.33,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 11.5,
+      "variation_pct": -7.18,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.69,
+      "variation_pct": -4.17,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mnp",
+      "libelle": "MONOPRIX",
+      "valeur": 11.26,
+      "variation_pct": -4.01,
+      "au": "2026-12-11",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Tunisair : les pertes nettes atteignent 333 millions de dinars en 2024",
+     "texte": "Bien qu'elle affiche un redressement de son volume d'activité en 2024, la compagnie aérienne nationale a creusé ses pertes annuelles à 333 millions de dinars.",
+     "articles": [
+      "be599be1b4c7"
+     ]
+    },
+    {
+     "titre": "Bourse de Tunis : le Tunindex clôture en hausse marginale de 0,07 %",
+     "texte": "L'indice phare de la BVMT s'est hissé à 19 438,74 points au terme d'une séance peu animée. Les capitaux échangés sont restés modestes, totalisant 3 millions de dinars.",
+     "articles": [
+      "74a77e44f8fb"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 84.24,
+      "unite": "USD le baril",
+      "variation_pct": -0.64,
+      "au": "2026-12-15",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.892,
+      "unite": "USD par MMBtu",
+      "variation_pct": -1.19,
+      "au": "2026-12-15",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3727.6,
+      "unite": "USD l'once",
+      "variation_pct": 1.03,
+      "au": "2026-12-15",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 554.25,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.4,
+      "au": "2026-12-15",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 6984.58,
+      "unite": "points",
+      "variation_pct": -1.15,
+      "au": "2026-12-14",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6053.6,
+      "unite": "points",
+      "variation_pct": -0.35,
+      "au": "2026-12-15",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8186.02,
+      "unite": "points",
+      "variation_pct": -0.37,
+      "au": "2026-12-15",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0743,
+      "unite": "",
+      "variation_pct": -0.04,
+      "au": "2026-12-15",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.357,
+      "unite": "dinars",
+      "variation_pct": 0.06,
+      "au": "2026-12-10",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0606,
+      "unite": "dinars",
+      "variation_pct": -0.02,
+      "au": "2026-12-10",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Matières premières : le baril de Brent se redresse à 85,91 dollars",
+     "texte": "Les cours du pétrole ont enregistré un rebond sur le marché international, hissant le cours du baril de Brent à 85,91 dollars.",
+     "articles": [
+      "654406785c8e"
+     ]
+    },
+    {
+     "titre": "Marché des changes : le billet vert au plus haut depuis mars 2025",
+     "texte": "Le dollar américain a poursuivi son appréciation, atteignant face à un panier de devises un sommet inédit depuis le mois de mars 2025.",
+     "articles": [
+      "ec8bcc9a8738"
+     ]
+    },
+    {
+     "titre": "France : adoption d'alourdissements fiscaux dans le budget 2027",
+     "texte": "L'Assemblée nationale française a voté d'importantes hausses d'impôts dans le cadre des délibérations relatives au projet de loi de finances pour 2027.",
+     "articles": [
+      "b0b92d480936"
+     ]
+    },
+    {
+     "titre": "Zone euro : la BCE dévoile les thématiques de ses prochains billets",
+     "texte": "La Banque centrale européenne a présenté les futurs motifs de ses coupures prévues pour le début des années 2030, privilégiant des oiseaux, des rivières et des institutions communes. Les représentations de personnalités ont été écartées au terme de cinq ans de consultations.",
+     "articles": [
+      "f0862a721780"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Open finance : Plaid projette une introduction en Bourse début 2027",
+     "texte": "La société technologique Plaid prépare son entrée sur les marchés publics d'ici le début de l'année 2027. Selon des indiscrétions de presse, l'opération valoriserait l'entreprise aux alentours de 15 milliards de dollars.",
+     "articles": [
+      "2a0525c472af"
+     ]
+    },
+    {
+     "titre": "Sécurité des paiements : l'EPI rejoint la FIDO Alliance",
+     "texte": "L'European Payments Initiative intègre la FIDO Alliance en qualité de membre sponsor. Ce rapprochement vise à définir des protocoles de sécurité pour les paiements exécutés dans le cadre du commerce d'agents autonomes.",
+     "articles": [
+      "8e2bc46b36e2"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "2a0525c472af": {
+   "titre": "Plaid vise une entrée en Bourse début 2027, selon le WSJ",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48897/plaid-eyes-early-2027-ipo---wsj",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T20:44:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Plaid eyes early 2027 IPO - WSJ"
+  },
+  "2bc704a88514": {
+   "titre": "Fitch confirme la note « A(tun) » d'ENDA Tamweel avec perspective stable",
+   "source": "Traders Union",
+   "url": "https://tradersunion.com/news/institutions/show/4698115-fitch-enda-tamweel-rating-stable-outlook/",
+   "url_traduite": "https://tradersunion-com.translate.goog/news/institutions/show/4698115-fitch-enda-tamweel-rating-stable-outlook/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-14T17:27:35+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Fitch affirms ENDA Tamweel’s A(tun) rating with stable outlook"
+  },
+  "654406785c8e": {
+   "titre": "19 Actualités Pétrole : le Brent remonte à 85,91 dollars le baril Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/petrole-le-brent-remonte-a-8591-dollars-le-baril/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T20:38:06.647483+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "74a77e44f8fb": {
+   "titre": "Le Tunindex affiche une légère hausse de 0,07 % au terme de la séance",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-tunindex-affiche-une-legere-hausse-de-007-au-terme-de-la-seance/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T21:19:47+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8e2bc46b36e2": {
+   "titre": "L'EPI rejoint l'Alliance Fido pour aider à développer des standards de paiement sécurisés pour le commerce agentique",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/111962/epi-joins-fido-alliance-to-help-develop-secure-payment-standards-for-agentic-commerce",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T18:50:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "EPI joins Fido Alliance to help develop secure payment standards for agentic commerce"
+  },
+  "a7ff17300573": {
+   "titre": "10 Economie Du « Made in Europe » au « Made with Europe » : l’UTICA plaide... Il y a 17 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/du-made-in-europe-au-made-with-europe-lutica-plaide-pour-une-nouvelle-ambition-economique-tunisienne/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T20:38:06.647483+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b0b92d480936": {
+   "titre": "Budget 2027 : l’Assemblée valide une forte hausse des impôts",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/14/budget-2027-l-assemblee-valide-une-forte-hausse-des-impots_6821622_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T19:54:28+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "be599be1b4c7": {
+   "titre": "Tunisair améliore son activité en 2024 mais creuse ses pertes à 333 millions de dinars",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/tunisair-ameliore-son-activite-en-2024-mais-creuse-ses-pertes-a-333-millions-de-dinars_66356",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T19:28:27+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d98c6a16dc8a": {
+   "titre": "37 A la une Tunisie : avant fin 2026, le Parlement face à neuf projets de loi urgents de... Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-avant-fin-2026-le-parlement-face-a-neuf-projets-de-loi-urgents-de-la-presidence/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T20:38:06.647483+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ec8bcc9a8738": {
+   "titre": "42 Actualités Le dollar s’envole à son plus haut niveau depuis mars 2025",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/le-dollar-senvole-a-son-plus-haut-niveau-depuis-mars-2025/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T20:38:06.647483+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f0862a721780": {
+   "titre": "Les futurs billets en euros dévoilés : des oiseaux, des rivières et des institutions européennes",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/14/les-futurs-billets-en-euros-devoiles-des-oiseaux-des-rivieres-et-des-institutions-europeennes_6821625_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T20:05:01+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "f551a0d5079f": {
+   "titre": "Sajalni Tunisie : l’enregistrement d’un téléphone importé coûtera 20 dinars à partir de 2027",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/14/sajalni-tunisie-lenregistrement-dun-telephone-importe-coutera-20-dinars-a-partir-de-2027/1433797/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T20:19:28+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
