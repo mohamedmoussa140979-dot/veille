@@ -1,0 +1,988 @@
+{
+ "version": 1,
+ "id": "2026-12-16-matin",
+ "date": "2026-12-16",
+ "edition": "matin",
+ "genere_le": "2026-12-16T18:30:21+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19444.74,
+   "variation_pct": 0.03,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-15"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3526,
+   "variation_pct": -0.17,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-14"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 84.49,
+   "variation_pct": 3.31,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-16"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Le marché de la dette et des capitaux en Tunisie enregistre d'importantes opérations avec les emprunts obligataires d'Enda Tamweel et de Tunisair, ainsi que l'ouverture du capital de Taysir Microfinance en vue de sa cotation.",
+   "articles": [
+    "7131af349e33",
+    "21f8b51ed169",
+    "b11259628ebf",
+    "42398b40dd31",
+    "0c53af198542",
+    "3b921b13591c",
+    "2196653fc55b",
+    "75657b2dffdb",
+    "d175a9f109aa",
+    "789a9d11e7e3"
+   ]
+  },
+  {
+   "texte": "La Tunisie et l'Algérie coordonnent le renforcement de leur interconnexion électrique pour 2027 avec 500 MW d'apports prévus et un projet de centrale de 1 400 MW.",
+   "articles": [
+    "ee54574de4ca",
+    "7aef8a9ef856",
+    "eee998272e26",
+    "bdefb6ba0d19"
+   ]
+  },
+  {
+   "texte": "Sur le plan macroéconomique international, le dollar grimpe à un plus haut de 21 mois pendant que l'Insee révise à la baisse la croissance française pour 2026 à 0,2 %.",
+   "articles": [
+    "eb3fb4e5e0b9",
+    "512a94251094",
+    "c1faf692b255",
+    "dd0120e2c07d"
+   ]
+  },
+  {
+   "texte": "Dans le secteur technologique, STMicroelectronics scelle un partenariat de plusieurs milliards de dollars avec Amazon pour les centres de données, alors que Ramp lève 3 milliards de dollars.",
+   "articles": [
+    "f0451e86193c",
+    "c742fe451c69"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Progression des exportations de produits cosmétiques",
+     "texte": "Les exportations tunisiennes de cosmétiques ont atteint 295,2 millions de dinars sur les onze premiers mois de 2026, l'Union européenne captant 28 % des volumes. Le secteur s'appuie notamment sur la norme ISO 22716 pour soutenir ses performances à l'international.",
+     "articles": [
+      "068ca3316e4d",
+      "6fdda4566587",
+      "1af58d3d0697",
+      "f84969873f38"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Renforcement de l'approvisionnement électrique avec l'Algérie",
+     "texte": "Tunis et Alger préparent la sécurisation de l'approvisionnement électrique tunisien pour l'échéance 2027. Les discussions portent sur un volume supplémentaire de 500 MW ainsi que sur le projet d'une centrale de 1 400 MW.",
+     "articles": [
+      "ee54574de4ca",
+      "7aef8a9ef856",
+      "eee998272e26",
+      "bdefb6ba0d19"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Sensibilisation aux règles encadrant le stockage des denrées",
+     "texte": "Le ministère du Commerce organise des sessions d'information destinées aux opérateurs économiques du secteur de l'entreposage. Cette démarche vise à rappeler le cadre réglementaire applicable aux activités de stockage.",
+     "articles": [
+      "8c420ff404a9",
+      "c382e66a6d58",
+      "b57642623cd8",
+      "cae7516c8180"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Partenariat stratégique de développement avec l'ONU pour 2027-2031",
+     "texte": "La Tunisie et l'ONU définissent leur nouveau cadre de coopération axé sur quatre secteurs d'intervention prioritaires. Les programmes retenus visent à aligner l'assistance multilatérale sur les priorités nationales d'investissement.",
+     "articles": [
+      "980da31d6d1a",
+      "412f14cf4a66",
+      "df251d8e94d8"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Démarrage des travaux de la zone industrielle Sbikha 2",
+     "texte": "L'Agence foncière industrielle a entamé les travaux d'aménagement de la future zone industrielle Sbikha 2 dans le gouvernorat de Kairouan. Le chantier couvre un périmètre de 100 hectares pour une durée de réalisation fixée à 360 jours.",
+     "articles": [
+      "2f2ca369dac2",
+      "c38bc35676f3",
+      "86a831982beb"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-15",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19444.74,
+      "variation_pct": 0.03,
+      "variation_annee_pct": 44.57,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14882.85,
+      "variation_pct": -0.04,
+      "variation_annee_pct": 53.91,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "nbl",
+      "libelle": "NEW BODY LINE",
+      "valeur": 2.28,
+      "variation_pct": 5.56,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "assad",
+      "libelle": "ASSAD",
+      "valeur": 2.54,
+      "variation_pct": 5.39,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "wifak",
+      "libelle": "WIFAK INT BANK",
+      "valeur": 7.05,
+      "variation_pct": 3.83,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.67,
+      "variation_pct": -4.29,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 5.99,
+      "variation_pct": -3.7,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tair",
+      "libelle": "TUNISAIR",
+      "valeur": 0.29,
+      "variation_pct": -3.33,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Tunisair émet un emprunt obligataire de 24 millions de dinars",
+     "texte": "La compagnie aérienne nationale a lancé une émission obligataire de 24 millions de dinars rémunérée à un taux d'intérêt de 10 % par an. Réalisée sans recours à l'appel public à l'épargne, la souscription reste ouverte jusqu'au 22 décembre 2026.",
+     "articles": [
+      "7131af349e33",
+      "21f8b51ed169",
+      "3b921b13591c",
+      "75657b2dffdb"
+     ]
+    },
+    {
+     "titre": "Enda Tamweel sollicite le marché obligataire",
+     "texte": "L'institution de microfinance Enda Tamweel structure un nouvel emprunt obligataire d'un montant compris entre 100 et 120 millions de dinars. Les titres émis seront admis aux négociations sur la cote de la Bourse de Tunis.",
+     "articles": [
+      "b11259628ebf",
+      "42398b40dd31",
+      "789a9d11e7e3"
+     ]
+    },
+    {
+     "titre": "Taysir Microfinance enclenche son introduction boursière",
+     "texte": "Taysir Microfinance prépare son admission sur le marché actions via la cession de 20 % de son capital au public. Les modalités techniques et le calendrier de cette offre ont été présentés aux investisseurs.",
+     "articles": [
+      "0c53af198542",
+      "2196653fc55b",
+      "d175a9f109aa"
+     ]
+    },
+    {
+     "titre": "Dynamique du marché FWA et déploiement de la 5G",
+     "texte": "Le nombre d'abonnements FWA en Tunisie dépasse désormais le seuil des 456 000 contrats. Sur ce segment lié aux accès très haut débit, Ooredoo domine ses concurrents avec une part de marché de 42 %.",
+     "articles": [
+      "d898fec800b4",
+      "0c4d92786b49"
+     ]
+    },
+    {
+     "titre": "Clôture de l'augmentation de capital de Magasin Général",
+     "texte": "L'enseigne de distribution Magasin Général a finalisé avec succès les démarches liées à la réalisation de son augmentation de capital. Cette opération vient renforcer les fonds propres du distributeur coté.",
+     "articles": [
+      "06fea03c3899",
+      "ceccee3f139c"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 84.49,
+      "unite": "USD le baril",
+      "variation_pct": 3.31,
+      "au": "2026-12-16",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.923,
+      "unite": "USD par MMBtu",
+      "variation_pct": 1.84,
+      "au": "2026-12-16",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3644.2,
+      "unite": "USD l'once",
+      "variation_pct": -2.51,
+      "au": "2026-12-16",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 549.0,
+      "unite": "cents le boisseau",
+      "variation_pct": -2.44,
+      "au": "2026-12-16",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 6928.72,
+      "unite": "points",
+      "variation_pct": 0.51,
+      "au": "2026-12-16",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 5948.72,
+      "unite": "points",
+      "variation_pct": -0.99,
+      "au": "2026-12-16",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8012.95,
+      "unite": "points",
+      "variation_pct": -2.47,
+      "au": "2026-12-16",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0676,
+      "unite": "",
+      "variation_pct": -0.85,
+      "au": "2026-12-16",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3526,
+      "unite": "dinars",
+      "variation_pct": -0.17,
+      "au": "2026-12-14",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.0816,
+      "unite": "dinars",
+      "variation_pct": -0.05,
+      "au": "2026-12-14",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Hausse du dollar à un plus haut de 21 mois",
+     "texte": "Le dollar américain maintient son orientation haussière sur les marchés de change internationaux pour toucher son plus haut niveau depuis 21 mois. La fermeté du billet vert reflète les anticipations monétaires relatives aux taux directeurs.",
+     "articles": [
+      "eb3fb4e5e0b9",
+      "512a94251094"
+     ]
+    },
+    {
+     "titre": "Révision à la baisse de la croissance française par l'Insee",
+     "texte": "L'Insee abaisse à 0,2 % sa prévision de croissance du PIB français pour 2026, avec un rythme anticipé à 0,1 % par trimestre au début de 2027. L'atonie persistante résulte des incertitudes politiques, du coût du crédit et de l'essoufflement de la consommation.",
+     "articles": [
+      "c1faf692b255",
+      "dd0120e2c07d"
+     ]
+    },
+    {
+     "titre": "Repli des cours du pétrole brut",
+     "texte": "Le baril de Brent s'établit autour de 83,17 dollars dans un contexte de détente des cours sur les places énergétiques. Le marché réagit aux craintes d'un excédent de production par rapport au niveau de la demande mondiale.",
+     "articles": [
+      "38ce79120a2d",
+      "d7a706b99953"
+     ]
+    },
+    {
+     "titre": "Refus américain d'un cadre mondial de régulation de l'IA",
+     "texte": "Au sommet du G20, Donald Trump a rejeté l'instauration de règles multilatérales pour encadrer l'intelligence artificielle, prônant des accords directs entre leaders du secteur comme les États-Unis et la Chine. Cette position s'oppose à l'approche réglementaire défendue par l'Europe.",
+     "articles": [
+      "e035d925d688",
+      "95cb4ad35118"
+     ]
+    },
+    {
+     "titre": "Partenariat industriel majeur entre STMicroelectronics et Amazon",
+     "texte": "STMicroelectronics a conclu un contrat pluriannuel de plusieurs milliards de dollars pour fournir des semi-conducteurs à l'infrastructure cloud d'Amazon. L'accord technologique prévoit également la possibilité pour le géant américain d'entrer au capital du fabricant.",
+     "articles": [
+      "f0451e86193c"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Cartographie bancaire en Afrique centrale",
+     "texte": "Le paysage bancaire de l'Afrique centrale se structure autour de leaders régionaux tels que Rawbank, Afriland et AFG. Les établissements consolident leurs bilans pour financer les grands projets de la zone.",
+     "articles": [
+      "c9e50c175c49"
+     ]
+    },
+    {
+     "titre": "Avancement de la réforme du franc CFA en Afrique centrale",
+     "texte": "Les autorités financières d'Afrique centrale mènent des travaux techniques sur les futures modalités de leur monnaie commune. Cette transition implique une refonte des mécanismes institutionnels et de gestion des réserves.",
+     "articles": [
+      "15fc427c5cbc"
+     ]
+    },
+    {
+     "titre": "Hiérarchie des PIB africains pour 2026",
+     "texte": "Selon les estimations économiques continentales pour 2026, l'Égypte se positionne au deuxième rang des économies d'Afrique par la taille de son PIB. La Tunisie ressort quant à elle à la seizième place du classement continental.",
+     "articles": [
+      "77c727a171a4"
+     ]
+    },
+    {
+     "titre": "Positionnement africain aux négociations du G20",
+     "texte": "Les représentants des économies africaines ont mis en avant leurs priorités financières et industrielles lors du sommet du G20 à Miami. Les discussions interviennent dans un contexte de profondes divergences sur le commerce et le financement du développement.",
+     "articles": [
+      "12f9148ed56a"
+     ]
+    },
+    {
+     "titre": "Poids prépondérant du secteur informel dans l'épargne algérienne",
+     "texte": "Sur plus de 7 600 milliards de dinars d'épargne des ménages algériens, entre 57 % et 65 % demeurent hors du circuit bancaire officiel. Ce phénomène maintient d'importantes liquidités captives dans la sphère informelle.",
+     "articles": [
+      "6cfc2b5359d3"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Levée de fonds de 34,5 millions de dollars pour Axis",
+     "texte": "La fintech égyptienne Axis a finalisé un tour de table de série A de 34,5 millions de dollars mené par la BERD, aux côtés d'Al Mada Ventures et du fonds SANAD. Les ressources serviront à moderniser l'infrastructure technologique et étendre les services de paiement.",
+     "articles": [
+      "5f016dc5dfad",
+      "bdaf6acee3e4"
+     ]
+    },
+    {
+     "titre": "Lutte contre la fraude bancaire face au commerce agentique",
+     "texte": "Le déploiement des agents autonomes dans les transactions électroniques modifie la structure des risques de paiement. Les infrastructures bancaires renforcent leurs systèmes d'analyse antifraude basés sur l'intelligence artificielle.",
+     "articles": [
+      "f7abbcd934d4"
+     ]
+    },
+    {
+     "titre": "Chantiers de modernisation des core banking à l'horizon 2027",
+     "texte": "La mise à niveau des plateformes informatiques centrales apparaît indispensable pour permettre aux banques d'intégrer les nouveaux services digitaux. Les établissements évaluent les stratégies de migration pour 2027 sans compromettre la continuité de service.",
+     "articles": [
+      "48f116a3c775"
+     ]
+    },
+    {
+     "titre": "Alertes sur les menaces de l'IA pour la sécurité bancaire",
+     "texte": "Le chercheur Geoffrey Hinton pointe les risques d'attaques informatiques sophistiquées ciblant les réseaux bancaires au moyen de modèles d'IA générative. Ces technologies accentuent l'ampleur potentielle des tentatives de déstabilisation financière.",
+     "articles": [
+      "9b47ab45c7b5"
+     ]
+    },
+    {
+     "titre": "Ramp lève 3 milliards de dollars",
+     "texte": "La plateforme américaine de gestion des dépenses d'entreprise Ramp a conclu une émission d'actions de 3 milliards de dollars. Ce financement valorise la fintech à 78 milliards de dollars.",
+     "articles": [
+      "c742fe451c69"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "068ca3316e4d": {
+   "titre": "Cosmétiques : les exportations tunisiennes atteignent 295,2 MD en 2026",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/16/579463/cosmetiques-les-exportations-tunisiennes-atteignent-2952-md-en-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "06fea03c3899": {
+   "titre": "Magasin Général finalise son augmentation de capital",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-operations-sur-titres/magasin-general-finalise-son-augmentation-de-capital",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0c4d92786b49": {
+   "titre": "5G en Tunisie : les abonnements FWA dépassent les 456 000",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/15/579390/5g-en-tunisie-les-abonnements-fwa-depassent-les-456-000/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T02:23:12.095606+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0c53af198542": {
+   "titre": "Taysir Microfinance en Bourse : un titre...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-opinion/taysir-microfinance-en-bourse-un-titre-pour-les-investisseurs-patients-selon-amen-invest",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "12f9148ed56a": {
+   "titre": "G20 de Miami, l’Afrique défend ses priorités dans un sommet divisé",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/16/579428/g20-de-miami-lafrique-defend-ses-priorites-dans-un-sommet-divise/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "15fc427c5cbc": {
+   "titre": "Comment l’Afrique centrale prépare son nouveau franc CFA",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1871713/economie-entreprises/comment-lafrique-centrale-prepare-son-nouveau-franc-cfa/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:44:17+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "1af58d3d0697": {
+   "titre": "Cosmétique: la Tunisie mise sur la norme ISO 22716 pour renforcer sa compétitivité à l’export",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/16/cosmetique-la-tunisie-mise-sur-la-norme-iso-22716-pour-renforcer-sa-competitivite-a-lexport/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2196653fc55b": {
+   "titre": "Introduction en Bourse de Taysir Microfinance : Prix, calendrier, conditions, le mode d'emploi",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/introduction-en-bourse-de-taysir-microfinance-prix-calendrier-conditions-le-mode-d-emploi_66396",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T12:42:03+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "21f8b51ed169": {
+   "titre": "Tunisair : ouverture mercredi de la souscription à un emprunt obligataire de 24 millions...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20920737-tunisair",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2f2ca369dac2": {
+   "titre": "Kairouan : Sbikha 2 mise sur les infrastructures industrielles connectées",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/16/579464/kairouan-sbikha-2-mise-sur-les-infrastructures-industrielles-connectees/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "38ce79120a2d": {
+   "titre": "Le pétrole recule, la perspective d’un s...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international/le-petrole-recule-la-perspective-d-un-surplus-d-offre-l-emporte-sur-la-baisse-de-production",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3b921b13591c": {
+   "titre": "Tunisair lance un emprunt obligataire de 24 MDT",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisair-lance-un-emprunt-obligataire-de-24-mdt-a-10-des-mercredi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:06:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "412f14cf4a66": {
+   "titre": "42 Tunisie Tunisie-ONU : quatre secteurs prioritaires pour renforcer la coopération en matière de développement",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-onu-quatre-secteurs-prioritaires-pour-renforcer-la-cooperation-en-matiere-de-developpement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "42398b40dd31": {
+   "titre": "ENDA Tamweel lance une émission obligataire de 100 MD",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-emprunts-obligataires/enda-tamweel-lance-une-emission-obligataire-de-100-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "48f116a3c775": {
+   "titre": "Systèmes bancaires centraux : pourquoi la modernisation sous-tendra l'innovation en 2027",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/event-info/654/core-banking-systems-why-modernisation-will-underpin-innovation-in-2027",
+   "url_traduite": null,
+   "publie_le": "2027-01-27T16:00:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Core banking systems: Why modernisation will underpin innovation in 2027"
+  },
+  "512a94251094": {
+   "titre": "Dollar : la devise américaine se maintie...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international/dollar-la-devise-americaine-se-maintient-a-son-plus-haut-niveau-depuis-mars-2025",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5f016dc5dfad": {
+   "titre": "Axis lève 34,5 millions de dollars en série A pour développer ses services financiers numériques",
+   "source": "Wamda",
+   "url": "https://www.wamda.com/2026/12/axis-raises-34-5-million-series-a-scale-digital-financial-services",
+   "url_traduite": "https://www-wamda-com.translate.goog/2026/12/axis-raises-34-5-million-series-a-scale-digital-financial-services?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-16T14:18:28+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Axis raises $34.5 million Series A to scale its digital financial services"
+  },
+  "6cfc2b5359d3": {
+   "titre": "Algérie : Jusqu’à 65 % de l’épargne échappe aux banques !",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/algerie-jusqua-65-de-lepargne-echappe-aux-banques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T16:53:08+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6fdda4566587": {
+   "titre": "109 Economie Tunisie : les exportations de produits cosmétiques atteignent 295,2 millions de dinars en onze mois Il y a 6 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-les-exportations-de-produits-cosmetiques-atteignent-2952-millions-de-dinars-en-onze-mois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7131af349e33": {
+   "titre": "23 Economie Tunisair lance un emprunt obligataire de 24 millions de dinars au taux de 10 % Il y a 44 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisair-lance-un-emprunt-obligataire-de-24-millions-de-dinars-au-taux-de-10/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "75657b2dffdb": {
+   "titre": "Nouvelle levée obligataire pour Tunisair, la troisième en un peu plus d'un an",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/nouvelle-levee-obligataire-pour-tunisair-la-troisieme-en-un-peu-plus-d-un-an_66384",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T07:56:31+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "77c727a171a4": {
+   "titre": "PIB africain en 2026, l’Égypte deuxième et la Tunisie seizième",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/16/579432/pib-africain-en-2026-legypte-deuxieme-et-la-tunisie-seizieme/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "789a9d11e7e3": {
+   "titre": "Note d'opération relative à l'émission et l'admission au marché obligataire de la cote de la Bourse de l'E.O : ENDA Tamweel 2026-1",
+   "source": "CMF",
+   "url": "https://www.cmf.tn/?q=note-dop%C3%A9ration-relative-%C3%A0-l%C3%A9mission-et-ladmission-au-march%C3%A9-obligataire-de-la-cote-de-la-bourse-57",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7aef8a9ef856": {
+   "titre": "Tunisie - Algérie : 500 MW supplémentair...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/tunisie-algerie-500-mw-supplementaires-pour-prevenir-les-coupures-d-electricite-durant-l-ete-2027",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "86a831982beb": {
+   "titre": "Lancement de l’aménagement de la ZI « Sbikha 2 »",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/kairouan-lancement-des-travaux-damenagement-de-la-zone-industrielle-sbikha-2/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T15:59:48+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8c420ff404a9": {
+   "titre": "Stockage des denrées : après la chasse aux sorcières, un rétropédalage bien tardif",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/16/stockage-des-denrees-apres-la-chasse-aux-sorcieres-un-retropedalage-bien-tardif/1434098/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T16:34:55+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "95cb4ad35118": {
+   "titre": "G20 : Donald Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261215-g20-donald-trump-rejette-cat%C3%A9goriquement-toute-forme-de-r%C3%A9gulation-mondiale-de-l-ia",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T00:13:39+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "980da31d6d1a": {
+   "titre": "Tunisie : l’ONU mobilisée pour soutenir les projets de développement 2027-2031",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/16/579466/tunisie-lonu-mobilisee-pour-soutenir-les-projets-de-developpement-2027-2031/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9b47ab45c7b5": {
+   "titre": "Cyberattaques bancaires : ce que redoute Geoffrey Hinton",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/16/579436/cyberattaques-bancaires-ce-que-redoute-geoffrey-hinton/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b11259628ebf": {
+   "titre": "ENDA Tamweel sollicite le marché pour lever jusqu’à 120 MDT",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/16/enda-tamweel-sollicite-le-marche-pour-lever-jusqua-120-mdt/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b57642623cd8": {
+   "titre": "62 Actualités Tunisie : le ministère du Commerce rappelle les règles encadrant l’activité de stockage",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-le-ministere-du-commerce-rappelle-les-regles-encadrant-lactivite-de-stockage/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T02:23:12.095606+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bdaf6acee3e4": {
+   "titre": "La fintech égyptienne Axis lève 34,5 millions de dollars pour développer ses activités de paiement numérique",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/16/egypts-axis-raises-34-5-million/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/16/egypts-axis-raises-34-5-million/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-16T10:13:27+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Egyptian fintech Axis raises $34.5 million to expand its digital payments business"
+  },
+  "bdefb6ba0d19": {
+   "titre": "Électricité : Tunis et Alger préparent la sécurisation de l’approvisionnement pour 2027",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/15/579374/electricite-tunis-et-alger-preparent-la-securisation-de-lapprovisionnement-pour-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T02:23:12.095606+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c1faf692b255": {
+   "titre": "France-L'Insee abaisse à 0,2% sa prévision de croissance pour 2026",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20921134-france-l-insee",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c382e66a6d58": {
+   "titre": "Le ministère du Commerce fait information sur le stockage",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-ministere-du-commerce-organise-des-rencontres-dinformation-sur-lactivite-de-stockage/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T07:45:12+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c38bc35676f3": {
+   "titre": "Kairouan : lancement des travaux d’aménagement de la zone industrielle « Sbikha 2 »",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20920220-kairouan",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c742fe451c69": {
+   "titre": "Ramp lève 3 milliards de dollars pour une valorisation de 78 milliards de dollars",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:04:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Ramp raises $3bn at $78bn valuation"
+  },
+  "c9e50c175c49": {
+   "titre": "Rawbank, Afriland, AFG… Qui domine le secteur bancaire en Afrique centrale ?",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1869132/economie-entreprises/rawbank-afriland-afg-qui-domine-le-secteur-bancaire-en-afrique-centrale/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:52:48+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "cae7516c8180": {
+   "titre": "Tunisie : le ministère du Commerce organise des rencontres d’information sur l’activité...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20916872-tunisie-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T02:23:12.095606+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ceccee3f139c": {
+   "titre": "Magasin Général réussit son augmentation de capital",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/15/magasin-general-reussit-son-augmentation-de-capital/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T02:23:12.095606+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d175a9f109aa": {
+   "titre": "Taysir Microfinance ouvre 20% de son capital au public avant son introduction en Bourse",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/15/taysir-microfinance-ouvre-20-de-son-capital-au-public-avant-son-introduction-en-bourse/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T02:23:12.095606+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d7a706b99953": {
+   "titre": "Pétrole: le baril de Brent à 83,17 dollars",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20917806-pétrole-le-baril",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T02:23:12.095606+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d898fec800b4": {
+   "titre": "FWA : Ooredoo devance Orange et Tunisie Telecom avec 42 % du marché",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/fwa-ooredoo-devance-orange-et-tunisie-telecom-avec-42-du-marche/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dd0120e2c07d": {
+   "titre": "Pas d’embellie en vue pour l’économie française en 2027, sur laquelle devraient peser les incertitudes liées à la présidentielle, la baisse du pouvoir d’achat, la remontée du chômage et le coût de la dette",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/pas-d-embellie-en-vue-pour-l-economie-francaise-en-2027-sur-laquelle-devraient-peser-les-incertitudes-liees-a-la-presidentielle-la-baisse-du-pouvoir-d-achat-la-remontee-du-chomage-et-le-cout-de-la-dette_6822231_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:00:09+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "df251d8e94d8": {
+   "titre": "Nafti : \"Le cadre de coopération avec l’ONU vise à mieux aligner les activités des...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Politique/20919899-nafti-le-cadre",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e035d925d688": {
+   "titre": "IA : Donald Trump veut réguler seul ou avec les « véritables leaders » comme la Chine",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/ia-donald-trump-veut-reguler-seul-ou-avec-les-veritables-leaders-comme-la-chine_6822158_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T08:55:42+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "eb3fb4e5e0b9": {
+   "titre": "46 Actualités Le dollar américain atteint son plus haut niveau depuis 21 mois",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/le-dollar-americain-atteint-son-plus-haut-niveau-depuis-21-mois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ee54574de4ca": {
+   "titre": "Tunisie-Algérie : une centrale électrique de 1 400 MW prévue en 2027",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/16/579379/tunisie-algerie-une-centrale-electrique-de-1-400-mw-prevue-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:17:23.321481+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eee998272e26": {
+   "titre": "Électricité : l’Algérie prévoit 500 MW supplémentaires pour la Tunisie en 2027",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/15/579389/electricite-lalgerie-prevoit-500-mw-supplementaires-pour-la-tunisie-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T02:23:12.095606+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f0451e86193c": {
+   "titre": "STMicroelectronics conclut un accord « à plusieurs milliards de dollars » pour muscler les data centers d’Amazon",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T17:24:27+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "f7abbcd934d4": {
+   "titre": "Transformer l'intelligence en action : la prévention de la fraude par l'IA à l'ère du commerce agentique",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce",
+   "url_traduite": null,
+   "publie_le": "2027-02-02T16:00:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce"
+  },
+  "f84969873f38": {
+   "titre": "Cosmétiques : 295,2 MDT à l’export en 11 mois",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/cosmetiques-2952-mdt-a-lexport-en-11-mois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T14:46:15+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
