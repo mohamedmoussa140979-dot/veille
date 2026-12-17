@@ -624,3 +624,4 @@
 {"t": "2026-12-17T23:50:28.735722+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
 {"t": "2026-12-17T23:51:05.235160+01:00", "niveau": "avertissement", "code": "gnews_resolution_echec", "message": "page d'article inexploitable (HTTP 429)", "ctx": {"lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLWZ0elJxR2VjNmdDcFJtOHpqR1p"}}
 {"t": "2026-12-17T23:51:28.754098+01:00", "niveau": "info", "code": "collecte_terminee", "message": "32 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2118", "rejetes": "14", "resolutions": "12", "resolutions_echec": "1"}}
+{"t": "2026-12-18T00:25:20.138559+01:00", "niveau": "info", "code": "sante_controle", "message": "15 anomalie(s)", "ctx": {"editions": "8", "alertes": "11"}}
