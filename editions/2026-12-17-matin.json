@@ -1,0 +1,850 @@
+{
+ "version": 1,
+ "id": "2026-12-17-matin",
+ "date": "2026-12-17",
+ "edition": "matin",
+ "genere_le": "2026-12-17T14:40:28+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19444.74,
+   "variation_pct": 0.03,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-15"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3606,
+   "variation_pct": 0.24,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-15"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 87.07,
+   "variation_pct": 2.92,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-17"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Pablo Hernandez de Cos a été officiellement désigné pour prendre la présidence de la Banque centrale européenne à compter de février 2027.",
+   "articles": [
+    "af511e85d134",
+    "53d41cf161bf",
+    "b4edf94bbe89"
+   ]
+  },
+  {
+   "texte": "En Tunisie, les prix alimentaires agricoles restent le principal moteur de l'inflation, tandis que les industriels alertent sur l'impact futur de l'extension de la taxe carbone européenne.",
+   "articles": [
+    "71e5b7959142",
+    "9720464bfec5",
+    "c8b4bd0e079d",
+    "26fafe387227",
+    "45fc149df37b"
+   ]
+  },
+  {
+   "texte": "Sur le plan financier en Tunisie, Enda Tamweel et Tunisair ont lancé de nouvelles émissions obligataires totalisant 124 millions de dinars.",
+   "articles": [
+    "821c3bb3f27c",
+    "31c2fad6e464"
+   ]
+  },
+  {
+   "texte": "La BCEAO a instauré une règle de préférence régionale pour les dirigeants des banques et établissements financiers de la zone UEMOA.",
+   "articles": [
+    "0e31f700cafe"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Projet industriel de valorisation des grignons d'olive à Sfax",
+     "texte": "Un investisseur yéménite étudie l'implantation d'une usine à Sfax pour transformer les grignons d'olive en intrants pour la savonnerie. L'initiative a été présentée lors d'échanges avec la Chambre de commerce et d'industrie de Sfax.",
+     "articles": [
+      "fd0031a512dc",
+      "5bd9fc4558d2",
+      "6b994c2bb810"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Évolution contrastée des composantes de l'inflation en Tunisie",
+     "texte": "Les données de l'INS montrent une hausse annuelle de 12,9 % des produits agricoles, contre seulement 2,6 % pour l'alimentaire transformé. L'habillement et les loyers continuent également de progresser à des rythmes soutenus, respectivement de 9,1 % et 5,7 %.",
+     "articles": [
+      "71e5b7959142",
+      "9720464bfec5",
+      "c8b4bd0e079d"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Les dépenses alimentaires de base, les loyers et l'habillement continuent de peser lourdement sur le pouvoir d'achat des ménages."
+    },
+    {
+     "titre": "Inquiétudes sur l'extension du mécanisme carbone européen",
+     "texte": "L'Observatoire du commerce extérieur met en garde contre l'élargissement prévu en 2028 du mécanisme d'ajustement carbone de l'UE à 417 produits supplémentaires. Cette mesure risque de pénaliser la compétitivité des exportations tunisiennes, en particulier dans l'automobile, l'électrique et la mécanique.",
+     "articles": [
+      "26fafe387227",
+      "45fc149df37b"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Potentiel d'énergie solaire photovoltaïque chez les PME tunisiennes",
+     "texte": "Le gisement photovoltaïque exploitable par les PME tunisiennes est estimé à 1 139,4 MWc, représentant une production potentielle de 1 818 GWh par an. Ce déploiement permettrait aux entreprises de réaliser d'importantes économies sur leur facture énergétique.",
+     "articles": [
+      "490ac4db00d1"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Investissement de la Sonede pour l'eau potable dans le Grand Tunis",
+     "texte": "La Sonede engage un programme d'infrastructures de 453 millions de dinars destiné à sécuriser l'alimentation en eau potable de la région métropolitaine. Le projet vise notamment la modernisation des réseaux de distribution et la réduction des pertes.",
+     "articles": [
+      "f420e4b0c822"
+     ],
+     "rubrique": "presse",
+     "impact_menage": "À terme, les ménages du Grand Tunis devraient bénéficier d'un approvisionnement en eau potable plus régulier et de moins de coupures."
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-15",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19444.74,
+      "variation_pct": 0.03,
+      "variation_annee_pct": 44.57,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14882.85,
+      "variation_pct": -0.04,
+      "variation_annee_pct": 53.91,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "nbl",
+      "libelle": "NEW BODY LINE",
+      "valeur": 2.28,
+      "variation_pct": 5.56,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "assad",
+      "libelle": "ASSAD",
+      "valeur": 2.54,
+      "variation_pct": 5.39,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "wifak",
+      "libelle": "WIFAK INT BANK",
+      "valeur": 7.05,
+      "variation_pct": 3.83,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.67,
+      "variation_pct": -4.29,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 5.99,
+      "variation_pct": -3.7,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tair",
+      "libelle": "TUNISAIR",
+      "valeur": 0.29,
+      "variation_pct": -3.33,
+      "au": "2026-12-15",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Émission obligataire de 24 millions de dinars pour Tunisair",
+     "texte": "La compagnie aérienne nationale a ouvert les souscriptions pour un emprunt obligataire d'un montant de 24 millions de dinars. L'opération porte sur une maturité de sept ans.",
+     "articles": [
+      "31c2fad6e464"
+     ]
+    },
+    {
+     "titre": "Léger recul du Tunindex dans de forts volumes de transactions",
+     "texte": "La Bourse de Tunis a terminé la séance sur un repli marginal de 0,08 %. L'activité a toutefois été marquée par des échanges particulièrement massifs portant sur plus de 245 millions de dinars.",
+     "articles": [
+      "8ce587312693",
+      "5248e5938522",
+      "b3fa572c6129",
+      "87da8b28c946"
+     ]
+    },
+    {
+     "titre": "Examen de la liquidité sur la Bourse de Tunis",
+     "texte": "Une analyse du marché boursier tunisien met en lumière le comportement et la profondeur de la liquidité sur les différentes lignes de la cote.",
+     "articles": [
+      "196498483151"
+     ]
+    },
+    {
+     "titre": "Recommandation favorable pour l'introduction en bourse de Taysir",
+     "texte": "Amen Invest a émis un avis positif incitant à participer à l'introduction boursière de l'institution de microfinance Taysir. La société d'intermédiation préconise un positionnement à moyen et long terme.",
+     "articles": [
+      "9c27a23362d5"
+     ]
+    },
+    {
+     "titre": "Enda Tamweel lève 100 millions de dinars sur le marché obligataire",
+     "texte": "L'institution de microfinance Enda Tamweel a lancé une émission obligataire de grande envergure atteignant 100 millions de dinars.",
+     "articles": [
+      "821c3bb3f27c"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 87.07,
+      "unite": "USD le baril",
+      "variation_pct": 2.92,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.743,
+      "unite": "USD par MMBtu",
+      "variation_pct": -3.95,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3703.1,
+      "unite": "USD l'once",
+      "variation_pct": 1.77,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 550.0,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.69,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 6974.08,
+      "unite": "points",
+      "variation_pct": -0.15,
+      "au": "2026-12-16",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6031.67,
+      "unite": "points",
+      "variation_pct": 1.39,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8060.79,
+      "unite": "points",
+      "variation_pct": 0.6,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0708,
+      "unite": "",
+      "variation_pct": 0.31,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3606,
+      "unite": "dinars",
+      "variation_pct": 0.24,
+      "au": "2026-12-15",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1044,
+      "unite": "dinars",
+      "variation_pct": 0.74,
+      "au": "2026-12-15",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Pablo Hernandez de Cos nommé à la présidence de la BCE",
+     "texte": "Les dirigeants de l'Union européenne ont officialisé la nomination de l'économiste espagnol à la tête de l'institution monétaire, qu'il prendra en main le 8 février 2027. Le directoire intègre également la Française Laurence Boone.",
+     "articles": [
+      "af511e85d134",
+      "53d41cf161bf",
+      "b4edf94bbe89"
+     ]
+    },
+    {
+     "titre": "Le Brésil instaure une taxe sur les revenus des plateformes numériques",
+     "texte": "Le gouvernement brésilien a validé un nouveau dispositif fiscal permettant de prélever jusqu'à 5 % du chiffre d'affaires généré localement par les réseaux sociaux.",
+     "articles": [
+      "573874f102e4"
+     ]
+    },
+    {
+     "titre": "Verkor expédie ses premières batteries automobiles à Renault",
+     "texte": "L'usine Verkor de Dunkerque a débuté la fourniture de batteries destinées aux tests du groupe Renault, après deux années de retard. L'entrée en phase de production à grande échelle est programmée pour le début de l'année prochaine.",
+     "articles": [
+      "a96d5455517e"
+     ]
+    },
+    {
+     "titre": "Tensions dans le détroit d'Ormuz et rebond des cours pétroliers",
+     "texte": "Des incidents touchant quatre pétroliers signalés en feu dans le détroit d'Ormuz ont ravivé les craintes sur l'offre d'or noir. Les cours du baril de Brent sont repassés à la hausse suite à ces événements.",
+     "articles": [
+      "d35708ce1a07"
+     ]
+    },
+    {
+     "titre": "Statu quo monétaire inattendu de la Banque d'Angleterre",
+     "texte": "La Banque d'Angleterre a surpris les investisseurs en choisissant de laisser son principal taux directeur inchangé à l'issue de sa dernière réunion de politique monétaire.",
+     "articles": [
+      "42b99c1a74ec"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Préférence régionale pour la gouvernance bancaire dans l'UEMOA",
+     "texte": "La Banque centrale des États de l'Afrique de l'Ouest a décidé d'imposer des critères de préférence communautaire pour le choix des dirigeants des banques et établissements financiers de la région.",
+     "articles": [
+      "0e31f700cafe"
+     ]
+    },
+    {
+     "titre": "La Cedeao maintient l'objectif de monnaie unique d'ici 2030",
+     "texte": "La Communauté économique des États de l'Afrique de l'Ouest a confirmé son calendrier pour l'introduction de l'éco. Le processus de déploiement progressif est prévu pour s'étaler entre 2027 et 2030.",
+     "articles": [
+      "5f835276f111"
+     ]
+    },
+    {
+     "titre": "Réquisitions de prison avec sursis contre Vincent Bolloré pour corruption",
+     "texte": "Le parquet financier français a requis quatre ans de prison avec sursis et cinq ans d'interdiction de gérer contre Vincent Bolloré, poursuivi pour corruption active au Togo. L'affaire concerne l'attribution de concessions sur le port de Lomé entre 2009 et 2011.",
+     "articles": [
+      "6daa9caf9304",
+      "ed43e2cc4913",
+      "902fb348c0b6"
+     ]
+    },
+    {
+     "titre": "Révélations sur une forte radioactivité autour des mines congolaises",
+     "texte": "Des rapports d'audit mettent en évidence des niveaux de pollution radioactive critiques à proximité de sites d'extraction de cobalt en République démocratique du Congo. Ces contaminations exposent de nombreux riverains et travailleurs à d'importants risques sanitaires.",
+     "articles": [
+      "2ba48b377b1d",
+      "563b35ec41b9"
+     ]
+    },
+    {
+     "titre": "MTN transmet à la justice américaine des éléments sur sa filiale iranienne",
+     "texte": "Le groupe de télécommunications sud-africain a remis des documents au ministère américain de la Justice attestant de l'acquisition non autorisée de technologies américaines par Irancell avec l'implication de MTN. Cette démarche s'inscrit dans le cadre d'enquêtes judiciaires en cours aux États-Unis.",
+     "articles": [
+      "7b3d283b0e4f"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Expansion régionale des paiements M-Pesa de Safaricom",
+     "texte": "Safaricom s'appuie sur les réseaux de télécommunications MTN et Vodacom pour étendre ses services marchands en Ouganda, au Rwanda et en Tanzanie. Les utilisateurs kényans peuvent ainsi payer directement les commerçants de ces pays depuis leur portefeuille électronique.",
+     "articles": [
+      "fe38e6edb586"
+     ]
+    },
+    {
+     "titre": "Eutelsat positionne son projet européen face à Starlink",
+     "texte": "La direction d'Eutelsat a affirmé que l'alternative européenne de connectivité par satellite constituera une offre concurrente face aux solutions de Starshield développées par SpaceX.",
+     "articles": [
+      "f5c1b84e1f8b"
+     ]
+    },
+    {
+     "titre": "Discussions américano-chinoises sur l'encadrement de l'intelligence artificielle",
+     "texte": "Donald Trump et Xi Jinping ont tenu des échanges portant sur l'établissement de mécanismes de régulation et de garde-fous internationaux pour l'intelligence artificielle.",
+     "articles": [
+      "b9f0d9c4c6cc"
+     ]
+    },
+    {
+     "titre": "Bilan contrasté pour les écosystèmes technologiques européens en 2026",
+     "texte": "Les données de l'année 2026 dressent un panorama hétérogène des pôles technologiques en Europe, distinguant les métropoles gagnantes et les segments en difficulté au sein du secteur.",
+     "articles": [
+      "abe2b520474d",
+      "ab1649b39242"
+     ]
+    },
+    {
+     "titre": "La startup américaine Sully s'implante à Dubaï",
+     "texte": "Spécialisée dans l'intelligence artificielle appliquée à la santé, la jeune pousse américaine a inauguré un bureau à Dubaï pour appuyer son développement dans le Golfe. L'entreprise y a décuplé ses effectifs pour couvrir les Émirats, l'Arabie saoudite et le Koweït.",
+     "articles": [
+      "040696fd5df0"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "040696fd5df0": {
+   "titre": "La healthtech américaine Sully renforce sa présence au Moyen-Orient avec un bureau à Dubaï",
+   "source": "Wamda",
+   "url": "https://www.wamda.com/2026/12/healthtech-sully-expands-middle-east-presence-dubai-office",
+   "url_traduite": "https://www-wamda-com.translate.goog/2026/12/healthtech-sully-expands-middle-east-presence-dubai-office?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-17T15:17:02+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "US healthtech Sully expands Middle East presence with Dubai office"
+  },
+  "0e31f700cafe": {
+   "titre": "La BCEAO impose la préférence régionale à la tête des banques et des établissements financiers",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/la-bceao-impose-la-preference-regionale-a-la-tete-des-banques-et-des-etablissements-financiers_66417",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T08:44:29+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "196498483151": {
+   "titre": "76 Actualités Marché boursier tunisien : que révèle l’analyse de sa liquidité ? Il y a 4 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/marche-boursier-tunisien-que-revele-lanalyse-de-sa-liquidite/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T13:10:35.573410+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "26fafe387227": {
+   "titre": "L’extension du MACF menace les exportations tunisiennes",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/lextension-a-417-produits-en-2028-menace-les-exportations-tunisiennes-selon-lote/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T08:06:51+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2ba48b377b1d": {
+   "titre": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T06:00:16+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "31c2fad6e464": {
+   "titre": "Tunisair lance un emprunt obligataire de 24 MD sur sept ans",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/16/579471/tunisair-lance-un-emprunt-obligataire-de-24-md-sur-sept-ans/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T00:57:12.697361+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "42b99c1a74ec": {
+   "titre": "GB-La BoE crée la surprise et maintient ses taux inchangés",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20924267-gb-la-boe-crée-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T13:10:35.573410+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "45fc149df37b": {
+   "titre": "Tunisie-UE : le mécanisme carbone menace la compétitivité de 417 produits",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/16/579473/tunisie-ue-le-mecanisme-carbone-menace-la-competitivite-de-417-produits/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T00:57:12.697361+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "490ac4db00d1": {
+   "titre": "Les PME tunisiennes disposent d’un potentiel solaire de 1 818 GWh par an",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/17/les-pme-tunisiennes-disposent-dun-potentiel-solaire-de-1-818-gwh-par-an/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T14:07:14+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5248e5938522": {
+   "titre": "26 Economie Bourse de Tunis : sous le calme de l’indice, 245 millions de dinars changent de mains Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bourse-de-tunis-sous-le-calme-de-lindice-245-millions-de-dinars-changent-de-mains/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T00:57:12.697361+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "53d41cf161bf": {
+   "titre": "L’économiste espagnol Pablo Hernandez de Cos formellement nommé à la présidence de la BCE",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T00:07:42+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "563b35ec41b9": {
+   "titre": "Des centaines de Congolais exposés à une radioactivité trop élevée",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261217-des-centaines-de-congolais-expos%C3%A9s-%C3%A0-une-radioactivit%C3%A9-trop-%C3%A9lev%C3%A9e",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T05:59:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "573874f102e4": {
+   "titre": "Au Brésil, Lula dégaine sa taxe contre les plateformes numériques",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/17/au-bresil-lula-degaine-sa-taxe-contre-les-plateformes-numeriques_6822545_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T14:00:05+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "5bd9fc4558d2": {
+   "titre": "21 A la une Tunisie : un projet industriel de valorisation des grignons d’olive à l’étude Il y a 55 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-un-projet-industriel-de-valorisation-des-grignons-dolive-a-letude/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T13:10:35.573410+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5f835276f111": {
+   "titre": "ECO : La CEDEAO réaffirme le cap d’un lancement progressif de sa monnaie unique entre 2027 et 2030",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/eco-la-cedeao-reaffirme-le-cap-dun-lancement-progressif-de-sa-monnaie-unique-entre-2027-et-2030_66328",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T10:17:08+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6b994c2bb810": {
+   "titre": "De l'olive au savon : Un investisseur yéménite à Sfax étudie la création d'une unité de...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20923959-de-l-olive-au-savon",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T13:10:35.573410+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6daa9caf9304": {
+   "titre": "Contre Vincent Bolloré, jugé pour corruption au Togo, la lourde charge du Parquet national financier",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/17/la-lourde-charge-du-parquet-national-financier-contre-vincent-bollore-juge-pour-corruption-au-togo_6822358_3224.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T02:04:44+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "71e5b7959142": {
+   "titre": "Depuis 2022, l’inflation recule, l’habit résiste",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/depuis-2022-linflation-recule-lhabit-resiste/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T13:04:25+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7b3d283b0e4f": {
+   "titre": "MTN transmet aux enquêteurs américains des preuves d'achats non autorisés de technologies pour Irancell",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/17/mtn-irancell-us-technology-investigation/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/17/mtn-irancell-us-technology-investigation/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-17T13:05:33+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "MTN hands US investigators evidence of unauthorised Irancell tech purchases"
+  },
+  "821c3bb3f27c": {
+   "titre": "ENDA Tamweel émet un emprunt obligataire de 100 millions de dinars",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/enda-tamweel-emet-un-emprunt-obligataire-de-100-millions-de-dinars_66423",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T08:41:15+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "87da8b28c946": {
+   "titre": "Bourse de Tunis : le Tunindex reste figé...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-le-tunindex-reste-fige-dans-l-attentisme-008",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T00:57:12.697361+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8ce587312693": {
+   "titre": "Bourse de Tunis : le Tunindex recule de 0,08 % malgré 253 MD d’échanges",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/16/579478/bourse-de-tunis-le-tunindex-recule-de-008-malgre-253-md-dechanges/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T00:57:12.697361+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "902fb348c0b6": {
+   "titre": "Procès Bolloré : derrière les affaires, la grande razzia du milliardaire sur les ports africains",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1871516/politique/proces-bollore-derriere-les-affaires-la-grande-razzia-du-milliardaire-sur-les-ports-africains/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T19:57:54+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "9720464bfec5": {
+   "titre": "Services : les tarifs publics freinent, les loyers suivent",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/services-les-tarifs-publics-freinent-les-loyers-suivent/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T12:50:16+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9c27a23362d5": {
+   "titre": "Amen Invest recommande de souscrire à l'IPO de Taysir pour un horizon à moyen et long terme",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/amen-invest-recommande-de-souscrire-a-l-ipo-de-taysir-pour-un-horizon-a-moyen-et-long-terme_66420",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T09:32:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a96d5455517e": {
+   "titre": "La gigafactory de Verkor à Dunkerque livre enfin ses premières batteries à Renault",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-gigafactory-de-verkor-a-dunkerque-livre-enfin-ses-premieres-batteries-a-renault_6822541_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T13:30:04+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "ab1649b39242": {
+   "titre": "L'année 2026 a-t-elle été favorable à la tech européenne ? Les hauts et les bas selon les journalistes de Sifted",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/podcast-2026-highs-and-lows/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/podcast-2026-highs-and-lows/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-17T06:00:32+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Was 2026 a good year for European tech? Sifted’s reporters on their highs and lows"
+  },
+  "abe2b520474d": {
+   "titre": "En chiffres : les pôles européens qui ont tiré leur épingle du jeu en 2026",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/european-hubs-that-won-in-2026/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/european-hubs-that-won-in-2026/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-17T06:00:56+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "In data: the European hubs that won big in 2026"
+  },
+  "af511e85d134": {
+   "titre": "Hernandez de Cos succède à Lagarde à la présidence de la BCE",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20922021-hernandez-de-cos",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T00:57:12.697361+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b3fa572c6129": {
+   "titre": "Bourse de Tunis: Le Tunindex termine la séance sur une note baissière (-0,08 %)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20921229-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T00:57:12.697361+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b4edf94bbe89": {
+   "titre": "L'Espagnol Pablo Hernandez de Cos officiellement nommé à la tête de la BCE",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T23:15:45+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b9f0d9c4c6cc": {
+   "titre": "Donald Trump et Xi Jinping ont discuté de \"garde-fous\" pour l'IA",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20921968-donald-trump-et-xi",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T00:57:12.697361+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c8b4bd0e079d": {
+   "titre": "Inflation : la ferme flambe, l’usine somnole",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/inflation-la-ferme-flambe-lusine-somnole/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T12:26:30+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d35708ce1a07": {
+   "titre": "91 International Iran–États-Unis (J+183) : Téhéran signale quatre pétroliers en feu à Ormuz, le Brent repasse au-dessus... Il y a 6 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/iran-etats-unis-ormuz-quatre-petroliers-brent-17-decembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T13:10:35.573410+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ed43e2cc4913": {
+   "titre": "Quatre ans de prison avec sursis requis contre Vincent Bolloré pour corruption au Togo",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/16/quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-pour-corruption-au-togo_6822268_3224.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T20:00:53+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "f420e4b0c822": {
+   "titre": "Eau potable : le Grand Tunis bénéficiera d’un projet de 453 millions de dinars",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/17/eau-potable-le-grand-tunis-beneficiera-dun-projet-de-453-millions-de-dinars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T13:47:01+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f5c1b84e1f8b": {
+   "titre": "Le rival européen de Starlink offrira une alternative à Starshield, déclare le directeur général d'Eutelsat",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/media-telecom/eus-starlink-rival-offer-alternative-starshield-eutelsat-ceo-says-2026-12-16/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T07:25:07+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says"
+  },
+  "fd0031a512dc": {
+   "titre": "Un investisseur yéménite projette une unité de valorisation des grignons d’olive à Sfax",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/17/un-investisseur-yemenite-projette-une-unite-de-valorisation-des-grignons-dolive-a-sfax/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T13:25:30+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fe38e6edb586": {
+   "titre": "Safaricom s'appuie sur les réseaux de MTN et Vodacom pour étendre les paiements M-PESA",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/17/safaricom-m-pesa-cross-border-terrapay/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/17/safaricom-m-pesa-cross-border-terrapay/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-17T13:00:23+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Safaricom taps MTN, Vodacom networks to expand M-PESA payments"
+  }
+ }
+}
