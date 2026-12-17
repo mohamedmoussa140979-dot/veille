@@ -1,0 +1,787 @@
+{
+ "version": 1,
+ "id": "2026-12-17-soir",
+ "date": "2026-12-17",
+ "edition": "soir",
+ "genere_le": "2026-12-17T22:24:27+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19428.81,
+   "variation_pct": -0.08,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-16"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3606,
+   "variation_pct": 0.24,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-15"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 87.5,
+   "variation_pct": 3.43,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-17"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La Banque centrale européenne relève son taux directeur à 2,75 %, poursuivant son resserrement dans un contexte de craintes pour la croissance.",
+   "articles": [
+    "553f0478c655"
+   ]
+  },
+  {
+   "texte": "L'Union européenne impose une sanction historique d'environ deux milliards d'euros à TikTok pour des manquements relatifs au bien-être de ses utilisateurs.",
+   "articles": [
+    "ad784fae458f",
+    "d7d4e1f1e896"
+   ]
+  },
+  {
+   "texte": "La BAD consolide son soutien au secteur financier tunisien avec une nouvelle ligne de crédit agricole attribuée à la BNA.",
+   "articles": [
+    "f3a7ce93d6e9"
+   ]
+  },
+  {
+   "texte": "La BCEAO instaure une règle de préférence régionale pour l'accès aux postes de direction au sein des établissements bancaires et financiers de l'Union.",
+   "articles": [
+    "a232802bffec"
+   ]
+  },
+  {
+   "texte": "Dans le Grand Tunis, l'usage des transports en commun s'est effondré à 12,7 % des déplacements, laissant la marche à pied dominer plus de 60 % de la mobilité.",
+   "articles": [
+    "78b0aee1e405",
+    "463bb4affbc2",
+    "bb3ab3ec8a22"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Grand Tunis : nette régression de la part des transports publics",
+     "texte": "L'enquête menée pour le futur Plan directeur de mobilité urbaine montre que la part des transports en commun dans le Grand Tunis a chuté à 12,7 %, contre 29 % en 1994. Plus de 60 % des déplacements quotidiens s'effectuent désormais à pied.",
+     "articles": [
+      "78b0aee1e405",
+      "463bb4affbc2",
+      "bb3ab3ec8a22"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Offre collective insuffisante : allongement des temps de trajet et contrainte accrue sur les déplacements quotidiens des foyers."
+    },
+    {
+     "titre": "Aéroport de Monastir : fermeture temporaire de la piste en 2027",
+     "texte": "Des opérations de réfection de la piste de l'aéroport international Habib-Bourguiba sont programmées avec une suspension totale de son exploitation du 1er au 15 février 2027.",
+     "articles": [
+      "102a33b1bbd9",
+      "c4bd7acacaa3"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Assainissement : évaluation de la BAD pour Monastir nord",
+     "texte": "La Banque africaine de développement a finalisé et publié son rapport d'évaluation technique concernant le projet de complexe épuratoire de Monastir nord.",
+     "articles": [
+      "35802c0e6028"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Korba : opération promotionnelle sur la viande rouge",
+     "texte": "Une campagne de rabais ciblés sur les cours des viandes rouges est organisée sur deux journées dans la commune de Korba, dans le gouvernorat de Nabeul.",
+     "articles": [
+      "51e2816df682",
+      "71da491ba6be"
+     ],
+     "rubrique": "presse",
+     "impact_menage": "Baisse temporaire des prix d'achat au détail sur la viande bovine et ovine pour les ménages locaux."
+    },
+    {
+     "titre": "Maritime : traversée Marseille-Tunis avancée par la CTN",
+     "texte": "La Compagnie tunisienne de navigation a avancé le créneau de départ de son car-ferry Tanit prévu le 19 pour parer aux prévisions météo défavorables.",
+     "articles": [
+      "be4d157a073f",
+      "94b4b549d81a"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-16",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19428.81,
+      "variation_pct": -0.08,
+      "variation_annee_pct": 44.45,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14886.86,
+      "variation_pct": 0.03,
+      "variation_annee_pct": 53.96,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.7,
+      "variation_pct": 4.48,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "assad",
+      "libelle": "ASSAD",
+      "valeur": 2.64,
+      "variation_pct": 3.94,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bh",
+      "libelle": "BH BANK",
+      "valeur": 11.88,
+      "variation_pct": 3.39,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "hl",
+      "libelle": "HANNIBAL LEASE",
+      "valeur": 9.26,
+      "variation_pct": -4.34,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "stb",
+      "libelle": "STB BANK",
+      "valeur": 5.14,
+      "variation_pct": -4.1,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "ast",
+      "libelle": "ASTREE",
+      "valeur": 80.1,
+      "variation_pct": -4.07,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Banques : ligne de crédit agricole accordée par la BAD à la BNA",
+     "texte": "La Banque africaine de développement a accordé une nouvelle ligne de financement à la Banque Nationale Agricole tunisienne destinée à renforcer les concours alloués à l'agriculture.",
+     "articles": [
+      "f3a7ce93d6e9"
+     ]
+    },
+    {
+     "titre": "Épargne : agrément d'un nouveau fonds d'actions pour la Poste",
+     "texte": "Le CMF a validé la création du fonds commun de placement « FCP POSTE CEA », étendant l'offre de gestion collective liée aux comptes d'épargne en actions via le réseau postal.",
+     "articles": [
+      "7c15a4eeda68",
+      "ae413f5432d2"
+     ]
+    },
+    {
+     "titre": "Dette : ouverture des souscriptions à un emprunt obligataire",
+     "texte": "Les investisseurs du marché financier tunisien peuvent désormais participer à la souscription d'une nouvelle émission obligataire ouverte sur la place.",
+     "articles": [
+      "33193fd42618"
+     ]
+    },
+    {
+     "titre": "Bourse de Tunis : volumes d'échanges supérieurs à 245 MD",
+     "texte": "Le marché boursier tunisien a enregistré des flux de transactions significatifs, dépassant la barre des 245 millions de dinars sur la cote.",
+     "articles": [
+      "b73a0374b950"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 87.5,
+      "unite": "USD le baril",
+      "variation_pct": 3.43,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.643,
+      "unite": "USD par MMBtu",
+      "variation_pct": -6.52,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3718.6,
+      "unite": "USD l'once",
+      "variation_pct": 2.19,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 551.25,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.92,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7196.6,
+      "unite": "points",
+      "variation_pct": 3.19,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6051.28,
+      "unite": "points",
+      "variation_pct": 1.72,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8074.45,
+      "unite": "points",
+      "variation_pct": 0.77,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.073,
+      "unite": "",
+      "variation_pct": 0.52,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3606,
+      "unite": "dinars",
+      "variation_pct": 0.24,
+      "au": "2026-12-15",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1044,
+      "unite": "dinars",
+      "variation_pct": 0.74,
+      "au": "2026-12-15",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Zone euro : la BCE porte ses taux à 2,75 %",
+     "texte": "L'institut de Francfort a opéré sa troisième hausse de taux de l'année pour fixer son principal loyer de l'argent à 2,75 %. Cette orientation monétaire restrictive fait craindre un alourdissement du coût du crédit pour l'activité économique européenne.",
+     "articles": [
+      "553f0478c655"
+     ]
+    },
+    {
+     "titre": "Exportations stratégiques : tensions au Sénat américain autour de Nvidia",
+     "texte": "Auditionné par les parlementaires américains, le secrétaire au Commerce Howard Lutnick a défendu son bilan sur le contrôle des exportations de composants technologiques sensibles développés par Nvidia.",
+     "articles": [
+      "5bef6a12bce6",
+      "13287db776bd"
+     ]
+    },
+    {
+     "titre": "Régulation numérique : amende record infligée à TikTok par l'UE",
+     "texte": "Bruxelles a sanctionné TikTok à hauteur d'environ deux milliards d'euros en raison des impacts néfastes de la plateforme sur la santé mentale et le bien-être des usagers. L'entreprise chinoise a contesté la motivation de cette décision.",
+     "articles": [
+      "ad784fae458f",
+      "d7d4e1f1e896"
+     ]
+    },
+    {
+     "titre": "Gouvernance : nouvelle fonction internationale pour Pablo Hernández de Cos",
+     "texte": "L'ancien dirigeant de la Banque d'Espagne Pablo Hernández de Cos est appelé à prendre les commandes d'une institution financière multilatérale.",
+     "articles": [
+      "4f61ee6c1dc8"
+     ]
+    },
+    {
+     "titre": "Banque de détail : plan de départs chez Société Générale en France",
+     "texte": "Société Générale prévoit la suppression de 229 postes d'ici la fin de l'exercice 2028 sur le marché français. Les organisations syndicales fustigent une externalisation accrue de fonctions de support informatique.",
+     "articles": [
+      "161213136c7d"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "UEMOA : la BCEAO impose des dirigeants issus de la zone",
+     "texte": "La Banque centrale des États de l'Afrique de l'Ouest a arrêté le principe d'une préférence régionale stricte pour la nomination des hauts responsables exécutifs des banques et établissements financiers agréés.",
+     "articles": [
+      "a232802bffec"
+     ]
+    },
+    {
+     "titre": "Startups africaines : hausse des capitaux levés et consolidation en 2026",
+     "texte": "Durant les onze premiers mois de 2026, l'écosystème tech continental a connu un doublement des acquisitions avec plus de 120 opérations répertoriées. Si les fonds levés progressent par rapport à 2025, ils bénéficient à une cohorte plus restreinte d'acteurs.",
+     "articles": [
+      "3b32544fbdcc",
+      "50046b030223"
+     ]
+    },
+    {
+     "titre": "Aléas climatiques : répercussions financières des crues en Afrique",
+     "texte": "Des épisodes de graves inondations, touchant entre autres la RDC, le Maroc et le Nigeria, pèsent lourdement sur les finances publiques et l'appareil de production de ces pays en raison des dégâts matériels.",
+     "articles": [
+      "cc94c655824e"
+     ]
+    },
+    {
+     "titre": "Afrique de l'Ouest : leadership maintenu des banques nigérianes",
+     "texte": "Le palmarès 2026 des grands groupes bancaires ouest-africains confirme le poids prépondérant des acteurs nigérians, tandis que les établissements de Côte d'Ivoire et du Ghana parviennent à préserver leurs parts de marché.",
+     "articles": [
+      "dec1c3da4c7b"
+     ]
+    },
+    {
+     "titre": "Télécoms : MTN Nigeria mise sur la fibre pour 30 % de ses revenus",
+     "texte": "Le directeur général de MTN Nigeria a indiqué que le segment de l'Internet fixe très haut débit pour les particuliers pourrait représenter, à terme, près d'un tiers des recettes totales de la filiale.",
+     "articles": [
+      "449c565f6fa2"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Tokenisation : US Bank boucle une première souscription par stablecoin",
+     "texte": "L'établissement bancaire américain a finalisé pour la première fois une entrée en fonds institutionnel réglée en jetons indexés, ouvrant la voie à de nouveaux usages pour les porteurs d'actifs numériques.",
+     "articles": [
+      "85bf8f2b3666"
+     ]
+    },
+    {
+     "titre": "Paiements : Revolut commence à émettre des cartes de crédit au Royaume-Uni",
+     "texte": "Poursuivant sa stratégie d'expansion face aux banques traditionnelles, la société de technologie financière a lancé sa toute première offre de cartes de crédit sur son marché britannique d'origine.",
+     "articles": [
+      "fba9b462a5ed"
+     ]
+    },
+    {
+     "titre": "Fintech : alliance de dix ans entre Rabobank et Cognizant sur le crédit immobilier",
+     "texte": "Le groupe néerlandais Rabobank a conclu un accord d'externalisation sur une décennie pour la gestion de sa gamme hypothécaire avec Cognizant, s'accompagnant d'une prise de participation au capital de la coentreprise dédiée.",
+     "articles": [
+      "9624c4871eb7"
+     ]
+    },
+    {
+     "titre": "Actifs numériques : Robinhood convoite un statut de banque fiduciaire",
+     "texte": "L'application de courtage a déposé une requête formelle auprès de l'OCC aux États-Unis en vue d'obtenir une charte bancaire nationale pour opérer la garde institutionnelle de cryptomonnaies.",
+     "articles": [
+      "d5cc0d51f915"
+     ]
+    },
+    {
+     "titre": "Capital-investissement : cyberattaque déclarée chez Ardian",
+     "texte": "Le gérant d'actifs non cotés Ardian fait face à un incident majeur de sécurité informatique ayant affecté ses systèmes informatiques internes.",
+     "articles": [
+      "58159074db84"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "102a33b1bbd9": {
+   "titre": "Aéroport international Habib-Bourguiba : Lancement des travaux de rénovation de la piste avec sa fermeture temporaire du 1er au 15 février 2027",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20925829-aéroport",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T19:02:37.697015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "13287db776bd": {
+   "titre": "Nvidia : au Congrès, le ministre du commerce, Howard Lutnick, se défend de « laxisme »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/17/nvidia-au-congres-le-ministre-du-commerce-americain-howard-lutnick-se-defend-de-laxisme_6822592_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T17:59:27+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "161213136c7d": {
+   "titre": "La Société générale prévoit de supprimer 229 postes en France d’ici à la fin de 2028",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-societe-generale-prevoit-de-supprimer-700-postes-en-informatique-dont-229-en-france-alertent-les-syndicats-du-groupe_6822579_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T17:09:55+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "33193fd42618": {
+   "titre": "Souscription ouverte pour l'emprunt...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-emprunts-obligataires/souscription-ouverte-pour-l-emprunt-obligataire-de-tunisair",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T19:02:37.697015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "35802c0e6028": {
+   "titre": "Tunisie - Projet du complexe épuratoire de Monastir nord (PCEM) - Rapport d’évaluation de projet",
+   "source": "African Development Bank Group",
+   "url": "https://www.afdb.org/fr/documents/tunisie-projet-complexe-epuratoire-monastir-nord-99506",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T16:48:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3b32544fbdcc": {
+   "titre": "Rétrospective 2026 : Que retenir des 120 acquisitions dans l'écosystème tech africain ?",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/17/africa-tech-acquistions-double/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/17/africa-tech-acquistions-double/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-17T14:19:38+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "2026 in focus: What can we learn from the 120 acquisitions in Africa’s tech ecosystem?"
+  },
+  "449c565f6fa2": {
+   "titre": "À Moonshot, le PDG de MTN estime que la fibre à domicile pourrait représenter 30 % des revenus",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/17/moonshot-future-of-commerce-stage/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/17/moonshot-future-of-commerce-stage/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-17T15:46:01+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "At Moonshot, MTN CEO says home fibre could become 30% of revenue"
+  },
+  "463bb4affbc2": {
+   "titre": "Mobilité urbaine : le Grand Tunis face à l’urgence de repenser son système de transport",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/17/mobilite-urbaine-le-grand-tunis-face-a-lurgence-de-repenser-son-systeme-de-transport/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T18:38:05+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4f61ee6c1dc8": {
+   "titre": "Pablo Hernández de Cos prendra la tête d...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international-europe/pablo-hernandez-de-cos-prendra-la-tete-de-la-bce-en-fevrier-2027",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T19:02:37.697015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "50046b030223": {
+   "titre": "Où sont allés les financements dans la tech africaine en 2026",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/17/african-tech-funding-2026/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/17/african-tech-funding-2026/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-17T14:17:16+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Where the money went in African tech in 2026"
+  },
+  "51e2816df682": {
+   "titre": "16 Actualités Prix des viandes rouges : deux jours de réductions exceptionnelles à Korba Il y a 32 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/prix-des-viandes-rouges-deux-jours-de-reductions-exceptionnelles-a-korba/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T19:02:37.697015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "553f0478c655": {
+   "titre": "En Europe, en rehaussant les taux, la BCE prend le risque d’étouffer peu à peu l’économie : « On dirait Don Quichotte qui se bat contre les moulins à vent ! »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/17/en-europe-en-rehaussant-les-taux-la-bce-prend-le-risque-d-etouffer-peu-a-peu-l-economie-on-dirait-don-quichotte-qui-se-bat-contre-les-moulins-a-vent_6822585_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T17:38:20+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "58159074db84": {
+   "titre": "Ardian : la société de gestion victime d’une cyberattaque, qualifiée d’« incident majeur »",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/17/ardian-la-societe-de-gestion-victime-d-une-cyberattaque-qualifiee-d-incident-majeur_6822552_4408996.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T15:01:04+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "5bef6a12bce6": {
+   "titre": "USA-Le secrétaire au Commerce Howard Lutnick sous le feu des critiques au Sénat sur les puces Nvidia",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20925576-usa-le-secrétaire",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T19:02:37.697015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "71da491ba6be": {
+   "titre": "Nabeul : lancement, vendredi, d'une opération de réductions sur les viandes rouges au...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Régions/20925098-nabeul-lancement",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T19:02:37.697015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "78b0aee1e405": {
+   "titre": "40 Actualités Grand Tunis : le transport collectif perd plus de la moitié de sa part dans... Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/grand-tunis-le-transport-collectif-perd-plus-de-la-moitie-de-sa-part-dans-les-deplacements-quels-changements-a-lhorizon-2040/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T19:02:37.697015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7c15a4eeda68": {
+   "titre": "Le CMF agrée le fonds « FCP POSTE CEA »...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/le-cmf-agree-le-fonds-%C2%AB-fcp-poste-cea-%C2%BB-distribue-par-la-poste-tunisienne",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T19:02:37.697015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "85bf8f2b3666": {
+   "titre": "US Bank finalise une première souscription de fonds par stablecoin",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/112003/us-bank-completes-first-stablecoin-enabled-fund-subscription",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T19:22:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "US Bank completes first stablecoin-enabled fund subscription"
+  },
+  "94b4b549d81a": {
+   "titre": "Traversée Marseille–Tunis : La CTN avance le départ du navire \"Tanit\" prévu le samedi 19...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20925028-traversée",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T19:02:37.697015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9624c4871eb7": {
+   "titre": "Rabobank conclut un accord de 10 ans sur le crédit immobilier avec Cognizant",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48912/rabobank-agrees-10-year-mortgage-deal-with-cognizant",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T15:36:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Rabobank agrees 10-year mortgage deal with Cognizant"
+  },
+  "a232802bffec": {
+   "titre": "La BCEAO impose la préférence régionale à la tête des banques et établissements financiers",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/la-bceao-impose-la-preference-regionale-a-la-tete-des-banques-et-etablissements-financiers_66417",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T08:44:29+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ad784fae458f": {
+   "titre": "L'UE sanctionne TikTok à hauteur de 2 milliards d'euros pour atteinte au bien-être des utilisateurs",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261217-l-ue-sanctionne-tiktok-%C3%A0-hauteur-de-2-milliards-d-euros-pour-atteinte-au-bien-%C3%AAtre-des-utilisateurs",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T13:23:55+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ae413f5432d2": {
+   "titre": "La Poste Tunisienne se dote d'un nouveau fonds commun de placement CEA",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-poste-tunisienne-se-dote-d-un-nouveau-fonds-commun-de-placement-cea_66428",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T16:42:37+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b73a0374b950": {
+   "titre": "Bourse de Tunis : plus de 245 MD sur le...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/bourse-de-tunis-plus-de-245-md-sur-le-marche-des-blocs-le-16-decembre",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T19:02:37.697015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bb3ab3ec8a22": {
+   "titre": "Uu Plan Directeur de la Mobilité Urbaine à l’horizon 2040",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/redorer-le-blason-du-transport-public-objectif-strategique-du-plan-directeur-de-la-mobilite-urbaine-a-lhorizon-2040/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T14:40:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "be4d157a073f": {
+   "titre": "99 Tunisie Marseille–Tunis : la CTN avance le départ du Tanit en raison des conditions météorologiques",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/marseille-tunis-la-ctn-avance-le-depart-du-tanit-en-raison-des-conditions-meteorologiques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T19:02:37.697015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c4bd7acacaa3": {
+   "titre": "Aéroport international Habib-Bourguiba : Lancement des travaux de rénovation de la piste...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20925829-aéroport",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T19:02:37.697015+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cc94c655824e": {
+   "titre": "RDC, Nigeria, Maroc… Ce que les inondations coûtent aux économies africaines",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1870856/societe/rdc-nigeria-maroc-ce-que-les-inondations-coutent-aux-economies-africaines/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T18:25:36+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "d5cc0d51f915": {
+   "titre": "Robinhood demande un agrément de banque fiduciaire nationale auprès de l'OCC pour la garde de cryptomonnaies",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48911/robinhood-files-for-occ-national-trust-bank-charter-in-crypto-custody-move",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T15:21:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Robinhood files for OCC national trust bank charter in crypto custody move"
+  },
+  "d7d4e1f1e896": {
+   "titre": "L'UE inflige une amende de 1,9 milliard d'euros à TikTok pour atteinte au bien-être des utilisateurs",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/en-bref/20261217-l-ue-inflige-une-amende-de-1-9-milliard-d-euros-%C3%A0-tiktok-pour-atteinte-au-bien-%C3%AAtre-des-utilisateurs",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T12:03:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dec1c3da4c7b": {
+   "titre": "Classement 2026 des plus grandes banques d’Afrique de l’Ouest : le Nigeria écrase la concurrence, la Côte d’Ivoire et le Ghana résistent",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1870777/economie-entreprises/classement-2026-des-plus-grandes-banques-dafrique-de-louest-le-nigeria-ecrase-la-concurrence-la-cote-divoire-et-le-ghana-resistent/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T18:25:31+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "f3a7ce93d6e9": {
+   "titre": "Ligne de Crédit Agricole à la Banque Nationale Agricole de Tunisie (BNA)",
+   "source": "African Development Bank Group",
+   "url": "https://mapafrica.afdb.org/fr/projects/46002-P-TN-AAZ-002",
+   "url_traduite": null,
+   "publie_le": "2026-12-15T01:39:58+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fba9b462a5ed": {
+   "titre": "Revolut lance des cartes de crédit au Royaume-Uni",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48913/revolut-launches-credit-cards-in-the-uk",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T16:53:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Revolut launches credit cards in the UK"
+  }
+ }
+}
