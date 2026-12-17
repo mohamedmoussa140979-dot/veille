@@ -599,3 +599,4 @@
 {"t": "2026-12-17T02:19:45.988469+01:00", "niveau": "info", "code": "sante_controle", "message": "18 anomalie(s)", "ctx": {"editions": "8", "alertes": "11"}}
 {"t": "2026-12-17T14:11:55.777646+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
 {"t": "2026-12-17T14:15:56.093089+01:00", "niveau": "info", "code": "collecte_terminee", "message": "166 nouveau(x), 1 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2104", "rejetes": "23", "resolutions": "80", "resolutions_echec": "0"}}
+{"t": "2026-12-17T14:43:06.955716+01:00", "niveau": "info", "code": "edition_produite", "message": "2026-12-17-matin", "ctx": {"sujets": "25", "articles": "39", "modele": "gemini-flash-latest"}}
