@@ -1,0 +1,873 @@
+{
+ "version": 1,
+ "id": "2026-12-18-matin",
+ "date": "2026-12-18",
+ "edition": "matin",
+ "genere_le": "2026-12-18T14:14:32+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19428.81,
+   "variation_pct": -0.08,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-16"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3606,
+   "variation_pct": 0.24,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-15"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 87.27,
+   "variation_pct": -0.5,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La BCE relève à nouveau ses taux directeurs en 2026, accentuant la pression sur les crédits libellés en euros des entreprises tunisiennes et sur la parité euro-dinar.",
+   "articles": [
+    "0332ed2df9c3",
+    "fc7611da63aa",
+    "0b0ca4ca0bce",
+    "f1561bcdc5d5"
+   ]
+  },
+  {
+   "texte": "L'Égypte débloque 2,3 milliards de dollars auprès du FMI, tandis que l'Éthiopie voit ses notations souveraines rehaussées après des avancées majeures sur sa dette.",
+   "articles": [
+    "d6a3cdcda384",
+    "56f8d6de70a9",
+    "cff7e21bf290"
+   ]
+  },
+  {
+   "texte": "La BAD accorde 500 000 dollars de don pour moderniser la Bourse de Tunis et diversifier les sources de financement des entreprises locales.",
+   "articles": [
+    "5a2b61c4e37c",
+    "8afcb8df6eb9",
+    "74f538bd0235",
+    "fdcb56084e69"
+   ]
+  },
+  {
+   "texte": "Le déficit énergétique de la Tunisie s'alourdit de 3,15 milliards de dinars malgré la dynamique des exportations, alors que les réserves en devises n'augmentent que d'un jour d'importation.",
+   "articles": [
+    "da05c52c39f3",
+    "78ef005d4a76"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Modernisation de la Bourse de Tunis par la BAD",
+     "texte": "La Banque africaine de développement a validé un don de 500 000 dollars au profit de la Bourse des valeurs mobilières de Tunis. Ce programme sur trois ans vise à moderniser le marché de capitaux et diversifier les financements offerts aux entreprises.",
+     "articles": [
+      "5a2b61c4e37c",
+      "8afcb8df6eb9",
+      "74f538bd0235",
+      "fdcb56084e69"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Préparation et débats sur la loi de finances 2027",
+     "texte": "Les discussions et décryptages autour du projet de loi de finances 2027 s'intensifient, notamment via la CCITF. Les dispositions fiscales examinées portent principalement sur le soutien à l'agriculture et au secteur de la santé.",
+     "articles": [
+      "eac7e246281b",
+      "356fa3eaf332",
+      "24447aa769d5"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Répercussions du durcissement monétaire européen en Tunisie",
+     "texte": "Le relèvement des taux par la BCE soulève des interrogations sur le coût des crédits bancaires contractés en euros par les entreprises tunisiennes. Ce resserrement influence également l'évolution de la valeur du dinar face à la monnaie unique.",
+     "articles": [
+      "fc7611da63aa",
+      "f1561bcdc5d5"
+     ],
+     "rubrique": "presse",
+     "impact_menage": "Renchérissement indirect potentiel des produits importés de la zone euro en cas d'affaiblissement du dinar."
+    },
+    {
+     "titre": "Creusement du déficit énergétique tunisien",
+     "texte": "La balance énergétique tunisienne enregistre une aggravation de son déficit de 3,15 milliards de dinars. Cette dégradation intervient en dépit de la hausse observée sur les flux d'exportations du pays.",
+     "articles": [
+      "da05c52c39f3"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Légère hausse des réserves en devises",
+     "texte": "Les avoirs extérieurs de la Tunisie ont progressé de 569 millions de dinars. Cette rentrée de devises ne représente toutefois qu'une journée supplémentaire de couverture des importations.",
+     "articles": [
+      "78ef005d4a76"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-16",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19428.81,
+      "variation_pct": -0.08,
+      "variation_annee_pct": 44.45,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14886.86,
+      "variation_pct": 0.03,
+      "variation_annee_pct": 53.96,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "tgh",
+      "libelle": "TAWASOL",
+      "valeur": 0.7,
+      "variation_pct": 4.48,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "assad",
+      "libelle": "ASSAD",
+      "valeur": 2.64,
+      "variation_pct": 3.94,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bh",
+      "libelle": "BH BANK",
+      "valeur": 11.88,
+      "variation_pct": 3.39,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "hl",
+      "libelle": "HANNIBAL LEASE",
+      "valeur": 9.26,
+      "variation_pct": -4.34,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "stb",
+      "libelle": "STB BANK",
+      "valeur": 5.14,
+      "variation_pct": -4.1,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "ast",
+      "libelle": "ASTREE",
+      "valeur": 80.1,
+      "variation_pct": -4.07,
+      "au": "2026-12-16",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Financement américain pour le phosphate de Gasaat",
+     "texte": "PhosCo a suspendu temporairement la cotation de ses titres avant l'officialisation d'un appui stratégique pour le projet minier de Gasaat à Kasserine. Les États-Unis mobilisent 5 millions de dollars pour accompagner cette initiative.",
+     "articles": [
+      "eacdf400112e",
+      "f6bea8b13cfd",
+      "3dc60f4fd11e",
+      "4e050b1c849f"
+     ]
+    },
+    {
+     "titre": "Ligne de crédit BERD pour l'entrepreneuriat jeune",
+     "texte": "La Banque européenne pour la reconstruction et le développement octroie une enveloppe de 15 millions de dinars à l'institution DAAM. Ces ressources ciblent le financement des projets portés par des entrepreneurs âgés de moins de 35 ans.",
+     "articles": [
+      "8166e74f5b13",
+      "c6f93e8953c6"
+     ]
+    },
+    {
+     "titre": "Émission obligataire de 50 millions de dinars par l'ATL",
+     "texte": "La société Arab Tunisian Lease lance un emprunt obligataire d'un montant de 50 millions de dinars. L'opération est assortie d'un taux de rémunération fixé à 8,30 %.",
+     "articles": [
+      "0f58f4d0ccc4",
+      "f107368785d2"
+     ]
+    },
+    {
+     "titre": "Problématique de la liquidité sur la cote tunisienne",
+     "texte": "Une étude met en lumière les difficultés structurelles liées à la faiblesse de la liquidité sur le marché d'actions tunisien. Ce déficit de rotation constitue un frein majeur au bon fonctionnement de la place boursière.",
+     "articles": [
+      "a3acad4d7eb9"
+     ]
+    },
+    {
+     "titre": "Investissements et fermeture temporaire à l'aéroport de Monastir",
+     "texte": "TAV Tunisie consacre 40 millions de dinars à la modernisation des infrastructures aéroportuaires de Monastir, dont 21 millions pour la piste. Les travaux entraîneront l'interruption temporaire de l'exploitation de la piste dès février.",
+     "articles": [
+      "3e80ab5976e9",
+      "e17641c8972d",
+      "8a38a912e00a",
+      "4a29b10e148e"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 87.27,
+      "unite": "USD le baril",
+      "variation_pct": -0.5,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.534,
+      "unite": "USD par MMBtu",
+      "variation_pct": -2.02,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3675.8,
+      "unite": "USD l'once",
+      "variation_pct": -1.57,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 550.25,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.41,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7196.6,
+      "unite": "points",
+      "variation_pct": 3.19,
+      "au": "2026-12-17",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6088.11,
+      "unite": "points",
+      "variation_pct": 0.61,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8121.56,
+      "unite": "points",
+      "variation_pct": 0.58,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0711,
+      "unite": "",
+      "variation_pct": -0.19,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3606,
+      "unite": "dinars",
+      "variation_pct": 0.24,
+      "au": "2026-12-15",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1044,
+      "unite": "dinars",
+      "variation_pct": 0.74,
+      "au": "2026-12-15",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Troisième hausse des taux de la BCE en 2026",
+     "texte": "La Banque centrale européenne poursuit son resserrement monétaire en augmentant ses taux directeurs pour la troisième fois de l'année. L'institution entend ainsi répondre aux pressions inflationnistes persistantes.",
+     "articles": [
+      "0332ed2df9c3",
+      "0b0ca4ca0bce"
+     ]
+    },
+    {
+     "titre": "Pablo Hernández de Cos désigné à la tête de la BCE",
+     "texte": "Pablo Hernández de Cos a été choisi pour succéder à Christine Lagarde au poste de président de la Banque centrale européenne. Ce changement de gouvernance s'inscrit dans la continuité de la politique monétaire européenne.",
+     "articles": [
+      "5ca8ee450eb7"
+     ]
+    },
+    {
+     "titre": "Remontée des cours du pétrole brut",
+     "texte": "Le baril de Brent franchit le seuil des 89 dollars sur les marchés pétroliers internationaux. Cette progression accentue les tensions sur les coûts des approvisionnements énergétiques.",
+     "articles": [
+      "c18f89fd85e5"
+     ]
+    },
+    {
+     "titre": "Mises à l'arrêt massives chez Stellantis",
+     "texte": "Confronté à une faiblesse prolongée des ventes automobiles, Stellantis interrompt l'activité de 40 % de ses sites de production en Europe et aux États-Unis. Plusieurs usines, notamment à Sochaux, Mulhouse et en Italie, recourent au chômage technique.",
+     "articles": [
+      "564859f28a9e"
+     ]
+    },
+    {
+     "titre": "Niveau historique de la dette publique en France",
+     "texte": "L'endettement souverain français atteint un seuil inédit, s'établissant à près de 120 % du produit intérieur brut. Cette situation accentue la vulnérabilité budgétaire du pays dans un environnement de taux élevés.",
+     "articles": [
+      "161a4d1c335c"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Rehaussement des notations de crédit de l'Éthiopie",
+     "texte": "S&P et Moody's ont toutes deux relevé les notes souveraines de l'Éthiopie. Les deux agences saluent les progrès décisifs et l'achèvement du plan de restructuration de la dette extérieure.",
+     "articles": [
+      "d6a3cdcda384",
+      "56f8d6de70a9"
+     ]
+    },
+    {
+     "titre": "940 millions d'euros mobilisés par la BAD au Maroc",
+     "texte": "En 2026, les concours financiers du Groupe de la Banque africaine de développement au Maroc ont atteint près de 940 millions d'euros. Les fonds ont soutenu les programmes industriels, les réformes économiques et les infrastructures de base.",
+     "articles": [
+      "d2a6719b11e0"
+     ]
+    },
+    {
+     "titre": "Règlement en monnaies locales des hydrocarbures via Afreximbank",
+     "texte": "Afreximbank instaure un système financier dédié permettant d'acquitter les importations de produits pétroliers dans les devises des pays africains concernés. Ce mécanisme vise à réduire la dépendance au dollar pour les achats d'énergie.",
+     "articles": [
+      "76b7636a90b8"
+     ]
+    },
+    {
+     "titre": "Examen du dossier sénégalais par le conseil du FMI",
+     "texte": "Le conseil d'administration du FMI doit examiner le programme de financement en faveur du Sénégal le 22 décembre. Cette réunion est attendue pour sceller le cadre d'appui financier au pays.",
+     "articles": [
+      "11618acea9b1"
+     ]
+    },
+    {
+     "titre": "Déblocage de 2,3 milliards de dollars pour l'Égypte",
+     "texte": "Le Fonds monétaire international a finalisé ses dernières revues économiques relatives à l'Égypte. Cette étape permet au gouvernement égyptien d'accéder à une tranche de prêt de 2,3 milliards de dollars.",
+     "articles": [
+      "cff7e21bf290"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Automatisation financière par l'intelligence artificielle",
+     "texte": "Les directions administratives et financières adoptent de plus en plus d'outils d'intelligence artificielle pour optimiser leur gestion. Ces technologies permettent de systématiser les analyses prédictives et le pilotage économique global.",
+     "articles": [
+      "cd34527467fd"
+     ]
+    },
+    {
+     "titre": "Partenariat numérique de 1,68 milliard d'euros Tunisie-Sénégal",
+     "texte": "Un partenariat d'un montant de 1,68 milliard d'euros associe la Tunisie et le Sénégal autour de chantiers technologiques. L'accord vise à développer les infrastructures conjointes et à renforcer la souveraineté numérique sur le continent.",
+     "articles": [
+      "fea32cdc9fc3"
+     ]
+    },
+    {
+     "titre": "Concentration des financements dans la climate-tech africaine",
+     "texte": "Bien que les investissements dans les technologies climatiques aient surpassé les fintechs en Afrique en 2026, les capitaux restent concentrés sur un petit nombre d'opérations comme Spiro. La question de la viabilité des modèles économiques reste posée.",
+     "articles": [
+      "6e6e0a3bcec6"
+     ]
+    },
+    {
+     "titre": "Délai de conversion des stablecoins vers les comptes bancaires",
+     "texte": "Alors que les transactions en stablecoins s'exécutent en quelques minutes, leur rapatriement vers le circuit bancaire traditionnel nécessite encore jusqu'à une journée. Cette friction opérationnelle limite pour l'heure la fluidité des règlements mixtes.",
+     "articles": [
+      "6753d1ebc427"
+     ]
+    },
+    {
+     "titre": "Diversification de Synafare dans la mobilité électrique",
+     "texte": "Initialement spécialisée dans le matériel solaire, l'entreprise nigériane d'énergie propre Synafare étend son offre commerciale. Elle intègre désormais les véhicules électriques ainsi que les appareils électroménagers à faible consommation.",
+     "articles": [
+      "613324002434"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0332ed2df9c3": {
+   "titre": "La BCE relève encore ses taux face au ch...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international-europe/la-bce-releve-encore-ses-taux-face-au-choc-energetique-persistant",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0b0ca4ca0bce": {
+   "titre": "La BCE relève ses taux directeurs pour la troisième fois en 2026",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-bce-releve-ses-taux-directeurs-pour-la-troisieme-fois-en-2026_66441",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T09:42:11+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0f58f4d0ccc4": {
+   "titre": "Une émission de dette de 50 MDT à 8,30% par l’ATL",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/une-emission-de-dette-de-50-mdt-a-830-par-latl/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "11618acea9b1": {
+   "titre": "Le conseil du FMI s'apprête à examiner le programme de prêt pour le Sénégal le 22 décembre, selon des sources",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/imf-board-set-consider-senegal-loan-program-december-22-sources-say-2026-12-14/",
+   "url_traduite": null,
+   "publie_le": "2026-12-14T17:49:59+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "IMF board set to consider Senegal loan program on December 22, sources say"
+  },
+  "161a4d1c335c": {
+   "titre": "La dette française frôle 120 % du PIB, un nouveau record historique",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/18/nouveau-record-historique-pour-la-dette-francaise-qui-frole-120-du-pib_6822784_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T08:57:23+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "24447aa769d5": {
+   "titre": "38 A la une Loi de finances 2027 : quelles mesures fiscales pour soutenir la santé et renforcer la... Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-quelles-mesures-fiscales-pour-soutenir-la-sante-et-renforcer-la-securite-pharmaceutique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "356fa3eaf332": {
+   "titre": "16 A la une Loi de finances 2027 : quelles réponses aux défis de l’agriculture tunisienne ? Il y a 53 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-quelles-reponses-aux-defis-de-lagriculture-tunisienne/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3dc60f4fd11e": {
+   "titre": "Phosphate : Les États-Unis accordent 5 millions de dollars à PhosCo pour le projet Gasaat à Kasserine",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/phosphate-les-etats-unis-accordent-5-millions-de-dollars-a-phosco-pour-le-projet-gasaat-a-kasserine_66437",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T09:30:44+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3e80ab5976e9": {
+   "titre": "Tunisie : 40 millions de dinars investis dans la modernisation de l’aéroport de Monastir",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/18/579537/tunisie-40-millions-de-dinars-investis-dans-la-modernisation-de-laeroport-de-monastir/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4a29b10e148e": {
+   "titre": "Aéroport Monastir : fermeture pour rénovation de la piste",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/aeroport-habib-bourguiba-renovation-et-fermeture-de-la-piste-du-1er-au-15-fevrier-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T07:29:37+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4e050b1c849f": {
+   "titre": "Phosphate : de Washington à Bruxelles, PhosCo mobilise des soutiens pour une mine en Tunisie",
+   "source": "AGENCE ECOFIN",
+   "url": "https://www.agenceecofin.com/actualites-industries/1812-144556-phosphate-de-washington-a-bruxelles-phosco-mobilise-des-soutiens-pour-une-mine-en-tunisie",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T03:14:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "564859f28a9e": {
+   "titre": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis pour conjurer une demande anémique",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T10:30:09+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "56f8d6de70a9": {
+   "titre": "Moody's relève les notations de l'Éthiopie après la conclusion de la restructuration de la dette",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/moodys-lifts-ethiopias-ratings-completion-debt-restructuring-2026-12-16/",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T23:20:45+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Moody's lifts Ethiopia's ratings on completion of debt restructuring"
+  },
+  "5a2b61c4e37c": {
+   "titre": "58 A la une Tunisie: La BAD approuve un don de 500 000 dollars américains pour soutenir la modernisation du... Il y a 3 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-la-bad-approuve-un-don-de-500-000-dollars-americains-pour-soutenir-la-modernisation-du-marche-des-capitaux-tunisien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5ca8ee450eb7": {
+   "titre": "Pablo Hernández de Cos succédera à Christine Lagarde à la tête de la BCE",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/pablo-hernandez-de-cos-succedera-a-christine-lagarde-a-la-tete-de-la-bcec/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "613324002434": {
+   "titre": "L'entreprise nigériane d'énergie propre Synafare se développe dans la mobilité électrique et les appareils électroménagers",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/18/synafare-expands-to-electric-mobility/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/18/synafare-expands-to-electric-mobility/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-18T10:25:49+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Nigerian clean energy firm Synafare expands into electric mobility and appliances"
+  },
+  "6753d1ebc427": {
+   "titre": "Les stablecoins se transfèrent en quelques minutes, mais virer l'argent sur votre compte bancaire prend une journée",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/blogposting/33823/stablecoins-can-move-in-minutes-getting-the-money-into-your-bank-account-takes-a-day",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T11:00:55+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Stablecoins can move in minutes. Getting the money into your bank account takes a day"
+  },
+  "6e6e0a3bcec6": {
+   "titre": "L'essor des technologies climatiques en Afrique en 2026 s'est construit sur une poignée de méga-transactions",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/18/a-handful-of-deals-drove-climatetech-boom/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/18/a-handful-of-deals-drove-climatetech-boom/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-18T11:15:35+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Africa’s climate-tech boom in 2026 was built on a handful of big deals"
+  },
+  "74f538bd0235": {
+   "titre": "La BAD accorde 500 000 dollars pour moderniser le marché des capitaux tunisien",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/la-bad-accorde-500-000-dollars-pour-moderniser-le-marche-des-capitaux-tunisien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "76b7636a90b8": {
+   "titre": "Afrique : Afreximbank lance un mécanisme pour payer les importations de carburant en monnaies locales",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/afrique-afreximbank-lance-un-mecanisme-pour-payer-les-importations-de-carburant-en-monnaies-locales_66406",
+   "url_traduite": null,
+   "publie_le": "2026-12-16T15:51:44+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "78ef005d4a76": {
+   "titre": "60 Economie Tunisie : les réserves en devises gagnent 569 millions de dinars, mais un seul jour d’importation",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-reserves-devises-88-jours-importation-decembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8166e74f5b13": {
+   "titre": "La BERD accorde jusqu’à 15 millions de dinars à DAAM pour financer les jeunes entrepreneurs en Tunisie",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-berd-accorde-jusqua-15-millions-de-dinars-a-daam-pour-financer-les-jeunes-entrepreneurs-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8a38a912e00a": {
+   "titre": "La piste de l’aéroport international Habib-Bourguiba fera peau neuve pour 21 MTD avant d’être fermée en février",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/laeroport-de-monastir-fermera-sa-piste-pendant-15-jours-pour-renovation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8afcb8df6eb9": {
+   "titre": "La BAD approuve un don de 500 000 dollars américains pour soutenir la modernisation du marché des capitaux en Tunisie",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-bad-approuve-un-don-de-500-000-dollars-americains-pour-soutenir-la-modernisation-du-marche-des-capitaux-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a3acad4d7eb9": {
+   "titre": "[Étude] La liquidité, chaînon manquant du marché boursier tunisien",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/[etude]-la-liquidite-chainon-manquant-du-marche-boursier-tunisien_66439",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T10:01:32+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c18f89fd85e5": {
+   "titre": "Pétrole: le Brent à plus de 89 dollars le baril",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20928123-pétrole-le-brent-à",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c6f93e8953c6": {
+   "titre": "Entrepreneurs tunisiens de moins de 35 ans, comment bénéficier des 15 MDT de la BERD?",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/entrepreneurs-de-moins-de-35-ans-comment-beneficier-des-15-mdt-de-la-berd/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cd34527467fd": {
+   "titre": "34 A la une IA et direction financière : comment automatiser le pilotage économique de l’entreprise ? Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/ia-et-direction-financiere-comment-automatiser-le-pilotage-economique-de-lentreprise/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cff7e21bf290": {
+   "titre": "L'Égypte obtient l'accès à 2,3 milliards de dollars après la finalisation des dernières revues du FMI",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/egypt-gains-access-23-billion-after-imf-completes-final-reviews-2026-12-12/",
+   "url_traduite": null,
+   "publie_le": "2026-12-12T14:14:30+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Egypt gains access to $2.3 billion after IMF completes final reviews"
+  },
+  "d2a6719b11e0": {
+   "titre": "Maroc : 940 millions d’euros de financements de la BAD en 2026",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/maroc-940-millions-deuros-de-financements-de-la-bad-en-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T10:35:27+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d6a3cdcda384": {
+   "titre": "S&P relève la note de l'Éthiopie suite à des progrès substantiels dans la restructuration de la dette",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/sp-raises-ethiopia-rating-substantial-progress-debt-restructuring-2026-12-17/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T23:53:24+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "S&P raises Ethiopia rating on substantial progress in debt restructuring"
+  },
+  "da05c52c39f3": {
+   "titre": "14 Economie Tunisie : pourquoi le déficit énergétique augmente de 3,15 milliards de dinars malgré la hausse des exportations Il y a 23 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-deficit-energetique-exportations-novembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e17641c8972d": {
+   "titre": "TAV Tunisie lance les travaux de rénovation de la piste de l’aéroport international de Monastir",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tav-tunisie-lance-les-travaux-de-renovation-de-la-piste-de-laeroport-international-de-monastir/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eac7e246281b": {
+   "titre": "Tunisie : la CCITF décrypte les nouvelles dispositions de la loi de finances 2027",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/18/579517/tunisie-la-ccitf-decrypte-les-nouvelles-dispositions-de-la-loi-de-finances-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eacdf400112e": {
+   "titre": "97 Actualités Tunisie : un soutien américain de 5 millions de dollars pour le projet de phosphate... Il y a 7 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-un-soutien-americain-de-5-millions-de-dollars-pour-le-projet-de-phosphate-de-gasaat/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f107368785d2": {
+   "titre": "ATL lance une émission obligataire de 50...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-emprunts-obligataires/atl-lance-une-emission-obligataire-de-50-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f1561bcdc5d5": {
+   "titre": "25 Economie La BCE relève ses taux : quelles conséquences pour l’euro face au dinar tunisien ? Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bce-hausse-taux-euro-dinar-tunisien-decembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T22:49:46.866338+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f6bea8b13cfd": {
+   "titre": "Du nouveau pour le phosphate de Gasaat ?",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/du-nouveau-pour-le-phosphate-de-gasaat/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:03:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fc7611da63aa": {
+   "titre": "13 Economie Hausse des taux de la BCE : quels crédits des entreprises tunisiennes sont concernés ? Il y a 38 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/hausse-taux-bce-credit-euros-entreprises-tunisie-decembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fdcb56084e69": {
+   "titre": "BAD-Bourse de Tunis : un don de 500 000 dollars pour diversifier le financement des entreprises tunisiennes",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/18/bad-bourse-de-tunis-un-don-de-500-000-dollars-pour-diversifier-le-financement-des-entreprises-tunisiennes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:07:19+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fea32cdc9fc3": {
+   "titre": "Tunisie-Sénégal: 1,68 milliard d’euros et un enjeu de souveraineté numérique africaine",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/tunisie-senegal-168-milliard-deuros-et-un-enjeu-de-souverainete-numerique-africaine/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
