@@ -635,3 +635,11 @@
 {"t": "2026-12-18T14:19:20.399952+01:00", "niveau": "avertissement", "code": "gemini_modele_echec", "message": "gemini-3.7-flash : HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}", "ctx": {"tour": "1"}}
 {"t": "2026-12-18T14:20:27.941874+01:00", "niveau": "avertissement", "code": "ia_json_invalide", "message": "Expecting ',' delimiter: line 118 column 19 (char 6522)", "ctx": {"essai": "1"}}
 {"t": "2026-12-18T14:22:43.946648+01:00", "niveau": "info", "code": "edition_produite", "message": "2026-12-18-matin", "ctx": {"sujets": "25", "articles": "41", "modele": "gemini-flash-latest"}}
+{"t": "2026-12-18T15:10:34.641478+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gnews"}}
+{"t": "2026-12-18T15:11:35.084153+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gnews"}}
+{"t": "2026-12-18T15:11:38.897587+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gnews"}}
+{"t": "2026-12-18T15:13:01.220212+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-18T15:13:41.883067+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-18T15:14:24.499000+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-18T15:16:59.960862+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-18T15:17:29.076459+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 3, \"gdelt\": 4, \"flux\": 0}", "ctx": {}}
