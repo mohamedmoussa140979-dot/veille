@@ -653,3 +653,6 @@
 {"t": "2026-12-18T22:22:00.309009+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-18T22:22:11.214071+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 0, \"gdelt\": 5, \"flux\": 0}", "ctx": {}}
 {"t": "2026-12-18T22:22:12.624216+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "gtx : HTTP 500", "ctx": {}}
+{"t": "2026-12-18T23:51:44.434496+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-18T23:51:54.096405+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 503", "ctx": {"source": "tustex"}}
+{"t": "2026-12-18T23:52:43.167915+01:00", "niveau": "info", "code": "collecte_terminee", "message": "45 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "48", "sources_en_erreur": "1", "lus": "2046", "rejetes": "21", "resolutions": "7", "resolutions_echec": "0"}}
