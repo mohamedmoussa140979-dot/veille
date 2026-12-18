@@ -1,0 +1,934 @@
+{
+ "version": 1,
+ "id": "2026-12-18-soir",
+ "date": "2026-12-18",
+ "edition": "soir",
+ "genere_le": "2026-12-18T22:15:19+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19373.72,
+   "variation_pct": -0.28,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3216,
+   "variation_pct": -1.16,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-16"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 88.11,
+   "variation_pct": 0.46,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La BCE relève ses taux à 2,75 % en prévision d'une inflation persistante, tandis que la Banque centrale d'Égypte maintient son statu quo malgré l'accélération des prix.",
+   "articles": [
+    "8d9912738dd8",
+    "d03a21277c2a"
+   ]
+  },
+  {
+   "texte": "Les réserves en devises de la Tunisie retombent à 89 jours d'importation, alors que Washington soutient le projet de phosphate de PhosCo à hauteur de 5 millions de dollars.",
+   "articles": [
+    "ac5b3c4401c0",
+    "97c4440b9f1c",
+    "dcd2591482cc",
+    "1369cab296b5"
+   ]
+  },
+  {
+   "texte": "Le secteur économique et les experts-comptables engagent des sessions d'analyse pour décrypter les dispositions fiscales de la loi de finances 2027.",
+   "articles": [
+    "ddba34b23e05",
+    "065f2891b3ee",
+    "7b804c7de3d1",
+    "72e583eb0c2e",
+    "64bf9d317940"
+   ]
+  },
+  {
+   "texte": "Block accepte de payer 964 millions de dollars aux autorités américaines pour régler des défaillances dans son dispositif anti-blanchiment sur Cash App.",
+   "articles": [
+    "a34389c58a3f"
+   ]
+  },
+  {
+   "texte": "La Bourse de Tunis enregistre d'importants transferts de participations chez Amen Bank et d'autres émetteurs, sur un marché où plus de 27 % des valeurs manquent de liquidité.",
+   "articles": [
+    "a668e7a982b7",
+    "f2c22b2e819d",
+    "562af7522b9e",
+    "72117695c819",
+    "31cc8d80a069",
+    "36a00a0e4e34",
+    "eddf206b8587",
+    "79061e775a2f",
+    "37f39c8e16a0"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Recul des réserves de devises tunisiennes",
+     "texte": "Les avoirs nets en devises de la Banque centrale de Tunisie s'établissent de nouveau à 89 jours d'importation.",
+     "articles": [
+      "ac5b3c4401c0"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Passage sous le seuil des 90 jours : risque de pressions sur le dinar et renchérissement potentiel des produits importés."
+    },
+    {
+     "titre": "Décryptage des dispositions de la loi de finances 2027",
+     "texte": "La Chambre de commerce tuniso-française et l'Ordre des experts-comptables organisent des rencontres pour analyser les nouvelles mesures fiscales et leurs répercussions économiques.",
+     "articles": [
+      "ddba34b23e05",
+      "065f2891b3ee",
+      "7b804c7de3d1",
+      "72e583eb0c2e",
+      "64bf9d317940"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Financement américain pour le phosphate de Gasaat",
+     "texte": "L'agence américaine DFC a octroyé un appui financier de 5 millions de dollars à la société PhosCo pour développer son projet de phosphate en Tunisie.",
+     "articles": [
+      "97c4440b9f1c",
+      "dcd2591482cc",
+      "1369cab296b5"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Volonté de relance des investissements d'ARAB Invest en Tunisie",
+     "texte": "Le directeur général d'ARAB Invest a fait part de son intention d'intensifier la coopération bilatérale et d'examiner les propositions de projets présentées par la Tunisie.",
+     "articles": [
+      "51831192bccd",
+      "b2f181fa52b1"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Négociations pour l'huile d'olive conditionnée vers l'UE",
+     "texte": "La Tunisie sollicite auprès de l'Union européenne une révision à la hausse de ses contingents d'exportation pour l'huile d'olive conditionnée.",
+     "articles": [
+      "5c444ef730a8",
+      "34d6c82178ca"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-18",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19373.72,
+      "variation_pct": -0.28,
+      "variation_annee_pct": 44.04,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14848.86,
+      "variation_pct": -0.26,
+      "variation_annee_pct": 53.56,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "ast",
+      "libelle": "ASTREE",
+      "valeur": 83.5,
+      "variation_pct": 4.24,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 6.24,
+      "variation_pct": 4.17,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 11.4,
+      "variation_pct": 3.64,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "amv",
+      "libelle": "MAGHREBIA VIE",
+      "valeur": 12.36,
+      "variation_pct": -3.44,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "nakl",
+      "libelle": "ENNAKL AUTOMOBILES",
+      "valeur": 17.41,
+      "variation_pct": -3.28,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "smd",
+      "libelle": "SANIMED",
+      "valeur": 0.31,
+      "variation_pct": -3.12,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Reclassement de titres Amen Bank",
+     "texte": "Halim Ben Yedder a cédé ses actions Amen Bank au bénéfice de la société PHENICIE pour l'investissement via une déclaration d'opérations significatives.",
+     "articles": [
+      "72117695c819",
+      "36a00a0e4e34",
+      "eddf206b8587"
+     ]
+    },
+    {
+     "titre": "Transferts d'actifs boursiers vers Numidia Finance",
+     "texte": "Moncef Mzabi a transféré plusieurs lignes de participations cotées à la Bourse de Tunis vers sa société de gestion patrimoniale Numidia Finance.",
+     "articles": [
+      "a668e7a982b7",
+      "31cc8d80a069"
+     ]
+    },
+    {
+     "titre": "Faible liquidité sur une part notable de la cote tunisienne",
+     "texte": "Les indicateurs de rotation et de fréquence d'échange révèlent que 27,4 % des titres de la Bourse de Tunis pâtissent d'un manque persistant de liquidité.",
+     "articles": [
+      "f2c22b2e819d",
+      "562af7522b9e"
+     ]
+    },
+    {
+     "titre": "Mouvements d'intermédiaires sur Taysir Microfinance",
+     "texte": "Les intermédiaires en bourse Union Capital et BNA Capitaux ont émis des communications relatives à leurs interventions sur les titres Taysir Microfinance.",
+     "articles": [
+      "f55294baad63",
+      "dbb3349028ca"
+     ]
+    },
+    {
+     "titre": "Opérations significatives sur les actions Poulina Group Holding",
+     "texte": "Des déclarations d'opérations significatives ont été enregistrées sur les actions Poulina Group Holding par Khaled Bouricha et Kapital Business Investment.",
+     "articles": [
+      "79061e775a2f",
+      "37f39c8e16a0"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 88.11,
+      "unite": "USD le baril",
+      "variation_pct": 0.46,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.574,
+      "unite": "USD par MMBtu",
+      "variation_pct": -0.91,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3669.8,
+      "unite": "USD l'once",
+      "variation_pct": -1.74,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 551.75,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.14,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7301.33,
+      "unite": "points",
+      "variation_pct": 1.46,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6120.59,
+      "unite": "points",
+      "variation_pct": 1.15,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8154.31,
+      "unite": "points",
+      "variation_pct": 0.99,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0672,
+      "unite": "",
+      "variation_pct": -0.55,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3216,
+      "unite": "dinars",
+      "variation_pct": -1.16,
+      "au": "2026-12-16",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1352,
+      "unite": "dinars",
+      "variation_pct": 0.99,
+      "au": "2026-12-16",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Hausse des taux de la BCE à 2,75 %",
+     "texte": "La Banque centrale européenne a procédé à un troisième resserrement monétaire consécutif pour porter ses taux directeurs à 2,75 %, anticipant une persistance de l'inflation malgré la décrue des cours pétroliers.",
+     "articles": [
+      "8d9912738dd8"
+     ]
+    },
+    {
+     "titre": "Recomposition des équilibres économiques au G20",
+     "texte": "À l'issue du sommet de Miami, les grandes puissances s'orientent vers un modèle fragmenté et bilatéral au détriment des cadres multilatéraux traditionnels.",
+     "articles": [
+      "c5ba21283245"
+     ]
+    },
+    {
+     "titre": "La dette publique française atteint 119,6 % du PIB",
+     "texte": "L'encours de la dette publique de la France a franchi le seuil des 3 600 milliards d'euros, s'établissant à près de 120 % de la production nationale.",
+     "articles": [
+      "65abb982f67e"
+     ]
+    },
+    {
+     "titre": "Tensions persistantes sur le trafic maritime à Ormuz",
+     "texte": "Au moins 200 incidents et attaques contre des navires marchands ont été recensés dans le détroit stratégique d'Ormuz, maintenant un risque logistique élevé.",
+     "articles": [
+      "608f366ff716"
+     ]
+    },
+    {
+     "titre": "Création du géant coopératif Orizera en France",
+     "texte": "Les groupes coopératifs Terrena et Agrial fusionnent pour donner naissance à Orizera, regroupant des marques agroalimentaires emblématiques de grande consommation.",
+     "articles": [
+      "925cc0ef37a8"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Tensions au conseil d'administration d'Ecobank",
+     "texte": "Des dissensions au sein de l'organe de gouvernance du groupe panafricain Ecobank suscitent l'inquiétude des marchés et des investisseurs.",
+     "articles": [
+      "afe920792a98"
+     ]
+    },
+    {
+     "titre": "Statu quo monétaire en Égypte",
+     "texte": "La banque centrale égyptienne a laissé ses taux d'intérêt directeurs inchangés en dépit d'une nouvelle poussée des pressions inflationnistes.",
+     "articles": [
+      "d03a21277c2a"
+     ]
+    },
+    {
+     "titre": "Stratégie de diversification d'Old Mutual",
+     "texte": "L'assureur panafricain élargit son portefeuille de services pour englober des prestations de prévoyance et des services funéraires sur ses marchés cibles.",
+     "articles": [
+      "1d078f140353"
+     ]
+    },
+    {
+     "titre": "Préférence pour les espèces chez les chauffeurs VTC au Kenya",
+     "texte": "Les conducteurs kényans d'Uber privilégient les règlements en liquide afin d'éviter les déductions automatiques de commissions opérées sur les paiements par carte.",
+     "articles": [
+      "983ded792ef2"
+     ]
+    },
+    {
+     "titre": "Moody's dégrade la perspective souveraine de la Namibie",
+     "texte": "L'agence Moody's a retiré la perspective positive adossée à la notation de la Namibie, tout en confirmant sa note souveraine à B1.",
+     "articles": [
+      "5314ab852836"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Amende de 964 millions de dollars pour Block aux États-Unis",
+     "texte": "La fintech Block a conclu une transaction financière avec la justice américaine après des manquements répétés à la réglementation anti-blanchiment au sein de son service Cash App.",
+     "articles": [
+      "a34389c58a3f"
+     ]
+    },
+    {
+     "titre": "Mobilisation des startups pour l'e-tourisme en Tunisie",
+     "texte": "Le premier Forum national du tourisme numérique a réuni opérateurs et jeunes pousses à Tunis afin d'accélérer la digitalisation des circuits et du tourisme rural.",
+     "articles": [
+      "d2344ee5b112",
+      "ab63ac683b2a",
+      "b85fd5232eed",
+      "c44dc6f717d1",
+      "2986c77fda81"
+     ]
+    },
+    {
+     "titre": "Lancement de la plateforme pharmaceutique Apothicare",
+     "texte": "L'Ordre des pharmaciens de Tunisie déploie Apothicare, une application mobile gratuite destinée à fluidifier l'accès aux officines et à leurs services.",
+     "articles": [
+      "ea3645c0cbbe",
+      "c462dda2170f",
+      "61f3dc82b52c",
+      "58f5739b0827"
+     ]
+    },
+    {
+     "titre": "Production d'eau potable solaire en milieu aride",
+     "texte": "Des solutions techniques utilisant l'énergie solaire thermique sont déployées dans les zones désertiques pour générer de l'eau potable.",
+     "articles": [
+      "47eb82000304"
+     ]
+    },
+    {
+     "titre": "Fiserv renforce sa cyberdéfense post-quantique",
+     "texte": "Le fournisseur technologique bancaire Fiserv a lancé une unité dédiée à la protection des institutions financières contre les menaces associées à l'informatique quantique et à l'IA.",
+     "articles": [
+      "fafba0be2a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "065f2891b3ee": {
+   "titre": "Loi de finances 2027 : les experts-comptables décryptent les nouveautés fiscales",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/18/579595/loi-de-finances-2027-les-experts-comptables-decryptent-les-nouveautes-fiscales/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1369cab296b5": {
+   "titre": "Phosphate: un coup de pouce américain de 5 M$ pour la Tunisie",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/phosphate-un-coup-de-pouce-americain-de-5-m-pour-la-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T14:53:05+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1d078f140353": {
+   "titre": "Clement Chinaka (Old Mutual) : « Nous proposons de tout, même des services funéraires »",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1872466/economie-entreprises/clement-chinaka-old-mutual-nous-proposons-de-tout-meme-des-services-funeraires/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T16:57:57+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "2986c77fda81": {
+   "titre": "Startups et professionnels s’unissent pour bâtir une destination intelligente et durable",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/startups-et-professionnels-sunissent-pour-batir-une-destination-intelligente-et-durable/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T14:13:29+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "31cc8d80a069": {
+   "titre": "Moncef MZABI transfère plusieurs participations détenues en Bourse à NUMIDIA FINANCE",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/moncef-mzabi-transfere-plusieurs-participations-detenues-en-bourse-a-numidia-finance_66453",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T15:47:54+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "34d6c82178ca": {
+   "titre": "Huile d’olive: Tunis veut davantage de quotas et de débouchés en Europe",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/huile-dolive-tunis-veut-davantage-de-quotas-et-de-debouches-en-europe/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "36a00a0e4e34": {
+   "titre": "AMEN BANK - Déclaration des opérations significatives par la \"SOCIETE PHENICIE POUR L’INVESTISSEMENT\"",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/amen-bank-d%C3%A9claration-des-op%C3%A9rations-significatives-par-la-societe-phenicie-pour-l-18-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "37f39c8e16a0": {
+   "titre": "POULINA GROUP HOLDING - Déclaration des opérations significatives par M. Khaled BOURICHA",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/poulina-group-holding-d%C3%A9claration-des-op%C3%A9rations-significatives-par-m-khaled-bouricha-18-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "47eb82000304": {
+   "titre": "Dans le désert, le soleil devient une source d’eau potable",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/dans-le-desert-le-soleil-devient-une-source-deau-potable/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "51831192bccd": {
+   "titre": "Tunisie Société ARAB Invest: Vers un nouvel élan de la coopération bilatérale",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisie-societe-arab-invest-vers-un-nouvel-elan-de-la-cooperation-bilaterale/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T19:50:10+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5314ab852836": {
+   "titre": "Moody's met fin à la perspective positive de la Namibie et confirme sa notation souveraine B1",
+   "source": "IntelliNews",
+   "url": "https://www.intellinews.com/moodys-ends-namibias-positive-credit-outlook-affirms-b1-sovereign-rating/",
+   "url_traduite": "https://www-intellinews-com.translate.goog/moodys-ends-namibias-positive-credit-outlook-affirms-b1-sovereign-rating/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-18T10:53:44+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Moody’s ends Namibia’s positive credit outlook, affirms B1 sovereign rating"
+  },
+  "562af7522b9e": {
+   "titre": "Bourse de Tunis : 27,4 % des valeurs restent peu échangées",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/bourse-de-tunis-274-des-valeurs-restent-peu-echangees/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "58f5739b0827": {
+   "titre": "L’application \"ApothiCare\" sera développée et enrichie par de nouvelles fonctionnalités (Président du CNOPT)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20929340-l-application",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5c444ef730a8": {
+   "titre": "Tunisie-UE : vers une hausse des quotas d’exportation d’huile d’olive conditionnée",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/18/579599/tunisie-ue-vers-une-hausse-des-quotas-dexportation-dhuile-dolive-conditionnee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "608f366ff716": {
+   "titre": "22 International Ormuz : l’AFP recense au moins 200 attaques contre des navires depuis le début de... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/ormuz-bilan-afp-200-attaques-navires/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "61f3dc82b52c": {
+   "titre": "Le CNOPT lance « Apothicare », une application numérique pour faciliter l’accès aux...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20929223-le-cnopt-lance",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "64bf9d317940": {
+   "titre": "Sfax : une conférence de l’OECT sur les nouvelles dispositions de la Loi de finances 2027...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20928295-sfax-une",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "65abb982f67e": {
+   "titre": "14 Actualités France: la dette publique atteint 119,6 % du PIB et dépasse les 3 600 milliards... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/france-la-dette-publique-atteint-1196-du-pib-et-depasse-les-3-600-milliards-deuros-un-record/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "72117695c819": {
+   "titre": "Halim Ben Yedder transfère ses actions Amen Bank au profit de PHENICIE pour l’investissement",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/halim-ben-yedder-transfere-ses-actions-amen-bank-au-profit-de-phenicie-pour-linvestissement_66457",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T17:57:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "72e583eb0c2e": {
+   "titre": "48 A la une Tunisie : l’État social à l’épreuve de la loi de finances 2027 (Rapport) Il y a 3 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-letat-social-a-lepreuve-de-la-loi-de-finances-2027-rapport/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "79061e775a2f": {
+   "titre": "POULINA GROUP HOLDING - Déclaration des opérations significatives par la Société \"KAPITAL BUSINESS INVESTMENT \"",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/poulina-group-holding-d%C3%A9claration-des-op%C3%A9rations-significatives-par-la-soci%C3%A9t%C3%A9-kapital-18-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7b804c7de3d1": {
+   "titre": "37 Actualités Tunisie : la culture au-delà des discours, que prévoit la loi de finances 2027 ? Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-la-culture-au-dela-des-discours-que-prevoit-la-loi-de-finances-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8d9912738dd8": {
+   "titre": "En Europe, la crainte d'une inflation persistante malgré la baisse des cours du pétrole",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261218-en-europe-la-crainte-d-une-inflation-persistante-malgr%C3%A9-la-baisse-des-cours-du-p%C3%A9trole",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:22:12+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "925cc0ef37a8": {
+   "titre": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T17:11:14+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "97c4440b9f1c": {
+   "titre": "La DFC américaine accorde 5 millions de dollars à PhosCo pour le projet de phosphate de Gasaat en Tunisie",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-dfc-americaine-accorde-5-millions-de-dollars-a-phosco-pour-le-projet-de-phosphate-de-gasaat-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "983ded792ef2": {
+   "titre": "Pourquoi les chauffeurs Uber kényans privilégient les paiements en espèces aux cartes bancaires",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/18/uber-cash-and-card-ride-kenya/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/18/uber-cash-and-card-ride-kenya/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-18T15:27:41+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Why Kenya’s Uber drivers are chasing cash over card payments"
+  },
+  "a34389c58a3f": {
+   "titre": "Block conclut un accord de 964 millions de dollars pour des défaillances anti-blanchiment sur Cash App",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48917/block-agrees-964m-settlement-over-cash-app-aml-failures",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T16:18:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Block agrees $964m settlement over Cash App AML failures"
+  },
+  "a668e7a982b7": {
+   "titre": "Moncef Mzabi transfère plusieurs participations détenues en Bourse à NUMIDIA FINANCE",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/moncef-mzabi-transfere-plusieurs-participations-detenues-en-bourse-a-numidia-finance/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T19:43:50+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ab63ac683b2a": {
+   "titre": "Tourisme rural : 12 entreprises tunisiennes participent au Forum national du tourisme numérique pour soutenir la transformation technologique",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20929429-tourisme-rural-12",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ac5b3c4401c0": {
+   "titre": "Les réserves de devises reviennent à 89...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-devises/les-reserves-de-devises-reviennent-a-89-jours-d-importation",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "afe920792a98": {
+   "titre": "Pourquoi la crise au conseil d’administration d’Ecobank inquiète les investisseurs",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1872203/economie-entreprises/pourquoi-la-crise-au-conseil-dadministration-decobank-inquiete-les-investisseurs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T16:57:56+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "b2f181fa52b1": {
+   "titre": "Tunisie Société ARAB Invest: Vers un nouvel élan de la coopération bilatérale",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20928908-tunisie-société",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b85fd5232eed": {
+   "titre": "Tourisme rural : 12 entreprises tunisiennes participent au Forum national du tourisme...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20929429-tourisme-rural-12",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c44dc6f717d1": {
+   "titre": "L’e-tourisme, voie passante vers un climat d’affaires incitatif !",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-tourisme-voie-passante-vers-un-climat-daffaires-incitatif/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T14:38:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c462dda2170f": {
+   "titre": "L’application \"ApothiCare\" sera développée et enrichie par de nouvelles fonctionnalités (Président du CNOPT)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20929340-l-application",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c5ba21283245": {
+   "titre": "La mondialisation en crise : des alliances qui se recomposent",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9missions/la-semaine-de-l-%C3%A9co/20261218-la-mondialisation-en-crise-des-alliances-qui-se-recomposent",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:58:16+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d03a21277c2a": {
+   "titre": "La banque centrale d'Égypte maintient ses taux directeurs inchangés face à l'accélération de l'inflation",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/egypt-central-bank-holds-rates-steady-inflation-accelerates-2026-12-17/",
+   "url_traduite": null,
+   "publie_le": "2026-12-17T19:27:06+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Egypt central bank holds rates steady as inflation accelerates"
+  },
+  "d2344ee5b112": {
+   "titre": "E-tourisme en Tunisie : les startups au cœur de la révolution numérique",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/18/579587/e-tourisme-en-tunisie-les-startups-au-coeur-de-la-revolution-numerique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dbb3349028ca": {
+   "titre": "Taysir Microfinance : BNA Capitaux recom...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-opinion/taysir-microfinance-bna-capitaux-recommande-de-souscrire-dans-une-optique-de-placement-a-moyen-terme",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dcd2591482cc": {
+   "titre": "La société étrangère PhosCo reçoit 5 millions de dollars pour son projet de phosphate en Tunisie",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/la-societe-etrangere-phosco-recoit-5-millions-de-dollars-pour-son-projet-de-phosphate-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ddba34b23e05": {
+   "titre": "Express",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/18/express-292/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T19:15:45+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ea3645c0cbbe": {
+   "titre": "Le CNOPT lance « Apothicare », pour faciliter l’accès aux services pharmaceutiques",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-cnopt-lance-apothicare-pour-faciliter-lacces-aux-services-pharmaceutiques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T19:49:51+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eddf206b8587": {
+   "titre": "AMEN BANK - Déclaration des opérations significatives par M. Halim BEN YEDDER",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/amen-bank-d%C3%A9claration-des-op%C3%A9rations-significatives-par-m-halim-ben-yedder-18-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f2c22b2e819d": {
+   "titre": "80 Economie Mesurer la vraie liquidité de la Bourse de Tunis : fréquence, flottant, rotation Il y a 5 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/mesurer-la-vraie-liquidite-de-la-bourse-de-tunis-frequence-flottant-rotation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f55294baad63": {
+   "titre": "Taysir Microfinance : Union Capital voit...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-opinion/taysir-microfinance-union-capital-voit-une-rentabilite-de-premier-plan-face-au-defi-du-plafonnement",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fafba0be2a13": {
+   "titre": "Fiserv s'attaque à la menace cyber quantique avec une nouvelle division de sécurité",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/112007/fiserv-takes-on-quantum-cyber-threat-with-new-security-practice",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T17:42:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Fiserv takes on quantum cyber threat with new security practice"
+  }
+ }
+}
