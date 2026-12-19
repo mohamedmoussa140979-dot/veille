@@ -1,0 +1,1133 @@
+{
+ "version": 1,
+ "id": "2026-12-19-matin",
+ "date": "2026-12-19",
+ "edition": "matin",
+ "genere_le": "2026-12-19T10:01:52+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19373.72,
+   "variation_pct": -0.28,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3216,
+   "variation_pct": -1.16,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-16"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 87.8,
+   "variation_pct": 0.1,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La BCE porte son taux directeur à 2,75 % par crainte d'un rebond d'inflation, tandis que Pablo Hernández de Cos est désigné pour prendre la succession de Christine Lagarde.",
+   "articles": [
+    "8d9912738dd8",
+    "0332ed2df9c3",
+    "5ca8ee450eb7",
+    "0b0ca4ca0bce"
+   ]
+  },
+  {
+   "texte": "En Tunisie, les États-Unis allouent 5 millions de dollars au gisement de phosphate de Gasaat et la BAD apporte 500 000 dollars pour la modernisation du marché boursier, alors que s'ouvrent les débats sur la loi de finances 2027.",
+   "articles": [
+    "ddba34b23e05",
+    "065f2891b3ee",
+    "7b804c7de3d1",
+    "72e583eb0c2e",
+    "64bf9d317940",
+    "97c4440b9f1c",
+    "dcd2591482cc",
+    "1369cab296b5",
+    "eac7e246281b",
+    "356fa3eaf332",
+    "24447aa769d5",
+    "eacdf400112e",
+    "5a2b61c4e37c",
+    "8afcb8df6eb9",
+    "74f538bd0235",
+    "fdcb56084e69",
+    "f6bea8b13cfd",
+    "3dc60f4fd11e"
+   ]
+  },
+  {
+   "texte": "Face à la chute des cours de l'huile d'olive en Tunisie, l'exécutif réclame des mesures d'urgence pour préserver la rentabilité des producteurs et relancer l'exportation.",
+   "articles": [
+    "29e3ab0b674d",
+    "8610e1430ca9",
+    "ba76f51750d4",
+    "3c7f76bf432d",
+    "685986eaecdf",
+    "30027fa578cc",
+    "0a981d3af34f",
+    "2fb45860dbb3",
+    "cf11edec5f48",
+    "7866be1dedbc"
+   ]
+  },
+  {
+   "texte": "La dette publique française atteint un record de 119,6 % du PIB alors que le Parlement valide les budgets 2027, tandis que Stellantis suspend 40 % de sa production face à une demande automobile déprimée.",
+   "articles": [
+    "5ef737148745",
+    "65abb982f67e",
+    "564859f28a9e",
+    "40a2928c702e",
+    "161a4d1c335c"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Décryptage des mesures de la loi de finances 2027",
+     "texte": "Les chambres consulaires et l'Ordre des experts-comptables organisent des rencontres pour analyser les nouvelles dispositions fiscales de la loi de finances 2027. Les échanges évaluent notamment la portée des mesures budgétaires sur les secteurs agricole, sanitaire et social.",
+     "articles": [
+      "ddba34b23e05",
+      "065f2891b3ee",
+      "7b804c7de3d1",
+      "72e583eb0c2e",
+      "64bf9d317940",
+      "eac7e246281b",
+      "356fa3eaf332",
+      "24447aa769d5"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Financement américain pour le projet de phosphate de Gasaat",
+     "texte": "La Société américaine de financement du développement international (DFC) octroie 5 millions de dollars à la société PhosCo. Cette enveloppe vise à appuyer le développement du projet minier de Gasaat, situé dans la région de Kasserine.",
+     "articles": [
+      "97c4440b9f1c",
+      "dcd2591482cc",
+      "1369cab296b5",
+      "eacdf400112e",
+      "f6bea8b13cfd",
+      "3dc60f4fd11e"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Mesures présidentielles d'urgence pour la filière oléicole",
+     "texte": "Le chef de l'État Kaïs Saïed ordonne la mise en place d'interventions urgentes pour soutenir les agriculteurs affectés par une baisse jugée intolérable des cours de l'huile d'olive. Cette crise des prix pèse lourdement sur la rentabilité de la cueillette pour la campagne en cours.",
+     "articles": [
+      "29e3ab0b674d",
+      "ba76f51750d4",
+      "3c7f76bf432d",
+      "685986eaecdf",
+      "7866be1dedbc"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Offensive de la diplomatie économique pour l'huile d'olive et les dattes",
+     "texte": "Les ministères des Affaires étrangères et de l'Agriculture s'accordent pour intensifier la promotion extérieure de l'huile d'olive et des dattes tunisiennes. La stratégie mise sur un marketing ciblé et la conquête de débouchés internationaux diversifiés.",
+     "articles": [
+      "8610e1430ca9",
+      "30027fa578cc",
+      "0a981d3af34f",
+      "2fb45860dbb3",
+      "cf11edec5f48"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Travaux de rénovation de la piste à l'aéroport de Monastir",
+     "texte": "Le gestionnaire TAV Tunisie entame la réfection de la piste de l'aéroport international Habib-Bourguiba pour un coût estimé entre 21 et 40 millions de dinars. L'opération entraînera une fermeture temporaire de la plateforme durant une quinzaine de jours.",
+     "articles": [
+      "3e4be719c6ec",
+      "3e80ab5976e9",
+      "e17641c8972d",
+      "8a38a912e00a",
+      "4a29b10e148e"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-18",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19373.72,
+      "variation_pct": -0.28,
+      "variation_annee_pct": 44.04,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14848.86,
+      "variation_pct": -0.26,
+      "variation_annee_pct": 53.56,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "ast",
+      "libelle": "ASTREE",
+      "valeur": 83.5,
+      "variation_pct": 4.24,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 6.24,
+      "variation_pct": 4.17,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 11.4,
+      "variation_pct": 3.64,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "amv",
+      "libelle": "MAGHREBIA VIE",
+      "valeur": 12.36,
+      "variation_pct": -3.44,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "nakl",
+      "libelle": "ENNAKL AUTOMOBILES",
+      "valeur": 17.41,
+      "variation_pct": -3.28,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "smd",
+      "libelle": "SANIMED",
+      "valeur": 0.31,
+      "variation_pct": -3.12,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Repli hebdomadaire de 0,3 % pour le Tunindex",
+     "texte": "Le Tunindex a clôturé la semaine sur un recul de 0,3 % pour terminer à 19 373,72 points. Cette correction n'entame pas la dynamique globale de la Bourse de Tunis, dont la hausse cumulée atteint 44 % depuis le début de l'année.",
+     "articles": [
+      "05f1c41d8ddd",
+      "2ad9f26e86e1",
+      "a22379b848a8",
+      "b9166002f737",
+      "fc6fb84a810a"
+     ]
+    },
+    {
+     "titre": "Don de la BAD pour moderniser la Bourse de Tunis",
+     "texte": "La Banque africaine de développement accorde une subvention de 500 000 dollars à la BVMT dans le cadre d'un plan de modernisation de 550 000 dollars sur trois ans. L'initiative a pour finalité de favoriser la diversification des solutions de financement de marché pour les entreprises.",
+     "articles": [
+      "5a2b61c4e37c",
+      "8afcb8df6eb9",
+      "74f538bd0235",
+      "fdcb56084e69"
+     ]
+    },
+    {
+     "titre": "Cession de titres Amen Bank au profit de Phénicie pour l'Investissement",
+     "texte": "L'actionnaire Halim Ben Yedder a cédé un bloc de 122 223 actions d'Amen Bank à la Société Phénicie pour l'Investissement.",
+     "articles": [
+      "4764137c1bc1",
+      "97d14f057b26",
+      "72117695c819"
+     ]
+    },
+    {
+     "titre": "Diagnostic sur le déficit de liquidité du marché boursier tunisien",
+     "texte": "Une étude consacrée à la BVMT souligne que 27,4 % des sociétés de la cote font l'objet d'un très faible volume d'échanges. Le diagnostic pointe les freins structurels associés à la faiblesse du flottant et au manque de rotation des portefeuilles.",
+     "articles": [
+      "f2c22b2e819d",
+      "562af7522b9e",
+      "a3acad4d7eb9"
+     ]
+    },
+    {
+     "titre": "Reclassement de participations cotées par Moncef Mzabi vers Numidia Finance",
+     "texte": "L'investisseur Moncef Mzabi a transféré plusieurs lignes de participations boursières au bénéfice de Numidia Finance, structure de gestion patrimoniale nouvellement constituée. Les transactions ont été dénouées par voie d'opérations de blocs.",
+     "articles": [
+      "a668e7a982b7",
+      "31cc8d80a069"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 87.8,
+      "unite": "USD le baril",
+      "variation_pct": 0.1,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.571,
+      "unite": "USD par MMBtu",
+      "variation_pct": -1.0,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3677.9,
+      "unite": "USD l'once",
+      "variation_pct": -1.52,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 550.5,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.36,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7301.33,
+      "unite": "points",
+      "variation_pct": 1.46,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6120.59,
+      "unite": "points",
+      "variation_pct": 1.15,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8154.31,
+      "unite": "points",
+      "variation_pct": 0.99,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0669,
+      "unite": "",
+      "variation_pct": -0.58,
+      "au": "2026-12-19",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3216,
+      "unite": "dinars",
+      "variation_pct": -1.16,
+      "au": "2026-12-16",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1352,
+      "unite": "dinars",
+      "variation_pct": 0.99,
+      "au": "2026-12-16",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Troisième resserrement monétaire de l'année par la BCE à 2,75 %",
+     "texte": "La Banque centrale européenne relève ses taux directeurs à 2,75 %, actant une troisième hausse en 2026. L'institution justifie sa vigilance par la persistance de risques inflationnistes malgré la détente observée sur le marché pétrolier.",
+     "articles": [
+      "8d9912738dd8",
+      "0332ed2df9c3",
+      "0b0ca4ca0bce"
+     ]
+    },
+    {
+     "titre": "Record historique de la dette publique française à 119,6 % du PIB",
+     "texte": "L'encours de la dette publique en France culmine à 119,6 % du PIB pour franchir le seuil des 3 600 milliards d'euros, signant un sommet historique.",
+     "articles": [
+      "65abb982f67e",
+      "161a4d1c335c"
+     ]
+    },
+    {
+     "titre": "Nomination de Pablo Hernández de Cos à la tête de la BCE",
+     "texte": "Pablo Hernández de Cos a été choisi pour succéder à Christine Lagarde à la présidence de la Banque centrale européenne.",
+     "articles": [
+      "5ca8ee450eb7"
+     ]
+    },
+    {
+     "titre": "Mise à l'arrêt temporaire de 40 % des usines Stellantis",
+     "texte": "Le constructeur Stellantis interrompt les activités de 40 % de ses sites industriels en Europe et aux États-Unis pour faire face à la faiblesse de la demande. Des unités en France et en Italie ferment temporairement, imposant le chômage partiel à leurs salariés.",
+     "articles": [
+      "564859f28a9e"
+     ]
+    },
+    {
+     "titre": "Adoption des textes budgétaires 2027 en France",
+     "texte": "L'Assemblée nationale française valide les projets de loi de finances et de financement de la Sécurité sociale pour 2027. Le Haut Conseil des finances publiques a formulé pour sa part une appréciation réservée quant au réalisme des prévisions retenues.",
+     "articles": [
+      "5ef737148745",
+      "40a2928c702e"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Évolution monétaire en zone Cemac et tensions régionales",
+     "texte": "L'actualité économique panafricaine est dominée par les réflexions autour de l'avenir du franc CFA au sein de la Cemac et l'évolution des relations diplomatiques entre l'Iran et la zone sahélienne.",
+     "articles": [
+      "174b529e498c"
+     ]
+    },
+    {
+     "titre": "Mises en garde de Washington sur les relations économiques avec l'Iran",
+     "texte": "L'administration américaine prévient les États africains qu'un approfondissement de leurs accords avec l'Iran les exposerait à des sanctions secondaires. Les États-Unis cherchent à bloquer toute tentative de Téhéran de contourner les mesures d'isolement financier.",
+     "articles": [
+      "b16250b2d0fb"
+     ]
+    },
+    {
+     "titre": "Inquiétudes des marchés sur la gouvernance d'Ecobank",
+     "texte": "Des dissensions au sein du conseil d'administration du groupe bancaire panafricain Ecobank soulèvent des interrogations parmi les investisseurs quant à la gouvernance de l'institution.",
+     "articles": [
+      "afe920792a98"
+     ]
+    },
+    {
+     "titre": "Implantation d'une usine aéronautique de Radiall au Maroc",
+     "texte": "Le groupe français Radiall va construire une nouvelle unité de fabrication de composants aéronautiques sur le territoire marocain pour accroître son dispositif industriel.",
+     "articles": [
+      "40ea88f400dc"
+     ]
+    },
+    {
+     "titre": "La RDC réaffirme son cap pour le secteur minier",
+     "texte": "Le ministre congolais des Mines, Louis Watum, a déclaré que la République démocratique du Congo ne s'appuierait pas sur les institutions de Bretton Woods pour structurer son industrie minière.",
+     "articles": [
+      "00bf2dade50d"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Prise de participation de 12 millions de dollars de la BERD dans Axis",
+     "texte": "La Banque européenne pour la reconstruction et le développement investit 12 millions de dollars dans la fintech égyptienne Axis pour soutenir l'essor de ses services financiers.",
+     "articles": [
+      "76b588e707f6"
+     ]
+    },
+    {
+     "titre": "Vulnérabilité stratégique des réseaux de télécommunications français",
+     "texte": "Une analyse met en évidence la perte de souveraineté française sur les infrastructures numériques névralgiques, à l'image des câbles sous-marins et des liaisons spatiales. Malgré la présence d'opérateurs historiques locaux, ces équipements clés demeurent sous forte dépendance américaine.",
+     "articles": [
+      "f5f9a2b803b1"
+     ]
+    },
+    {
+     "titre": "Validation réglementaire canadienne pour la néobanque Bunq",
+     "texte": "La néobanque néerlandaise Bunq a franchi avec succès les premières étapes réglementaires pour amorcer son déploiement sur le marché bancaire canadien.",
+     "articles": [
+      "f5c54e03ee57"
+     ]
+    },
+    {
+     "titre": "Fiserv structure une unité de cybersécurité post-quantique",
+     "texte": "Le spécialiste des technologies de paiement Fiserv lance un pôle de sécurité post-quantique. Le dispositif vise à préparer banques et coopératives financières aux nouvelles cybermenaces amplifiées par l'informatique quantique et l'IA.",
+     "articles": [
+      "fafba0be2a13"
+     ]
+    },
+    {
+     "titre": "Sanction de la FCA britannique contre Equifax pour négligence",
+     "texte": "Le régulateur britannique FCA inflige une amende de 781 000 livres à Equifax pour manquements dans la protection des données de crédit. Le bureau avait autorisé une société étrangère non régulée à consulter les dossiers financiers des usagers.",
+     "articles": [
+      "4b450d521913"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "00bf2dade50d": {
+   "titre": "Louis Watum : « La RDC ne bâtira pas son industrie minière grâce aux institutions de Bretton Woods »",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1869883/economie-entreprises/louis-watum-la-rdc-ne-batira-pas-son-industrie-miniere-grace-aux-institutions-de-bretton-woods/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:36:45+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "0332ed2df9c3": {
+   "titre": "La BCE relève encore ses taux face au ch...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international-europe/la-bce-releve-encore-ses-taux-face-au-choc-energetique-persistant",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "05f1c41d8ddd": {
+   "titre": "La Bourse de Tunis clôture la semaine dans le rouge",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/18/579606/la-bourse-de-tunis-cloture-la-semaine-dans-le-rouge/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T22:50:15.361742+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "065f2891b3ee": {
+   "titre": "Loi de finances 2027 : les experts-comptables décryptent les nouveautés fiscales",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/18/579595/loi-de-finances-2027-les-experts-comptables-decryptent-les-nouveautes-fiscales/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0a981d3af34f": {
+   "titre": "Exportations agricoles: la Tunisie oeuvre à diversifier ses marchés et renforcer sa...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Politique/20928688-exportations",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0b0ca4ca0bce": {
+   "titre": "La BCE relève ses taux directeurs pour la troisième fois en 2026",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-bce-releve-ses-taux-directeurs-pour-la-troisieme-fois-en-2026_66441",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T09:42:11+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1369cab296b5": {
+   "titre": "Phosphate: un coup de pouce américain de 5 M$ pour la Tunisie",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/phosphate-un-coup-de-pouce-americain-de-5-m-pour-la-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T14:53:05+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "161a4d1c335c": {
+   "titre": "La dette française frôle 120 % du PIB, un nouveau record historique",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/18/nouveau-record-historique-pour-la-dette-francaise-qui-frole-120-du-pib_6822784_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T08:57:23+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "174b529e498c": {
+   "titre": "Thiam déchu, l’Iran et le Sahel, un nouveau franc CFA pour la Cemac… Les 5 infos qu’il ne fallait pas manquer",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1872311/politique/thiam-dechu-liran-et-le-sahel-un-nouveau-franc-cfa-pour-la-cemac-les-5-infos-quil-ne-fallait-pas-manquer/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T08:33:15+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "24447aa769d5": {
+   "titre": "38 A la une Loi de finances 2027 : quelles mesures fiscales pour soutenir la santé et renforcer la... Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-quelles-mesures-fiscales-pour-soutenir-la-sante-et-renforcer-la-securite-pharmaceutique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "29e3ab0b674d": {
+   "titre": "Huile d’olive : Kaïs Saïed appelle à des mesures urgentes pour soutenir les agriculteurs",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/19/huile-dolive-kais-saied-appelle-a-des-mesures-urgentes-pour-soutenir-les-agriculteurs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T09:48:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2ad9f26e86e1": {
+   "titre": "Le Tunindex clôture la semaine boursière sur une note baissière",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-tunindex-cloture-la-semaine-boursiere-sur-une-note-baissiere/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T19:46:53+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2fb45860dbb3": {
+   "titre": "Rôle stratégique de la diplomatie économique dans la promotion des produits agricoles tunisiens",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/role-strategique-de-la-diplomatie-economique-dans-la-promotion-des-produits-agricoles-tunisiens/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T14:09:45+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "30027fa578cc": {
+   "titre": "Huile d’olive et dattes tunisiennes : quels leviers pour conquérir de nouveaux marchés ?",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/18/579584/huile-dolive-et-dattes-tunisiennes-quels-leviers-pour-conquerir-de-nouveaux-marches/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "31cc8d80a069": {
+   "titre": "Moncef MZABI transfère plusieurs participations détenues en Bourse à NUMIDIA FINANCE",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/moncef-mzabi-transfere-plusieurs-participations-detenues-en-bourse-a-numidia-finance_66453",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T15:47:54+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "356fa3eaf332": {
+   "titre": "16 A la une Loi de finances 2027 : quelles réponses aux défis de l’agriculture tunisienne ? Il y a 53 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/loi-de-finances-2027-quelles-reponses-aux-defis-de-lagriculture-tunisienne/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3c7f76bf432d": {
+   "titre": "Filière oléicole: le président Saïed exige des mesures urgentes en faveur des agriculteurs",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20930616-filière-oléicole",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T08:49:48.714362+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3dc60f4fd11e": {
+   "titre": "Phosphate : Les États-Unis accordent 5 millions de dollars à PhosCo pour le projet Gasaat à Kasserine",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/phosphate-les-etats-unis-accordent-5-millions-de-dollars-a-phosco-pour-le-projet-gasaat-a-kasserine_66437",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T09:30:44+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3e4be719c6ec": {
+   "titre": "Aéroport de Monastir : quinze jours de fermeture pour travaux",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/18/aeroport-de-monastir-quinze-jours-de-fermeture-pour-travaux/1434528/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T14:04:44+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3e80ab5976e9": {
+   "titre": "Tunisie : 40 millions de dinars investis dans la modernisation de l’aéroport de Monastir",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/18/579537/tunisie-40-millions-de-dinars-investis-dans-la-modernisation-de-laeroport-de-monastir/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "40a2928c702e": {
+   "titre": "Budget 2027 : l’avis en demi-teinte du Haut Conseil des finances publiques sur la crédibilité de la copie du gouvernement",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/18/budget-2027-l-avis-en-demi-teinte-du-haut-conseil-des-finances-publiques-sur-la-credibilite-de-la-copie-du-gouvernement_6822790_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T10:00:07+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "40ea88f400dc": {
+   "titre": "Le groupe français Radiall va construire une usine de composants aéronautiques au Maroc",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/le-groupe-francais-radiall-va-construire-une-usine-de-composants-aeronautiques-au-maroc_66449",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T13:12:03+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4764137c1bc1": {
+   "titre": "Amen Bank: Halim Ben Yedder cède 122 223 actions à la Société Phénicie pour l’Investissement",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/19/amen-bank-halim-ben-yedder-cede-122-223-actions-a-la-societe-phenicie-pour-linvestissement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T08:49:48.714362+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4a29b10e148e": {
+   "titre": "Aéroport Monastir : fermeture pour rénovation de la piste",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/aeroport-habib-bourguiba-renovation-et-fermeture-de-la-piste-du-1er-au-15-fevrier-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T07:29:37+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4b450d521913": {
+   "titre": "La FCA inflige une amende à Equifax pour défaut de protection des données de crédit des consommateurs",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48918/fca-fines-equifax-for-failing-to-protect-consumer-credit-data",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T16:32:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "FCA fines Equifax for failing to protect consumer credit data"
+  },
+  "562af7522b9e": {
+   "titre": "Bourse de Tunis : 27,4 % des valeurs restent peu échangées",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/bourse-de-tunis-274-des-valeurs-restent-peu-echangees/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "564859f28a9e": {
+   "titre": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis pour conjurer une demande anémique",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T10:30:09+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "5a2b61c4e37c": {
+   "titre": "58 A la une Tunisie: La BAD approuve un don de 500 000 dollars américains pour soutenir la modernisation du... Il y a 3 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-la-bad-approuve-un-don-de-500-000-dollars-americains-pour-soutenir-la-modernisation-du-marche-des-capitaux-tunisien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5ca8ee450eb7": {
+   "titre": "Pablo Hernández de Cos succédera à Christine Lagarde à la tête de la BCE",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/pablo-hernandez-de-cos-succedera-a-christine-lagarde-a-la-tete-de-la-bcec/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5ef737148745": {
+   "titre": "France : L’Assemblée nationale adopte les budgets de l’État et de la Sécurité sociale pour 2027",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20929896-france",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T22:50:15.361742+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "64bf9d317940": {
+   "titre": "Sfax : une conférence de l’OECT sur les nouvelles dispositions de la Loi de finances 2027...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20928295-sfax-une",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "65abb982f67e": {
+   "titre": "14 Actualités France: la dette publique atteint 119,6 % du PIB et dépasse les 3 600 milliards... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/france-la-dette-publique-atteint-1196-du-pib-et-depasse-les-3-600-milliards-deuros-un-record/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "685986eaecdf": {
+   "titre": "Filière oléicole: le président Saïed exige des mesures urgentes en faveur des agriculteurs",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/filiere-oleicole-le-president-saied-exige-des-mesures-urgentes-en-faveur-des-agriculteurs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T07:40:58+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "72117695c819": {
+   "titre": "Halim Ben Yedder transfère ses actions Amen Bank au profit de PHENICIE pour l’investissement",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/halim-ben-yedder-transfere-ses-actions-amen-bank-au-profit-de-phenicie-pour-linvestissement_66457",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T17:57:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "72e583eb0c2e": {
+   "titre": "48 A la une Tunisie : l’État social à l’épreuve de la loi de finances 2027 (Rapport) Il y a 3 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-letat-social-a-lepreuve-de-la-loi-de-finances-2027-rapport/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "74f538bd0235": {
+   "titre": "La BAD accorde 500 000 dollars pour moderniser le marché des capitaux tunisien",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/la-bad-accorde-500-000-dollars-pour-moderniser-le-marche-des-capitaux-tunisien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "76b588e707f6": {
+   "titre": "La BERD investit 12 millions de dollars dans la fintech égyptienne Axis",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-berd-investit-12-millions-de-dollars-dans-la-fintech-egyptienne-axis/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T08:49:48.714362+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7866be1dedbc": {
+   "titre": "Huile d’olive : quand produire devient moins rentable que renoncer",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/18/huile-dolive-quand-produire-devient-moins-rentable-que-renoncer/1434455/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T09:53:05+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7b804c7de3d1": {
+   "titre": "37 Actualités Tunisie : la culture au-delà des discours, que prévoit la loi de finances 2027 ? Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-la-culture-au-dela-des-discours-que-prevoit-la-loi-de-finances-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8610e1430ca9": {
+   "titre": "Exportation d’huile d’olive, de dattes et de produits dérivés Renforcer le positionnement de la Tunisie à l’international",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/19/exportation-dhuile-dolive-de-dattes-et-de-produits-derives-renforcer-le-positionnement-de-la-tunisie-a-linternational/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T09:45:21+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8a38a912e00a": {
+   "titre": "La piste de l’aéroport international Habib-Bourguiba fera peau neuve pour 21 MTD avant d’être fermée en février",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/laeroport-de-monastir-fermera-sa-piste-pendant-15-jours-pour-renovation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8afcb8df6eb9": {
+   "titre": "La BAD approuve un don de 500 000 dollars américains pour soutenir la modernisation du marché des capitaux en Tunisie",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-bad-approuve-un-don-de-500-000-dollars-americains-pour-soutenir-la-modernisation-du-marche-des-capitaux-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8d9912738dd8": {
+   "titre": "En Europe, la crainte d'une inflation persistante malgré la baisse des cours du pétrole",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261218-en-europe-la-crainte-d-une-inflation-persistante-malgr%C3%A9-la-baisse-des-cours-du-p%C3%A9trole",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:22:12+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "97c4440b9f1c": {
+   "titre": "La DFC américaine accorde 5 millions de dollars à PhosCo pour le projet de phosphate de Gasaat en Tunisie",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-dfc-americaine-accorde-5-millions-de-dollars-a-phosco-pour-le-projet-de-phosphate-de-gasaat-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "97d14f057b26": {
+   "titre": "Halim Ben Yedder transfère ses actions Amen Bank au profit de PHENICIE pour l’investissement",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/halim-ben-yedder-transfere-ses-actions-amen-bank-au-profit-de-phenicie-pour-linvestissement_66461",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:04:37+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a22379b848a8": {
+   "titre": "Bourse de Tunis: Le Tunindex clôture la semaine boursière sur une note baissière(-0,3%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20929300-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a3acad4d7eb9": {
+   "titre": "[Étude] La liquidité, chaînon manquant du marché boursier tunisien",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/[etude]-la-liquidite-chainon-manquant-du-marche-boursier-tunisien_66439",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T10:01:32+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a668e7a982b7": {
+   "titre": "Moncef Mzabi transfère plusieurs participations détenues en Bourse à NUMIDIA FINANCE",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/moncef-mzabi-transfere-plusieurs-participations-detenues-en-bourse-a-numidia-finance/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T19:43:50+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "afe920792a98": {
+   "titre": "Pourquoi la crise au conseil d’administration d’Ecobank inquiète les investisseurs",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1872203/economie-entreprises/pourquoi-la-crise-au-conseil-dadministration-decobank-inquiete-les-investisseurs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T16:57:56+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "b16250b2d0fb": {
+   "titre": "Washington met en garde les pays africains contre un renforcement de leurs liens avec l’Iran",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/washington-met-en-garde-les-pays-africains-contre-un-renforcement-de-leurs-liens-avec-liran/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T07:22:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b9166002f737": {
+   "titre": "Bourse de Tunis: Le Tunindex clôture vendredi en territoire négatif (-0,28%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20929259-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ba76f51750d4": {
+   "titre": "42 Actualités Chute des prix de l’huile d’olive : Kaïs Saïed ordonne des mesures urgentes en faveur... Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/chute-des-prix-de-lhuile-dolive-kais-saied-ordonne-des-mesures-urgentes-en-faveur-des-agriculteurs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T08:49:48.714362+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cf11edec5f48": {
+   "titre": "Rôle stratégique de la diplomatie économique dans la promotion des produits agricoles...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20928016-rôle-stratégique-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dcd2591482cc": {
+   "titre": "La société étrangère PhosCo reçoit 5 millions de dollars pour son projet de phosphate en Tunisie",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/18/la-societe-etrangere-phosco-recoit-5-millions-de-dollars-pour-son-projet-de-phosphate-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ddba34b23e05": {
+   "titre": "Express",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/18/express-292/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T19:15:45+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e17641c8972d": {
+   "titre": "TAV Tunisie lance les travaux de rénovation de la piste de l’aéroport international de Monastir",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tav-tunisie-lance-les-travaux-de-renovation-de-la-piste-de-laeroport-international-de-monastir/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eac7e246281b": {
+   "titre": "Tunisie : la CCITF décrypte les nouvelles dispositions de la loi de finances 2027",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/18/579517/tunisie-la-ccitf-decrypte-les-nouvelles-dispositions-de-la-loi-de-finances-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eacdf400112e": {
+   "titre": "97 Actualités Tunisie : un soutien américain de 5 millions de dollars pour le projet de phosphate... Il y a 7 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-un-soutien-americain-de-5-millions-de-dollars-pour-le-projet-de-phosphate-de-gasaat/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:51:07.322956+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f2c22b2e819d": {
+   "titre": "80 Economie Mesurer la vraie liquidité de la Bourse de Tunis : fréquence, flottant, rotation Il y a 5 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/mesurer-la-vraie-liquidite-de-la-bourse-de-tunis-frequence-flottant-rotation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f5c54e03ee57": {
+   "titre": "Bunq obtient le feu vert réglementaire au Canada",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T19:49:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Bunq wins regulatory green light in Canada"
+  },
+  "f5f9a2b803b1": {
+   "titre": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T06:00:08+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "f6bea8b13cfd": {
+   "titre": "Du nouveau pour le phosphate de Gasaat ?",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/du-nouveau-pour-le-phosphate-de-gasaat/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:03:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fafba0be2a13": {
+   "titre": "Fiserv s'attaque à la cybermenace quantique avec une nouvelle division de sécurité",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/112007/fiserv-takes-on-quantum-cyber-threat-with-new-security-practice",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T17:42:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Fiserv takes on quantum cyber threat with new security practice"
+  },
+  "fc6fb84a810a": {
+   "titre": "Bourse de Tunis : Le Tunindex perd 0,26%...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-le-tunindex-perd-026-sur-la-semaine-ruee-sur-le-marche-des-blocs",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T18:57:47.294058+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fdcb56084e69": {
+   "titre": "BAD-Bourse de Tunis : un don de 500 000 dollars pour diversifier le financement des entreprises tunisiennes",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/18/bad-bourse-de-tunis-un-don-de-500-000-dollars-pour-diversifier-le-financement-des-entreprises-tunisiennes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:07:19+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
