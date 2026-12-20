@@ -1,0 +1,931 @@
+{
+ "version": 1,
+ "id": "2026-12-20-matin",
+ "date": "2026-12-20",
+ "edition": "matin",
+ "genere_le": "2026-12-20T15:43:24+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19373.72,
+   "variation_pct": -0.28,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3216,
+   "variation_pct": -1.16,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-16"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 87.8,
+   "variation_pct": 0.1,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Le déficit de la balance commerciale énergétique de la Tunisie a atteint 12,98 milliards de dinars à fin octobre 2026, accentué par une hausse de 9 % de la demande nationale en produits pétroliers et un recul de 7 % des ressources en gaz naturel.",
+   "articles": [
+    "45bf88265ad0",
+    "31953fe6c647",
+    "b21f09c19710",
+    "92d7d2186b26",
+    "32da24acc532",
+    "74fc21a4539d",
+    "f97353406173"
+   ]
+  },
+  {
+   "texte": "Face aux difficultés financières rencontrées par les producteurs d'olives, le pouvoir exécutif réclame des mesures d'urgence pour la filière oléicole, tandis que des discussions sont engagées avec l'UE pour accroître les quotas d'exportation.",
+   "articles": [
+    "6b85d4f17a2d",
+    "b8af0b82aa83",
+    "2a6829958b95",
+    "53fc870fa9f4"
+   ]
+  },
+  {
+   "texte": "En France, les opérateurs Orange, Bouygues Telecom et Free ont conclu le rachat définitif de SFR auprès de Patrick Drahi après avoir scellé un compromis avec les organisations syndicales.",
+   "articles": [
+    "66bd57b25275"
+   ]
+  },
+  {
+   "texte": "Le Fonds monétaire international a validé une nouvelle facilité de crédit de 1,43 milliard de dollars en faveur de la Zambie.",
+   "articles": [
+    "c92ed6bc7eaf"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Hausse de la consommation pétrolière et repli du gaz à fin octobre 2026",
+     "texte": "La demande tunisienne en produits pétroliers a progressé de 9 % sur les dix premiers mois de 2026, portée par les essences (+18 %) et les gasoils (+10 %), tandis que la production d'électricité a crû de 8 %. En parallèle, les ressources nationales en gaz naturel ont baissé de 7 % à 1 505 ktep-pci malgré une légère hausse de 1 % de la production de gaz commercial sec.",
+     "articles": [
+      "45bf88265ad0",
+      "31953fe6c647",
+      "b21f09c19710",
+      "92d7d2186b26",
+      "74fc21a4539d"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Pression hydrique du phosphate et prospection minière",
+     "texte": "L'industrie du phosphate concentre 76 % des prélèvements d'eaux souterraines dans le bassin minier de Gafsa selon l'Observatoire tunisien de l'eau. Dans le même temps, la société australienne PhosCo intensifie ses démarches auprès de la TIA pour développer son projet d'exploration.",
+     "articles": [
+      "6717c1fa63d8",
+      "a83b35ab599e",
+      "94fe702615d9",
+      "412830c70c2b"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Mobilisation pour la filière oléicole et négociations sur les quotas",
+     "texte": "Le chef de l'État a ordonné des mesures rapides pour soutenir les oléiculteurs confrontés à des coûts de récolte trop élevés. Sur le volet extérieur, la Tunisie tente de négocier un relèvement de ses contingents d'exportation d'huile d'olive vers le marché européen, en ciblant notamment l'huile conditionnée.",
+     "articles": [
+      "6b85d4f17a2d",
+      "b8af0b82aa83",
+      "2a6829958b95",
+      "53fc870fa9f4"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Le déficit commercial énergétique frôle les 13 milliards de dinars",
+     "texte": "Le solde négatif de la balance commerciale énergétique s'est creusé à 12,98 milliards de dinars à fin octobre 2026, contre 9,07 milliards un an plus tôt. La croissance de 27 % de la valeur des exportations d'énergie n'a pas suffi à compenser l'alourdissement de la facture globale.",
+     "articles": [
+      "32da24acc532",
+      "f97353406173"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Inquiétudes des équipementiers auto face aux cadences de Stellantis",
+     "texte": "Les baisses de rythme de production constatées dans les usines de Stellantis font peser des risques d'activité sur les sous-traitants et fabricants de composants automobiles implantés en Tunisie.",
+     "articles": [
+      "06454076c4fd"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-18",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19373.72,
+      "variation_pct": -0.28,
+      "variation_annee_pct": 44.04,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14848.86,
+      "variation_pct": -0.26,
+      "variation_annee_pct": 53.56,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "ast",
+      "libelle": "ASTREE",
+      "valeur": 83.5,
+      "variation_pct": 4.24,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 6.24,
+      "variation_pct": 4.17,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 11.4,
+      "variation_pct": 3.64,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "amv",
+      "libelle": "MAGHREBIA VIE",
+      "valeur": 12.36,
+      "variation_pct": -3.44,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "nakl",
+      "libelle": "ENNAKL AUTOMOBILES",
+      "valeur": 17.41,
+      "variation_pct": -3.28,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "smd",
+      "libelle": "SANIMED",
+      "valeur": 0.31,
+      "variation_pct": -3.12,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Reconfiguration d'actionnariat chez Amen Bank",
+     "texte": "Halim Ben Yedder a transféré ses participations au capital d'Amen Bank vers la structure patrimoniale PHENICIE pour l'investissement. L'établissement bancaire a par ailleurs été distingué comme meilleure banque du pays pour la septième année consécutive.",
+     "articles": [
+      "7ee435df3da2",
+      "7d6a443a8db1"
+     ]
+    },
+    {
+     "titre": "Pistes de restructuration pour Tunisair impliquant la SNTRI",
+     "texte": "Un projet de rapprochement ou d'appui opérationnel associant la Société nationale de transport interurbain est envisagé pour contribuer au redressement financier et opérationnel de Tunisair.",
+     "articles": [
+      "53ca867ae865"
+     ]
+    },
+    {
+     "titre": "Semaine boursière dominée par les opérations de blocs",
+     "texte": "Les volumes d'échanges sur la cote de Tunis ont été essentiellement alimentés par des transactions de blocs d'actions, reléguant au second plan les flux du marché central.",
+     "articles": [
+      "04b30ad9aaba"
+     ]
+    },
+    {
+     "titre": "Nouvelles facilités de souscription à la CTAMA",
+     "texte": "La mutuelle agricole CTAMA ajuste ses offres en introduisant des baisses tarifaires pour les grandes exploitations et des mécanismes de règlement différé après les récoltes pour les petits producteurs.",
+     "articles": [
+      "ba6ec279b29d"
+     ]
+    },
+    {
+     "titre": "Distinction managériale tunisienne aux Émirats",
+     "texte": "Le directeur général tunisien Lotfi Mosbahi a figuré parmi les lauréats récompensés à Dubaï au titre des meilleurs dirigeants d'entreprise de l'année 2026.",
+     "articles": [
+      "2e402d29c6be"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 87.8,
+      "unite": "USD le baril",
+      "variation_pct": 0.1,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.571,
+      "unite": "USD par MMBtu",
+      "variation_pct": -1.0,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3677.9,
+      "unite": "USD l'once",
+      "variation_pct": -1.52,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 550.5,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.36,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7301.33,
+      "unite": "points",
+      "variation_pct": 1.46,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6120.59,
+      "unite": "points",
+      "variation_pct": 1.15,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8154.31,
+      "unite": "points",
+      "variation_pct": 0.99,
+      "au": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0669,
+      "unite": "",
+      "variation_pct": -0.58,
+      "au": "2026-12-19",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3216,
+      "unite": "dinars",
+      "variation_pct": -1.16,
+      "au": "2026-12-16",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1352,
+      "unite": "dinars",
+      "variation_pct": 0.99,
+      "au": "2026-12-16",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Resserrement budgétaire et impact commercial en France",
+     "texte": "Le Parlement français a validé le budget 2027, qui taille dans les effectifs du travail et fiscalise davantage les indemnités de rupture. En marge de ces débats, les commerces ont accusé une baisse d'activité de 40 % lors du dernier samedi précédant Noël en raison des mobilisations sociales.",
+     "articles": [
+      "6a49c06ed908",
+      "ee93ddf831f5",
+      "53e2603da5c7"
+     ]
+    },
+    {
+     "titre": "Tensions persistantes sur le transit pétrolier à Ormuz",
+     "texte": "En dépit d'une relative détente sur les cours mondiaux du brut, la sécurité maritime reste précaire avec l'annonce par l'Iran de quatre pétroliers touchés en une journée dans le détroit d'Ormuz.",
+     "articles": [
+      "e5b86b6fee80",
+      "a92e6f4d75db"
+     ]
+    },
+    {
+     "titre": "Bouygues, Orange et Free finalisent la reprise de SFR",
+     "texte": "Le consortium réunissant les trois opérateurs télécoms a conclu le contrat définitif de rachat de SFR auprès du groupe Altice. L'accord fait suite à une entente sur les garanties sociales accordées aux représentants du personnel.",
+     "articles": [
+      "66bd57b25275"
+     ]
+    },
+    {
+     "titre": "Débats d'économistes sur le risque de la dette française",
+     "texte": "Plusieurs économistes réfutent l'assimilation des finances publiques françaises au précédent de la crise grecque de 2010. Ils mettent en garde contre l'instrumentalisation politique du déficit, qui renforce les prétentions de rendement des investisseurs sur la dette souveraine.",
+     "articles": [
+      "bdabee0bfaed",
+      "c172e5be28c3"
+     ]
+    },
+    {
+     "titre": "Bilan mitigé pour la souveraineté pharmaceutique en France",
+     "texte": "Les plans publics post-Covid peinent à concrétiser les engagements de réindustrialisation et de relocalisation de la production des médicaments critiques en France.",
+     "articles": [
+      "c422dad85b5b"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Appui financier du FMI à la Zambie",
+     "texte": "Le conseil d'administration du FMI a validé une enveloppe de financement de 1,43 milliard de dollars pour consolider le programme de réformes macroéconomiques zambien.",
+     "articles": [
+      "c92ed6bc7eaf"
+     ]
+    },
+    {
+     "titre": "Évolutions réglementaires télécoms en Côte d'Ivoire, Sénégal et Ghana",
+     "texte": "La Côte d'Ivoire et le Sénégal ont officialisé la suppression des frais d'itinérance mobile entre leurs réseaux. Au même moment, les autorités ghanéennes préparent un durcissement du cadre applicable aux exploitants de tours de télécommunications.",
+     "articles": [
+      "bbe1bea679bf",
+      "549c0ec8e36a"
+     ]
+    },
+    {
+     "titre": "L'axe logistique de Nacala ciblé par Washington",
+     "texte": "Les États-Unis élargissent leur stratégie d'infrastructures en Afrique en s'intéressant au corridor de Nacala, dans le prolongement des investissements engagés sur le corridor de Lobito.",
+     "articles": [
+      "5f56abf57c52"
+     ]
+    },
+    {
+     "titre": "Partenariat d'affaires renforcé entre la Tunisie et le Bénin",
+     "texte": "Un nouvel accord institutionnel a été conclu pour encourager les rapprochements commerciaux et les investissements conjoints entre entreprises tunisiennes et béninoises.",
+     "articles": [
+      "0547eb692935"
+     ]
+    },
+    {
+     "titre": "Analyse des déséquilibres économiques entre l'Europe et le Maghreb",
+     "texte": "Une étude met en lumière le coût économique résultant des dissymétries commerciales et financières structurelles qui caractérisent les échanges entre l'Union européenne et les pays maghrébins.",
+     "articles": [
+      "079cff11f127"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Tours de table dans la fintech au Moyen-Orient",
+     "texte": "La jeune pousse saoudienne Moneymoon a finalisé une série A de 6 millions de dollars pour développer sa plateforme de crédit direct, tandis que le spécialiste émirati de l'encaissement qlub a obtenu un financement en dette auprès de Beltone Venture Capital.",
+     "articles": [
+      "64fbfa6297d8",
+      "cf0d9d3b49d5"
+     ]
+    },
+    {
+     "titre": "Rôle central de la Tunisie dans l'Organisation arabe des TIC",
+     "texte": "Le directeur de l'Organisation arabe des TIC a rappelé l'importance de Tunis comme centre névralgique de la coopération régionale et a plaidé pour un engagement tunisien renforcé auprès de l'institution.",
+     "articles": [
+      "7ac80fe27961",
+      "43bb0760aff2"
+     ]
+    },
+    {
+     "titre": "Développement d'outils et ateliers autour de l'IA arabophone",
+     "texte": "Resquad AI a mis sur le marché un outil de développement logiciel adapté à la langue arabe, pendant que des initiatives associatives et des forums régionaux se tenaient en Tunisie pour former à l'usage responsable de l'intelligence artificielle.",
+     "articles": [
+      "fe8160a1e1d0",
+      "72cc5f9ac98d",
+      "031e3a9d132d"
+     ]
+    },
+    {
+     "titre": "Intégration du numérique dans le tourisme tunisien",
+     "texte": "Douze très petites et moyennes entreprises tunisiennes du secteur écotouristique ont participé au Forum national du tourisme numérique pour adapter leurs canaux de commercialisation aux attentes des touristes connectés.",
+     "articles": [
+      "1be1507b1f14",
+      "965725638e2d"
+     ]
+    },
+    {
+     "titre": "Valorisation de déchets marins par la startup Plaskito",
+     "texte": "La jeune pousse Plaskito recycle les résidus plastiques collectés en mer afin de les réutiliser dans la production d'équipements pour l'aménagement urbain durable.",
+     "articles": [
+      "1f53ab14bf4b"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "031e3a9d132d": {
+   "titre": "Resquad AI lance une plateforme de développement « vibe coding » axée en priorité sur l'arabe",
+   "source": "Wamda",
+   "url": "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform",
+   "url_traduite": "https://www-wamda-com.translate.goog/2026/12/resquad-ai-launches-arabic-vibe-coding-platform?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-20T02:37:39+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Resquad AI launches Arabic-first vibe coding platform"
+  },
+  "04b30ad9aaba": {
+   "titre": "110 Economie Semaine boursière : quand les blocs ont fait plus de bruit que le marché Il y a 10 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/semaine-boursiere-quand-les-blocs-ont-fait-plus-de-bruit-que-le-marche/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T20:16:14.620914+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0547eb692935": {
+   "titre": "Tunisie-Bénin: un nouvel accord pour rapprocher les entreprises des deux pays",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/19/tunisie-benin-un-nouvel-accord-pour-rapprocher-les-entreprises-des-deux-pays/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T20:16:14.620914+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "06454076c4fd": {
+   "titre": "11 Autos Stellantis ralentit ses usines : quels risques pour les équipementiers tunisiens ? Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/stellantis-arrets-usines-equipementiers-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T20:16:14.620914+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "079cff11f127": {
+   "titre": "Europe-Maghreb : le prix de l’asymétrie",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1869570/politique/europe-maghreb-le-prix-de-lasymetrie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T17:18:30+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "1be1507b1f14": {
+   "titre": "Face aux 42% de voyageurs connectés à l’IA, la Tunisie enclenche sa mue numérique",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/19/face-aux-42-de-voyageurs-connectes-a-lia-la-tunisie-enclenche-sa-mue-numerique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T20:16:14.620914+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1f53ab14bf4b": {
+   "titre": "Plaskito : quand les déchets marins deviennent les matériaux de la ville durable",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/20/575971/plaskito-quand-les-dechets-marins-deviennent-les-materiaux-de-la-ville-durable/",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T14:32:57.241603+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2a6829958b95": {
+   "titre": "L’Huile d’olive tunisienne renforce sa présence international",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-tunisie-oeuvre-a-diversifier-ses-marches-et-renforcer-sa-presence-a-linternational/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T10:49:47+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2e402d29c6be": {
+   "titre": "Le Tunisien Lotfi Mosbahi distingué parmi les meilleurs directeurs généraux de l’année 2026 à Dubaï",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/19/le-tunisien-lotfi-mosbahi-distingue-parmi-les-meilleurs-directeurs-generaux-de-lannee-2026-a-dubai/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T20:16:14.620914+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "31953fe6c647": {
+   "titre": "Produits pétroliers: Hausse de la demande nationale de 9%, à fin octobre 2026",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20933256-produits",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T14:32:57.241603+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "32da24acc532": {
+   "titre": "Énergie : le déficit commercial tunisien dépasse 12,9 milliards de dinars à fin octobre 2026",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/20/energie-le-deficit-commercial-tunisien-depasse-129-milliards-de-dinars-a-fin-octobre-2026/1434706/",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T11:21:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "412830c70c2b": {
+   "titre": "Phosphate : l’australienne PhosCo accélère son projet d’exploration en Tunisie",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/19/phosphate-laustralienne-phosco-accelere-son-projet-dexploration-en-tunisie/1434668/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T13:45:27+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "43bb0760aff2": {
+   "titre": "Tunisie, plateforme régionale arabe de coopération TIC",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-tunisie-appelee-a-devenir-une-plateforme-regionale-de-cooperation-technologique-arabe/",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T10:19:29+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "45bf88265ad0": {
+   "titre": "Énergie : Les ressources en gaz naturel reculent de 7% à fin octobre 2026, malgré une...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20933225-énergie-les",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T14:32:57.241603+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "53ca867ae865": {
+   "titre": "La SNTRI pour sauver Tunisair",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/19/la-sntri-pour-sauver-tunisair/1434608/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T16:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "53e2603da5c7": {
+   "titre": "Budget 2027 : des économies sur les politiques de l’emploi et une taxation plus forte des indemnités",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T12:30:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "53fc870fa9f4": {
+   "titre": "Huile d’olive : Kaïs Saïed découvre l’urgence d’une filière à la dérive et somme le gouvernement d’agir",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/19/huile-dolive-kais-saied-decouvre-lurgence-dune-filiere-a-la-derive-et-somme-le-gouvernement-dagir/1434635/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T10:45:22+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "549c0ec8e36a": {
+   "titre": "Le Sénégal et la Côte d’Ivoire signent le lancement officiel du Free roaming entre les deux pays",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/le-senegal-et-la-cote-divoire-signent-le-lancement-officiel-du-free-roaming-entre-les-deux-pays_66445",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T11:24:37+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5f56abf57c52": {
+   "titre": "États-Unis–Afrique : après Lobito, le corridor de Nacala au cœur des ambitions américaines",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1871688/economie-entreprises/etats-unis-afrique-apres-lobito-le-corridor-de-nacala-au-coeur-des-ambitions-americaines/",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T10:14:59+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "64fbfa6297d8": {
+   "titre": "Beltone Venture Capital soutient qlub avec un financement en dette de capital-risque",
+   "source": "Wamda",
+   "url": "https://www.wamda.com/2026/12/beltone-venture-capital-backs-qlub-venture-debt-financing",
+   "url_traduite": "https://www-wamda-com.translate.goog/2026/12/beltone-venture-capital-backs-qlub-venture-debt-financing?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-20T14:36:25+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Beltone Venture Capital backs qlub with venture debt financing"
+  },
+  "66bd57b25275": {
+   "titre": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T09:54:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "6717c1fa63d8": {
+   "titre": "La production de phosphate exerce une forte pression sur les ressources en eau",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-production-de-phosphate-exerce-une-forte-pression-sur-les-ressources-en-eau/",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T15:03:09+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6a49c06ed908": {
+   "titre": "Manifestations du 19 décembre : pour le dernier samedi avant Noël, les commerçants ont perdu 40 % de chiffre d’affaires par rapport à 2025, selon CCI France",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/manifestations-du-19-decembre-pour-le-dernier-samedi-avant-noel-les-commercants-ont-perdu-40-de-chiffre-d-affaires-par-rapport-a-2025-selon-cci-france_6823745_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T14:10:07+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "6b85d4f17a2d": {
+   "titre": "Filière oléicole : Kais Saïed exige des mesures urgentes en faveur des agriculteurs",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/19/579617/filiere-oleicole-kais-saied-exige-des-mesures-urgentes-en-faveur-des-agriculteurs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T20:16:14.620914+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "72cc5f9ac98d": {
+   "titre": "L’association ACCIA organise un atelier pratique sur l’utilisation de l’intelligence...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20933496-l-association-accia",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T14:32:57.241603+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "74fc21a4539d": {
+   "titre": "Tunisie : +8% en production d’électricité à fin octobre 26",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-production-nationale-delectricite-en-hausse-de-8-a-fin-octobre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T10:20:09+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7ac80fe27961": {
+   "titre": "Coopération numérique arabe: Ben Amor appelle à renforcer le soutien de la Tunisie à...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Politique/20933202-coopération",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T14:32:57.241603+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7d6a443a8db1": {
+   "titre": "Halim Ben Yedder transfère ses actions Amen Bank à PHENICIE pour l’investissement",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/halim-ben-yedder-transfere-ses-actions-amen-bank-a-phenicie-pour-linvestissement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T13:11:29+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7ee435df3da2": {
+   "titre": "AMEN BANK élue meilleure banque en Tunisie pour la 7ᵉ année consécutive",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/20/579675/amen-bank-elue-meilleure-banque-en-tunisie-pour-la-7%e1%b5%89-annee-consecutive/",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T14:32:57.241603+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "92d7d2186b26": {
+   "titre": "Carburants : la consommation d’essence bondit de 18 % en Tunisie",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/20/carburants-la-consommation-dessence-bondit-de-18-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T11:47:04+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "94fe702615d9": {
+   "titre": "Bassin minier : le phosphate accapare 76 % des eaux souterraines",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/20/bassin-minier-le-phosphate-accapare-76-des-eaux-souterraines/",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T12:03:11+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "965725638e2d": {
+   "titre": "12 PE-PME tunisiennes au Forum du tourisme numérique",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tourisme-rural-12-entreprises-tunisiennes-au-forum-national-du-tourisme-numerique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T10:46:28+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a83b35ab599e": {
+   "titre": "Bassin minier de Gafsa : La production de phosphate exerce une forte pression sur les...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Environnement_FR/20933224-bassin-minier-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T14:32:57.241603+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a92e6f4d75db": {
+   "titre": "Conjoncture internationale : Apaisement relatif dans l’incertitude",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/19/conjoncture-internationale-apaisement-relatif-dans-lincertitude/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T19:45:49+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b21f09c19710": {
+   "titre": "Malgré une légère hausse de la production nationale: Les ressources en gaz naturel reculent de 7%",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/20/malgre-une-legere-hausse-de-la-production-nationale-les-ressources-en-gaz-naturel-reculent-de-7/",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T12:22:21+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b8af0b82aa83": {
+   "titre": "L’huile d’olive tunisienne exportée vers plus de 85 marchés internationaux",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/19/lhuile-dolive-tunisienne-exportee-vers-plus-de-85-marches-internationaux/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T20:16:14.620914+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ba6ec279b29d": {
+   "titre": "Assurance agricole – CTAMA : Des formules de paiement plus souples",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/19/assurance-agricole-ctama-des-formules-de-paiement-plus-souples/",
+   "url_traduite": null,
+   "publie_le": "2026-12-19T19:30:48+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bbe1bea679bf": {
+   "titre": "Ghana: Vers un durcissement des exigences réglementaires applicables aux opérateurs de pylônes de télécommunications",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20933784-ghana-vers-un",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T14:32:57.241603+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bdabee0bfaed": {
+   "titre": "« La crise grecque de 2010 n’a strictement rien à voir avec la situation économique de la France »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/20/la-crise-grecque-de-2010-n-a-strictement-rien-a-voir-avec-la-situation-economique-de-la-france_6823724_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T10:00:09+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "c172e5be28c3": {
+   "titre": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T09:00:07+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "c422dad85b5b": {
+   "titre": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T06:00:14+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "c92ed6bc7eaf": {
+   "titre": "Le FMI approuve une nouvelle facilité de crédit de 1,43 milliard de dollars pour la Zambie",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/imf-approves-new-143-billion-credit-facility-zambia-2026-12-15/",
+   "url_traduite": null,
+   "publie_le": "2026-12-15T01:01:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "IMF approves new $1.43 billion credit facility for Zambia"
+  },
+  "cf0d9d3b49d5": {
+   "titre": "La fintech saoudienne Moneymoon lève 6 millions de dollars pour développer le prêt entre particuliers",
+   "source": "Wamda",
+   "url": "https://www.wamda.com/2026/12/saudi-arabia-moneymoon-raises-6-million-scale-p2p-lending",
+   "url_traduite": "https://www-wamda-com.translate.goog/2026/12/saudi-arabia-moneymoon-raises-6-million-scale-p2p-lending?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-20T02:18:30+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Saudi Arabia’s Moneymoon raises $6 million to scale P2P lending"
+  },
+  "e5b86b6fee80": {
+   "titre": "69 International Détroit d’Ormuz : l’Iran signale quatre pétroliers touchés en une journée Il y a 6 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/detroit-ormuz-iran-quatre-petroliers-19-decembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T14:32:57.241603+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ee93ddf831f5": {
+   "titre": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T06:00:21+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "f97353406173": {
+   "titre": "+27 % en exportations énergétiques à fin octobre 2026",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/hausse-des-exportations-energetiques-de-27-a-fin-octobre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T10:16:01+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fe8160a1e1d0": {
+   "titre": "Gabès accueille le forum régional de prévention et de protection sous le slogan « Pour une intelligence artificielle qui protège l'enfance et valorise le patrimoine culturel »",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20933740-قابس-تحتضن-المنتدى",
+   "url_traduite": "https://www-tap-info-tn.translate.goog/fr/Portail-Société/20933740-قابس-تحتضن-المنتدى?_x_tr_sl=ar&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-20T14:32:57.241603+00:00",
+   "langue": "ar",
+   "payant": false,
+   "titre_origine": "قابس تحتضن المنتدى الإقليمي في الوقاية حماية تحت شعار من أجل ذكاء اصطناعي يحمي الطفولة وينشّط الموروث الثقافي"
+  }
+ }
+}
