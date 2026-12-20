@@ -684,3 +684,7 @@
 {"t": "2026-12-19T21:29:51.860165+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "gtx : HTTP 429", "ctx": {}}
 {"t": "2026-12-19T21:29:53.163845+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "gtx : HTTP 429", "ctx": {}}
 {"t": "2026-12-19T23:51:03.451948+01:00", "niveau": "info", "code": "sante_controle", "message": "10 anomalie(s)", "ctx": {"editions": "10", "alertes": "12"}}
+{"t": "2026-12-20T14:41:54.342655+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-20T14:42:32.242878+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-20T14:43:08.654973+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-20T14:43:11.897267+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 0, \"gdelt\": 3, \"flux\": 0}", "ctx": {}}
