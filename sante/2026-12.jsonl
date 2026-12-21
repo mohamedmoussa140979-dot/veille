@@ -708,3 +708,6 @@
 {"t": "2026-12-20T21:42:45.156845+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-20T21:42:48.303861+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 0, \"gdelt\": 2, \"flux\": 0}", "ctx": {}}
 {"t": "2026-12-21T00:10:57.311754+01:00", "niveau": "info", "code": "sante_controle", "message": "18 anomalie(s)", "ctx": {"editions": "8", "alertes": "9"}}
+{"t": "2026-12-21T16:30:14.971632+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-21T16:31:17.757452+01:00", "niveau": "avertissement", "code": "gnews_resolution_echec", "message": "page d'article inexploitable (HTTP 429)", "ctx": {"lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWFsc05XNklyZzZULVRQdHNLS1J"}}
+{"t": "2026-12-21T16:34:37.957251+01:00", "niveau": "info", "code": "collecte_terminee", "message": "234 nouveau(x), 1 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2107", "rejetes": "43", "resolutions": "67", "resolutions_echec": "1"}}
