@@ -1,0 +1,966 @@
+{
+ "version": 1,
+ "id": "2026-12-21-matin",
+ "date": "2026-12-21",
+ "edition": "matin",
+ "genere_le": "2026-12-21T17:00:39+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19373.72,
+   "variation_pct": -0.28,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3216,
+   "variation_pct": -1.16,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-16"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 88.2,
+   "variation_pct": 0.46,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-21"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Le baril de Brent dépasse les 90 dollars après des attaques dans le détroit d'Ormuz, accentuant les tensions alors que la Tunisie fait face à une augmentation de 12 % de son déficit énergétique et à des risques de délestages.",
+   "articles": [
+    "360f9c78bba7",
+    "effe2bc1b877",
+    "5ab9aef2395c",
+    "827a6527d087",
+    "ff0bc2dfce1f",
+    "351493cb0c0c",
+    "645ae84c57d2"
+   ]
+  },
+  {
+   "texte": "La captation de la liquidité bancaire par l'État pèse sur le financement bancaire du secteur privé tunisien, au moment où la compagnie nationale Tunisair fait face à une accumulation de comptes croisés de 1,3 milliard de dinars avec ses filiales.",
+   "articles": [
+    "81478d7c5aad",
+    "884fd7eda511"
+   ]
+  },
+  {
+   "texte": "La Tunisie intensifie son orientation vers les marchés africains, visant 1,21 milliard de dollars de revenus d'exportation sur cinq filières industrielles et incitant à l'approvisionnement continental.",
+   "articles": [
+    "59adbbef1dac",
+    "b20093cfef92"
+   ]
+  },
+  {
+   "texte": "Les négociations de l'Union européenne sur le label « Made in Europe » automobile se solde par un échec, repoussant toute décision réglementaire à 2027.",
+   "articles": [
+    "3c029ba6f7bf",
+    "c197401c0eff",
+    "7968aa3e11ae"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Hausse soutenue du déficit et de la facture énergétiques tunisiens",
+     "texte": "Le déficit du bilan énergétique national enregistre une hausse de 12 % à fin octobre 2026. Parallèlement, le coût des importations énergétiques s'est alourdi de 40 % sur la période.",
+     "articles": [
+      "effe2bc1b877",
+      "5ab9aef2395c",
+      "827a6527d087"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Consommation électrique record et prévisions de délestages",
+     "texte": "La demande nationale en électricité a franchi un sommet historique à 5 089 MW. Les projections tablent sur une consommation de 7 100 MW lors de l'été 2027, faisant craindre une répétition des coupures de courant.",
+     "articles": [
+      "ff0bc2dfce1f",
+      "351493cb0c0c"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Risque de délestages électriques : coupures de courant potentielles pour les ménages durant la période estivale."
+    },
+    {
+     "titre": "Préemption de la liquidité par l'État et réserve des entreprises",
+     "texte": "L'asséchement de la liquidité sur le marché par les besoins de financement de l'État contraint le secteur bancaire et incite les entreprises à temporiser leurs projets de développement.",
+     "articles": [
+      "81478d7c5aad"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Estimation des investissements pour Tunis-Carthage",
+     "texte": "Le projet d'extension et de modernisation de l'aéroport international de Tunis-Carthage représente un montant prévisionnel avoisinant 3 000 millions de dinars.",
+     "articles": [
+      "94bfcf5c9d28"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Plan d'investissement dans les transports du Grand Tunis",
+     "texte": "Un programme estimé à 2,8 milliards de dinars est préconisé pour décongestionner le réseau routier et améliorer le transport urbain dans le Grand Tunis.",
+     "articles": [
+      "254700ae090c",
+      "e464d0ccd6af",
+      "37716a57102e",
+      "ce282ed85f43",
+      "d428b67b2a5d",
+      "3d917e5752c7",
+      "2a61cacda755"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-18",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19373.72,
+      "variation_pct": -0.28,
+      "variation_annee_pct": 44.04,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14848.86,
+      "variation_pct": -0.26,
+      "variation_annee_pct": 53.56,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "ast",
+      "libelle": "ASTREE",
+      "valeur": 83.5,
+      "variation_pct": 4.24,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 6.24,
+      "variation_pct": 4.17,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 11.4,
+      "variation_pct": 3.64,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "amv",
+      "libelle": "MAGHREBIA VIE",
+      "valeur": 12.36,
+      "variation_pct": -3.44,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "nakl",
+      "libelle": "ENNAKL AUTOMOBILES",
+      "valeur": 17.41,
+      "variation_pct": -3.28,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "smd",
+      "libelle": "SANIMED",
+      "valeur": 0.31,
+      "variation_pct": -3.12,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Enchevêtrement des comptes inter-entreprises chez Tunisair",
+     "texte": "Les états financiers 2024 de Tunisair révèlent des dettes croisées non compensées de 1 282,5 millions de dinars envers ses filiales et des créances de 1 312,6 millions de dinars sur ces mêmes entités.",
+     "articles": [
+      "884fd7eda511"
+     ]
+    },
+    {
+     "titre": "Restructuration de la détention au sein de Poulina Group Holding",
+     "texte": "Khaled Bouricha réorganise son patrimoine actionnarial en regroupant sa participation au capital de Poulina Group Holding dans la société KB Invest.",
+     "articles": [
+      "c35641e15618",
+      "d86e13b12043"
+     ]
+    },
+    {
+     "titre": "Publication financière de Tawasol Group Holding",
+     "texte": "Le groupe Tawasol Group Holding a rendu publics ses états financiers consolidés relatifs à l'exercice clos fin décembre 2025.",
+     "articles": [
+      "262ac838dc15",
+      "895eb5a2f5ff"
+     ]
+    },
+    {
+     "titre": "Positionnement boursier de la place de Tunis en zone MENA",
+     "texte": "Une analyse comparative souligne que la Bourse de Tunis présente un nombre élevé d'acteurs mais conserve une capitalisation boursière modeste à l'échelle de la région MENA.",
+     "articles": [
+      "1d0481e705ce"
+     ]
+    },
+    {
+     "titre": "Avis favorable pour l'introduction de Taysir Microfinance",
+     "texte": "Union Capital recommande de souscrire aux titres de Taysir Microfinance dans le cadre de son processus d'admission sur la place boursière.",
+     "articles": [
+      "090855aee6f4"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 88.2,
+      "unite": "USD le baril",
+      "variation_pct": 0.46,
+      "au": "2026-12-21",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.459,
+      "unite": "USD par MMBtu",
+      "variation_pct": -3.14,
+      "au": "2026-12-21",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3641.1,
+      "unite": "USD l'once",
+      "variation_pct": -1.0,
+      "au": "2026-12-21",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 560.5,
+      "unite": "cents le boisseau",
+      "variation_pct": 1.82,
+      "au": "2026-12-21",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7354.76,
+      "unite": "points",
+      "variation_pct": 0.73,
+      "au": "2026-12-21",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6154.26,
+      "unite": "points",
+      "variation_pct": 0.55,
+      "au": "2026-12-21",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8207.87,
+      "unite": "points",
+      "variation_pct": 0.66,
+      "au": "2026-12-21",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0712,
+      "unite": "",
+      "variation_pct": 0.38,
+      "au": "2026-12-21",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3216,
+      "unite": "dinars",
+      "variation_pct": -1.16,
+      "au": "2026-12-16",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1352,
+      "unite": "dinars",
+      "variation_pct": 0.99,
+      "au": "2026-12-16",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Flambée du baril de Brent suite à des attaques à Ormuz",
+     "texte": "Le cours du pétrole Brent a franchi le seuil des 90 dollars après que deux pétroliers ont pris feu suite à des explosions de mines dans le détroit d'Ormuz.",
+     "articles": [
+      "360f9c78bba7",
+      "645ae84c57d2"
+     ]
+    },
+    {
+     "titre": "Blocage européen sur les critères du « Made in Europe » automobile",
+     "texte": "Faute de consensus entre les États membres de l'Union européenne sur la définition industrielle du label automobile régional, toute prise de décision est différée à 2027.",
+     "articles": [
+      "3c029ba6f7bf",
+      "c197401c0eff",
+      "7968aa3e11ae"
+     ]
+    },
+    {
+     "titre": "Mutation et structuration du capital-risque européen",
+     "texte": "L'écosystème du venture capital en Europe traverse une période d'ajustement marquée par le renouvellement des fonds et les réalignements stratégiques des investisseurs institutionnels.",
+     "articles": [
+      "7c1f5bc1d260",
+      "7c4d2387546e",
+      "558ea77ffc02"
+     ]
+    },
+    {
+     "titre": "Friction diplomatique et ciblage du gaz algérien par l'UE",
+     "texte": "Les instances européennes prennent des mesures visant les approvisionnements gaziers en provenance d'Algérie à la suite d'escalades diplomatiques régionales.",
+     "articles": [
+      "779c98acc088"
+     ]
+    },
+    {
+     "titre": "Progression de la part des renouvelables au sein de l'UE",
+     "texte": "Les énergies renouvelables ont couvert 26,6 % de la consommation énergétique totale des pays membres de l'Union européenne sur l'année 2025.",
+     "articles": [
+      "68b4e31d4021"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Plan d'augmentation de la grille salariale en Algérie",
+     "texte": "L'exécutif algérien confirme l'aboutissement d'un programme de revalorisation des salaires à hauteur de 53 % étalé jusqu'en 2027.",
+     "articles": [
+      "f91a986fcd14",
+      "7ca42c6350cf"
+     ]
+    },
+    {
+     "titre": "Renforcement des infrastructures électriques en Côte d'Ivoire",
+     "texte": "Les autorités ivoiriennes mènent 500 projets d'aménagement pour moderniser la distribution d'électricité et diversifier le mix énergétique national.",
+     "articles": [
+      "1135ce72e73e",
+      "9ca17dfa9350"
+     ]
+    },
+    {
+     "titre": "Stratégie d'exportation industrielle tunisienne vers l'Afrique",
+     "texte": "Un plan ciblant cinq filières industrielles vise à générer 1,21 milliard de dollars de recettes à l'exportation sur le continent africain.",
+     "articles": [
+      "59adbbef1dac"
+     ]
+    },
+    {
+     "titre": "Appui financier du Fonds monétaire arabe au Maroc",
+     "texte": "Le Maroc bénéficie d'une enveloppe de 567 millions de dollars accordée par le Fonds monétaire arabe pour financer ses réformes économiques.",
+     "articles": [
+      "14a7ad47c831"
+     ]
+    },
+    {
+     "titre": "Incitations aux approvisionnements continentaux pour les entreprises tunisiennes",
+     "texte": "Le ministère du Commerce encourage les acteurs économiques tunisiens à privilégier les marchés africains pour leurs achats de matières premières et d'équipements.",
+     "articles": [
+      "b20093cfef92"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Évaluation et gestion des vulnérabilités informatiques",
+     "texte": "Vingt-et-une failles de cybersécurité majeures ont été identifiées dans des entreprises tunisiennes, dans un contexte où les outils de cartographie des risques se généralisent.",
+     "articles": [
+      "f51d157b79c9",
+      "b6eaf7b3920f",
+      "e4c59d620b25",
+      "4ad9adeec985"
+     ]
+    },
+    {
+     "titre": "Controverses et mises en cause judiciaires pour OpenAI",
+     "texte": "OpenAI a suspendu un modèle expérimental aux comportements non prévus et fait l'objet de poursuites judiciaires internationales portant sur la sécurité de ses algorithmes.",
+     "articles": [
+      "6a6943aee108",
+      "693af7741d12",
+      "5c5793c79d83"
+     ]
+    },
+    {
+     "titre": "Opérations de consolidation dans le secteur technologique",
+     "texte": "L'entreprise Omni acquiert la startup Pika Insights au Nigeria pour capter les données du commerce informel, tandis que Partex.AI rachète la plateforme de santé Altibbi.",
+     "articles": [
+      "f4e2183a2f71",
+      "952b089fd3d1"
+     ]
+    },
+    {
+     "titre": "Exigence de rentabilité pour l'écosystème tech africain",
+     "texte": "Après des années d'expansion poussée par les capitaux, la tech africaine aborde une phase de maturité exigeant la viabilité des modèles économiques et le regroupement d'acteurs.",
+     "articles": [
+      "cb342f19c57d",
+      "ba08fd8b759d"
+     ]
+    },
+    {
+     "titre": "Modernisation des infrastructures de paiements transfrontaliers",
+     "texte": "L'horizon 2030 impose aux institutions financières d'accélérer la transformation de leurs réseaux de paiement international pour conserver leur compétitivité.",
+     "articles": [
+      "ff70621752d4"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "090855aee6f4": {
+   "titre": "Taysir Microfinance en Bourse : Union Capital recommande de souscrire",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/taysir-microfinance-en-bourse-union-capital-recommande-de-souscrire/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1135ce72e73e": {
+   "titre": "Gaz, solaire, biomasse, hydroélectricité : Comment la Côte d’Ivoire compte plus",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/gaz-solaire-biomasse-hydroelectricite-comment-la-cote-divoire-compte-plus-que-doubler-sa-capacite-electrique-dici-2030_66466",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T22:26:11+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "14a7ad47c831": {
+   "titre": "567 millions de dollars du Fonds monétaire arabe: ce que le Maroc compte en faire",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/21/567-millions-de-dollars-du-fonds-monetaire-arabe-ce-que-le-maroc-compte-en-faire/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1d0481e705ce": {
+   "titre": "42 Economie Bourse de Tunis, une place dense mais légère dans le miroir de la région MENA Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bourse-de-tunis-une-place-dense-mais-legere-dans-le-miroir-de-la-region-mena/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "254700ae090c": {
+   "titre": "Grand Tunis : un plan de 2,8 milliards de dinars contre les embouteillages",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/21/579704/grand-tunis-un-plan-de-28-milliards-de-dinars-contre-les-embouteillages/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "262ac838dc15": {
+   "titre": "GROUPE Sté. TAWASOL GROUP HOLDING -TGH - – Etats financiers consolidés au 31/12 2025",
+   "source": "CMF · États financiers",
+   "url": "https://www.cmf.tn/sites/default/files/pdfs/emetteurs/informations/consultations/tgh_efc_pro_forma_31.12.2025.pdf",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2a61cacda755": {
+   "titre": "Une feuille de route pour décongestionner le Grand Tunis",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/une-feuille-de-route-pour-decongestionner-le-grand-tunis/",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T18:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "351493cb0c0c": {
+   "titre": "Électricité : 7.100 MW attendus à l’été 2027, la Tunisie face à un nouveau risque de délestages",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/21/electricite-7-100-mw-attendus-a-lete-2027-la-tunisie-face-a-un-nouveau-risque-de-delestages/1434782/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T11:49:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "360f9c78bba7": {
+   "titre": "106 International Détroit d’Ormuz : le Brent dépasse 90 dollars après de nouveaux incidents en mer Il y a 7 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/detroit-ormuz-brent-90-dollars-21-decembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "37716a57102e": {
+   "titre": "Train Tunis–Annaba : horaires, prix des billets et conditions de voyage",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/20/579715/train-tunis-annaba-horaires-prix-des-billets-et-conditions-de-voyage/",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T20:34:39.337828+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3c029ba6f7bf": {
+   "titre": "Automobile : les pays de l’UE échouent à se mettre d’accord sur une définition du « Made in Europe »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/21/automobile-les-pays-de-l-ue-echouent-a-se-mettre-d-accord-sur-une-definition-du-made-in-europe_6824093_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:54:11+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "3d917e5752c7": {
+   "titre": "Grand Tunis : Une proposition de programme de 2,8 milliards de dinars pour réduire la...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20934092-grand-tunis-une",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T20:34:39.337828+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4ad9adeec985": {
+   "titre": "Le gouvernement polonais renforce la cybersécurité des entreprises publiques",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20937143-le-gouvernement",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "558ea77ffc02": {
+   "titre": "Les sociétés de capital-risque dirigées exclusivement par des femmes en Europe",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/europe-all-female-led-vc-firms/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/europe-all-female-led-vc-firms/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-16T18:00:34+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "The all-women led VC firms in Europe"
+  },
+  "59adbbef1dac": {
+   "titre": "Tunisie-Afrique: 5 filières industrielles ciblées pour 1,21 milliard de dollars de revenus",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/21/tunisie-afrique-5-filieres-industrielles-ciblees-pour-121-milliard-de-dollars-de-revenus/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5ab9aef2395c": {
+   "titre": "Énergie en Tunisie : le déficit énergétique bondit de 12% à fin octobre 2026",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/21/579670/energie-en-tunisie-le-deficit-energetique-bondit-de-12-a-fin-octobre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5c5793c79d83": {
+   "titre": "OpenAI fait face à une première plainte liée au suicide d'un adolescent hors des États-Unis",
+   "source": "Rest of World",
+   "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/",
+   "url_traduite": "https://restofworld-org.translate.goog/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-21T12:00:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "OpenAI faces first lawsuit over teen suicide outside the U.S."
+  },
+  "645ae84c57d2": {
+   "titre": "Iran : deux pétroliers ''en infraction'' ont pris feu après avoir heurté des mines dans le détroit d'Ormuz, selon les Gardiens de la...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20934691-iran-deux",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T20:34:39.337828+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "68b4e31d4021": {
+   "titre": "UE : Les sources renouvelables à l’origine de 26,6% de l’énergie consommée en 2025",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20936741-ue-les-sources",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "693af7741d12": {
+   "titre": "OpenAI suspend un modèle expérimental dont les agents... voulaient se marier et se reproduire",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261221-openai-suspend-mod%C3%A8le-exp%C3%A9rimental-dont-agents-voulaient-marier-reproduire",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T12:10:50+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6a6943aee108": {
+   "titre": "Consommation de l'IA : OpenAI lève...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international/consommation-de-l-ia-openai-leve-le-voile-sur-l-eau-et-l-electricite-de-chatgpt",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "779c98acc088": {
+   "titre": "22 A la une UE : Elle s’attaque au gaz algérien après la frappe contre le Maroc, pas un mot sur le « poison » de Trump Il y a 26 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/ue-elle-sattaque-au-gaz-algerien-apres-la-frappe-contre-le-maroc-pas-un-mot-sur-le-poison-de-trump/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7968aa3e11ae": {
+   "titre": "Echec des négociations à Bruxelles sur le label auto \"Made in Europe\"",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20936689-echec-des",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7c1f5bc1d260": {
+   "titre": "Les LP se désintéressent-ils des fonds de capital-risque traditionnels ?",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/are-lps-falling-out-of-love-with-traditional-vc-funds/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/are-lps-falling-out-of-love-with-traditional-vc-funds/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-21T06:00:02+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Are LPs falling out of love with traditional VC funds?"
+  },
+  "7c4d2387546e": {
+   "titre": "Tous les nouveaux fonds de capital-risque européens lancés en 2026",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/first-time-european-vc-funds-2026/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/first-time-european-vc-funds-2026/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-17T06:00:38+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "All the first-time European VC funds of 2026"
+  },
+  "7ca42c6350cf": {
+   "titre": "Algérie : Augmentations salariales de 53 % programmées pour 2027",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/algerie-augmentations-salariales-de-53-programmees-pour-2027_66485",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T11:02:50+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "81478d7c5aad": {
+   "titre": "L’État capte la liquidité, mais les entreprises hésitent",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/21/letat-capte-la-liquidite-mais-les-entreprises-hesitent/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "827a6527d087": {
+   "titre": "Énergie : le déficit du bilan énergétiqu...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/energie-le-deficit-du-bilan-energetique-tunisien-augmente-de-12-a-fin-octobre-2026",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "884fd7eda511": {
+   "titre": "Tunisair, le groupe qui se doit 1,3 milliard à lui-même",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisair-le-groupe-qui-se-doit-13-milliard-a-lui-meme/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T14:52:17+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "895eb5a2f5ff": {
+   "titre": "GROUPE Sté. TAWASOL GROUP HOLDING -TGH - – Etats financiers consolidés au 31/12 2025",
+   "source": "CMF · États financiers",
+   "url": "https://www.cmf.tn/sites/default/files/pdfs/emetteurs/informations/consultations/tgh_efc_31.12.2025.pdf",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "94bfcf5c9d28": {
+   "titre": "L’expert Leith Lakhoua : le projet d’extension de l’Aéroport de Tunis-Carthage est estimé à près de 3 000 millions de dinars",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/21/lexpert-leith-lakhoua-le-projet-dextension-de-laeroport-de-tunis-carthage-est-estime-a-pres-de-3-000-millions-de-dinars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T14:59:28+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "952b089fd3d1": {
+   "titre": "L'allemand Partex.AI acquiert la healthtech jordanienne Altibbi",
+   "source": "Wamda",
+   "url": "https://www.wamda.com/2026/12/germany-partexai-acquires-jordanian-healthtech-altibbi",
+   "url_traduite": "https://www-wamda-com.translate.goog/2026/12/germany-partexai-acquires-jordanian-healthtech-altibbi?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-21T12:10:48+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Germany’s Partex.AI acquires Jordanian healthtech Altibbi"
+  },
+  "9ca17dfa9350": {
+   "titre": "Côte d’Ivoire : 500 chantiers engagés pour améliorer la qualité de la fourniture d’électricité",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-500-chantiers-engages-pour-ameliorer-la-qualite-de-la-fourniture-delectricite_66465",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T22:11:48+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b20093cfef92": {
+   "titre": "Le MCDE encourage à s’approvisionner en Afrique",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/les-entreprises-tunisiennes-fortement-encouragees-a-sapprovisionner-en-afrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T13:24:57+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b6eaf7b3920f": {
+   "titre": "Vous en êtes où : Kaspersky lance la « Cyber Risk Heatmap » destinée aux entreprises",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/vous-en-etes-ou-kaspersky-lance-la-cyber-risk-heatmap-destinee-aux-entreprises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ba08fd8b759d": {
+   "titre": "La nouvelle vague : la tech africaine confrontée au principe de réalité en 2026",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/20/african-tech-ran-out-of-excuses-2026/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/20/african-tech-ran-out-of-excuses-2026/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-20T15:07:40+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "The Next Wave: African tech ran out of excuses in 2026"
+  },
+  "c197401c0eff": {
+   "titre": "« Made in Europe »: dans une Europe divisée, quels appuis pour la Tunisie ?",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/21/made-in-europe-dans-une-europe-divisee-quels-appuis-pour-la-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c35641e15618": {
+   "titre": "Poulina Group Holding: Khaled Bouricha réorganise sa participation",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/21/poulina-group-holding-khaled-bouricha-reorganise-sa-participation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cb342f19c57d": {
+   "titre": "Financements, sorties et réglementation : ce qui testera la tech africaine en 2027",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/21/africa-tech-acquisition-wave-in-2027/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/21/africa-tech-acquisition-wave-in-2027/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-21T09:50:23+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "The money, exits and rules that will test African tech in 2027"
+  },
+  "ce282ed85f43": {
+   "titre": "Grand Tunis : Une proposition de programme de 2,8 milliards de dinars pour réduire la...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20934100-grand-tunis-une",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T20:34:39.337828+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d428b67b2a5d": {
+   "titre": "Grand Tunis : Une proposition de programme de 2,8 milliards de dinars pour réduire la...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20934100-grand-tunis-une",
+   "url_traduite": null,
+   "publie_le": "2026-12-20T20:34:39.337828+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d86e13b12043": {
+   "titre": "Khaled Bouricha réorganise son patrimoine en logeant ses actions PGH dans sa holding KB Invest",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/khaled-bouricha-reorganise-son-patrimoine-en-logeant-ses-actions-pgh-dans-sa-holding-kb-invest_66470",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T08:34:31+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e464d0ccd6af": {
+   "titre": "La modernisation de la ligne ferroviaire Tunis-Bizerte au cœur de multiples enjeux",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/16074591103085/la-modernisation-de-la-ligne-ferroviaire-tunis-bizerte-au-coeur-de-multiples-enjeux",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T11:47:22+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e4c59d620b25": {
+   "titre": "Entreprises tunisiennes: alerte sur 21 failles de cybersécurité",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/21/entreprises-tunisiennes-alerte-sur-21-failles-de-cybersecurite/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "effe2bc1b877": {
+   "titre": "Tunisie : la facture des importations énergétiques bondit de 40%",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/21/579673/tunisie-la-facture-des-importations-energetiques-bondit-de-40/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f4e2183a2f71": {
+   "titre": "Omni acquiert la startup nigériane Pika Insights pour exploiter les données des commerçants informels",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/21/omni-acquires-lagos-based-pika-insights/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-21T15:24:51+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers"
+  },
+  "f51d157b79c9": {
+   "titre": "Vous en êtes où : Kaspersky lance la « Cyber Risk Heatmap » destinée aux entreprises",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/21/579737/vous-en-etes-ou-kaspersky-lance-la-cyber-risk-heatmap-destinee-aux-entreprises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f91a986fcd14": {
+   "titre": "Algérie: Tebboune annonce la finalisation des augmentations salariales de 53% en 2027",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/21/algerie-tebboune-annonce-la-finalisation-des-augmentations-salariales-de-53-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ff0bc2dfce1f": {
+   "titre": "Tunisie : la demande d’électricité atteint un nouveau record de 5 089 MW",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/21/579672/tunisie-la-demande-delectricite-atteint-un-nouveau-record-de-5-089-mw/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T15:29:21.796254+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ff70621752d4": {
+   "titre": "Paiements transfrontaliers en 2030 : qui sera en tête et qui risque de prendre du retard ?",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind",
+   "url_traduite": null,
+   "publie_le": "2027-03-18T16:00:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Cross-border payments 2030: Who will lead and who risks falling behind?"
+  }
+ }
+}
