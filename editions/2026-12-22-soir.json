@@ -1,0 +1,828 @@
+{
+ "version": 1,
+ "id": "2026-12-22-soir",
+ "date": "2026-12-22",
+ "edition": "soir",
+ "genere_le": "2026-12-22T00:43:53+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19373.72,
+   "variation_pct": -0.28,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3353,
+   "variation_pct": 0.41,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 88.71,
+   "variation_pct": 0.14,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-22"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Sur le marché financier tunisien, le Tunindex s'est infléchi à 19 318,34 points avec un volume important porté par des transactions de bloc, tandis que Tawasol Group Holding a enregistré une perte de 10,67 MD pour l'exercice 2025.",
+   "articles": [
+    "e2f64b05167f",
+    "308c61a965cd",
+    "c642e233dd10",
+    "bb614fae37b7",
+    "c3f4e01275b6",
+    "6f79ac19e437",
+    "d4bc34e7d037",
+    "3334a88a9196",
+    "97e50199330d",
+    "54f638888d32",
+    "854cc4fd2dbe"
+   ]
+  },
+  {
+   "texte": "En Tunisie, la coopération avec le Japon s'intensifie sur le plan des investissements, au moment où la filière oléicole cherche à gérer d'importants stocks d'huile d'olive et que le pays fait face à des défis énergétiques.",
+   "articles": [
+    "35f32ea6e5e6",
+    "18c95055b63d",
+    "8f3b32682e65",
+    "93c83df3fbc8",
+    "5217788dcabb",
+    "ec8daecc3636",
+    "16c810e5fd83",
+    "25f27e6088fa"
+   ]
+  },
+  {
+   "texte": "Dans le secteur bancaire et financier international, la BCE recommande de conserver de l'argent liquide contre le risque cyber, tandis que Mashreq et Raiffeisen développent l'usage des cryptomonnaies et des stablecoins.",
+   "articles": [
+    "f1e7470a4259",
+    "b4812ecc071b",
+    "b097340ff245",
+    "33074c629b3e"
+   ]
+  },
+  {
+   "texte": "En Afrique, S&P Global finalise l'acquisition du nigérian Agusto & Co et la BRVM vise une intégration accrue des entreprises privées.",
+   "articles": [
+    "e3f27a055bd7",
+    "9160feccc43e"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Renforcement du partenariat économique entre la Tunisie et le Japon",
+     "texte": "La Tunisie et le Japon ont exprimé leur volonté partagée d'intensifier leurs investissements et partenariats économiques lors de la visite du vice-ministre parlementaire japonais des Affaires étrangères à Tunis.",
+     "articles": [
+      "35f32ea6e5e6",
+      "18c95055b63d",
+      "16c810e5fd83",
+      "25f27e6088fa"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Sécurité électrique en Tunisie et dépendance gazière",
+     "texte": "Le secteur électrique tunisien est confronté au défi stratégique de l'approvisionnement face à sa forte dépendance au gaz algérien, faisant craindre des tensions sur le réseau d'ici l'été 2027.",
+     "articles": [
+      "8f3b32682e65",
+      "93c83df3fbc8"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Gestion des stocks et régulation de la filière oléicole",
+     "texte": "Le secteur de l'huile d'olive recherche des solutions pour aplanir ses difficultés actuelles, alors que les réserves de stockage atteignent 60 000 tonnes et que les arbitrages sur les prix et le conditionnement se poursuivent.",
+     "articles": [
+      "5217788dcabb",
+      "ec8daecc3636"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Rétention des compétences digitales dans le secteur bancaire",
+     "texte": "Malgré la conduite de chantiers de transformation numérique attractifs, les banques tunisiennes éprouvent des difficultés à fidéliser les meilleurs talents experts en technologie.",
+     "articles": [
+      "e3a6dd85202d"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Reconnaissance internationale du secteur touristique tunisien",
+     "texte": "Le tourisme tunisien reçoit de nouvelles distinctions de la presse internationale spécialisée alors que le pays se prépare à devenir la capitale du tourisme arabe en 2027.",
+     "articles": [
+      "0120e6b4bc82"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-18",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19373.72,
+      "variation_pct": -0.28,
+      "variation_annee_pct": 44.04,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14848.86,
+      "variation_pct": -0.26,
+      "variation_annee_pct": 53.56,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "ast",
+      "libelle": "ASTREE",
+      "valeur": 83.5,
+      "variation_pct": 4.24,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 6.24,
+      "variation_pct": 4.17,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 11.4,
+      "variation_pct": 3.64,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "amv",
+      "libelle": "MAGHREBIA VIE",
+      "valeur": 12.36,
+      "variation_pct": -3.44,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "nakl",
+      "libelle": "ENNAKL AUTOMOBILES",
+      "valeur": 17.41,
+      "variation_pct": -3.28,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "smd",
+      "libelle": "SANIMED",
+      "valeur": 0.31,
+      "variation_pct": -3.12,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Tawasol Group Holding enregistre une perte de 10,67 MD en 2025",
+     "texte": "Tawasol Group Holding a publié un résultat consolidé pro forma déficitaire de 10,67 millions de dinars au titre de l'exercice 2025, contre une perte de 0,55 million un an plus tôt.",
+     "articles": [
+      "e2f64b05167f",
+      "6f79ac19e437",
+      "3334a88a9196",
+      "97e50199330d",
+      "54f638888d32",
+      "854cc4fd2dbe"
+     ]
+    },
+    {
+     "titre": "Poursuite de la baisse du Tunindex à 19 318,34 points",
+     "texte": "L'indice phare de la Bourse de Tunis est reparti en baisse de 0,29 %, atteignant 19 318,34 points dans un volume d'échanges soutenu de 49,2 millions de dinars.",
+     "articles": [
+      "308c61a965cd",
+      "c642e233dd10",
+      "d4bc34e7d037"
+     ]
+    },
+    {
+     "titre": "Concentration des échanges boursiers sur des transactions de bloc",
+     "texte": "Les volumes de la Bourse de Tunis ont été très fortement dominés par neuf transactions de bloc représentant près de 69 % de l'activité globale.",
+     "articles": [
+      "bb614fae37b7",
+      "c3f4e01275b6"
+     ]
+    },
+    {
+     "titre": "Dynamique d'évolution et de modernisation de la Bourse de Tunis",
+     "texte": "Le marché financier tunisien s'inscrit dans une logique de transformation structurelle destinée à modifier son échelle et à étendre son attractivité.",
+     "articles": [
+      "c6cf715a8948"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 88.71,
+      "unite": "USD le baril",
+      "variation_pct": 0.14,
+      "au": "2026-12-22",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.488,
+      "unite": "USD par MMBtu",
+      "variation_pct": -0.31,
+      "au": "2026-12-22",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3640.7,
+      "unite": "USD l'once",
+      "variation_pct": 0.13,
+      "au": "2026-12-22",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 557.25,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.04,
+      "au": "2026-12-21",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7349.16,
+      "unite": "points",
+      "variation_pct": 0.66,
+      "au": "2026-12-21",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6160.26,
+      "unite": "points",
+      "variation_pct": 0.65,
+      "au": "2026-12-21",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8221.56,
+      "unite": "points",
+      "variation_pct": 0.82,
+      "au": "2026-12-21",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0707,
+      "unite": "",
+      "variation_pct": 0.34,
+      "au": "2026-12-22",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3353,
+      "unite": "dinars",
+      "variation_pct": 0.41,
+      "au": "2026-12-18",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1352,
+      "unite": "dinars",
+      "variation_pct": 0.0,
+      "au": "2026-12-18",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Mise en garde de la BCE et incitation à détenir de l'argent liquide",
+     "texte": "Face à la hausse des cyberattaques visant le secteur financier, un dirigeant de la Banque centrale européenne suggère aux citoyens de conserver une réserve d'argent liquide à domicile.",
+     "articles": [
+      "f1e7470a4259",
+      "b097340ff245"
+     ]
+    },
+    {
+     "titre": "Le baril de Brent s'établit à 90,61 dollars",
+     "texte": "Les cours mondiaux du pétrole ont évolué jusqu'à porter le baril de Brent à 90,61 dollars.",
+     "articles": [
+      "d6f1b78cc566"
+     ]
+    },
+    {
+     "titre": "Prolongation des soldes d'hiver en France pour soutenir le commerce",
+     "texte": "Une extension d'une semaine des soldes d'hiver est décidée pour accompagner les commerçants ayant subi des dégâts lors de récentes dégradations urbaines.",
+     "articles": [
+      "f6952026037d"
+     ]
+    },
+    {
+     "titre": "Analyses sur l'assainissement des finances publiques françaises",
+     "texte": "Des économistes ont modélisé l'impact des choix budgétaires actuels sur la trajectoire de la dette et du déficit public d'ici 2032.",
+     "articles": [
+      "b2c4c5c0207f"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "La BRVM souhaite accélérer l'ouverture au secteur privé",
+     "texte": "À l'occasion de ses 30 ans d'existence, la Bourse régionale des valeurs mobilières entend inciter les entreprises privées à intégrer davantage la cote.",
+     "articles": [
+      "e3f27a055bd7"
+     ]
+    },
+    {
+     "titre": "Tensions et fragilités du modèle agro-exportateur au Maroc",
+     "texte": "Les difficultés traversées par le secteur de la tomate au Maroc mettent en lumière les faiblesses d'une stratégie axée sur les ventes à l'exportation.",
+     "articles": [
+      "076cf27137a8"
+     ]
+    },
+    {
+     "titre": "S&P Global finalise le rachat du nigérian Agusto & Co",
+     "texte": "Le leader du rating S&P Global a mené à terme la reprise de l'agence de notation financière Agusto & Co au Nigéria.",
+     "articles": [
+      "9160feccc43e"
+     ]
+    },
+    {
+     "titre": "Disparition de Pierre Duro, expert des finances publiques gabonaises",
+     "texte": "Pierre Duro, spécialiste de la gestion de la dette publique au Gabon auprès des autorités exécutives, est décédé.",
+     "articles": [
+      "0bfceb4bbd8a"
+     ]
+    },
+    {
+     "titre": "Tendance hésitante à la Bourse régionale ouest-africaine",
+     "texte": "La BRVM a débuté sa séance dans l'incertitude malgré la hausse remarquée de la valeur AGL CI.",
+     "articles": [
+      "470975fc192c"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "OpenAI restreint l'accès à ses modèles avancés avec Voyager",
+     "texte": "La société OpenAI réserve l'usage de ses modèles d'intelligence artificielle les plus évolués à une sélection de partenaires dans le cadre du programme Voyager.",
+     "articles": [
+      "192c52a91cc4"
+     ]
+    },
+    {
+     "titre": "Intégration du courtage de cryptomonnaies chez Mashreq",
+     "texte": "La banque émiratie Mashreq intègre la négociation d'actifs virtuels directement sur son application mobile en partenariat avec Aquanow.",
+     "articles": [
+      "b4812ecc071b"
+     ]
+    },
+    {
+     "titre": "Test réussi de paiements en stablecoins par Raiffeisen",
+     "texte": "Raiffeisen Bank International a effectué des opérations pilotes de paiements transfrontaliers en stablecoins vers le Canada et la Pologne.",
+     "articles": [
+      "33074c629b3e"
+     ]
+    },
+    {
+     "titre": "Lancement de Gemini Titanium par Google pour la sécurité des entreprises",
+     "texte": "Google a dévoilé Gemini Titanium, une version de son intelligence artificielle conçue pour répondre aux impératifs de cybersécurité des entreprises.",
+     "articles": [
+      "a93c96e95635"
+     ]
+    },
+    {
+     "titre": "Connexion de l'assistant IA Instinct au catalogue d'Amazon",
+     "texte": "Amazon permet désormais à l'assistant conversationnel Instinct de proposer l'ensemble de ses références produits tout en conservant la finalisation des commandes.",
+     "articles": [
+      "441a4e29d42c"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0120e6b4bc82": {
+   "titre": "Tunisie, capitale du tourisme arabe 2027, distinguée par Condé Nast Traveler",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/21/579747/tunisie-capitale-du-tourisme-arabe-2027-distinguee-par-conde-nast-traveler/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "076cf27137a8": {
+   "titre": "Au Maroc, la crise de la tomate révèle les failles du modèle exportateur",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1870270/economie-entreprises/au-maroc-la-crise-de-la-tomate-revele-les-failles-du-modele-exportateur/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T17:01:56+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "0bfceb4bbd8a": {
+   "titre": "Gabon : Pierre Duro, le « Monsieur Dette » des Bongo et d’Oligui Nguema, est décédé",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1872835/politique/gabon-pierre-duro-le-monsieur-dette-des-bongo-et-doligui-nguema-est-decede/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T17:26:41+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "16c810e5fd83": {
+   "titre": "Vers un renforcement des investissements et de la présence des entreprises nippones en Tunisie",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/21/vers-un-renforcement-des-investissements-et-de-la-presence-des-entreprises-nippones-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T21:50:05+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "18c95055b63d": {
+   "titre": "La Tunisie et le Japon examinent les perspectives de coopération en matière de formation...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20937400-la-tunisie-et-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "192c52a91cc4": {
+   "titre": "Voyager : OpenAI ouvre les portes de ses modèles les plus puissants à quelques privilégiés",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/21/voyager-openai-ouvre-les-portes-de-ses-modeles-les-plus-puissants-a-quelques-privilegies/1434851/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T22:02:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "25f27e6088fa": {
+   "titre": "Tunisie-Japon: volonté commune de renforcer les partenariats économiques et les investissements",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisie-japon-volonte-commune-de-renforcer-les-partenariats-economiques-et-les-investissements/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T19:38:29+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "308c61a965cd": {
+   "titre": "Bourse de Tunis: Le Tunindex poursuit lundi son mouvement baissier(-0,29%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20937300-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "33074c629b3e": {
+   "titre": "Raiffeisen Bank International teste des paiements transfrontaliers en stablecoins",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T17:34:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Raiffeisen Bank International pilots cross-border stablecoin payments"
+  },
+  "3334a88a9196": {
+   "titre": "Tawasol Group Holding : L'activité repart en 2025, la rentabilité reste à reconquérir",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/tawasol-group-holding-l-activite-repart-en-2025-la-rentabilite-reste-a-reconquerir_66490",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T17:30:39+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "35f32ea6e5e6": {
+   "titre": "Tunisie-Japon: volonté commune de renforcer les partenariats économiques et les...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Politique/20937667-tunisie-japon",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "441a4e29d42c": {
+   "titre": "14 International Amazon ouvre son catalogue à l’assistant IA Instinct, les achats restent sur son site Il y a 47 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/amazon-instinct-alexa-achat-messagerie-etats-unis/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "470975fc192c": {
+   "titre": "BRVM : Une ouverture hésitante, AGL CI reprend des couleurs",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/brvm-une-ouverture-hesitante-agl-ci-reprend-des-couleurs_66489",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T16:30:10+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5217788dcabb": {
+   "titre": "76 A la une Crise de l’huile d’olive en Tunisie : stockage de 60 000 tonnes, prix et conditionnement…... Il y a 6 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/crise-de-lhuile-dolive-en-tunisie-stockage-de-60-000-tonnes-prix-et-conditionnement-les-solutions-de-hassan-jarboui-video/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "54f638888d32": {
+   "titre": "TAWASOL GROUP HOLDING - Assemblée Générale Ordinaire en date du 11/01/2027",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/tawasol-group-holding-assembl%C3%A9e-g%C3%A9n%C3%A9rale-ordinaire-en-date-du-11012027",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6f79ac19e437": {
+   "titre": "Tawasol Group Holding : la perte 2025 portée à 10,67 millions de dinars en pro forma",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/21/tawasol-group-holding-la-perte-2025-portee-a-1067-millions-de-dinars-en-pro-forma/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T21:53:31+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "854cc4fd2dbe": {
+   "titre": "TAWASOL GROUP HOLDING - Etats Financiers Annuels Consolidés au titre de l'année 2025",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/tawasol-group-holding-etats-financiers-annuels-consolid%C3%A9s-au-titre-de-lann%C3%A9e-2025",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8f3b32682e65": {
+   "titre": "Tunisie : le défi de la sécurité électrique face à la dépendance au gaz algérien",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/21/579765/tunisie-le-defi-de-la-securite-electrique-face-a-la-dependance-au-gaz-algerien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9160feccc43e": {
+   "titre": "Notation Financière : S&P Global finalise le rachat du nigérian Agusto & Co",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/notation-financiere-sp-global-finalise-le-rachat-du-nigerian-agusto-co_66459",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T17:14:40+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "93c83df3fbc8": {
+   "titre": "39 A la une Tunisie : vers un été 2027 sous tension électrique ? Zaghdoud dévoile les chiffres du... Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-vers-un-ete-2027-sous-tension-electrique-zaghdoud-devoile-les-chiffres-du-deficit-energetique-declaration/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "97e50199330d": {
+   "titre": "TAWASOL GROUP HOLDING - Etats Financiers Annuels Consolidés au titre de l'année 2025",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/tawasol-group-holding-etats-financiers-annuels-consolid%C3%A9s-au-titre-de-lann%C3%A9e-2025-0",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a93c96e95635": {
+   "titre": "Cybersécurité : Google dévoile Gemini Titanium, une IA puissante réservée aux partenaires et entreprises",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/cybersecurite-google-devoile-gemini-titanium-une-ia-puissante-reservee-aux-partenaires-et-entreprises_66448",
+   "url_traduite": null,
+   "publie_le": "2026-12-18T12:15:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b097340ff245": {
+   "titre": "Cyberattaques : la BCE recommande de garder une réserve d'argent liquide chez soi",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261221-cyberattaques-bce-recommande-garder-r%C3%A9serve-argent-liquide-en-cas-perturbations",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T18:29:04+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b2c4c5c0207f": {
+   "titre": "Budget : « Assainir nos finances publiques ne passera pas par la tronçonneuse »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/21/budget-assainir-nos-finances-publiques-ne-passera-pas-par-la-tronconneuse_6824109_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T18:00:02+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "b4812ecc071b": {
+   "titre": "Mashreq et Aquanow s'associent pour intégrer le trading de cryptomonnaies sur l'application Mashreq Mobile",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/112009/mashreq-and-aquanow-partner-to-bring-cryptocurrency-trading-to-mashreq-mobile",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T19:13:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Mashreq and Aquanow partner to bring cryptocurrency trading to Mashreq Mobile"
+  },
+  "bb614fae37b7": {
+   "titre": "23 Economie Bourse de Tunis : neuf transactions de bloc concentrent près de 69 % des échanges Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bourse-tunis-tunindex-transactions-bloc-21-decembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c3f4e01275b6": {
+   "titre": "Bourse de Tunis : Neuf nouvelles transac...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/bourse-de-tunis-neuf-nouvelles-transactions-de-blocs-realisees-pour-338-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c642e233dd10": {
+   "titre": "Bourse de Tunis : Nouvelle baisse de 0,2...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-nouvelle-baisse-de-029-pour-le-tunindex",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c6cf715a8948": {
+   "titre": "36 Economie Marché boursier : la place de Tunis à l’heure du changement de dimension Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/marche-boursier-la-place-de-tunis-a-lheure-du-changement-de-dimension/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d4bc34e7d037": {
+   "titre": "Le Tunindex poursuit lundi son mouvement baissier",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-tunindex-poursuit-lundi-son-mouvement-baissier/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T19:40:39+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d6f1b78cc566": {
+   "titre": "Pétrole: le barill de Brent à 90,61 dollars",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20938397-pétrole-le-barill",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e2f64b05167f": {
+   "titre": "Groupe Tawasol : Un résultat consolidé p...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-bilans/groupe-tawasol-un-resultat-consolide-pro-forma-%E2%80%93-part-du-groupe-deficitaire-de-106-md-en-2025",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e3a6dd85202d": {
+   "titre": "78 Economie Banques tunisiennes : le chantier digital attire les meilleurs, mais ne les garde pas Il y a 7 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/banques-tunisiennes-le-chantier-digital-attire-les-meilleurs-mais-ne-les-garde-pas/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e3f27a055bd7": {
+   "titre": "Afrique économie - Pour ses 30 ans, la Bourse ouest-africaine veut s'ouvrir davantage au privé",
+   "source": "RFI",
+   "url": "http://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261221-pour-ses-30-ans-la-bourse-ouest-africaine-veut-s-ouvrir-davantage-au-priv%C3%A9",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ec8daecc3636": {
+   "titre": "Secteur oléicole : Saïed donne le ton pour aplanir les difficultés",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/21/secteur-oleicole-saied-donne-le-ton-pour-aplanir-les-difficultes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T22:30:57+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f1e7470a4259": {
+   "titre": "36 International Cyberattaques bancaires – Pourquoi une responsable de la BCE conseille de garder un peu de liquide chez soi",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/cyberattaques-bancaires-europe-bce-reserve-argent-liquide/",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f6952026037d": {
+   "titre": "Les soldes d’hiver seront prolongés d’une semaine, en soutien aux commerçants touchés par les dégradations cet automne",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/21/les-soldes-d-hiver-seront-prolonges-d-une-semaine-en-soutien-aux-commercants-touches-par-les-degradations-cet-automne_6824126_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T19:35:02+01:00",
+   "langue": "fr",
+   "payant": true
+  }
+ }
+}
