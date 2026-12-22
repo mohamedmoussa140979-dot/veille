@@ -1,0 +1,944 @@
+{
+ "version": 1,
+ "id": "2026-12-22-matin",
+ "date": "2026-12-22",
+ "edition": "matin",
+ "genere_le": "2026-12-22T15:30:39+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19373.72,
+   "variation_pct": -0.28,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3353,
+   "variation_pct": 0.41,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 91.35,
+   "variation_pct": 3.12,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-22"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Les tensions géopolitiques autour des semi-conducteurs s'intensifient avec de nouvelles restrictions américaines, tandis que le secteur de l'IA enregistre un rachat majeur par SAP.",
+   "articles": [
+    "42adfa6358d8",
+    "706bef179821",
+    "eeb7053d4f68",
+    "09e20eedbbd9",
+    "aecb553ad35d",
+    "92caca083bcc"
+   ]
+  },
+  {
+   "texte": "L'économie tunisienne enregistre un excédent commercial alimentaire de 761,1 MD à fin novembre 2026, parallèlement à des garanties de prêts accordées à la STEG et au projet d'IPO de Taysir Microfinance.",
+   "articles": [
+    "d6a31d5ca5cc",
+    "1004a1384b56",
+    "9c6146a9b25c",
+    "bca816f47747",
+    "9467e6e39286",
+    "9de530843267",
+    "957c7618a16c"
+   ]
+  },
+  {
+   "texte": "Fitch révise à la hausse sa prévision de croissance mondiale à 2,8 % pour 2026, alors que le FMI valide un prêt de 2 milliards de dollars au Sénégal.",
+   "articles": [
+    "c266eb429879",
+    "ebce1084bc39",
+    "f1a8fd3ec5ba"
+   ]
+  },
+  {
+   "texte": "L'extinction programmée du réseau 3G en Tunisie d'ici fin 2027 impose au secteur bancaire une adaptation rapide de ses services numériques.",
+   "articles": [
+    "a6c04f5913dd"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Excédent de la balance commerciale alimentaire à fin novembre 2026",
+     "texte": "La balance commerciale alimentaire de la Tunisie affiche un excédent de 761,1 millions de dinars à fin novembre 2026. Le taux de couverture ressort à 111,2 %, contre 115 % à la même période en 2025.",
+     "articles": [
+      "d6a31d5ca5cc",
+      "1004a1384b56",
+      "bca816f47747"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Approbation de garanties de prêts parlementaires pour la STEG",
+     "texte": "La commission des finances de l'ARP a validé deux accords de garantie de prêts au profit de la STEG. Ces financements concernent l'interconnexion électrique avec l'Italie et le secteur du gaz naturel.",
+     "articles": [
+      "9de530843267"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Accord commercial entre le CEPEX et l'organisme sud-africain ECDC",
+     "texte": "Le CEPEX a signé un protocole d'accord avec la société de développement Eastern Cape en Afrique du Sud. L'objectif est de dynamiser les échanges commerciaux et d'ouvrir de nouveaux débouchés aux entreprises tunisiennes.",
+     "articles": [
+      "d1f3e15474df",
+      "aa640f7f4300",
+      "a2f2370d2537",
+      "918202da02cc",
+      "831a81a8d06d"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Renforcement de la présence économique japonaise en Tunisie",
+     "texte": "Le Forum économique tuniso-japonais a mis en avant la progression des investissements nippons sur le territoire national. Cette tendance s'accompagne d'une diversification des produits industriels fabriqués.",
+     "articles": [
+      "8fc7ac73bb7c",
+      "4a8418d1806f",
+      "51d3389f7687",
+      "4de4954d9959"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Progression de l'huile d'olive tunisienne aux États-Unis et démarches européennes",
+     "texte": "Les exportations tunisiennes d'huile d'olive gagnent des parts de marché aux États-Unis par rapport à l'offre espagnole. En parallèle, la Tunisie cherche à négocier une révision à la hausse de ses quotas d'exportation vers l'Union européenne.",
+     "articles": [
+      "17fc40d2e96f",
+      "ca9e7f1f59c6"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-18",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19373.72,
+      "variation_pct": -0.28,
+      "variation_annee_pct": 44.04,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14848.86,
+      "variation_pct": -0.26,
+      "variation_annee_pct": 53.56,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "ast",
+      "libelle": "ASTREE",
+      "valeur": 83.5,
+      "variation_pct": 4.24,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 6.24,
+      "variation_pct": 4.17,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 11.4,
+      "variation_pct": 3.64,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "amv",
+      "libelle": "MAGHREBIA VIE",
+      "valeur": 12.36,
+      "variation_pct": -3.44,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "nakl",
+      "libelle": "ENNAKL AUTOMOBILES",
+      "valeur": 17.41,
+      "variation_pct": -3.28,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "smd",
+      "libelle": "SANIMED",
+      "valeur": 0.31,
+      "variation_pct": -3.12,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Projet d'introduction en Bourse de Taysir Microfinance",
+     "texte": "Taysir Microfinance a présenté aux acteurs financiers son projet d'admission sur le marché principal de la Bourse de Tunis. L'opération s'effectue avec le concours de l'intermédiaire Tunisie Valeurs.",
+     "articles": [
+      "9c6146a9b25c",
+      "9467e6e39286",
+      "957c7618a16c"
+     ]
+    },
+    {
+     "titre": "Dynamique des transactions de blocs sur la Bourse de Tunis",
+     "texte": "Le marché boursier tunisien a été marqué par une hausse des échanges de blocs, portant le volume global hebdomadaire à 49,2 millions de dinars. Les titres d'Amen Bank ont représenté la plus grande part des capitaux traités.",
+     "articles": [
+      "7df32c091860",
+      "52a3a4e71791"
+     ]
+    },
+    {
+     "titre": "Admission de nouvelles actions Magasin Général à la cote",
+     "texte": "La Bourse de Tunis a intégré de nouvelles actions issues de la société Magasin Général sur la cote officielle.",
+     "articles": [
+      "45de8efa1f25"
+     ]
+    },
+    {
+     "titre": "Couverture des besoins nationaux en engrais TSP par l'usine Mdhilla 1",
+     "texte": "L'unité Mdhilla 1 du Groupe Chimique Tunisien a livré plus de 40 184 tonnes d'engrais TSP au 18 décembre 2026. Ce volume permet d'assurer l'intégralité de la demande du marché local.",
+     "articles": [
+      "50a2d1f8c74f"
+     ]
+    },
+    {
+     "titre": "Inclusion de deux Tunisiens au palmarès Forbes 30 Under 30 Middle East",
+     "texte": "Deux talents tunisiens, parmi lesquels figure le nageur Ahmed Jaouadi, ont été retenus dans l'édition 2026 de la liste Forbes Middle East 30 Under 30.",
+     "articles": [
+      "df6c6a8e1836",
+      "545103f87fb7",
+      "0d8e8a94ac27"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 91.35,
+      "unite": "USD le baril",
+      "variation_pct": 3.12,
+      "au": "2026-12-22",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.571,
+      "unite": "USD par MMBtu",
+      "variation_pct": 2.06,
+      "au": "2026-12-22",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3608.1,
+      "unite": "USD l'once",
+      "variation_pct": -0.76,
+      "au": "2026-12-22",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 557.5,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.0,
+      "au": "2026-12-22",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7306.26,
+      "unite": "points",
+      "variation_pct": -0.58,
+      "au": "2026-12-22",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6168.89,
+      "unite": "points",
+      "variation_pct": 0.14,
+      "au": "2026-12-22",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8263.53,
+      "unite": "points",
+      "variation_pct": 1.34,
+      "au": "2026-12-22",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0704,
+      "unite": "",
+      "variation_pct": -0.05,
+      "au": "2026-12-22",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3353,
+      "unite": "dinars",
+      "variation_pct": 0.41,
+      "au": "2026-12-18",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1352,
+      "unite": "dinars",
+      "variation_pct": 0.0,
+      "au": "2026-12-18",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Adoption de restrictions américaines sur l'exportation de semi-conducteurs",
+     "texte": "Le Congrès américain a voté un texte limitant les exportations de puces technologiques pour restreindre le développement chinois dans l'IA. Pékin annonce des répliques fermes, tandis que des pays européens déplorent un impact sur leur souveraineté.",
+     "articles": [
+      "42adfa6358d8",
+      "09e20eedbbd9",
+      "aecb553ad35d",
+      "92caca083bcc"
+     ]
+    },
+    {
+     "titre": "Mises en garde sur la dérive des taux longs et des déficits publics",
+     "texte": "Des inquiétudes sont formulées sur la hausse constante des taux d'intérêt à long terme combinée au creusement des déficits budgétaires globaux.",
+     "articles": [
+      "421fccc68ee9"
+     ]
+    },
+    {
+     "titre": "Tensions budgétaires et énergétiques en Iran",
+     "texte": "Le gouvernement iranien a décalé la présentation de son budget annuel en raison de la baisse de ses revenus pétroliers et de pénuries de gaz. Les sanctions et le blocus américain pèsent lourdement sur la trajectoire financière du pays.",
+     "articles": [
+      "133bca8a8f35"
+     ]
+    },
+    {
+     "titre": "Révision à la hausse des prévisions de croissance globale par Fitch",
+     "texte": "L'agence de notation Fitch a ajusté sa perspective de croissance économique mondiale pour 2026 à 2,8 %.",
+     "articles": [
+      "f1a8fd3ec5ba"
+     ]
+    },
+    {
+     "titre": "Contestation chinoise à l'OMC sur le secteur laitier européen",
+     "texte": "Pékin entend engager une procédure auprès de l'Organisation mondiale du commerce pour contrecarrer les mesures appliquées par l'UE aux produits laitiers.",
+     "articles": [
+      "62bc2e9a6e1a"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Validation d'un programme de prêt du FMI pour le Sénégal",
+     "texte": "Le FMI a accordé un prêt de 2 milliards de dollars en faveur du Sénégal pour appuyer le cadre macroéconomique du pays.",
+     "articles": [
+      "c266eb429879",
+      "ebce1084bc39"
+     ]
+    },
+    {
+     "titre": "Déplacement officiel du roi du Maroc en Corée du Sud",
+     "texte": "Le roi Mohammed VI effectue une visite à Séoul, concrétisant la volonté du Maroc d'orienter une partie de sa stratégie économique vers les partenariats asiatiques.",
+     "articles": [
+      "3b5de105f8ed"
+     ]
+    },
+    {
+     "titre": "Forte hausse des échanges commerciaux entre le Maroc et Israël",
+     "texte": "Le volume du commerce entre le Maroc et Israël a progressé de plus de 70 % depuis la normalisation de leurs relations diplomatiques fin 2020.",
+     "articles": [
+      "af67dc1d39e7"
+     ]
+    },
+    {
+     "titre": "Bilan d'étape des grandes valeurs boursières africaines en 2026",
+     "texte": "Les places financières africaines affichent des bilans contrastés au cours de l'année 2026, stimulés par le parcours de grands groupes comme Coris, Dangote ou Managem.",
+     "articles": [
+      "c1d8a7f5d6b8"
+     ]
+    },
+    {
+     "titre": "Transformation des créances publiques africaines pour mobiliser des liquidités",
+     "texte": "Des mécanismes de conversion des créances étatiques en liquidités sont explorés sur le continent africain pour débloquer des fonds destinés aux investissements.",
+     "articles": [
+      "cea814a4f807"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Risques cyber bancaires en Europe et failles de contrôle des fraudes au Nigeria",
+     "texte": "Les banques européennes intensifient leur vigilance face à la menace cyber, tandis que le secteur fintech au Nigeria peine à éradiquer la fraude issue de ses historiques clients.",
+     "articles": [
+      "4039d2fe4e54",
+      "b6a7879f5cd8",
+      "f3a14543d7ee"
+     ]
+    },
+    {
+     "titre": "Lancement de cartes de paiement adossées aux stablecoins par MoonPay",
+     "texte": "MoonPay déploie une offre de cartes bancaires permettant d'effectuer des règlements directs au moyen de stablecoins, accompagnant la hausse globale des transactions numériques.",
+     "articles": [
+      "c65238f39f20",
+      "7b6afdf1a795"
+     ]
+    },
+    {
+     "titre": "Projet de rachat de la pépite d'IA Pigment par SAP",
+     "texte": "Le groupe SAP envisage l'acquisition de la société française Pigment pour une valeur évaluée à 3 milliards de dollars afin d'intégrer des modules d'IA décisionnelle à ses logiciels.",
+     "articles": [
+      "706bef179821",
+      "eeb7053d4f68"
+     ]
+    },
+    {
+     "titre": "Positionnement de l'Europe face aux géants américains et chinois de l'IA",
+     "texte": "L'Union européenne cherche à préserver un écosystème souverain de l'intelligence artificielle pour limiter sa dépendance vis-à-vis des acteurs américains et chinois.",
+     "articles": [
+      "9120057fb2b6"
+     ]
+    },
+    {
+     "titre": "Arrêt de la 3G en Tunisie fin 2027 et défis de transition pour les banques",
+     "texte": "L'arrêt complet du réseau 3G en Tunisie interviendra à la fin de l'année 2027. Cette transition impose aux établissements bancaires de moderniser leurs infrastructures monétiques et digitales.",
+     "articles": [
+      "a6c04f5913dd"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "09e20eedbbd9": {
+   "titre": "La Chine juge «particulièrement répréhensibles» les restrictions américaines sur les puces",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/en-bref/20261222-la-chine-juge-particuli%C3%A8rement-r%C3%A9pr%C3%A9hensibles-les-restrictions-am%C3%A9ricaines-sur-les-puces",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T07:09:44+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0d8e8a94ac27": {
+   "titre": "Forbes 30 Under 30 2026 : Ahmed Jaouadi figure parmi les jeunes talents de la région",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/22/forbes-30-under-30-2026-ahmed-jaouadi-figure-parmi-les-jeunes-talents-de-la-region/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1004a1384b56": {
+   "titre": "La balance commerciale alimentaire enreg...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/la-balance-commerciale-alimentaire-enregistre-un-excedent-de-7611-md-a-fin-novembre",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "133bca8a8f35": {
+   "titre": "Chute des recettes pétrolières, pénuries de gaz : l'impasse budgétaire de l'Iran",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261222-chute-des-recettes-p%C3%A9troli%C3%A8res-p%C3%A9nuries-de-gaz-l-impasse-budg%C3%A9taire-de-l-iran",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T09:19:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "17fc40d2e96f": {
+   "titre": "Huile d’olive | La Tunisie rivalise avec l’Espagne sur le marché américain",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/22/huile-dolive-la-tunisie-rivalise-avec-lespagne-sur-le-marche-americain/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T12:25:08+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3b5de105f8ed": {
+   "titre": "Pourquoi Mohammed VI choisit de se rendre à Séoul, nouveau pivot asiatique de la géoéconomie marocaine",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1871970/politique/pourquoi-mohammed-vi-choisit-de-se-rendre-a-seoul-nouveau-pivot-asiatique-de-la-geoeconomie-marocaine/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T11:52:15+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "4039d2fe4e54": {
+   "titre": "Cyberattaques: l’Europe en alerte, le secteur financier plus que jamais exposé",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/22/cyberattaques-leurope-en-alerte-le-secteur-financier-plus-que-jamais-expose/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "421fccc68ee9": {
+   "titre": "Taux longs et déficits : l'alerte d...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international/taux-longs-et-deficits-l-alerte-du-fmi-sur-le-cout-du-credit-et-la-dette-publique",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "42adfa6358d8": {
+   "titre": "Les Etats-Unis veulent restreindre les exportations de puces informatiques, l’Europe dénonce une « atteinte massive » à sa souveraineté",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T12:38:30+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "45de8efa1f25": {
+   "titre": "Magasin Général : de nouvelles actions admises en Bourse",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/22/magasin-general-de-nouvelles-actions-admises-en-bourse/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4a8418d1806f": {
+   "titre": "La Tunisie veut attirer davantage d’entreprises nippones",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-tunisie-veut-attirer-davantage-dentreprises-nippones/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4de4954d9959": {
+   "titre": "Évolution significative des investissements japonais en Tunisie",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/evolution-significative-des-investissements-japonais-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T09:34:14+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "50a2d1f8c74f": {
+   "titre": "L’usine Mdhilla 1 couvre plus de 100 % des besoins en engrais TSP",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/lusine-mdhilla-1-couvre-plus-de-100-des-besoins-en-engrais-tsp/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T09:47:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "51d3389f7687": {
+   "titre": "Des entreprises japonaises intéressées par des investissements en Tunisie",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/22/des-entreprises-japonaises-interessees-par-des-investissements-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "52a3a4e71791": {
+   "titre": "Bourse de Tunis : 49,2 MD échangés, Amen Bank domine les transactions",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/21/579755/bourse-de-tunis-492-md-echanges-amen-bank-domine-les-transactions/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "545103f87fb7": {
+   "titre": "Forbes Middle East : La Tunisie compte deux talents parmi les « 30 Under 30 »",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/forbes-middle-east-la-tunisie-compte-deux-talents-parmi-les-30-under-30/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "62bc2e9a6e1a": {
+   "titre": "Produits laitiers de l'UE: la Chine promet de «défendre fermement» ses intérêts devant l'OMC",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/en-bref/20261222-produits-laitiers-de-l-ue-la-chine-promet-de-d%C3%A9fendre-fermement-ses-int%C3%A9r%C3%AAts-devant-l-omc",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T08:16:16+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "706bef179821": {
+   "titre": "SAP s'apprêterait à racheter la plateforme d'IA agentique Pigment pour 3 milliards de dollars",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-22T12:23:18+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "SAP to buy agentic AI platform Pigment in reported $3bn deal"
+  },
+  "7b6afdf1a795": {
+   "titre": "MoonPay lance MoonPay Cards et propose des paiements en stablecoins",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T10:00:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "MoonPay launches MoonPay Cards, offering stablecoin payments"
+  },
+  "7df32c091860": {
+   "titre": "La Semaine Boursière : le Tunindex marque une pause, les transactions de blocs s’envolent",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/22/579803/la-semaine-boursiere-le-tunindex-marque-une-pause-les-transactions-de-blocs-senvolent/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "831a81a8d06d": {
+   "titre": "Tunisie – Afrique du Sud : accord visant à renforcer la coopération économique et commerciale",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisie-afrique-du-sud-accord-visant-a-renforcer-la-cooperation-economique-et-commerciale/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T11:13:06+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8fc7ac73bb7c": {
+   "titre": "Forum économique tuniso-japonais : Tunis mise sur les investissements japonais",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/22/579760/forum-economique-tuniso-japonais-tunis-mise-sur-les-investissements-japonais/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9120057fb2b6": {
+   "titre": "IA : comment l’Europe tente d’exister malgré la domination américaine et chinoise",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T15:00:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "918202da02cc": {
+   "titre": "Impulser les échanges entre la Tunisie et l’Afrique du Sud",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/22/impulser-les-echanges-entre-la-tunisie-et-lafrique-du-sud/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T13:15:03+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "92caca083bcc": {
+   "titre": "Le Congrès américain adopte des restrictions à l'exportation de puces informatiques, Pékin fulmine",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261221-le-congr%C3%A8s-am%C3%A9ricain-adopte-des-restrictions-%C3%A0-l-exportation-de-puces-p%C3%A9kin-et-les-alli%C3%A9s-inquiets",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T11:59:44+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9467e6e39286": {
+   "titre": "Taysir Microfinance présente son projet d’introduction à la Bourse de Tunis",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/22/taysir-microfinance-presente-son-projet-dintroduction-a-la-bourse-de-tunis/1434883/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T10:06:05+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "957c7618a16c": {
+   "titre": "Taysir Microfinance présente son projet d’introduction à la Bourse de Tunis",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/taysir-microfinance-presente-son-projet-dintroduction-a-la-bourse-de-tunis_66494",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T08:52:24+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9c6146a9b25c": {
+   "titre": "Taysir Microfinance, présente son projet d’introduction à la Bourse de Tunis",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/taysir-microfinance-presente-son-projet-dintroduction-a-la-bourse-de-tunis/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9de530843267": {
+   "titre": "Deux prêts pour la Steg pour renforcer l’interconnexion électrique avec l’Italie et financer le gaz naturel",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/22/deux-prets-pour-la-steg-pour-renforcer-linterconnexion-electrique-avec-litalie-et-financer-le-gaz-naturel/1434879/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T09:53:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a2f2370d2537": {
+   "titre": "Tunisie – Afrique du Sud : signature d’un protocole d’accord visant à renforcer la...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20939377-tunisie-afrique",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a6c04f5913dd": {
+   "titre": "La 3G disparaîtra en Tunisie fin 2027 : Les banques doivent préparer la relève",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-3g-disparaitra-en-tunisie-fin-2027-les-banques-doivent-preparer-la-releve/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "aa640f7f4300": {
+   "titre": "Tunisie – Exportations : Le CEPEX s’allie à l’ECDC pour gagner du terrain en Afrique du Sud",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-exportations-le-cepex-sallie-a-lecdc-pour-gagner-du-terrain-en-afrique-du-sud/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "aecb553ad35d": {
+   "titre": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T00:09:40+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "af67dc1d39e7": {
+   "titre": "Maroc-Israël : les échanges commerciaux ont bondi de plus de 70 %",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/maroc-israel-les-echanges-commerciaux-ont-bondi-de-plus-de-70/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T09:59:12+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b6a7879f5cd8": {
+   "titre": "Les fintechs nigérianes négligent la fraude dissimulée dans leurs bases de données existantes",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/22/nigeria-fintech-fraud-risks/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/22/nigeria-fintech-fraud-risks/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-22T13:46:21+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Nigeria’s fintechs are ignoring the fraudster inside their existing databases"
+  },
+  "bca816f47747": {
+   "titre": "La balance commerciale alimentaire enregistre un excédent de 761,1 MDT",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-balance-commerciale-alimentaire-enregistre-un-excedent-de-7611-mdt/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T13:51:40+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c1d8a7f5d6b8": {
+   "titre": "Coris, Dangote, Managem… De Casablanca à Abidjan, quelles valeurs ont marqué les Bourses africaines en 2026 ?",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1871680/economie-entreprises/coris-dangote-managem-de-casablanca-a-abidjan-quelles-valeurs-ont-marque-les-bourses-africaines-en-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T08:01:59+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "c266eb429879": {
+   "titre": "Sénégal: le FMI approuve un financement de 2 milliards de dollars",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/22/senegal-le-fmi-approuve-un-financement-de-2-milliards-de-dollars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c65238f39f20": {
+   "titre": "Les transactions numériques multipliées...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international/les-transactions-numeriques-multipliees-par-trois-dans-les-pays-a-faible-revenu-selon-le-fmi",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ca9e7f1f59c6": {
+   "titre": "Huile d’olive : La Tunisie veut négocier plus de quotas pour ses exportations vers l’Europe",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/huile-dolive-la-tunisie-veut-negocier-plus-de-quotas-pour-ses-exportations-vers-leurope_66499",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T11:19:39+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cea814a4f807": {
+   "titre": "Financement en Afrique : Comment transformer des créances publiques en liquidités pour accélérer l'investissement",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/financement-en-afrique-comment-transformer-des-creances-publiques-en-liquidites-pour-accelerer-l-investissement_66491",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T16:42:15+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d1f3e15474df": {
+   "titre": "CEPEX : un accord avec l’Afrique du Sud pour ouvrir de nouveaux marchés aux entreprises tunisiennes",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/22/579799/cepex-un-accord-avec-lafrique-du-sud-pour-ouvrir-de-nouveaux-marches-aux-entreprises-tunisiennes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d6a31d5ca5cc": {
+   "titre": "La balance commerciale alimentaire enregistre un excédent de 761,1 MD, à fin novembre...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20939798-la-balance",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:07:00.278353+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "df6c6a8e1836": {
+   "titre": "Forbes Middle East 30 Under 30 : Deux Tunisiens parmi les jeunes talents distingués en 2026",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/forbes-middle-east-30-under-30-deux-tunisiens-parmi-les-jeunes-talents-distingues-en-2026_66502",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:34:21+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ebce1084bc39": {
+   "titre": "Le FMI approuve le prêt de 2 milliards de dollars au Sénégal : « une étape importante » mais le plus dur reste à faire",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1873455/economie-entreprises/le-fmi-approuve-le-pret-de-2-milliards-de-dollars-au-senegal-une-etape-importante-mais-le-plus-dur-reste-a-faire/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T12:03:21+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "eeb7053d4f68": {
+   "titre": "Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/22/le-geant-allemand-sap-veut-racheter-pigment-pepite-francaise-de-l-ia-pour-renforcer-la-planification-d-entreprise_6824484_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T10:55:14+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "f1a8fd3ec5ba": {
+   "titre": "Fitch relève à 2,8 % ses prévisions de croissance mondiale pour 2026",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/fitch-releve-a-2-8-ses-previsions-de-croissance-mondiale-pour-2026_66497",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T08:20:55+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f3a14543d7ee": {
+   "titre": "Pourquoi les banques destinataires nigérianes sont aveugles face aux escroqueries actives",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/22/fixing-nigeria-real-time-banking-fraud/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/22/fixing-nigeria-real-time-banking-fraud/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-22T09:00:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Why Nigerian receiving banks are blind to active scams today"
+  }
+ }
+}
