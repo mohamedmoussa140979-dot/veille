@@ -3,8 +3,8 @@
  "id": "2026-12-22-soir",
  "date": "2026-12-22",
  "edition": "soir",
- "genere_le": "2026-12-22T00:43:53+01:00",
- "modele": "gemini-3.6-flash",
+ "genere_le": "2026-12-22T23:15:38+01:00",
+ "modele": "gemini-3.8-flash",
  "chiffres": [
   {
    "cle": "tunindex",
@@ -17,16 +17,16 @@
   {
    "cle": "eur_tnd_bct",
    "libelle": "EUR/TND (BCT)",
-   "valeur": 3.3353,
-   "variation_pct": 0.41,
+   "valeur": 3.3179,
+   "variation_pct": -0.52,
    "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
-   "au": "2026-12-18"
+   "au": "2026-12-21"
   },
   {
    "cle": "brent",
    "libelle": "Brent",
-   "valeur": 88.71,
-   "variation_pct": 0.14,
+   "valeur": 91.52,
+   "variation_pct": 3.31,
    "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
    "au": "2026-12-22"
   },
@@ -41,48 +41,36 @@
  ],
  "essentiel": [
   {
-   "texte": "Sur le marché financier tunisien, le Tunindex s'est infléchi à 19 318,34 points avec un volume important porté par des transactions de bloc, tandis que Tawasol Group Holding a enregistré une perte de 10,67 MD pour l'exercice 2025.",
+   "texte": "La balance commerciale alimentaire tunisienne dégage un excédent de 761,1 millions de dinars à fin novembre 2026, fortement soutenue par les exportations d'huile d'olive qui en constituent plus de 57 %.",
    "articles": [
-    "e2f64b05167f",
-    "308c61a965cd",
-    "c642e233dd10",
-    "bb614fae37b7",
-    "c3f4e01275b6",
-    "6f79ac19e437",
-    "d4bc34e7d037",
-    "3334a88a9196",
-    "97e50199330d",
-    "54f638888d32",
-    "854cc4fd2dbe"
+    "2d99cc0155ed",
+    "ebd2c1179174",
+    "7890851a9ae6",
+    "56678406f94f",
+    "d28cbcde0ea0"
    ]
   },
   {
-   "texte": "En Tunisie, la coopération avec le Japon s'intensifie sur le plan des investissements, au moment où la filière oléicole cherche à gérer d'importants stocks d'huile d'olive et que le pays fait face à des défis énergétiques.",
+   "texte": "Les États-Unis renforcent les restrictions à l'exportation de semi-conducteurs et d'équipements avancés vers la Chine afin de freiner ses capacités dans le secteur de l'intelligence artificielle.",
    "articles": [
-    "35f32ea6e5e6",
-    "18c95055b63d",
-    "8f3b32682e65",
-    "93c83df3fbc8",
-    "5217788dcabb",
-    "ec8daecc3636",
-    "16c810e5fd83",
-    "25f27e6088fa"
+    "d670f8a0e9c6"
    ]
   },
   {
-   "texte": "Dans le secteur bancaire et financier international, la BCE recommande de conserver de l'argent liquide contre le risque cyber, tandis que Mashreq et Raiffeisen développent l'usage des cryptomonnaies et des stablecoins.",
+   "texte": "La France anticipe un niveau d'emprunt record de 340 milliards d'euros en 2027, poursuivant la trajectoire d'endettement exceptionnel de 2026.",
    "articles": [
-    "f1e7470a4259",
-    "b4812ecc071b",
-    "b097340ff245",
-    "33074c629b3e"
+    "ae023d733615",
+    "f1ad7a001726"
    ]
   },
   {
-   "texte": "En Afrique, S&P Global finalise l'acquisition du nigérian Agusto & Co et la BRVM vise une intégration accrue des entreprises privées.",
+   "texte": "Sur le continent africain, les bailleurs multilatéraux multiplient les appuis financiers, avec l'octroi d'une aide de 2 milliards de dollars du FMI au Sénégal et 182 millions d'euros de la BAD à la Côte d'Ivoire.",
    "articles": [
-    "e3f27a055bd7",
-    "9160feccc43e"
+    "ddb4b1d07f34",
+    "f92b66921b3c",
+    "17f92dc7c6ff",
+    "903663fb3498",
+    "c9c2f50b82d7"
    ]
   }
  ],
@@ -93,54 +81,58 @@
    "tableau": null,
    "sujets": [
     {
-     "titre": "Renforcement du partenariat économique entre la Tunisie et le Japon",
-     "texte": "La Tunisie et le Japon ont exprimé leur volonté partagée d'intensifier leurs investissements et partenariats économiques lors de la visite du vice-ministre parlementaire japonais des Affaires étrangères à Tunis.",
+     "titre": "Excédent de la balance alimentaire à fin novembre 2026",
+     "texte": "À la fin du mois de novembre 2026, le solde commercial alimentaire tunisien affiche un excédent de 761,1 millions de dinars. Sur la même période, la valeur des importations de sucre a franchi le seuil des 800 millions de dinars.",
      "articles": [
-      "35f32ea6e5e6",
-      "18c95055b63d",
-      "16c810e5fd83",
-      "25f27e6088fa"
+      "2d99cc0155ed",
+      "ebd2c1179174",
+      "7890851a9ae6"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Poids de l'huile d'olive dans le commerce extérieur",
+     "texte": "L'huile d'olive a représenté 57,5 % des exportations alimentaires de la Tunisie à fin novembre. Le pays se positionne face à l'Espagne sur le marché américain, où les importations globales ont augmenté de 29,8 % sur un an en octobre 2026.",
+     "articles": [
+      "56678406f94f",
+      "d28cbcde0ea0"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Avancement des emblavements céréaliers 2026-2027",
+     "texte": "Les semis céréaliers couvraient 792 000 hectares au 18 décembre 2026, atteignant 72 % des prévisions de la campagne. Ces travaux s'effectuent malgré un manque de précipitations de 40 % par rapport aux moyennes observées.",
+     "articles": [
+      "dd09be1e7822",
+      "d94870cbcdf8",
+      "5e36e0b7c885"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Travaux d'extension au poste frontalier de Ras Jedir",
+     "texte": "Un chantier d'aménagement doté d'une enveloppe de 254 millions de dinars a été lancé sur le poste frontalier de Ras Jedir pour une durée de quatre ans. Les autorités confirment que le transit des personnes et des biens reste assuré pendant l'opération.",
+     "articles": [
+      "5127d07f3f3d",
+      "5f9c0853b1be",
+      "3f991f0428e3"
      ],
      "rubrique": "presse",
      "impact_menage": null
     },
     {
-     "titre": "Sécurité électrique en Tunisie et dépendance gazière",
-     "texte": "Le secteur électrique tunisien est confronté au défi stratégique de l'approvisionnement face à sa forte dépendance au gaz algérien, faisant craindre des tensions sur le réseau d'ici l'été 2027.",
+     "titre": "Maintien des prix des fournitures scolaires subventionnées",
+     "texte": "Le gouvernement a décidé de reconduire sans hausse les tarifs des manuels scolaires et des cahiers subventionnés pour l'année 2027-2028. Cette mesure a été arrêtée lors d'un conseil ministériel restreint.",
      "articles": [
-      "8f3b32682e65",
-      "93c83df3fbc8"
+      "6d616dcf036d",
+      "4e2a297da938",
+      "4a7872ab4142"
      ],
-     "rubrique": "presse",
-     "impact_menage": null
-    },
-    {
-     "titre": "Gestion des stocks et régulation de la filière oléicole",
-     "texte": "Le secteur de l'huile d'olive recherche des solutions pour aplanir ses difficultés actuelles, alors que les réserves de stockage atteignent 60 000 tonnes et que les arbitrages sur les prix et le conditionnement se poursuivent.",
-     "articles": [
-      "5217788dcabb",
-      "ec8daecc3636"
-     ],
-     "rubrique": "presse",
-     "impact_menage": null
-    },
-    {
-     "titre": "Rétention des compétences digitales dans le secteur bancaire",
-     "texte": "Malgré la conduite de chantiers de transformation numérique attractifs, les banques tunisiennes éprouvent des difficultés à fidéliser les meilleurs talents experts en technologie.",
-     "articles": [
-      "e3a6dd85202d"
-     ],
-     "rubrique": "presse",
-     "impact_menage": null
-    },
-    {
-     "titre": "Reconnaissance internationale du secteur touristique tunisien",
-     "texte": "Le tourisme tunisien reçoit de nouvelles distinctions de la presse internationale spécialisée alors que le pays se prépare à devenir la capitale du tourisme arabe en 2027.",
-     "articles": [
-      "0120e6b4bc82"
-     ],
-     "rubrique": "presse",
-     "impact_menage": null
+     "rubrique": "reglementation",
+     "impact_menage": "Stabilité garantie des prix des cahiers et manuels scolaires subventionnés pour l'année 2027-2028."
     }
    ]
   },
@@ -227,39 +219,44 @@
    },
    "sujets": [
     {
-     "titre": "Tawasol Group Holding enregistre une perte de 10,67 MD en 2025",
-     "texte": "Tawasol Group Holding a publié un résultat consolidé pro forma déficitaire de 10,67 millions de dinars au titre de l'exercice 2025, contre une perte de 0,55 million un an plus tôt.",
+     "titre": "Mouvements de participation au capital d'ARTES",
+     "texte": "Des franchissements de seuils de 5 %, 10 % et 20 % ont été déclarés à la hausse et à la baisse sur le capital d'ARTES. Ces opérations significatives concernent l'actionnaire Moncef Mzabi ainsi que la société Numidia Finance.",
      "articles": [
-      "e2f64b05167f",
-      "6f79ac19e437",
-      "3334a88a9196",
-      "97e50199330d",
-      "54f638888d32",
-      "854cc4fd2dbe"
+      "5d4ad594fb23",
+      "bbe8a8988fae",
+      "6608be1f3ab6",
+      "069fbbd0a0a5"
      ]
     },
     {
-     "titre": "Poursuite de la baisse du Tunindex à 19 318,34 points",
-     "texte": "L'indice phare de la Bourse de Tunis est reparti en baisse de 0,29 %, atteignant 19 318,34 points dans un volume d'échanges soutenu de 49,2 millions de dinars.",
+     "titre": "Léger repli du Tunindex en séance de mardi",
+     "texte": "L'indice de référence de la Bourse de Tunis a fléchi de 0,13 % pour clôturer à 19 292,82 points. Les capitaux échangés au cours de la séance ont atteint un volume global de 9,6 millions de dinars.",
      "articles": [
-      "308c61a965cd",
-      "c642e233dd10",
-      "d4bc34e7d037"
+      "10319ae1ce4e",
+      "7b5aa13e9c74",
+      "ceb2e4f3bd68"
      ]
     },
     {
-     "titre": "Concentration des échanges boursiers sur des transactions de bloc",
-     "texte": "Les volumes de la Bourse de Tunis ont été très fortement dominés par neuf transactions de bloc représentant près de 69 % de l'activité globale.",
+     "titre": "Déclarations d'opérations sur Attijari Bank",
+     "texte": "La Bourse de Tunis a publié des déclarations relatives à des transactions significatives sur les actions Attijari Bank. Les opérations ont été enregistrées pour le compte de Moncef Mzabi et de Numidia Finance.",
      "articles": [
-      "bb614fae37b7",
-      "c3f4e01275b6"
+      "0fd8ff9b8145",
+      "4a9a8424d8ec"
      ]
     },
     {
-     "titre": "Dynamique d'évolution et de modernisation de la Bourse de Tunis",
-     "texte": "Le marché financier tunisien s'inscrit dans une logique de transformation structurelle destinée à modifier son échelle et à étendre son attractivité.",
+     "titre": "Transaction de bloc sur le titre Ennakl",
+     "texte": "Une opération de négociation portant sur un bloc d'actions du concessionnaire Ennakl a été traitée sur la cote tunisienne.",
      "articles": [
-      "c6cf715a8948"
+      "65c353dd379a"
+     ]
+    },
+    {
+     "titre": "Échange de bloc sur les actions Amen Bank",
+     "texte": "Le marché boursier a enregistré la réalisation d'une transaction de bloc impliquant des titres de l'établissement bancaire Amen Bank.",
+     "articles": [
+      "8c778418f1a5"
      ]
     }
    ]
@@ -273,64 +270,64 @@
      {
       "cle": "brent",
       "libelle": "Brent",
-      "valeur": 88.71,
+      "valeur": 91.52,
       "unite": "USD le baril",
-      "variation_pct": 0.14,
+      "variation_pct": 3.31,
       "au": "2026-12-22",
       "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
      },
      {
       "cle": "gaz",
       "libelle": "Gaz naturel",
-      "valeur": 3.488,
+      "valeur": 3.539,
       "unite": "USD par MMBtu",
-      "variation_pct": -0.31,
+      "variation_pct": 1.14,
       "au": "2026-12-22",
       "source_url": "https://finance.yahoo.com/quote/NG%3DF"
      },
      {
       "cle": "or",
       "libelle": "Or",
-      "valeur": 3640.7,
+      "valeur": 3615.8,
       "unite": "USD l'once",
-      "variation_pct": 0.13,
+      "variation_pct": -0.55,
       "au": "2026-12-22",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF"
      },
      {
       "cle": "ble",
       "libelle": "Blé",
-      "valeur": 557.25,
+      "valeur": 548.75,
       "unite": "cents le boisseau",
-      "variation_pct": -0.04,
-      "au": "2026-12-21",
+      "variation_pct": -1.57,
+      "au": "2026-12-22",
       "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
      },
      {
       "cle": "sp500",
       "libelle": "S&P 500",
-      "valeur": 7349.16,
+      "valeur": 7318.07,
       "unite": "points",
-      "variation_pct": 0.66,
-      "au": "2026-12-21",
+      "variation_pct": -0.42,
+      "au": "2026-12-22",
       "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
      },
      {
       "cle": "eurostoxx50",
       "libelle": "Euro Stoxx 50",
-      "valeur": 6160.26,
+      "valeur": 6173.03,
       "unite": "points",
-      "variation_pct": 0.65,
-      "au": "2026-12-21",
+      "variation_pct": 0.21,
+      "au": "2026-12-22",
       "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
      },
      {
       "cle": "cac40",
       "libelle": "CAC 40",
-      "valeur": 8221.56,
+      "valeur": 8267.09,
       "unite": "points",
-      "variation_pct": 0.82,
-      "au": "2026-12-21",
+      "variation_pct": 1.38,
+      "au": "2026-12-22",
       "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
      },
      {
@@ -345,60 +342,67 @@
      {
       "cle": "eurusd",
       "libelle": "EUR/USD",
-      "valeur": 1.0707,
+      "valeur": 1.0703,
       "unite": "",
-      "variation_pct": 0.34,
+      "variation_pct": -0.06,
       "au": "2026-12-22",
       "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
      },
      {
       "cle": "eur_tnd",
       "libelle": "EUR/TND (BCT)",
-      "valeur": 3.3353,
+      "valeur": 3.3179,
       "unite": "dinars",
-      "variation_pct": 0.41,
-      "au": "2026-12-18",
+      "variation_pct": -0.52,
+      "au": "2026-12-21",
       "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
      },
      {
       "cle": "usd_tnd",
       "libelle": "USD/TND (BCT)",
-      "valeur": 3.1352,
+      "valeur": 3.1357,
       "unite": "dinars",
-      "variation_pct": 0.0,
-      "au": "2026-12-18",
+      "variation_pct": 0.02,
+      "au": "2026-12-21",
       "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
      }
     ]
    },
    "sujets": [
     {
-     "titre": "Mise en garde de la BCE et incitation à détenir de l'argent liquide",
-     "texte": "Face à la hausse des cyberattaques visant le secteur financier, un dirigeant de la Banque centrale européenne suggère aux citoyens de conserver une réserve d'argent liquide à domicile.",
+     "titre": "Restrictions américaines accrues sur les puces électroniques",
+     "texte": "Le Congrès des États-Unis a durci les règles d'exportation visant les puces de pointe et les machines de fabrication destinées à la Chine. Face à cette mesure destinée à freiner ses ambitions dans l'IA, Pékin a formulé des avertissements de représailles.",
      "articles": [
-      "f1e7470a4259",
-      "b097340ff245"
+      "d670f8a0e9c6"
      ]
     },
     {
-     "titre": "Le baril de Brent s'établit à 90,61 dollars",
-     "texte": "Les cours mondiaux du pétrole ont évolué jusqu'à porter le baril de Brent à 90,61 dollars.",
+     "titre": "Programme d'emprunt record pour l'État français en 2027",
+     "texte": "L'Agence France Trésor prévoit d'émettre 340 milliards d'euros de dette souveraine à moyen et long terme au cours de l'année 2027. Ce volume de financement surpasse le précédent sommet de 310 milliards d'euros établi en 2026.",
      "articles": [
-      "d6f1b78cc566"
+      "ae023d733615",
+      "f1ad7a001726"
      ]
     },
     {
-     "titre": "Prolongation des soldes d'hiver en France pour soutenir le commerce",
-     "texte": "Une extension d'une semaine des soldes d'hiver est décidée pour accompagner les commerçants ayant subi des dégâts lors de récentes dégradations urbaines.",
+     "titre": "Recommandation de la BCE face aux menaces cyber",
+     "texte": "La Banque centrale européenne conseille aux citoyens de la zone euro de détenir une réserve modérée de billets à domicile. Cet appel fait suite à la multiplication des cyberattaques ayant touché le système financier.",
      "articles": [
-      "f6952026037d"
+      "c3802787e5e4"
      ]
     },
     {
-     "titre": "Analyses sur l'assainissement des finances publiques françaises",
-     "texte": "Des économistes ont modélisé l'impact des choix budgétaires actuels sur la trajectoire de la dette et du déficit public d'ici 2032.",
+     "titre": "Mise à l'arrêt temporaire du site Stellantis de Rennes",
+     "texte": "L'usine automobile Stellantis de Rennes suspendra sa production pendant un mois en février 2027 face à la baisse des commandes. Parallèlement, des négociations sont en cours pour confier la fabrication de modèles chinois Dongfeng au site à compter de 2028.",
      "articles": [
-      "b2c4c5c0207f"
+      "b7ab0af6c300"
+     ]
+    },
+    {
+     "titre": "Gestion budgétaire en France en vue de l'élection présidentielle",
+     "texte": "Le gouvernement français a donné pour consigne aux différents ministères de différer leurs dépenses et engagements financiers structurels prévus pour 2027 jusqu'après le scrutin présidentiel.",
+     "articles": [
+      "8e863b6495a7"
      ]
     }
    ]
@@ -409,38 +413,41 @@
    "tableau": null,
    "sujets": [
     {
-     "titre": "La BRVM souhaite accélérer l'ouverture au secteur privé",
-     "texte": "À l'occasion de ses 30 ans d'existence, la Bourse régionale des valeurs mobilières entend inciter les entreprises privées à intégrer davantage la cote.",
+     "titre": "Validation d'un concours financier du FMI au Sénégal",
+     "texte": "Le conseil d'administration du FMI a accordé un financement de 2 milliards de dollars au Sénégal pour soutenir son assainissement macroéconomique. Le gouvernement en place exprime pour sa part une certaine réserve quant aux modalités du programme.",
      "articles": [
-      "e3f27a055bd7"
+      "ddb4b1d07f34",
+      "f92b66921b3c",
+      "17f92dc7c6ff",
+      "c9c2f50b82d7"
      ]
     },
     {
-     "titre": "Tensions et fragilités du modèle agro-exportateur au Maroc",
-     "texte": "Les difficultés traversées par le secteur de la tomate au Maroc mettent en lumière les faiblesses d'une stratégie axée sur les ventes à l'exportation.",
+     "titre": "Réorientation des marchés commerciaux en Algérie",
+     "texte": "L'Algérie a substitué un partenaire voisin à la France pour l'attribution d'un marché économique significatif.",
      "articles": [
-      "076cf27137a8"
+      "ef8cdde16ecc"
      ]
     },
     {
-     "titre": "S&P Global finalise le rachat du nigérian Agusto & Co",
-     "texte": "Le leader du rating S&P Global a mené à terme la reprise de l'agence de notation financière Agusto & Co au Nigéria.",
+     "titre": "Nouvelle tranche de financement du FMI pour le Tchad",
+     "texte": "Le Fonds monétaire international est parvenu à un accord avec le Tchad pour autoriser le déblocage d'un montant de 93,2 millions de dollars.",
      "articles": [
-      "9160feccc43e"
+      "792adbe2cb07"
      ]
     },
     {
-     "titre": "Disparition de Pierre Duro, expert des finances publiques gabonaises",
-     "texte": "Pierre Duro, spécialiste de la gestion de la dette publique au Gabon auprès des autorités exécutives, est décédé.",
+     "titre": "Partenariat chinois dans le GNL offshore nigérian",
+     "texte": "L'entreprise publique chinoise PetroChina a rejoint le consortium responsable du développement de l'unité flottante de gaz naturel liquéfié portée par le groupe nigérian UTM.",
      "articles": [
-      "0bfceb4bbd8a"
+      "9accc2dabc8a"
      ]
     },
     {
-     "titre": "Tendance hésitante à la Bourse régionale ouest-africaine",
-     "texte": "La BRVM a débuté sa séance dans l'incertitude malgré la hausse remarquée de la valeur AGL CI.",
+     "titre": "Financement de la BAD en Côte d'Ivoire",
+     "texte": "La Banque africaine de développement a validé une ligne de crédit de 182 millions d'euros pour la Côte d'Ivoire. Les fonds serviront à consolider la résilience alimentaire et à étendre le réseau d'eau potable.",
      "articles": [
-      "470975fc192c"
+      "903663fb3498"
      ]
     }
    ]
@@ -451,378 +458,441 @@
    "tableau": null,
    "sujets": [
     {
-     "titre": "OpenAI restreint l'accès à ses modèles avancés avec Voyager",
-     "texte": "La société OpenAI réserve l'usage de ses modèles d'intelligence artificielle les plus évolués à une sélection de partenaires dans le cadre du programme Voyager.",
+     "titre": "Tensions géopolitiques autour de la direction de Nvidia",
+     "texte": "Le dirigeant de Nvidia fait l'objet d'auditions parlementaires américaines relatives à des liaisons suspectées de compromettre des informations sensibles au profit de la Chine. Cette situation soulève des questions de sécurité nationale dans la filière de l'intelligence artificielle.",
      "articles": [
-      "192c52a91cc4"
+      "58a8fa76cef6"
      ]
     },
     {
-     "titre": "Intégration du courtage de cryptomonnaies chez Mashreq",
-     "texte": "La banque émiratie Mashreq intègre la négociation d'actifs virtuels directement sur son application mobile en partenariat avec Aquanow.",
+     "titre": "Vague de cyberattaques contre la presse en France",
+     "texte": "Plusieurs rédactions de médias français ont subi des perturbations opérationnelles à la suite d'attaques informatiques coordonnées.",
      "articles": [
-      "b4812ecc071b"
+      "3644d8be8357"
      ]
     },
     {
-     "titre": "Test réussi de paiements en stablecoins par Raiffeisen",
-     "texte": "Raiffeisen Bank International a effectué des opérations pilotes de paiements transfrontaliers en stablecoins vers le Canada et la Pologne.",
+     "titre": "Déploiement du commerce agentique chez Amazon",
+     "texte": "Amazon a conclu un accord avec l'entreprise Instinct afin d'intégrer des fonctionnalités d'achat automatisé pour ses clients américains. Les utilisateurs pourront interagir avec l'assistant commercial via les canaux iMessage et RCS.",
      "articles": [
-      "33074c629b3e"
+      "2224bd5ba5dc"
      ]
     },
     {
-     "titre": "Lancement de Gemini Titanium par Google pour la sécurité des entreprises",
-     "texte": "Google a dévoilé Gemini Titanium, une version de son intelligence artificielle conçue pour répondre aux impératifs de cybersécurité des entreprises.",
+     "titre": "Poursuite du mouvement social dans les centres OVHcloud",
+     "texte": "Les salariés des centres de données d'OVHcloud poursuivent leur mouvement de grève entamé treize jours plus tôt pour exiger des revalorisations salariales et de meilleures conditions de travail. Un texte d'accord fait l'objet d'échanges avec la direction.",
      "articles": [
-      "a93c96e95635"
+      "24d32116e5cd"
      ]
     },
     {
-     "titre": "Connexion de l'assistant IA Instinct au catalogue d'Amazon",
-     "texte": "Amazon permet désormais à l'assistant conversationnel Instinct de proposer l'ensemble de ses références produits tout en conservant la finalisation des commandes.",
+     "titre": "Cartographie des décacornes technologiques en Europe",
+     "texte": "Une publication dresse l'inventaire des jeunes entreprises technologiques européennes dont la valorisation marchande excède les 10 milliards de dollars.",
      "articles": [
-      "441a4e29d42c"
+      "2a63049d89be"
      ]
     }
    ]
   }
  ],
  "articles": {
-  "0120e6b4bc82": {
-   "titre": "Tunisie, capitale du tourisme arabe 2027, distinguée par Condé Nast Traveler",
-   "source": "Web Manager Center",
-   "url": "https://www.webmanagercenter.com/2026/12/21/579747/tunisie-capitale-du-tourisme-arabe-2027-distinguee-par-conde-nast-traveler/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "076cf27137a8": {
-   "titre": "Au Maroc, la crise de la tomate révèle les failles du modèle exportateur",
-   "source": "Jeune Afrique",
-   "url": "https://www.jeuneafrique.com/1870270/economie-entreprises/au-maroc-la-crise-de-la-tomate-revele-les-failles-du-modele-exportateur/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T17:01:56+01:00",
-   "langue": "fr",
-   "payant": true
-  },
-  "0bfceb4bbd8a": {
-   "titre": "Gabon : Pierre Duro, le « Monsieur Dette » des Bongo et d’Oligui Nguema, est décédé",
-   "source": "Jeune Afrique",
-   "url": "https://www.jeuneafrique.com/1872835/politique/gabon-pierre-duro-le-monsieur-dette-des-bongo-et-doligui-nguema-est-decede/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T17:26:41+01:00",
-   "langue": "fr",
-   "payant": true
-  },
-  "16c810e5fd83": {
-   "titre": "Vers un renforcement des investissements et de la présence des entreprises nippones en Tunisie",
-   "source": "Kapitalis",
-   "url": "https://kapitalis.com/tunisie/2026/12/21/vers-un-renforcement-des-investissements-et-de-la-presence-des-entreprises-nippones-en-tunisie/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T21:50:05+01:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "18c95055b63d": {
-   "titre": "La Tunisie et le Japon examinent les perspectives de coopération en matière de formation...",
-   "source": "TAP",
-   "url": "https://www.tap.info.tn/fr/Portail-Société/20937400-la-tunisie-et-le",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "192c52a91cc4": {
-   "titre": "Voyager : OpenAI ouvre les portes de ses modèles les plus puissants à quelques privilégiés",
-   "source": "Business News",
-   "url": "https://businessnews.com.tn/2026/12/21/voyager-openai-ouvre-les-portes-de-ses-modeles-les-plus-puissants-a-quelques-privilegies/1434851/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T22:02:00+01:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "25f27e6088fa": {
-   "titre": "Tunisie-Japon: volonté commune de renforcer les partenariats économiques et les investissements",
-   "source": "African Manager",
-   "url": "https://africanmanager.com/tunisie-japon-volonte-commune-de-renforcer-les-partenariats-economiques-et-les-investissements/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T19:38:29+01:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "308c61a965cd": {
-   "titre": "Bourse de Tunis: Le Tunindex poursuit lundi son mouvement baissier(-0,29%)",
-   "source": "TAP",
-   "url": "https://www.tap.info.tn/fr/Portail-Economie/20937300-bourse-de-tunis-le",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "33074c629b3e": {
-   "titre": "Raiffeisen Bank International teste des paiements transfrontaliers en stablecoins",
-   "source": "Finextra",
-   "url": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T17:34:00+01:00",
-   "langue": "en",
-   "payant": false,
-   "titre_origine": "Raiffeisen Bank International pilots cross-border stablecoin payments"
-  },
-  "3334a88a9196": {
-   "titre": "Tawasol Group Holding : L'activité repart en 2025, la rentabilité reste à reconquérir",
-   "source": "Ilboursa.com",
-   "url": "https://www.ilboursa.com/marches/tawasol-group-holding-l-activite-repart-en-2025-la-rentabilite-reste-a-reconquerir_66490",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T17:30:39+01:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "35f32ea6e5e6": {
-   "titre": "Tunisie-Japon: volonté commune de renforcer les partenariats économiques et les...",
-   "source": "TAP",
-   "url": "https://www.tap.info.tn/fr/Portail-Politique/20937667-tunisie-japon",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "441a4e29d42c": {
-   "titre": "14 International Amazon ouvre son catalogue à l’assistant IA Instinct, les achats restent sur son site Il y a 47 minutes",
-   "source": "Tunisie Numérique",
-   "url": "https://www.tunisienumerique.com/amazon-instinct-alexa-achat-messagerie-etats-unis/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "470975fc192c": {
-   "titre": "BRVM : Une ouverture hésitante, AGL CI reprend des couleurs",
-   "source": "Sika Finance",
-   "url": "https://www.sikafinance.com/marches/brvm-une-ouverture-hesitante-agl-ci-reprend-des-couleurs_66489",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T16:30:10+01:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "5217788dcabb": {
-   "titre": "76 A la une Crise de l’huile d’olive en Tunisie : stockage de 60 000 tonnes, prix et conditionnement…... Il y a 6 heures",
-   "source": "Tunisie Numérique",
-   "url": "https://www.tunisienumerique.com/crise-de-lhuile-dolive-en-tunisie-stockage-de-60-000-tonnes-prix-et-conditionnement-les-solutions-de-hassan-jarboui-video/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "54f638888d32": {
-   "titre": "TAWASOL GROUP HOLDING - Assemblée Générale Ordinaire en date du 11/01/2027",
+  "069fbbd0a0a5": {
+   "titre": "ARTES - Déclaration de Franchissement du seuil à la Hausse de 5%, 10% et 20% directement.",
    "source": "BVMT · Publications des sociétés",
-   "url": "https://tunis-stockexchange.com/tawasol-group-holding-assembl%C3%A9e-g%C3%A9n%C3%A9rale-ordinaire-en-date-du-11012027",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T00:00:00+01:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "6f79ac19e437": {
-   "titre": "Tawasol Group Holding : la perte 2025 portée à 10,67 millions de dinars en pro forma",
-   "source": "La Presse",
-   "url": "https://www.lapresse.tn/2026/12/21/tawasol-group-holding-la-perte-2025-portee-a-1067-millions-de-dinars-en-pro-forma/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T21:53:31+01:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "854cc4fd2dbe": {
-   "titre": "TAWASOL GROUP HOLDING - Etats Financiers Annuels Consolidés au titre de l'année 2025",
-   "source": "BVMT · Publications des sociétés",
-   "url": "https://tunis-stockexchange.com/tawasol-group-holding-etats-financiers-annuels-consolid%C3%A9s-au-titre-de-lann%C3%A9e-2025",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T00:00:00+01:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "8f3b32682e65": {
-   "titre": "Tunisie : le défi de la sécurité électrique face à la dépendance au gaz algérien",
-   "source": "Web Manager Center",
-   "url": "https://www.webmanagercenter.com/2026/12/21/579765/tunisie-le-defi-de-la-securite-electrique-face-a-la-dependance-au-gaz-algerien/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "9160feccc43e": {
-   "titre": "Notation Financière : S&P Global finalise le rachat du nigérian Agusto & Co",
-   "source": "Sika Finance",
-   "url": "https://www.sikafinance.com/marches/notation-financiere-sp-global-finalise-le-rachat-du-nigerian-agusto-co_66459",
-   "url_traduite": null,
-   "publie_le": "2026-12-18T17:14:40+01:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "93c83df3fbc8": {
-   "titre": "39 A la une Tunisie : vers un été 2027 sous tension électrique ? Zaghdoud dévoile les chiffres du... Il y a 2 heures",
-   "source": "Tunisie Numérique",
-   "url": "https://www.tunisienumerique.com/tunisie-vers-un-ete-2027-sous-tension-electrique-zaghdoud-devoile-les-chiffres-du-deficit-energetique-declaration/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "97e50199330d": {
-   "titre": "TAWASOL GROUP HOLDING - Etats Financiers Annuels Consolidés au titre de l'année 2025",
-   "source": "BVMT · Publications des sociétés",
-   "url": "https://tunis-stockexchange.com/tawasol-group-holding-etats-financiers-annuels-consolid%C3%A9s-au-titre-de-lann%C3%A9e-2025-0",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T00:00:00+01:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "a93c96e95635": {
-   "titre": "Cybersécurité : Google dévoile Gemini Titanium, une IA puissante réservée aux partenaires et entreprises",
-   "source": "Sika Finance",
-   "url": "https://www.sikafinance.com/marches/cybersecurite-google-devoile-gemini-titanium-une-ia-puissante-reservee-aux-partenaires-et-entreprises_66448",
-   "url_traduite": null,
-   "publie_le": "2026-12-18T12:15:52+01:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "b097340ff245": {
-   "titre": "Cyberattaques : la BCE recommande de garder une réserve d'argent liquide chez soi",
-   "source": "France 24 · Éco et tech",
-   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261221-cyberattaques-bce-recommande-garder-r%C3%A9serve-argent-liquide-en-cas-perturbations",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T18:29:04+01:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "b2c4c5c0207f": {
-   "titre": "Budget : « Assainir nos finances publiques ne passera pas par la tronçonneuse »",
-   "source": "Le Monde · Économie",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/21/budget-assainir-nos-finances-publiques-ne-passera-pas-par-la-tronconneuse_6824109_3232.html",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T18:00:02+01:00",
-   "langue": "fr",
-   "payant": true
-  },
-  "b4812ecc071b": {
-   "titre": "Mashreq et Aquanow s'associent pour intégrer le trading de cryptomonnaies sur l'application Mashreq Mobile",
-   "source": "Finextra",
-   "url": "https://www.finextra.com/pressarticle/112009/mashreq-and-aquanow-partner-to-bring-cryptocurrency-trading-to-mashreq-mobile",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T19:13:00+01:00",
-   "langue": "en",
-   "payant": false,
-   "titre_origine": "Mashreq and Aquanow partner to bring cryptocurrency trading to Mashreq Mobile"
-  },
-  "bb614fae37b7": {
-   "titre": "23 Economie Bourse de Tunis : neuf transactions de bloc concentrent près de 69 % des échanges Il y a 1 heure",
-   "source": "Tunisie Numérique",
-   "url": "https://www.tunisienumerique.com/bourse-tunis-tunindex-transactions-bloc-21-decembre-2026/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "c3f4e01275b6": {
-   "titre": "Bourse de Tunis : Neuf nouvelles transac...",
-   "source": "Tustex",
-   "url": "https://www.tustex.com/bourse-divers/bourse-de-tunis-neuf-nouvelles-transactions-de-blocs-realisees-pour-338-md",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "c642e233dd10": {
-   "titre": "Bourse de Tunis : Nouvelle baisse de 0,2...",
-   "source": "Tustex",
-   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-nouvelle-baisse-de-029-pour-le-tunindex",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "c6cf715a8948": {
-   "titre": "36 Economie Marché boursier : la place de Tunis à l’heure du changement de dimension Il y a 1 heure",
-   "source": "Tunisie Numérique",
-   "url": "https://www.tunisienumerique.com/marche-boursier-la-place-de-tunis-a-lheure-du-changement-de-dimension/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "d4bc34e7d037": {
-   "titre": "Le Tunindex poursuit lundi son mouvement baissier",
-   "source": "African Manager",
-   "url": "https://africanmanager.com/le-tunindex-poursuit-lundi-son-mouvement-baissier/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T19:40:39+01:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "d6f1b78cc566": {
-   "titre": "Pétrole: le barill de Brent à 90,61 dollars",
-   "source": "TAP",
-   "url": "https://www.tap.info.tn/fr/Portail-Monde/20938397-pétrole-le-barill",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "e2f64b05167f": {
-   "titre": "Groupe Tawasol : Un résultat consolidé p...",
-   "source": "Tustex",
-   "url": "https://www.tustex.com/bourse-bilans/groupe-tawasol-un-resultat-consolide-pro-forma-%E2%80%93-part-du-groupe-deficitaire-de-106-md-en-2025",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "e3a6dd85202d": {
-   "titre": "78 Economie Banques tunisiennes : le chantier digital attire les meilleurs, mais ne les garde pas Il y a 7 heures",
-   "source": "Tunisie Numérique",
-   "url": "https://www.tunisienumerique.com/banques-tunisiennes-le-chantier-digital-attire-les-meilleurs-mais-ne-les-garde-pas/",
-   "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
-   "langue": "fr",
-   "payant": false
-  },
-  "e3f27a055bd7": {
-   "titre": "Afrique économie - Pour ses 30 ans, la Bourse ouest-africaine veut s'ouvrir davantage au privé",
-   "source": "RFI",
-   "url": "http://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261221-pour-ses-30-ans-la-bourse-ouest-africaine-veut-s-ouvrir-davantage-au-priv%C3%A9",
+   "url": "https://tunis-stockexchange.com/artes-d%C3%A9claration-de-franchissement-du-seuil-%C3%A0-la-hausse-de-5-10-et-20-directement-22-12-26",
    "url_traduite": null,
    "publie_le": "2026-12-22T00:00:00+01:00",
    "langue": "fr",
    "payant": false
   },
-  "ec8daecc3636": {
-   "titre": "Secteur oléicole : Saïed donne le ton pour aplanir les difficultés",
-   "source": "La Presse",
-   "url": "https://www.lapresse.tn/2026/12/21/secteur-oleicole-saied-donne-le-ton-pour-aplanir-les-difficultes/",
+  "0fd8ff9b8145": {
+   "titre": "ATTIJARI BANK - Déclaration des opérations significatives par Monsieur MONCEF MZABI",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/attijari-bank-d%C3%A9claration-des-op%C3%A9rations-significatives-par-monsieur-moncef-mzabi-22-12-26",
    "url_traduite": null,
-   "publie_le": "2026-12-21T22:30:57+01:00",
+   "publie_le": "2026-12-22T00:00:00+01:00",
    "langue": "fr",
    "payant": false
   },
-  "f1e7470a4259": {
-   "titre": "36 International Cyberattaques bancaires – Pourquoi une responsable de la BCE conseille de garder un peu de liquide chez soi",
-   "source": "Tunisie Numérique",
-   "url": "https://www.tunisienumerique.com/cyberattaques-bancaires-europe-bce-reserve-argent-liquide/",
+  "10319ae1ce4e": {
+   "titre": "Le Tunindex clôture mardi sur une note négative",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-tunindex-cloture-mardi-sur-une-note-negative/",
    "url_traduite": null,
-   "publie_le": "2026-12-21T23:03:02.207209+00:00",
+   "publie_le": "2026-12-22T21:18:00+01:00",
    "langue": "fr",
    "payant": false
   },
-  "f6952026037d": {
-   "titre": "Les soldes d’hiver seront prolongés d’une semaine, en soutien aux commerçants touchés par les dégradations cet automne",
+  "17f92dc7c6ff": {
+   "titre": "Sénégal: le conseil d'administration du FMI valide une aide de 2 milliards de dollars",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/en-bref/20261222-s%C3%A9n%C3%A9gal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliards-de-dollars",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T03:20:04+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2224bd5ba5dc": {
+   "titre": "Amazon s'associe à Instinct pour intégrer le commerce agentique aux achats",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48922/amazon-has-partnered-with-instinct-to-bring-agentic-commerce-into-shopping",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T18:16:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Amazon has partnered with Instinct to bring agentic commerce into shopping"
+  },
+  "24d32116e5cd": {
+   "titre": "Dans les data centers d’OVHcloud, la grève pour les salaires et de meilleures conditions de travail se prolonge",
    "source": "Le Monde · Économie",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/21/les-soldes-d-hiver-seront-prolonges-d-une-semaine-en-soutien-aux-commercants-touches-par-les-degradations-cet-automne_6824126_3234.html",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/22/dans-les-data-centers-d-ovhcloud-la-greve-pour-les-salaires-s-etend-a-la-contestation-des-conditions-de-travail-degradees_6824522_3234.html",
    "url_traduite": null,
-   "publie_le": "2026-12-21T19:35:02+01:00",
+   "publie_le": "2026-12-22T16:25:15+01:00",
    "langue": "fr",
    "payant": true
+  },
+  "2a63049d89be": {
+   "titre": "Toutes les décacornes en Europe : la liste",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/all-the-decacorns-in-europe-listed/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/all-the-decacorns-in-europe-listed/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-22T15:32:25+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "All the decacorns in Europe: listed"
+  },
+  "2d99cc0155ed": {
+   "titre": "Tunisie : la balance commerciale alimentaire affiche un excédent de 761 MD",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/22/579805/tunisie-la-balance-commerciale-alimentaire-affiche-un-excedent-de-761-md/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3644d8be8357": {
+   "titre": "Cyberattaques dans les médias français : « Le JDD », « Charlie Hebdo » et « L’Humanité » parmi les nombreux titres touchés",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/22/cyberattaques-dans-les-medias-francais-le-jdd-charlie-hebdo-et-l-humanite-parmi-les-nombreux-titres-touches_6824555_4408996.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T19:12:46+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "3f991f0428e3": {
+   "titre": "Médenine: Démarrage des travaux d’aménagement et d’extension du poste frontalier de Ras Jedir",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/medenine-demarrage-des-travaux-damenagement-et-dextension-du-poste-frontalier-de-ras-jedir/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T18:22:41+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4a7872ab4142": {
+   "titre": "Rentrée scolaire 2027-2028 : les prix des manuels et cahiers subventionnés maintenus",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/22/rentree-scolaire-2027-2028-les-prix-des-manuels-et-cahiers-subventionnes-maintenus/1434969/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T19:24:22+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4a9a8424d8ec": {
+   "titre": "ATTIJARI BANK - Déclaration des opérations significatives par la société NUMIDIA FINANCE.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/attijari-bank-d%C3%A9claration-des-op%C3%A9rations-significatives-par-la-soci%C3%A9t%C3%A9-numidia-finance-22-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4e2a297da938": {
+   "titre": "Un conseil ministériel restreint décide de maintenir les prix de vente des manuels et des cahiers scolaires subventionnés en prévision de...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20941396-un-conseil",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5127d07f3f3d": {
+   "titre": "25 Tunisie Ras Jedir : le passage sera maintenu pendant les travaux, assure le délégué de Ben... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/ras-jedir-extension-poste-frontiere-tunisie-libye/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "56678406f94f": {
+   "titre": "Huile d’olive : 57,5 % des exportations alimentaires tunisiennes à fin novembre",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/22/huile-dolive-575-des-exportations-alimentaires-tunisiennes-a-fin-novembre/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "58a8fa76cef6": {
+   "titre": "Pourquoi le scandale Nvidia fait-il trembler les États-Unis dans la course à l'IA ?",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261222-pourquoi-scandale-nvidia-trump-huang-fait-trembler-%C3%A9tats-unis-course-ia",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:17:13+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5d4ad594fb23": {
+   "titre": "ARTES - Déclaration des opérations significatives par M. MONCEF MZABI.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/artes-d%C3%A9claration-des-op%C3%A9rations-significatives-par-m-moncef-mzabi-22-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5e36e0b7c885": {
+   "titre": "Céréales : 792 mille hectares emblavés, soit 72 % du programme de la campagne 2026-2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/biotechnologie-ressources-genetiques-et-developpement-durable/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T16:38:11+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5f9c0853b1be": {
+   "titre": "Médenine: Démarrage des travaux d’aménagement et d’extension du poste frontalier de Ras Jedir",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Régions/20941014-médenine-démarrage",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "65c353dd379a": {
+   "titre": "Ennakl : Un bloc d'actions négocié...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/ennakl-un-bloc-d-actions-negocie-pour-23-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6608be1f3ab6": {
+   "titre": "ARTES - Déclaration de Franchissement du seuil à la Baisse de 20% ,10% et 5% directement.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/artes-d%C3%A9claration-de-franchissement-du-seuil-%C3%A0-la-baisse-de-20-10-et-5-directement-22-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6d616dcf036d": {
+   "titre": "Un conseil ministériel restreint décide de maintenir les prix de vente des manuels et des cahiers scolaires subventionnés en prévision de la rentrée scolaire 2027-2028",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20941396-un-conseil",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7890851a9ae6": {
+   "titre": "Importations alimentaires : le sucre dépasse les 800 MDT",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/22/importations-alimentaires-le-sucre-depasse-les-800-mdt/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "792adbe2cb07": {
+   "titre": "Tchad : un accord avec le FMI pour le décaissement de 93,2 millions de dollars",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20941586-tchad-un-accord",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7b5aa13e9c74": {
+   "titre": "Bourse de Tunis: Le Tunindex clôture mardi sur une note négative(-0,13%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20940974-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8c778418f1a5": {
+   "titre": "Amen Bank : Une transaction de bloc réal...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/amen-bank-une-transaction-de-bloc-realisee-pour-31-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8e863b6495a7": {
+   "titre": "Budget 2027 : les ministres priés de reporter les « engagements structurants » après l’élection présidentielle",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T17:23:24+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "903663fb3498": {
+   "titre": "Côte d’Ivoire : 182 millions d’euros de la BAD pour renforcer la sécurité alimentaire et l’accès à l’eau potable",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-182-millions-deuros-de-la-bad-pour-renforcer-la-securite-alimentaire-et-lacces-a-leau-potable_66473",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T09:29:22+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9accc2dabc8a": {
+   "titre": "GNL : au Nigeria, le chinois PetroChina au secours du projet flottant d’UTM",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1872973/economie-entreprises/gnl-au-nigeria-le-chinois-petrochina-au-secours-du-projet-flottant-dutm/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T17:11:23+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "ae023d733615": {
+   "titre": "45 A la une France : L’énorme trou dans lequel ils tomberont, 340 milliards € qu’il faudra emprunter… Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/france-lenorme-trou-dans-lequel-ils-tomberont-340-milliards-e-quil-faudra-emprunter/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b7ab0af6c300": {
+   "titre": "Chez Stellantis, l’usine Citroën de Rennes sera encore arrêtée pendant un mois en février 2027",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/22/a-stellantis-l-usine-citroen-de-rennes-sera-encore-arretee-pendant-un-mois-en-fevrier-2027_6824538_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T17:34:09+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "bbe8a8988fae": {
+   "titre": "ARTES - Déclaration des opérations significatives par la Société NUMIDIA FINANCE.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/artes-d%C3%A9claration-des-op%C3%A9rations-significatives-par-la-soci%C3%A9t%C3%A9-numidia-finance-22-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c3802787e5e4": {
+   "titre": "\"Tout-numérique\" : à quel point sommes-nous vulnérables face aux cyberattaques ?",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T21:14:43+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c9c2f50b82d7": {
+   "titre": "Sénégal : Une semaine décisive en vue de la mise en œuvre du nouvel accord de partenariat avec le FMI",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/senegal-une-semaine-decisive-en-vue-de-la-mise-en-%C5%93uvre-du-nouvel-accord-de-partenariat-avec-le-fmi_66472",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T08:32:16+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ceb2e4f3bd68": {
+   "titre": "Bourse de Tunis : Le Tunindex poursuit s...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-le-tunindex-poursuit-sa-descente-et-perd-033",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d28cbcde0ea0": {
+   "titre": "La Tunisie et l’Espagne se disputent le marché américain de l’huile d’olive",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-tunisie-et-lespagne-se-disputent-le-marche-americain-de-lhuile-dolive/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T16:36:21+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d670f8a0e9c6": {
+   "titre": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T18:38:50+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "d94870cbcdf8": {
+   "titre": "Céréales : 792 mille hectares emblavés, soit 72 % du programme de la campagne 2026-2027",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20940776-céréales-792",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dd09be1e7822": {
+   "titre": "Céréales en Tunisie : 72 % des superficies programmées déjà emblavées",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/22/579815/cereales-en-tunisie-72-des-superficies-programmees-deja-emblavees/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ddb4b1d07f34": {
+   "titre": "Prêt du FMI au Sénégal: Ousmane Sonko et le Pastef sont sur la réserve",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261222-pr%C3%AAt-du-fmi-au-s%C3%A9n%C3%A9gal-ousmane-sonko-et-le-pastef-sont-sur-la-r%C3%A9serve",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T21:09:44+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ebd2c1179174": {
+   "titre": "72 Economie Tunisie : un excédent commercial alimentaire de 761,1 millions de dinars à fin novembre 2026 Il y a 5 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-un-excedent-commercial-alimentaire-de-7611-millions-de-dinars-a-fin-novembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ef8cdde16ecc": {
+   "titre": "63 A la une Algérie : Encore un gros marché que la France n’aura plus, sa voisine l’a remplacée Il y a 4 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/algerie-encore-un-gros-marche-que-la-france-naura-plus-sa-voisine-la-remplacee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T20:26:31.999840+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f1ad7a001726": {
+   "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T17:59:24+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "f92b66921b3c": {
+   "titre": "Sénégal: le prêt de 2 milliards de dollars du FMI, première étape pour retrouver la confiance des investisseurs",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261222-s%C3%A9n%C3%A9gal-le-pr%C3%AAt-de-2-milliards-de-dollars-du-fmi-premi%C3%A8re-%C3%A9tape-pour-retrouver-la-confiance-des-investisseurs",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T16:47:33+01:00",
+   "langue": "fr",
+   "payant": false
   }
  }
 }
