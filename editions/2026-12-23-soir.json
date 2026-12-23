@@ -1,0 +1,946 @@
+{
+ "version": 1,
+ "id": "2026-12-23-soir",
+ "date": "2026-12-23",
+ "edition": "soir",
+ "genere_le": "2026-12-23T23:01:39+01:00",
+ "modele": "gemini-3-flash-preview",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19373.72,
+   "variation_pct": -0.28,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3136,
+   "variation_pct": -0.13,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-22"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 88.33,
+   "variation_pct": -3.3,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-23"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "L'ARP mobilise 726 millions de dinars de financements extérieurs pour le secteur de l'eau et examine en urgence des garanties de prêts pour la STEG.",
+   "articles": [
+    "4b6bf87bfca5",
+    "82a8d302ad09",
+    "acf7ea2d28a8",
+    "18f02b76e4a5",
+    "4b47e80f639a",
+    "a16098de8f91",
+    "117049f5ffb5",
+    "e2e6d1d0db61",
+    "7ef24daf3f27",
+    "bfaa44e08a46",
+    "fde066e95d4f",
+    "258d7b986bb1",
+    "51546a03e76a",
+    "b85d41f2b3a1",
+    "337e6e383b38"
+   ]
+  },
+  {
+   "texte": "La Bourse de Tunis réorganise sa cote pour 2027 avec le passage de huit valeurs, dont UBCI et Tunis Re, en cotation continue.",
+   "articles": [
+    "0ef34e114698",
+    "5e07c197e81c",
+    "a8691b3560ba",
+    "2a0ec4a968f5"
+   ]
+  },
+  {
+   "texte": "Le Conseil du Marché Financier publie son premier bilan carbone et s'engage sur une trajectoire de réduction de ses émissions de 30 % d'ici 2035.",
+   "articles": [
+    "ee12ce7f26c1",
+    "729062f27e25",
+    "4b754eb315a6",
+    "6462811ab989"
+   ]
+  },
+  {
+   "texte": "L'inflation PCE aux États-Unis atteint 3,8 % en novembre, tandis que le Brent recule sous l'effet de déclarations politiques américaines.",
+   "articles": [
+    "49a541cfd753",
+    "2871ed770c9a",
+    "aa5db7342e82"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Financement massif du secteur hydraulique",
+     "texte": "L'Assemblée des représentants du peuple a adopté sept projets de loi autorisant des financements extérieurs de 726 millions de dinars. Ces fonds sont destinés à sécuriser l'approvisionnement en eau potable et à moderniser les infrastructures du réseau national.",
+     "articles": [
+      "82a8d302ad09",
+      "acf7ea2d28a8",
+      "18f02b76e4a5",
+      "4b47e80f639a",
+      "a16098de8f91",
+      "117049f5ffb5",
+      "e2e6d1d0db61",
+      "7ef24daf3f27",
+      "258d7b986bb1",
+      "337e6e383b38"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Garanties de l'État pour le financement de la STEG",
+     "texte": "Le bureau de l'ARP a renvoyé en plénière deux projets de loi urgents portant sur des garanties de prêts pour la STEG. Ces financements visent à couvrir les achats de gaz naturel et le développement des infrastructures électriques.",
+     "articles": [
+      "4b6bf87bfca5",
+      "bfaa44e08a46",
+      "fde066e95d4f",
+      "51546a03e76a",
+      "b85d41f2b3a1"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Premier bilan carbone du CMF",
+     "texte": "Le Conseil du Marché Financier a dévoilé son premier rapport ESG incluant un bilan carbone pour l'exercice 2025. Le régulateur ambitionne de réduire ses émissions de gaz à effet de serre de 30 % à l'horizon 2035.",
+     "articles": [
+      "ee12ce7f26c1",
+      "729062f27e25",
+      "4b754eb315a6",
+      "6462811ab989"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Régulation du marché de l'huile d'olive",
+     "texte": "L'Office National de l'Huile lance une opération de stockage pour stabiliser les cours face à la crise du secteur. Cette mesure vise à réguler l'offre sur le marché intérieur et à soutenir les producteurs locaux.",
+     "articles": [
+      "5db04afda063",
+      "80644afc0812",
+      "2e37940629f6"
+     ],
+     "rubrique": "presse",
+     "impact_menage": "Stockage régulateur : stabilisation attendue du prix de vente de l'huile d'olive au détail."
+    },
+    {
+     "titre": "Digitalisation de l'assurance transport",
+     "texte": "Une convention tripartite entre la FTUSA, la Douane et le CNI officialise la dématérialisation de l'attestation d'assurance transport. Ce dispositif vise l'interconnexion des systèmes pour supprimer les supports papier.",
+     "articles": [
+      "4c945fbff8da",
+      "69b488a8a291"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-18",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19373.72,
+      "variation_pct": -0.28,
+      "variation_annee_pct": 44.04,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14848.86,
+      "variation_pct": -0.26,
+      "variation_annee_pct": 53.56,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "ast",
+      "libelle": "ASTREE",
+      "valeur": 83.5,
+      "variation_pct": 4.24,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 6.24,
+      "variation_pct": 4.17,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 11.4,
+      "variation_pct": 3.64,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "amv",
+      "libelle": "MAGHREBIA VIE",
+      "valeur": 12.36,
+      "variation_pct": -3.44,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "nakl",
+      "libelle": "ENNAKL AUTOMOBILES",
+      "valeur": 17.41,
+      "variation_pct": -3.28,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "smd",
+      "libelle": "SANIMED",
+      "valeur": 0.31,
+      "variation_pct": -3.12,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Refonte du compartimentage de la Bourse en 2027",
+     "texte": "La Bourse de Tunis a publié la nouvelle répartition de sa cote pour l'année 2027, concernant 14 sociétés. Huit titres, dont UBCI, Tunis Re et ASSAD, intégreront le groupe de cotation en continu.",
+     "articles": [
+      "0ef34e114698",
+      "5e07c197e81c",
+      "a8691b3560ba",
+      "2a0ec4a968f5"
+     ]
+    },
+    {
+     "titre": "Évolution du litige Zenith Energy",
+     "texte": "La compagnie Zenith Energy sollicite l'appui d'acteurs diplomatiques américains dans son arbitrage contre l'État tunisien. La société canadienne espère ainsi parvenir à un accord de règlement global du différend.",
+     "articles": [
+      "6d23d799f48f",
+      "d0b580494da0"
+     ]
+    },
+    {
+     "titre": "Baisse du Tunindex et transactions de blocs",
+     "texte": "Le Tunindex a reculé de 0,35 % pour s'établir à 19 185,89 points dans un volume d'échanges de 19,6 millions de dinars. La séance a été marquée par la réalisation de quatre transactions de blocs significatives.",
+     "articles": [
+      "f8bc943aed01",
+      "7f7683eb5c5b"
+     ]
+    },
+    {
+     "titre": "AMEN BANK - Déclaration des opérations significatives par Monsieur BEN YEDDER HALIM.",
+     "texte": "AMEN BANK - Déclaration des opérations significatives par Monsieur BEN YEDDER HALIM.",
+     "articles": [
+      "6b133aafd61b",
+      "3520d02bfe0a"
+     ]
+    },
+    {
+     "titre": "ENNAKL AUTOMOBILES - Déclaration des opérations significatives par Monsieur BEN YEDDER HALIM.",
+     "texte": "ENNAKL AUTOMOBILES - Déclaration des opérations significatives par Monsieur BEN YEDDER HALIM.",
+     "articles": [
+      "177b35732137",
+      "0583efc5d2d2"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 88.33,
+      "unite": "USD le baril",
+      "variation_pct": -3.3,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.185,
+      "unite": "USD par MMBtu",
+      "variation_pct": 0.13,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3640.2,
+      "unite": "USD l'once",
+      "variation_pct": 0.91,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 553.5,
+      "unite": "cents le boisseau",
+      "variation_pct": 1.1,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7378.44,
+      "unite": "points",
+      "variation_pct": 0.82,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6241.5,
+      "unite": "points",
+      "variation_pct": 1.11,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8355.68,
+      "unite": "points",
+      "variation_pct": 1.07,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.068,
+      "unite": "",
+      "variation_pct": -0.23,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3136,
+      "unite": "dinars",
+      "variation_pct": -0.13,
+      "au": "2026-12-22",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1336,
+      "unite": "dinars",
+      "variation_pct": -0.07,
+      "au": "2026-12-22",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Accélération de l'inflation PCE aux États-Unis",
+     "texte": "L'indice des prix PCE, mesure privilégiée par la Fed, s'est établi à 3,8 % sur un an en novembre. Cette progression confirme la persistance des pressions inflationnistes dans l'économie américaine.",
+     "articles": [
+      "49a541cfd753",
+      "2871ed770c9a"
+     ]
+    },
+    {
+     "titre": "Repli des cours du pétrole Brent",
+     "texte": "Le prix du baril de Brent a enregistré une baisse supérieure à 2 % au cours de la matinée de mercredi. Ce mouvement fait suite aux déclarations de Donald Trump concernant la politique énergétique et l'Iran.",
+     "articles": [
+      "aa5db7342e82"
+     ]
+    },
+    {
+     "titre": "Ouigo Train classique, l’arme ultra-low cost de la SNCF pour arracher des clients à la voiture et aux voyages en bus",
+     "texte": "Lancée en 2022, neuf ans après les TGV Ouigo, l’offre ferroviaire à très bas prix assurés par des vieux trains Corail permet de commercialiser des billets entre 10 et 59 euros l’aller simple et d’attirer de nouveaux voyageurs.",
+     "articles": [
+      "b8695baaf856"
+     ]
+    },
+    {
+     "titre": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
+     "texte": "Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées par une contribution pouvant atteindre 1,5 % des cotisations d’assurances de dommages.",
+     "articles": [
+      "bbc9395f5513"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "30 Actualités Tunisie-Algérie : vers un renforcement des projets communs dans l’agriculture, l’eau et l’énergie Il y a 1 heure",
+     "texte": "30 Actualités Tunisie-Algérie : vers un renforcement des projets communs dans l’agriculture, l’eau et l’énergie Il y a 1 heure",
+     "articles": [
+      "4256e6861f50",
+      "7d51779f5d6c"
+     ]
+    },
+    {
+     "titre": "Accord avec le FMI et crise politique : au Sénégal, Pastef vent debout contre Bassirou Diomaye Faye",
+     "texte": "Accord avec le FMI et crise politique : au Sénégal, Pastef vent debout contre Bassirou Diomaye Faye",
+     "articles": [
+      "6d42790a05e5",
+      "76f5ae9d9e85"
+     ]
+    },
+    {
+     "titre": "Sénégal: la BAD débloque 300 millions d’euros pour amortir le choc énergétique et soutenir l’économie",
+     "texte": "Sénégal: la BAD débloque 300 millions d’euros pour amortir le choc énergétique et soutenir l’économie",
+     "articles": [
+      "3176d945a510"
+     ]
+    },
+    {
+     "titre": "Gabon : La FMCT mobilise 12 milliards de FCFA à travers son premier emprunt obligataire vert",
+     "texte": "Gabon : La FMCT mobilise 12 milliards de FCFA à travers son premier emprunt obligataire vert",
+     "articles": [
+      "1e0f359dabf5"
+     ]
+    },
+    {
+     "titre": "Sénégal : La Banque mondiale approuve un financement de 400 millions de dollars",
+     "texte": "Sénégal : La Banque mondiale approuve un financement de 400 millions de dollars",
+     "articles": [
+      "aaf321e83ed6"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Projet de stablecoin pour Kakao Pay",
+     "texte": "La fintech sud-coréenne Kakao Pay collabore avec la plateforme Coinbase pour développer un stablecoin adossé au won. Ce partenariat explore l'intégration des actifs numériques dans les systèmes de paiement locaux.",
+     "articles": [
+      "4b68dad6f6e5"
+     ]
+    },
+    {
+     "titre": "15 Economie IA et professions libérales : l’heure gagnée qui menace la marge Il y a 40 minutes",
+     "texte": "15 Economie IA et professions libérales : l’heure gagnée qui menace la marge Il y a 40 minutes",
+     "articles": [
+      "66ef15b8f1d7"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0583efc5d2d2": {
+   "titre": "ENNAKL AUTOMOBILES - Déclaration des opérations significatives par la société PHENICIE POUR L’INVESTISSEMENT.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/ennakl-automobiles-d%C3%A9claration-des-op%C3%A9rations-significatives-par-la-soci%C3%A9t%C3%A9-phenicie-pour-23-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0ef34e114698": {
+   "titre": "Bourse de Tunis : 14 sociétés changent de compartiment en 2027",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/23/bourse-de-tunis-14-societes-changent-de-compartiment-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "117049f5ffb5": {
+   "titre": "ARP/ Projets d'eau potable : Les députés pointent les retards et plaident pour l'équité...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20944360-arp-projets-d-eau",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "177b35732137": {
+   "titre": "ENNAKL AUTOMOBILES - Déclaration des opérations significatives par Monsieur BEN YEDDER HALIM.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/ennakl-automobiles-d%C3%A9claration-des-op%C3%A9rations-significatives-par-monsieur-ben-yedder-23-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "18f02b76e4a5": {
+   "titre": "Tabarka : une nouvelle station de traitement pour sécuriser l’approvisionnement en eau potable jusqu’en 2050",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/23/tabarka-une-nouvelle-station-de-traitement-pour-securiser-lapprovisionnement-en-eau-potable-jusquen-2050/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1e0f359dabf5": {
+   "titre": "Gabon : La FMCT mobilise 12 milliards de FCFA à travers son premier emprunt obligataire vert",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/gabon-la-fmct-mobilise-12-milliards-de-fcfa-a-travers-son-premier-emprunt-obligataire-vert_66522",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T12:10:48+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "258d7b986bb1": {
+   "titre": "Eau potable : sept accords de financement adoptés par l’ARP, plusieurs projets hydrauliques concernés",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/23/eau-potable-sept-accords-de-financement-adoptes-par-larp-plusieurs-projets-hydrauliques-concernes/1435123/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:26:29+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2871ed770c9a": {
+   "titre": "Inflation américaine : le PCE s'éta...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international-usa-canada/inflation-americaine-le-pce-s-etablit-a-38-sur-un",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2a0ec4a968f5": {
+   "titre": "Avis répartition des titres de capital de la Cote de la Bourse en compartiment et groupe de cotation année 2027",
+   "source": "BVMT · Avis et décisions",
+   "url": "https://tunis-stockexchange.com/avis-r%C3%A9partition-des-titres-de-capital-de-la-cote-de-la-bourse-en-compartiment-et-groupe-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2e37940629f6": {
+   "titre": "20 A la une Crise de l’huile d’olive en Tunisie : le président de l’URAP de Sfax alerte sur... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/crise-de-lhuile-dolive-en-tunisie-le-president-de-lurap-de-sfax-alerte-sur-un-risque-deffondrement-et-propose-ces-solutions-video/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3176d945a510": {
+   "titre": "Sénégal: la BAD débloque 300 millions d’euros pour amortir le choc énergétique et soutenir l’économie",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/23/senegal-la-bad-debloque-300-millions-deuros-pour-amortir-le-choc-energetique-et-soutenir-leconomie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "337e6e383b38": {
+   "titre": "Les députés examinent 7 importants projets de loi",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/les-deputes-examinent-7-importants-projets-de-loi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T15:51:18+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3520d02bfe0a": {
+   "titre": "AMEN BANK - Déclaration des opérations significatives par Société PHENICIE POUR L’INVESTISSEMENT.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/amen-bank-d%C3%A9claration-des-op%C3%A9rations-significatives-par-soci%C3%A9t%C3%A9-phenicie-pour-l-23-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4256e6861f50": {
+   "titre": "30 Actualités Tunisie-Algérie : vers un renforcement des projets communs dans l’agriculture, l’eau et l’énergie Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-algerie-vers-un-renforcement-des-projets-communs-dans-lagriculture-leau-et-lenergie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "49a541cfd753": {
+   "titre": "5 Economie États-Unis : l’inflation PCE atteint 3,8 % sur un an en novembre Il y a 10 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/etats-unis-inflation-pce-novembre-croissance-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4b47e80f639a": {
+   "titre": "ARP : Adoption de sept projets de lois sur des financements hydrauliques d'environ 726 MD",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20944926-arp-adoption-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4b68dad6f6e5": {
+   "titre": "La société sud-coréenne Kakao Pay explore un stablecoin adossé au won avec Coinbase",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T17:23:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase"
+  },
+  "4b6bf87bfca5": {
+   "titre": "STEG : deux projets de loi relatifs à des garanties de prêts bientôt en plénière",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/23/steg-deux-projets-de-loi-relatifs-a-des-garanties-de-prets-bientot-en-pleniere/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T20:32:01+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4b754eb315a6": {
+   "titre": "Tunisie : Le CMF publie son premier rapport ESG, accompagné de son premier bilan carbone",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-le-cmf-publie-son-premier-rapport-esg-accompagne-de-son-premier-bilan-carbone/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4c945fbff8da": {
+   "titre": "Tunisie : vers la fin des attestations d’assurance transport sur papier ?",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/23/tunisie-vers-la-fin-des-attestations-dassurance-transport-sur-papier/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T20:49:37+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "51546a03e76a": {
+   "titre": "Financement de la Steg : deux emprunts garantis par l’État bientôt examinés en plénière",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/23/financement-de-la-steg-deux-emprunts-garantis-par-letat-bientot-examines-en-pleniere/1435110/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T17:54:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5db04afda063": {
+   "titre": "Crise oléicole : le stockage soutenu par l’État permettra-t-il de stabiliser les prix ?",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/23/579925/crise-oleicole-le-stockage-soutenu-par-letat-permettra-t-il-de-stabiliser-les-prix/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5e07c197e81c": {
+   "titre": "Bourse de Tunis : compartimentage et cotation en continu 2027",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/bourse-de-tunis-compartimentage-et-cotation-en-continu-2027",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6462811ab989": {
+   "titre": "Le CMF publie son premier rapport ESG, accompagné de son premier bilan carbone",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/le-cmf-publie-son-premier-rapport-esg-accompagne-de-son-premier-bilan-carbone_66540",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T18:30:40+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "66ef15b8f1d7": {
+   "titre": "15 Economie IA et professions libérales : l’heure gagnée qui menace la marge Il y a 40 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/ia-et-professions-liberales-lheure-gagnee-qui-menace-la-marge/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "69b488a8a291": {
+   "titre": "Assurance transport : interconnexion zéro papier",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/fin-du-papier-dans-lassurance-transport-la-douane-le-cni-et-la-ftusa-interconnectent-leurs-systemes-dinformation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T17:38:59+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6b133aafd61b": {
+   "titre": "AMEN BANK - Déclaration des opérations significatives par Monsieur BEN YEDDER HALIM.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/amen-bank-d%C3%A9claration-des-op%C3%A9rations-significatives-par-monsieur-ben-yedder-halim-23-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6d23d799f48f": {
+   "titre": "Zenith Energy: un deuxième poids lourd américain entre dans le dossier tunisien",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/23/zenith-energy-un-deuxieme-poids-lourd-americain-entre-dans-le-dossier-tunisien/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6d42790a05e5": {
+   "titre": "Accord avec le FMI et crise politique : au Sénégal, Pastef vent debout contre Bassirou Diomaye Faye",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1873410/politique/accord-avec-le-fmi-et-crise-politique-au-senegal-pastef-vent-debout-contre-bassirou-diomaye-faye/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:00:38+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "729062f27e25": {
+   "titre": "50 Finance & économie Tunisie : le Conseil du marché financier vise une baisse de 30 % de ses émissions d’ici 2035",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-cmf-bilan-carbone-emissions-2035/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "76f5ae9d9e85": {
+   "titre": "Sénégal : Cheikh Diba dévoile les orientations économiques après la validation de l’accord avec le FMI",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/senegal-cheikh-diba-devoile-les-orientations-economiques-apres-la-validation-de-laccord-avec-le-fmi_66514",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T08:56:42+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7d51779f5d6c": {
+   "titre": "Le ministre des Affaires étrangères s'entretient avec son homologue algérien",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Politique/20944697-le-ministre-des",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7ef24daf3f27": {
+   "titre": "Financements extérieurs : 213,5 millions d’euros pour le financement des projets...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20945052-financements",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7f7683eb5c5b": {
+   "titre": "Bourse de Tunis:Le Tunindec clôture mercredi dans le rouge",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/bourse-de-tunisle-tunindec-cloture-mercredi-dans-le-rouge/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T17:29:58+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "80644afc0812": {
+   "titre": "Tunisie : l’ONH lance le stockage de l’huile d’olive pour réguler le marché",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/23/579891/tunisie-lonh-lance-le-stockage-de-lhuile-dolive-pour-reguler-le-marche/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "82a8d302ad09": {
+   "titre": "24 Actualités Approvisionnement en eau : le gouvernement annonce un programme de 55,7 millions de dinars pour... Il y a 45 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/approvisionnement-en-eau-le-gouvernement-annonce-un-programme-de-557-millions-de-dinars-pour-lete-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a16098de8f91": {
+   "titre": "Financements extérieurs : 213,5 millions d’euros pour le financement des projets...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20945052-financements",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a8691b3560ba": {
+   "titre": "Bourse de Tunis : UBCI, Tunis Re, ASSAD et cinq autres valeurs passent à la cotation en continu en 2027",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/bourse-de-tunis-ubci-tunis-re-assad-et-cinq-autres-valeurs-passent-a-la-cotation-en-continu-en-2027_66541",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T18:55:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "aa5db7342e82": {
+   "titre": "36 International Pétrole : le Brent a reculé de plus de 2 % dans la matinée après les propos de Trump sur l’Iran",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/petrole-brent-baisse-iran-trump-23-decembre/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "aaf321e83ed6": {
+   "titre": "Sénégal : La Banque mondiale approuve un financement de 400 millions de dollars",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/senegal-la-banque-mondiale-approuve-un-financement-de-400-millions-de-dollars_66513",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T08:46:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "acf7ea2d28a8": {
+   "titre": "22 Actualités Tunisie : l’ARP approuve sept projets de loi mobilisant 726 millions de dinars pour le secteur de l’eau",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-larp-approuve-sept-projets-de-loi-mobilisant-726-millions-de-dinars-pour-le-secteur-de-leau/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b85d41f2b3a1": {
+   "titre": "2 PL pour financement de la STEG, renvoyés en plénière",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/deux-projets-de-loi-relatifs-au-financement-de-la-steg-renvoyes-en-pleniere/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T17:35:54+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b8695baaf856": {
+   "titre": "Ouigo Train classique, l’arme ultra-low cost de la SNCF pour arracher des clients à la voiture et aux voyages en bus",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T16:00:04+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "bbc9395f5513": {
+   "titre": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T15:51:27+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "bfaa44e08a46": {
+   "titre": "50 Actualités parlementaires Électricité et gaz naturel : deux projets de loi relatifs au financement de la STEG... Il y a 3 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/electricite-et-gaz-naturel-deux-projets-de-loi-relatifs-au-financement-de-la-steg-soumis-a-la-prochaine-seance-pleniere/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d0b580494da0": {
+   "titre": "Zenith Energy appelle à la rescousse l’ex ambassadeur US à Tunis Joey Hood",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/zenith-energy-appelle-a-la-rescousse-lex-ambassadeur-us-a-tunis-joey-hood/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T15:14:55+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e2e6d1d0db61": {
+   "titre": "ARP : Adoption de sept projets de lois sur des financements hydrauliques d'environ 726 MD",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20944926-arp-adoption-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ee12ce7f26c1": {
+   "titre": "Tunisie : le régulateur du marché financier publie son premier bilan carbone",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/23/tunisie-le-regulateur-du-marche-financier-publie-son-premier-bilan-carbone/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T20:32:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f8bc943aed01": {
+   "titre": "Bourse de Tunis : Le Tunindex subit un n...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-le-tunindex-subit-un-nouveau-repli-de-035",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fde066e95d4f": {
+   "titre": "ARP: Deux projets de loi relatifs au financement de la STEG renvoyés en plénière",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Politique/20944450-arp-deux-projets",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T19:58:53.895922+00:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
