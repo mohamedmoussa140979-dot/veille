@@ -824,3 +824,7 @@
 {"t": "2026-12-23T16:06:45.150628+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-23T16:08:09.521387+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-23T16:08:21.930661+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 9, \"gdelt\": 5, \"flux\": 0}", "ctx": {}}
+{"t": "2026-12-23T21:00:05.666275+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-23T21:01:35.341779+01:00", "niveau": "avertissement", "code": "gnews_resolution_echec", "message": "page d'article inexploitable (HTTP 429)", "ctx": {"lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObzFMcUZXaTN3WUIycDN0U1ZYVEd"}}
+{"t": "2026-12-23T21:01:49.781290+01:00", "niveau": "avertissement", "code": "gnews_resolution_echec", "message": "page d'article inexploitable (HTTP 429)", "ctx": {"lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUllORU51UjVqSTRoMHQ2anYxRzI"}}
+{"t": "2026-12-23T21:03:10.914571+01:00", "niveau": "info", "code": "collecte_terminee", "message": "152 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2120", "rejetes": "22", "resolutions": "43", "resolutions_echec": "2"}}
