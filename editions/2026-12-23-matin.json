@@ -1,0 +1,949 @@
+{
+ "version": 1,
+ "id": "2026-12-23-matin",
+ "date": "2026-12-23",
+ "edition": "matin",
+ "genere_le": "2026-12-23T15:14:01+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19373.72,
+   "variation_pct": -0.28,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3179,
+   "variation_pct": -0.52,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-21"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 88.74,
+   "variation_pct": -2.85,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-23"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La Banque Centrale de Tunisie plaide pour une stratégie d'anticipation des crises financières, au moment où l'ARP examine plusieurs projets de lois de financements extérieurs axés sur l'eau.",
+   "articles": [
+    "b863c9aeb7d3",
+    "7fa4a4097568",
+    "04ed67d9d010",
+    "d8fd23758d93",
+    "18c299021565",
+    "719032ad444a",
+    "2babc08b20d2"
+   ]
+  },
+  {
+   "texte": "La Tunisie et le Japon franchissent une nouvelle étape dans leur coopération économique avec la perspective d'un accord d'investissement conjoint d'ici 2027.",
+   "articles": [
+    "45af560aa282",
+    "e684c7519112",
+    "337a369870bf",
+    "5db98f7a83a6",
+    "f9e86161bc95",
+    "45cccc219f33"
+   ]
+  },
+  {
+   "texte": "En Afrique, le FMI valide le décaissement de 371 millions de dollars en faveur du Sénégal, tandis que l'Algérie redevient le premier fournisseur de gaz naturel de l'Espagne.",
+   "articles": [
+    "180cb0748539",
+    "5b55a5e7d8db",
+    "47e49a728b90"
+   ]
+  },
+  {
+   "texte": "Sur les marchés internationaux et la RSE, la France anticipe 340 milliards d'euros d'emprunts en 2027 et le CMF publie son tout premier rapport ESG et bilan carbone.",
+   "articles": [
+    "a186779e7541",
+    "2322d48fe788",
+    "d2e1f49852ad",
+    "36d63b6dffe6",
+    "ac8ecb7eae5c",
+    "4a2518a39632",
+    "bcf0bcfabba8"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Orientations de la BCT sur la stabilité financière",
+     "texte": "Lors d'une réunion internationale à Rabat, le gouverneur de la Banque Centrale de Tunisie a préconisé la mise en place de mécanismes préventifs afin d'anticiper les chocs économiques au lieu de gérer les crises a posteriori.",
+     "articles": [
+      "04ed67d9d010",
+      "2babc08b20d2"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Responsabilité pénale au sein des banques publiques",
+     "texte": "L'application de l'article 96 du code pénal continue de susciter des interrogations quant à la délimitation des responsabilités au sein des établissements bancaires publics.",
+     "articles": [
+      "9392f8bef084"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Evolution des réserves de devises",
+     "texte": "Les avoirs en devises de la Tunisie ont progressé pour atteindre un niveau couvrant 90 jours d'importations.",
+     "articles": [
+      "a9156d7b9de7"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Partenariat économique entre la Tunisie et le Japon",
+     "texte": "La Tunisie et le Japon préparent la signature d'un accord conjoint d'investissement au début de l'année 2027. Cet accord vise à renforcer la coopération industrielle et l'implication des acteurs privés des deux pays.",
+     "articles": [
+      "45af560aa282",
+      "e684c7519112",
+      "337a369870bf",
+      "5db98f7a83a6",
+      "f9e86161bc95",
+      "45cccc219f33"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Examen par l'ARP de sept projets de financement extérieur",
+     "texte": "L'Assemblée des représentants du peuple étudie sept projets de loi relatifs à des accords de prêt avec des bailleurs internationaux tels que la BAD et la BID. Ces fonds permettront de soutenir la sécurité hydrique et de financer les infrastructures de la SONEDE.",
+     "articles": [
+      "b863c9aeb7d3",
+      "7fa4a4097568",
+      "d8fd23758d93",
+      "18c299021565",
+      "719032ad444a"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-18",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19373.72,
+      "variation_pct": -0.28,
+      "variation_annee_pct": 44.04,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14848.86,
+      "variation_pct": -0.26,
+      "variation_annee_pct": 53.56,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "ast",
+      "libelle": "ASTREE",
+      "valeur": 83.5,
+      "variation_pct": 4.24,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 6.24,
+      "variation_pct": 4.17,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 11.4,
+      "variation_pct": 3.64,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "amv",
+      "libelle": "MAGHREBIA VIE",
+      "valeur": 12.36,
+      "variation_pct": -3.44,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "nakl",
+      "libelle": "ENNAKL AUTOMOBILES",
+      "valeur": 17.41,
+      "variation_pct": -3.28,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "smd",
+      "libelle": "SANIMED",
+      "valeur": 0.31,
+      "variation_pct": -3.12,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Publication du premier rapport ESG et bilan carbone du CMF",
+     "texte": "Le Conseil du Marché Financier a rendu public son tout premier rapport environnemental, social et de gouvernance, assorti de son bilan carbone au titre de l'exercice 2025.",
+     "articles": [
+      "a186779e7541",
+      "2322d48fe788",
+      "d2e1f49852ad",
+      "ac8ecb7eae5c",
+      "4a2518a39632",
+      "bcf0bcfabba8"
+     ]
+    },
+    {
+     "titre": "Procédures d'introduction en Bourse de Taysir Microfinance",
+     "texte": "Les modalités techniques de l'offre publique d'ouverture de Taysir Microfinance se mettent en place, soutenues par des recommandations positives des analystes de marché.",
+     "articles": [
+      "95185977666d",
+      "a752eb91dca7",
+      "6706a53778d6",
+      "129cca587c71"
+     ]
+    },
+    {
+     "titre": "Tendance générale à la Bourse de Tunis",
+     "texte": "Le Tunindex a clôturé en baisse sur la place boursière de Tunis, où l'activité demeure principalement portée par les grandes capitalisations.",
+     "articles": [
+      "5e9cd4f3b9a6",
+      "5d44827dfe6e"
+     ]
+    },
+    {
+     "titre": "Partenariat industriel dans l'électronique entre la Tunisie et le Vietnam",
+     "texte": "L'entreprise ELENTICA contribue au développement des opportunités de coopération industrielle entre les acteurs tunisiens et vietnamiens du secteur électronique.",
+     "articles": [
+      "1026c514ef38"
+     ]
+    },
+    {
+     "titre": "Opportunités commerciales des entreprises tunisiennes en Afrique du Sud",
+     "texte": "La structure Cap-Oriental est présentée comme un nouveau canal d'accès au marché sud-africain pour les entreprises tunisiennes.",
+     "articles": [
+      "55711a23d91a"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 88.74,
+      "unite": "USD le baril",
+      "variation_pct": -2.85,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.166,
+      "unite": "USD par MMBtu",
+      "variation_pct": -0.47,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3591.7,
+      "unite": "USD l'once",
+      "variation_pct": -0.43,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 548.75,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.23,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7318.07,
+      "unite": "points",
+      "variation_pct": 0.23,
+      "au": "2026-12-22",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6232.08,
+      "unite": "points",
+      "variation_pct": 0.96,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8343.79,
+      "unite": "points",
+      "variation_pct": 0.93,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0671,
+      "unite": "",
+      "variation_pct": -0.32,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3179,
+      "unite": "dinars",
+      "variation_pct": -0.52,
+      "au": "2026-12-21",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1357,
+      "unite": "dinars",
+      "variation_pct": 0.02,
+      "au": "2026-12-21",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Perspectives d'émission obligataire de la France pour 2027",
+     "texte": "L'État français prévoit de lever un volume record de 340 milliards d'euros sur les marchés de la dette à l'horizon 2027.",
+     "articles": [
+      "36d63b6dffe6"
+     ]
+    },
+    {
+     "titre": "Accès commercial privilégié des entreprises indiennes dans l'UE",
+     "texte": "Les exportateurs indiens obtiennent des conditions d'accès préférentielles pour commercialiser leurs produits sur le marché de l'Union européenne.",
+     "articles": [
+      "3538a325c198"
+     ]
+    },
+    {
+     "titre": "Ajustement de la notation financière de NVIDIA par S&P",
+     "texte": "L'agence S&P a révisé la note souveraine et financière de la société NVIDIA pour la porter au niveau AA-.",
+     "articles": [
+      "0fe8cd488ae1"
+     ]
+    },
+    {
+     "titre": "Recul des cours du brut sur les marchés pétroliers",
+     "texte": "Les prix du pétrole se replient de plus de 2 % sous l'effet de tensions moindres perçues par les investisseurs.",
+     "articles": [
+      "56651626a091"
+     ]
+    },
+    {
+     "titre": "Nouvelles barrières douanières américaines sur le charbon",
+     "texte": "Des droits de douane de 100 % sont appliqués par les États-Unis sur les importations de charbon anthracite.",
+     "articles": [
+      "0660c5f0cc19"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Validation du programme FMI et décaissement pour le Sénégal",
+     "texte": "Le FMI a validé son accord de partenariat avec le Sénégal, entraînant un premier versement de 371 millions de dollars au profit du pays.",
+     "articles": [
+      "47e49a728b90"
+     ]
+    },
+    {
+     "titre": "Marché gazier espagnol et projets d'exploration en Algérie",
+     "texte": "L'Algérie est redevenue le premier fournisseur de gaz naturel de l'Espagne en novembre avec 34,7 % des parts de marché. Par ailleurs, la compagnie italienne Eni étudie les opportunités d'exploration offshore dans le pays.",
+     "articles": [
+      "180cb0748539",
+      "5b55a5e7d8db"
+     ]
+    },
+    {
+     "titre": "Investissements et gouvernance des entreprises publiques au Cameroun",
+     "texte": "Le Cameroun constitue une banque de projets sous contrat de 2 788 milliards FCFA, alors que ses entreprises publiques font face à des défis d'endettement et de restructuration.",
+     "articles": [
+      "4e38d49bdef3",
+      "28f305dcba6b"
+     ]
+    },
+    {
+     "titre": "Soutiens financiers accordés au Burkina Faso",
+     "texte": "Le Burkina Faso obtient 130 millions d'euros de l'ITFC pour sécuriser ses approvisionnements pétroliers ainsi que 107 millions de dollars de la BAD pour développer l'agriculture.",
+     "articles": [
+      "49227c49df50",
+      "51b284b35581"
+     ]
+    },
+    {
+     "titre": "Financements multisectoriels et soutien au cacao en Côte d'Ivoire",
+     "texte": "La BAD déploie un nouveau mécanisme financier pour soutenir la filière cacao face aux risques climatiques en Côte d'Ivoire, en complément d'investissements dans l'énergie, l'agriculture et le numérique.",
+     "articles": [
+      "1d3f2cd97028",
+      "66ec8d00ac34"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Sensibilisation aux risques de cyberattaques en Tunisie",
+     "texte": "Les récentes statistiques sur la sécurité informatique mettent en avant la hausse des vulnérabilités au sein des entreprises tunisiennes.",
+     "articles": [
+      "a53379c75816"
+     ]
+    },
+    {
+     "titre": "Part des énergies renouvelables dans le mix électrique européen",
+     "texte": "Les sources d'énergie renouvelable ont généré la moitié de l'électricité produite au sein de l'Union européenne au cours du troisième trimestre.",
+     "articles": [
+      "d080cd2a66cf"
+     ]
+    },
+    {
+     "titre": "Utilisation de l'IA dans les fuites de données mondiales",
+     "texte": "L'usage d'outils automatisés basés sur l'intelligence artificielle accélère le rythme des cyberattaques et l'ampleur des fuites de données à l'échelle internationale.",
+     "articles": [
+      "2d6e352e2145"
+     ]
+    },
+    {
+     "titre": "Prise de participation de KCB dans la fintech Pesapal",
+     "texte": "Le groupe bancaire KCB a conclu le rachat d'une participation au capital de l'entreprise de services de paiement Pesapal.",
+     "articles": [
+      "c293fb516384"
+     ]
+    },
+    {
+     "titre": "Adhésion de Stripe au système de paiement suédois Swish",
+     "texte": "Stripe est devenu le premier établissement mondial de monnaie électronique à s'intégrer au réseau de paiement Swish en Suède.",
+     "articles": [
+      "5798f5c50053"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "04ed67d9d010": {
+   "titre": "21ème Réunion annuelle de haut niveau sur la stabilité financière : La BCT prône le...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20943131-21ème-réunion",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0660c5f0cc19": {
+   "titre": "Trump impose 100% de droits de douane sur les importations du charbon anthracite",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/trump-impose-100-de-droits-de-douane-sur-les-importations-du-charbon-anthracite_66512",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T07:30:27+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0fe8cd488ae1": {
+   "titre": "S&P rétrograde NVIDIA à AA- citant d...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international/sp-retrograde-nvidia-a-aa-citant-des-failles-dans-la-gouvernance",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1026c514ef38": {
+   "titre": "Électronique : ELENTICA renforce les perspectives de coopération industrielle entre la Tunisie et le Vietnam",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/electronique-elentica-renforce-les-perspectives-de-cooperation-industrielle-entre-la-tunisie-et-le-vietnam/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "129cca587c71": {
+   "titre": "Forum, **Taysir Microfinance**",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/forums/345052_taysir-microfinance",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T08:46:29+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "180cb0748539": {
+   "titre": "Gaz naturel: l’Algérie détrône les États-Unis sur le marché espagnol",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/gaz-naturel-lalgerie-detrone-les-etats-unis-sur-le-marche-espagnol/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T09:58:30+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "18c299021565": {
+   "titre": "En direct : séance plénière consacrée à sept projets de loi dans le secteur de l’eau",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/en-direct-seance-pleniere-consacree-a-sept-projets-de-loi-dans-le-secteur-de-leau/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1d3f2cd97028": {
+   "titre": "Côte d’Ivoire : Énergie, agriculture, logement et numérique, les nouveaux secteu",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-energie-agriculture-logement-et-numerique-les-nouveaux-secteurs-cibles-par-les-financements-saoudiens_66504",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T14:48:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2322d48fe788": {
+   "titre": "Le CMF publie son premier rapport ESG et son bilan carbone",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20943263-le-cmf-publie-son",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "28f305dcba6b": {
+   "titre": "Cameroun : Dettes, recapitalisations, gouvernance défaillante… les entreprises p",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/cameroun-dettes-recapitalisations-gouvernance-defaillante-les-entreprises-publiques-fragilisent-les-finances-de-letat_66492",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T17:06:05+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2babc08b20d2": {
+   "titre": "La BCT prône le passage de la gestion des crises à l’anticipation",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-bct-prone-le-passage-de-la-gestion-des-crises-a-lanticipation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T11:47:54+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2d6e352e2145": {
+   "titre": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:30:11+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "337a369870bf": {
+   "titre": "Investissements japonais en Tunisie : les secteurs qui suscitent l’intérêt",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/23/579828/investissements-japonais-en-tunisie-les-secteurs-qui-suscitent-linteret/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3538a325c198": {
+   "titre": "Inde-UE : les exportateurs indiens gagnent un accès privilégié au marché européen",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/23/inde-ue-les-exportateurs-indiens-gagnent-un-acces-privilegie-au-marche-europeen/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "36d63b6dffe6": {
+   "titre": "Dette : La France prévoit un record de 340 milliards d’euros d’emprunts en 2027",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/dette-la-france-prevoit-un-record-de-340-milliards-deuros-demprunts-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "45af560aa282": {
+   "titre": "La Tunisie et le Japon scelleront leur accord en 2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/investissements-la-tunisie-et-le-japon-scelleront-leur-accord-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T14:20:48+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "45cccc219f33": {
+   "titre": "Tunisie-Japon | un nouvel échange pour rapprocher les secteurs privés",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/22/tunisie-japon-un-nouvel-echange-pour-rapprocher-les-secteurs-prives/",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T23:04:07+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "47e49a728b90": {
+   "titre": "Sénégal : Le partenariat avec le FMI validé avec un premier décaissement de 371 millions de dollars",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/senegal-le-partenariat-avec-le-fmi-valide-avec-un-premier-decaissement-de-371-millions-de-dollars_66498",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T08:56:24+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "49227c49df50": {
+   "titre": "Burkina Faso : L’ITFC accorde 130 millions d’euros pour sécuriser l’approvisionnement en produits pétroliers",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/burkina-faso-litfc-accorde-130-millions-deuros-pour-securiser-lapprovisionnement-en-produits-petroliers_66506",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T16:47:43+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4a2518a39632": {
+   "titre": "Le CMF publie son premier rapport ESG, accompagné de son premier bilan carbone",
+   "source": "CMF",
+   "url": "https://www.cmf.tn/?q=le-cmf-publie-son-premier-rapport-esg-accompagn%C3%A9-de-son-premier-bilan-carbone",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T09:24:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4e38d49bdef3": {
+   "titre": "Cameroun : Une banque de projets de 2 788 milliards FCFA placée sous contrat de",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/cameroun-une-banque-de-projets-de-2-788-milliards-fcfa-placee-sous-contrat-de-performance-pour-corriger-les-lenteurs-de-linvestissement-public_66508",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T18:08:07+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "51b284b35581": {
+   "titre": "Burkina : Plus de 107 millions USD de la BAD pour soutenir la production agricol",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/burkina-plus-de-107-millions-usd-de-la-bad-pour-soutenir-la-production-agricole-et-securiser-lapprovisionnement-en-engrais_66486",
+   "url_traduite": null,
+   "publie_le": "2026-12-21T14:57:17+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "55711a23d91a": {
+   "titre": "Cap-Oriental, la nouvelle porte d’entrée pour les entreprises tunisiennes en Afrique du Sud",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/cap-oriental-la-nouvelle-porte-dentree-pour-les-entreprises-tunisiennes-en-afrique-du-sud_66520",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T12:37:13+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "56651626a091": {
+   "titre": "Le pétrole recule de plus de 2 %, soulag...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international/le-petrole-recule-de-plus-de-2-soulage-par-les-propos-de-trump-sur-l-iran",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5798f5c50053": {
+   "titre": "Stripe devient le premier établissement de monnaie électronique mondial à rejoindre Swish",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/112013/stripe-becomes-first-global-ema-to-join-swish",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T10:00:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Stripe becomes first global EMA to join Swish"
+  },
+  "5b55a5e7d8db": {
+   "titre": "Le groupe italien Eni s’intéresse au potentiel offshore de l’Algérie",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/le-groupe-italien-eni-sinteresse-au-potentiel-offshore-de-lalgerie_66510",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T08:13:26+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5d44827dfe6e": {
+   "titre": "139 Economie Bourse de Tunis : un marché encore dominé par les grandes capitalisations Il y a 15 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bourse-de-tunis-un-marche-encore-domine-par-les-grandes-capitalisations/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5db98f7a83a6": {
+   "titre": "Tunisie-Japon : Un communiqué pour rien de concret",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisie-japon-vers-le-renforcement-des-investissements-et-du-partenariat-economique-bilateral/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T11:08:34+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5e9cd4f3b9a6": {
+   "titre": "Bourse de Tunis : le Tunindex clôture dans le rouge",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/22/579825/bourse-de-tunis-le-tunindex-cloture-dans-le-rouge-35/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "66ec8d00ac34": {
+   "titre": "Côte d’Ivoire : La BAD ouvre une nouvelle voie de financement pour renforcer la résilience climatique de la filière cacao",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-la-bad-ouvre-une-nouvelle-voie-de-financement-pour-renforcer-la-resilience-climatique-de-la-filiere-cacao_66496",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T08:54:24+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6706a53778d6": {
+   "titre": "Taysir Microfinance en Bourse : Tunisie Valeurs recommande de souscrire",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/taysir-microfinance-en-bourse-tunisie-valeurs-recommande-de-souscrire_66509",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T08:53:19+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "719032ad444a": {
+   "titre": "Ressources hydrauliques : L’ARP examine sept projets de loi conclus avec plusieurs...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20943110-ressources",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7fa4a4097568": {
+   "titre": "Dhafer Sghiri : Les prêts accordés à la SONEDE, un enjeu pour renforcer la sécurité hydrique et renouveler les réseaux vétustes",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/23/dhafer-sghiri-les-prets-accordes-a-la-sonede-un-enjeu-pour-renforcer-la-securite-hydrique-et-renouveler-les-reseaux-vetustes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T14:22:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9392f8bef084": {
+   "titre": "Banques publiques et article 96: où commence la responsabilité pénale?",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/23/banques-publiques-et-article-96-ou-commence-la-responsabilite-penale/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "95185977666d": {
+   "titre": "Taysir Microfinance: le calendrier technique de l’OPO",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/23/taysir-microfinance-le-calendrier-technique-de-lopo/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a186779e7541": {
+   "titre": "Pour la première fois, le CMF évalue son empreinte environnementale",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/23/pour-la-premiere-fois-le-cmf-evalue-son-empreinte-environnementale/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a53379c75816": {
+   "titre": "Cyberattaques en Tunisie: les chiffres qui devraient faire réfléchir les patrons",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/23/cyberattaques-en-tunisie-les-chiffres-qui-devraient-faire-reflechir-les-patrons/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a752eb91dca7": {
+   "titre": "Taysir Microfinance : Tunisie Valeurs voit un couple Valorisation-Rendement...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-opinion/taysir-microfinance-tunisie-valeurs-voit-un-couple-valorisation-rendement-performant",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a9156d7b9de7": {
+   "titre": "Les réserves de devises remontent à 90 j...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-devises/les-reserves-de-devises-remontent-a-90-jours-d-importation",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ac8ecb7eae5c": {
+   "titre": "Le CMF publie son premier rapport ESG et son bilan carbone",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-cmf-publie-son-premier-rapport-esg-et-son-bilan-carbone/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T12:27:05+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b863c9aeb7d3": {
+   "titre": "L’ARP examine 7 PL accords avec des bailleurs de fond",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/larp-examine-sept-projets-de-loi-conclus-avec-plusieurs-bailleurs-de-fond/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T14:43:11+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bcf0bcfabba8": {
+   "titre": "Le Conseil du Marché Financier publie son premier rapport ESG accompagné de son bilan carbone",
+   "source": "CMF",
+   "url": "https://www.cmf.tn/?q=%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D9%86%D8%B4%D8%B1-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AD%D9%88%D9%83%D9%85%D8%A9-%D9%85%D8%B1%D9%81%D9%82%D8%A7-%D8%A8%D8%AD%D8%B5%D9%8A%D9%84%D8%AA%D9%87%D8%A7",
+   "url_traduite": "https://www-cmf-tn.translate.goog/?q=%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D9%86%D8%B4%D8%B1-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AD%D9%88%D9%83%D9%85%D8%A9-%D9%85%D8%B1%D9%81%D9%82%D8%A7-%D8%A8%D8%AD%D8%B5%D9%8A%D9%84%D8%AA%D9%87%D8%A7&_x_tr_sl=ar&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-23T09:24:00+01:00",
+   "langue": "ar",
+   "payant": false,
+   "titre_origine": "هيئة السوق المالية تنشر تقريرها الأول حول العوامل البيئية والاجتماعية والحوكمة مرفقا بحصيلتها الكربونية"
+  },
+  "c293fb516384": {
+   "titre": "KCB finalise l'acquisition d'une participation dans la société de paiement Pesapal",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/23/kcb-group-acquires-pesapal-stake/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/23/kcb-group-acquires-pesapal-stake/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-23T10:13:25+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "KCB completes acquisition of payments firm Pesapal stake"
+  },
+  "d080cd2a66cf": {
+   "titre": "UE : Les énergies renouvelables à l'origine de la moitié de l'électricité produite au 3e trimestre",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20943876-ue-les-énergies",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d2e1f49852ad": {
+   "titre": "Le CMF dévoile son premier rapport ESG e...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/le-cmf-devoile-son-premier-rapport-esg-et-son-bilan-carbone-2025",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d8fd23758d93": {
+   "titre": "77 A la une Déficit hydrique : sept projets de loi au cœur de la séance plénière de ce... Il y a 6 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/deficit-hydrique-sept-projets-de-loi-au-coeur-de-la-seance-pleniere-de-ce-mercredi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T13:53:29.107465+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e684c7519112": {
+   "titre": "Un accord d’investissement attendu entre la Tunisie et le Japon début 2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/un-accord-dinvestissement-attendu-entre-la-tunisie-et-le-japon-debut-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T14:15:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f9e86161bc95": {
+   "titre": "Tunisie-Japon : les partenariats industriels prennent le relais de la coopération technologique",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/23/tunisie-japon-les-partenariats-industriels-prennent-le-relais-de-la-cooperation-technologique/1435032/",
+   "url_traduite": null,
+   "publie_le": "2026-12-23T09:35:47+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
