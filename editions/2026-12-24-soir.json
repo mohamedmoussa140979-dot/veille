@@ -1,0 +1,725 @@
+{
+ "version": 1,
+ "id": "2026-12-24-soir",
+ "date": "2026-12-24",
+ "edition": "soir",
+ "genere_le": "2026-12-24T23:05:08+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19373.72,
+   "variation_pct": -0.28,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3135,
+   "variation_pct": -0.0,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-23"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 88.22,
+   "variation_pct": -0.26,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-24"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Aux États-Unis, la Maison-Blanche valide la loi encadrant et limitant strictement les exportations de semi-conducteurs d'intelligence artificielle à destination de la Chine.",
+   "articles": [
+    "587abe752376",
+    "4c521d2d2ecb"
+   ]
+  },
+  {
+   "texte": "La part de la dette publique française détenue par des investisseurs non résidents atteint 60 %, revenant à ses niveaux observés en 2016.",
+   "articles": [
+    "ad9210bd9e44"
+   ]
+  },
+  {
+   "texte": "En Tunisie, les projets de financement énergétique de la STEG sont soumis à l'approbation parlementaire tandis que l'État accentue la régulation du stockage alimentaire et hydrique.",
+   "articles": [
+    "4a5bd9691bf0",
+    "82504e61a6b3",
+    "e2352c96f6da",
+    "5e9aae8058ca",
+    "441b1de93ea9",
+    "bdc2e65fd91e"
+   ]
+  },
+  {
+   "texte": "La Bourse de Tunis clôture en léger repli dans un volume d'activité soutenu par d'importants transferts de blocs en cette période de fin d'exercice.",
+   "articles": [
+    "678ae53b443c",
+    "edce1782ef73",
+    "c47cbddbc5fb",
+    "6b935d73d9c5"
+   ]
+  },
+  {
+   "texte": "L'Algérie amorce la reprise en main de sa chaîne logistique maritime à travers la création d'une autorité nationale de gestion portuaire.",
+   "articles": [
+    "3517a1abe7f7"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Numérisation et encadrement réglementaire du stockage frigorifique",
+     "texte": "Plus d'un millier d'entrepôts ont rejoint la plateforme numérique officielle, alors que les professionnels alertent sur certaines zones d'ombre réglementaires. Le ministère du Commerce réclame pour sa part une discipline partagée sur l'approvisionnement.",
+     "articles": [
+      "4a5bd9691bf0",
+      "82504e61a6b3",
+      "e2352c96f6da",
+      "5e9aae8058ca"
+     ],
+     "rubrique": "presse",
+     "impact_menage": "Une meilleure régulation du stockage vise à réduire les tensions sur les approvisionnements et les prix des denrées alimentaires."
+    },
+    {
+     "titre": "Financements stratégiques de la STEG soumis aux députés",
+     "texte": "Le Parlement examine deux dossiers de financement destinés aux infrastructures de la STEG. Ces fonds portent notamment sur l'approvisionnement en gaz naturel et le renforcement du projet d'interconnexion électrique ELMED II.",
+     "articles": [
+      "441b1de93ea9"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Contrôle douanier renforcé des attestations d'assurance transport",
+     "texte": "L'administration des Douanes met en place de nouvelles modalités de contrôle des documents d'assurance pour les marchandises en transit. Ce mécanisme vise à sécuriser la conformité des opérations de transport commercial.",
+     "articles": [
+      "46a81adc0aef"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Anticipation des stocks d'eau conditionnée pour l'été 2027",
+     "texte": "Les autorités autorisent la constitution de stocks d'eau minérale dès le mois de janvier. Cette disposition préventive cherche à sécuriser la distribution et éviter les pénuries durant la haute saison estivale de 2027.",
+     "articles": [
+      "bdc2e65fd91e"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": "L'autorisation précoce de stockage vise à garantir la disponibilité continue de l'eau minérale en bouteille pendant l'été."
+    },
+    {
+     "titre": "Prospection d'investissements au Forum tuniso-algéro-libyen",
+     "texte": "La région de Jendouba a accueilli des rencontres économiques réunissant des acteurs tunisiens, algériens et libyens. Les échanges ont porté sur l'identification d'opportunités d'investissements transfrontaliers conjoints.",
+     "articles": [
+      "9e8e2f2f9077"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-18",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19373.72,
+      "variation_pct": -0.28,
+      "variation_annee_pct": 44.04,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14848.86,
+      "variation_pct": -0.26,
+      "variation_annee_pct": 53.56,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "ast",
+      "libelle": "ASTREE",
+      "valeur": 83.5,
+      "variation_pct": 4.24,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 6.24,
+      "variation_pct": 4.17,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 11.4,
+      "variation_pct": 3.64,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "amv",
+      "libelle": "MAGHREBIA VIE",
+      "valeur": 12.36,
+      "variation_pct": -3.44,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "nakl",
+      "libelle": "ENNAKL AUTOMOBILES",
+      "valeur": 17.41,
+      "variation_pct": -3.28,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "smd",
+      "libelle": "SANIMED",
+      "valeur": 0.31,
+      "variation_pct": -3.12,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Repli du Tunindex dans des volumes étoffés",
+     "texte": "L'indice de référence de la Bourse de Tunis a fléchi de 0,27 % pour s'établir à 19 133,66 points. La séance a généré un volume total significatif de 17,5 millions de dinars, soutenu par des flux ciblés.",
+     "articles": [
+      "edce1782ef73",
+      "c47cbddbc5fb",
+      "6b935d73d9c5"
+     ]
+    },
+    {
+     "titre": "Dynamisme des transactions de blocs en fin d'année",
+     "texte": "Trois opérations de gré à gré d'une valeur totale de 11,97 millions de dinars ont été dénouées sur le marché actions. Ces transactions confirment les arbitrages de portefeuilles habituels à l'approche de l'arrêté annuel.",
+     "articles": [
+      "678ae53b443c"
+     ]
+    },
+    {
+     "titre": "Perspectives industrielles à Bizerte avec Yazaki et Beneteau",
+     "texte": "Des opportunités d'expansion et d'implantation industrielle sont à l'étude dans la zone de Bizerte. Le câblier Yazaki et le constructeur nautique Beneteau figurent au cœur de ces pistes d'investissement.",
+     "articles": [
+      "1106b8c0e161"
+     ]
+    },
+    {
+     "titre": "Mouvement de bloc sur le titre SOTUVER",
+     "texte": "Le titre de la Société tunisienne de verrerie a enregistré une transaction de bloc significative sur la cote. Cette opération s'inscrit dans les mouvements de reclassement de fin d'exercice.",
+     "articles": [
+      "7e7d0efe9f1c"
+     ]
+    },
+    {
+     "titre": "Opération de marché pour Taysir Microfinance",
+     "texte": "L'institution Taysir Microfinance s'illustre sur la place financière tunisoise par de nouvelles démarches sur les marchés de capitaux. L'opération vise à consolider ses ressources financières pour ses activités de prêt.",
+     "articles": [
+      "40e555f492e9"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 88.22,
+      "unite": "USD le baril",
+      "variation_pct": -0.26,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.125,
+      "unite": "USD par MMBtu",
+      "variation_pct": -1.76,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3646.7,
+      "unite": "USD l'once",
+      "variation_pct": 0.78,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 550.25,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.54,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7430.93,
+      "unite": "points",
+      "variation_pct": 0.71,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6257.19,
+      "unite": "points",
+      "variation_pct": 1.36,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8382.2,
+      "unite": "points",
+      "variation_pct": 0.32,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0704,
+      "unite": "",
+      "variation_pct": 0.22,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3135,
+      "unite": "dinars",
+      "variation_pct": -0.0,
+      "au": "2026-12-23",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1389,
+      "unite": "dinars",
+      "variation_pct": 0.17,
+      "au": "2026-12-23",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Feu vert américain aux restrictions sur les puces d'IA",
+     "texte": "Donald Trump confirme qu'il signera le texte législatif limitant les ventes de puces avancées d'intelligence artificielle vers la Chine. Cette décision met fin aux spéculations sur un recours à son droit de veto présidentiel.",
+     "articles": [
+      "587abe752376",
+      "4c521d2d2ecb"
+     ]
+    },
+    {
+     "titre": "Progression de la dette française détenue par les non-résidents",
+     "texte": "Les investisseurs étrangers détiennent désormais 60 % de la dette négociable de l'État français, selon l'Agence France Trésor. Cette part remonte à son niveau de 2016 et se rapproche des records atteints en 2010.",
+     "articles": [
+      "ad9210bd9e44"
+     ]
+    },
+    {
+     "titre": "Perspectives macroéconomiques de la Banque mondiale pour le Liban",
+     "texte": "L'institution de Washington actualise ses projections économiques sur le Liban, dressant un état des lieux des déséquilibres persistants. Les prévisions soulignent la fragilité persistante du cadre économique national.",
+     "articles": [
+      "eb1052b07684"
+     ]
+    },
+    {
+     "titre": "Le modèle crypto de Lugano confronté au repli du marché",
+     "texte": "La ville suisse de Lugano peine à généraliser l'usage du bitcoin dans les transactions du quotidien mais renforce son écosystème d'entreprises blockchain. En parallèle, sa monnaie locale numérique soutient le commerce de proximité.",
+     "articles": [
+      "4e020e5e9f9d"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "L'Algérie centralise la gestion de ses infrastructures portuaires",
+     "texte": "Le gouvernement algérien acte la création d'une autorité nationale dédiée à la gestion portuaire. Cette structure vise à rationaliser l'exploitation logistique et reprendre en main la gouvernance des terminaux maritimes.",
+     "articles": [
+      "3517a1abe7f7"
+     ]
+    },
+    {
+     "titre": "Résilience sous tension des compagnies aériennes africaines",
+     "texte": "Les transporteurs aériens du continent font face à des chocs opérationnels et économiques cumulés, marqués par les coûts de carburant et les aléas sanitaires et géopolitiques. Le secteur doit adapter son modèle économique.",
+     "articles": [
+      "26fbf138e8b6"
+     ]
+    },
+    {
+     "titre": "Affluence record dans les aéroports marocains",
+     "texte": "Les plateformes aéroportuaires du Maroc confirment une accélération marquée de leur fréquentation de passagers. Cette performance reflète le dynamisme continu du transport aérien et de l'attractivité touristique du royaume.",
+     "articles": [
+      "a321525b7906"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Inquiétudes grandissantes sur la régulation de l'IA",
+     "texte": "Un rapport d'Anthropic et un départ stratégique chez Google DeepMind alimentent les doutes sur la capacité à superviser les modèles d'IA avancés. Les craintes portent sur la vitesse de déploiement face aux cadres de sécurité existants.",
+     "articles": [
+      "4972c4831c59"
+     ]
+    },
+    {
+     "titre": "Déploiement massif du chiffrement post-quantique par Cloudflare",
+     "texte": "Le fournisseur d'infrastructures cloud indique que 73 % de ses connexions sont protégées par des protocoles cryptographiques post-quantiques. Cette part a nettement progressé par rapport au premier semestre 2026.",
+     "articles": [
+      "0986fc0d4592"
+     ]
+    },
+    {
+     "titre": "Hackathon tunisien axé sur la superintelligence artificielle",
+     "texte": "Un événement technologique dédié à la superintelligence et aux métiers de demain s'est tenu en Tunisie. La compétition vise à stimuler les compétences techniques locales face aux ruptures numériques émergentes.",
+     "articles": [
+      "af483f07feac"
+     ]
+    },
+    {
+     "titre": "Projet entrepreneurial tunisien dans l'intelligence artificielle",
+     "texte": "L'entrepreneur Mehdi Merai prépare le lancement d'un nouveau projet technologique centré sur l'intelligence artificielle. Cette initiative illustre l'ambition de valoriser l'expertise tunisienne dans la tech à forte valeur ajoutée.",
+     "articles": [
+      "6820bdcb1e69"
+     ]
+    },
+    {
+     "titre": "Plaidoyer de l'ONU pour le traité contre la cybercriminalité",
+     "texte": "L'Organisation des Nations unies exhorte les pays membres à ratifier sans délai sa convention internationale sur la cybercriminalité. L'objectif est d'harmoniser les cadres judiciaires face à la prolifération des attaques numériques.",
+     "articles": [
+      "78333eb29a84"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0986fc0d4592": {
+   "titre": "La majorité des connexions Cloudflare sont désormais protégées par chiffrement post-quantique",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T17:08:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Majority of Cloudflare connections are now post-quantum encrypted"
+  },
+  "1106b8c0e161": {
+   "titre": "Yazaki Tunisie et Beneteau : Les nouvelles pistes d’investissement industriel à Bizerte",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/yazaki-tunisie-et-beneteau-les-nouvelles-pistes-dinvestissement-industriel-a-bizerte/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "26fbf138e8b6": {
+   "titre": "Pétrole, Ebola, Trump : les compagnies aériennes africaines à l’épreuve des crises",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1869354/economie-entreprises/petrole-ebola-trump-les-compagnies-aeriennes-africaines-a-lepreuve-des-crises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T16:45:20+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "3517a1abe7f7": {
+   "titre": "L’Algérie crée une autorité nationale pour reprendre en main la gestion de ses ports",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/24/lalgerie-cree-une-autorite-nationale-pour-reprendre-en-main-la-gestion-de-ses-ports/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "40e555f492e9": {
+   "titre": "Taysir microfinance à la Bourse de Tunis...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-introductions/taysir-microfinance-a-la-bourse-de-tunis-afc-recommande-de-souscrire-a-l-offre",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "441b1de93ea9": {
+   "titre": "69 Actualités parlementaires Fin 2026 : du gaz naturel à ELMED II, deux financements pour la STEG devant... Il y a 4 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/fin-2026-du-gaz-naturel-a-elmed-ii-deux-financements-pour-la-steg-devant-le-parlement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "46a81adc0aef": {
+   "titre": "67 Tunisie Transport de marchandises : comment la Douane vérifiera les attestations d’assurance",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-douane-assurance-transport-marchandises-verification/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4972c4831c59": {
+   "titre": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:00:09+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "4a5bd9691bf0": {
+   "titre": "Stockage frigorifique : les opérateurs alertent sur les ambiguïtés réglementaires",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/24/579975/stockage-frigorifique-les-operateurs-alertent-sur-les-ambiguites-reglementaires/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4c521d2d2ecb": {
+   "titre": "Trump dit qu'il signera le texte limitant les ventes de puces d'IA à la Chine",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20948318-trump-dit-qu-il",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4e020e5e9f9d": {
+   "titre": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/24/en-suisse-lugano-la-capitale-europeenne-du-bitcoin-secouee-par-la-crise-des-cryptomonnaies_6825095_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T15:00:06+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "587abe752376": {
+   "titre": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T20:23:56+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "5e9aae8058ca": {
+   "titre": "Mahdia: Journée d’information sur le stockage des produits agricoles et alimentaires",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Régions/20947672-mahdia-journée",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "678ae53b443c": {
+   "titre": "3 transactions de blocs à 11,9 MDT",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/3-transactions-de-blocs-a-119-mdt/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T20:43:14+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6820bdcb1e69": {
+   "titre": "Mehdi Merai, le Tunisien qui mise sur l’IA pour bâtir sa deuxième success story",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/24/mehdi-merai-le-tunisien-qui-mise-sur-lia-pour-batir-sa-deuxieme-success-story/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6b935d73d9c5": {
+   "titre": "Le Tunindex clôture jeudi sur une note baissière",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-tunindex-cloture-jeudi-sur-une-note-baissiere/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:51:04+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "78333eb29a84": {
+   "titre": "Lutte contre la cybercriminalité: l'ONU presse les Etats de ratifier son traité",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20948266-lutte-contre-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7e7d0efe9f1c": {
+   "titre": "SOTUVER : Une transaction de bloc réalis...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/sotuver-une-transaction-de-bloc-realisee-pour-11-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "82504e61a6b3": {
+   "titre": "Stockage en Tunisie : plus de 1 000 entrepôts adhèrent à l’application numérique",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/24/579973/stockage-en-tunisie-plus-de-1-000-entrepots-adherent-a-lapplication-numerique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9e8e2f2f9077": {
+   "titre": "Jendouba: Identification des opportunités d’investissement dans le cadre du Forum tuniso-algéro-libyen",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Régions/20947940-jendouba",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a321525b7906": {
+   "titre": "Les aéroports marocains comptent plus de...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/maghreb-maroc/les-aeroports-marocains-comptent-plus-de-36-millions-de-voyageurs-a-fin-novembre-en-hausse-de-87",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ad9210bd9e44": {
+   "titre": "La dette française désormais détenue à 60 % par des investisseurs étrangers",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T16:14:50+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "af483f07feac": {
+   "titre": "Tunisie : un hackathon sur la superintelligence et les compétences du futur",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/24/579979/tunisie-un-hackathon-sur-la-superintelligence-et-les-competences-du-futur/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bdc2e65fd91e": {
+   "titre": "Tunisie: le stockage d’eau conditionnée autorisé dès janvier pour préparer l’été 2027",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/24/tunisie-le-stockage-deau-conditionnee-autorise-des-janvier-pour-preparer-lete-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c47cbddbc5fb": {
+   "titre": "Bourse de Tunis : Le Tunindex toujours m...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-le-tunindex-toujours-mal-oriente-1",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e2352c96f6da": {
+   "titre": "Stockage et distribution : le ministre du Commerce appelle à une responsabilité partagée",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/24/579965/stockage-et-distribution-le-ministre-du-commerce-appelle-a-une-responsabilite-partagee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eb1052b07684": {
+   "titre": "Liban : la Banque mondiale anticipe une...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international-mena/liban-la-banque-mondiale-anticipe-une-contraction-de-72-du-pib-en-2026",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "edce1782ef73": {
+   "titre": "Bourse de Tunis: Le Tunindex clôture jeudi sur une note baissière(-0,27%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20948187-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T19:59:40.282383+00:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
