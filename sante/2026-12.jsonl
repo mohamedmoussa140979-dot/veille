@@ -857,3 +857,6 @@
 {"t": "2026-12-23T23:08:11.781170+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-23T23:08:14.110344+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 10, \"gdelt\": 5, \"flux\": 0}", "ctx": {}}
 {"t": "2026-12-24T01:00:45.430301+01:00", "niveau": "info", "code": "sante_controle", "message": "20 anomalie(s)", "ctx": {"editions": "9", "alertes": "6"}}
+{"t": "2026-12-24T14:57:46.389177+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-24T14:57:57.232474+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 503", "ctx": {"source": "tustex"}}
+{"t": "2026-12-24T15:01:09.786377+01:00", "niveau": "info", "code": "collecte_terminee", "message": "203 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "48", "sources_en_erreur": "1", "lus": "2058", "rejetes": "45", "resolutions": "62", "resolutions_echec": "0"}}
