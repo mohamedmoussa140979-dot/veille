@@ -877,3 +877,8 @@
 {"t": "2026-12-24T16:04:09.430428+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-24T16:05:35.851593+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-24T16:05:49.337490+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 0, \"gdelt\": 3, \"flux\": 0}", "ctx": {}}
+{"t": "2026-12-24T21:01:04.795296+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-24T21:01:20.829587+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 429", "ctx": {"source": "sikafinance"}}
+{"t": "2026-12-24T21:01:44.222043+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 429", "ctx": {"source": "le-monde-tunisie"}}
+{"t": "2026-12-24T21:01:59.025318+01:00", "niveau": "avertissement", "code": "gnews_resolution_echec", "message": "page d'article inexploitable (HTTP 429)", "ctx": {"lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc2ZjTEgwRW9WZElFUV8xQjVKZFp"}}
+{"t": "2026-12-24T21:02:27.517193+01:00", "niveau": "info", "code": "collecte_terminee", "message": "98 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "47", "sources_en_erreur": "2", "lus": "1991", "rejetes": "22", "resolutions": "4", "resolutions_echec": "1"}}
