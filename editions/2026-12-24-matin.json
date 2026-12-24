@@ -1,0 +1,897 @@
+{
+ "version": 1,
+ "id": "2026-12-24-matin",
+ "date": "2026-12-24",
+ "edition": "matin",
+ "genere_le": "2026-12-24T15:16:17+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19373.72,
+   "variation_pct": -0.28,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-18"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3136,
+   "variation_pct": -0.13,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-22"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 87.73,
+   "variation_pct": -0.81,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-24"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "L'Assemblée des représentants du peuple tunisien a validé 726 millions de dinars de financements pour le secteur hydraulique, alors que la filière automobile locale craint l'impact du pacte européen « Made in Europe ».",
+   "articles": [
+    "5d4aa5987eb3",
+    "9b19b263795e",
+    "aa4ead7fe1e6",
+    "a7c4390169b9",
+    "9c0c04b5651c",
+    "bfa6842eec5b",
+    "d8e13e36811f",
+    "265378456e18",
+    "75068c7a0a02"
+   ]
+  },
+  {
+   "texte": "Face aux difficultés de la filière oléicole tunisienne, les autorités ont décidé une prime de stockage, tandis que le TABC s'associe à AGROCONNECT pour promouvoir l'agriculture à l'échelle continentale.",
+   "articles": [
+    "a603cea4b48b",
+    "d9a2962a3c2a",
+    "de84f93c20b9",
+    "a6bfa678fbd8",
+    "f4f1e22170b6",
+    "7db988431ce8",
+    "c914844e824b",
+    "c3ab99abc1ba",
+    "dcfb03efbc58"
+   ]
+  },
+  {
+   "texte": "Attijari bank émet un emprunt de 70 millions de dinars et la BAD octroie un don de 500 000 dollars pour moderniser la place financière tunisienne.",
+   "articles": [
+    "70cfeef85426",
+    "02d63ae23b07",
+    "76115b824fd8"
+   ]
+  },
+  {
+   "texte": "Le marché pétrolier est marqué par des tensions géopolitiques dans le détroit d'Ormuz alors que le cours du Brent passe sous la barre des 90 dollars.",
+   "articles": [
+    "94e0b736ad6d",
+    "a2b408d2508d"
+   ]
+  },
+  {
+   "texte": "Air Algérie prépare une commande historique de 56 avions et le secteur de la Fintech enregistre des avancées technologiques sur le paiement mobile.",
+   "articles": [
+    "b0b817c4e98b",
+    "70f7f13a283e",
+    "19f0edee67dc"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Soutien et structuration de la filière de l'huile d'olive en Tunisie",
+     "texte": "Le gouvernement tunisien a décidé l'attribution d'une prime spécifique pour encourager le stockage de l'huile d'olive face aux tensions du secteur. En parallèle, l'initiative « Tunisia 1000 » cherche à s'appuyer sur la diaspora pour créer un millier de marques à l'export.",
+     "articles": [
+      "a603cea4b48b",
+      "d9a2962a3c2a",
+      "de84f93c20b9",
+      "a6bfa678fbd8",
+      "f4f1e22170b6",
+      "c914844e824b",
+      "c3ab99abc1ba",
+      "dcfb03efbc58"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Approbation de 726 millions de dinars pour les infrastructures hydrauliques",
+     "texte": "L'Assemblée des représentants du peuple a adopté sept projets de loi approuvant des accords de prêt et financements d'une valeur totale de 213,5 millions d'euros, soit 726 millions de dinars. Ces ressources serviront à financer l'achèvement de barrages et la modernisation des réseaux d'eau.",
+     "articles": [
+      "9b19b263795e",
+      "aa4ead7fe1e6",
+      "a7c4390169b9",
+      "9c0c04b5651c",
+      "bfa6842eec5b",
+      "d8e13e36811f",
+      "265378456e18"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Menace de la réglementation européenne « Made in Europe » sur la sous-traitance automobile",
+     "texte": "Le déploiement du pacte « Made in Europe » par l'Union européenne fait peser de lourdes incertitudes sur les exportateurs tunisiens de composants automobiles. Le secteur craint un délaissement des fournisseurs hors UE et des conséquences sociales directes sur l'emploi.",
+     "articles": [
+      "5d4aa5987eb3",
+      "75068c7a0a02"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Publication du premier rapport ESG et bilan carbone par le CMF",
+     "texte": "Le Conseil du Marché Financier a annoncé l'élaboration de son premier rapport environnemental, social et de gouvernance (ESG) assorti de son bilan carbone au titre de l'exercice 2025.",
+     "articles": [
+      "7ac7c6460016"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Fin du contrôle papier des attestations d'assurance à la douane",
+     "texte": "Les autorités douanières et le secteur des assurances ont convenu de supprimer la vérification physique sur papier des attestations d'assurance pour privilégier des procédures dématérialisées.",
+     "articles": [
+      "8646e1a80312"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-18",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19373.72,
+      "variation_pct": -0.28,
+      "variation_annee_pct": 44.04,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14848.86,
+      "variation_pct": -0.26,
+      "variation_annee_pct": 53.56,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "ast",
+      "libelle": "ASTREE",
+      "valeur": 83.5,
+      "variation_pct": 4.24,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bte",
+      "libelle": "BTE (ADP)",
+      "valeur": 6.24,
+      "variation_pct": 4.17,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 11.4,
+      "variation_pct": 3.64,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "amv",
+      "libelle": "MAGHREBIA VIE",
+      "valeur": 12.36,
+      "variation_pct": -3.44,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "nakl",
+      "libelle": "ENNAKL AUTOMOBILES",
+      "valeur": 17.41,
+      "variation_pct": -3.28,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "smd",
+      "libelle": "SANIMED",
+      "valeur": 0.31,
+      "variation_pct": -3.12,
+      "au": "2026-12-18",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Attijari bank émet 70 MDT et reçoit une distinction en inclusion financière",
+     "texte": "Attijari bank Tunisie procède à l'émission d'un emprunt obligataire d'un montant de 70 millions de dinars. L'établissement bancaire a également été récompensé du titre de « Banque inclusive de l'année ».",
+     "articles": [
+      "70cfeef85426",
+      "02d63ae23b07"
+     ]
+    },
+    {
+     "titre": "Reclassement de 14 valeurs cotées à la Bourse de Tunis dès 2027",
+     "texte": "Les instances boursières ont arrêté la liste des 14 sociétés cotées qui feront l'objet d'un changement de compartiment à compter du 4 janvier 2027.",
+     "articles": [
+      "7f70e80791e7"
+     ]
+    },
+    {
+     "titre": "Création du FCPR Greenvest pour financer la transition énergétique",
+     "texte": "Un nouveau fonds commun de placement à risque dénommé Greenvest a été lancé afin de cibler les investissements dans les entreprises et projets de la transition énergétique.",
+     "articles": [
+      "8b898a36033f"
+     ]
+    },
+    {
+     "titre": "Don de 500 000 dollars de la BAD pour moderniser le marché financier tunisien",
+     "texte": "La Banque africaine de développement a accordé une enveloppe financière non remboursable de 500 000 dollars destinée à soutenir les réformes et la modernisation des infrastructures financières en Tunisie.",
+     "articles": [
+      "76115b824fd8"
+     ]
+    },
+    {
+     "titre": "Introduction en Bourse de Taysir Microfinance : avis favorable de BMCE Capital",
+     "texte": "Dans le cadre de l'ouverture du capital de Taysir Microfinance sur le marché boursier, l'intermédiaire BMCE Capital a émis une recommandation positive incitant les investisseurs à souscrire à l'opération.",
+     "articles": [
+      "5342cdf23d78"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 87.73,
+      "unite": "USD le baril",
+      "variation_pct": -0.81,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.092,
+      "unite": "USD par MMBtu",
+      "variation_pct": -2.8,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3652.0,
+      "unite": "USD l'once",
+      "variation_pct": 0.92,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 551.5,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.32,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7378.44,
+      "unite": "points",
+      "variation_pct": 0.4,
+      "au": "2026-12-23",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6241.5,
+      "unite": "points",
+      "variation_pct": 1.11,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8382.2,
+      "unite": "points",
+      "variation_pct": 0.32,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0708,
+      "unite": "",
+      "variation_pct": 0.26,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3136,
+      "unite": "dinars",
+      "variation_pct": -0.13,
+      "au": "2026-12-22",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1336,
+      "unite": "dinars",
+      "variation_pct": -0.07,
+      "au": "2026-12-22",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Incidents pétroliers dans le détroit d'Ormuz",
+     "texte": "Plusieurs navires pétroliers ont été touchés par des mines marines et ont pris feu alors qu'ils tentaient de traverser le détroit d'Ormuz, intensifiant les craintes sur le trafic maritime international.",
+     "articles": [
+      "94e0b736ad6d"
+     ]
+    },
+    {
+     "titre": "Repli du cours du pétrole Brent sous les 90 dollars",
+     "texte": "Les cotations du baril de pétrole Brent ont enregistré une baisse sur les marchés mondiaux, repassant sous le seuil des 90 dollars.",
+     "articles": [
+      "a2b408d2508d"
+     ]
+    },
+    {
+     "titre": "Réponse européenne aux restrictions américaines sur les semi-conducteurs",
+     "texte": "L'Union européenne étudie l'ensemble des mécanismes à sa disposition pour contrer les effets des restrictions imposées par Washington sur les exportations de puces électroniques.",
+     "articles": [
+      "fea19879781d"
+     ]
+    },
+    {
+     "titre": "Dépendances technologiques des constructeurs automobiles européens",
+     "texte": "Pour rattraper leur retard dans l'électrique, les groupes automobiles européens concluent des partenariats industriels massifs avec des firmes américaines pour les systèmes logiciels et chinoises pour la chimie des batteries.",
+     "articles": [
+      "56807113b8a4"
+     ]
+    },
+    {
+     "titre": "Débats sur les exigences de souveraineté économique globale",
+     "texte": "Les décideurs économiques réévaluent l'arbitrage entre recherche systématique de coûts de production réduits et maîtrise des risques d'interruption des approvisionnements stratégiques.",
+     "articles": [
+      "02cff7f7f400"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Air Algérie prépare un appel d'offres mondial pour 56 appareils",
+     "texte": "La compagnie nationale algérienne prévoit d'émettre en janvier 2027 un appel d'offres international d'envergure pour acquérir 56 nouveaux avions afin d'élargir ses capacités de transport.",
+     "articles": [
+      "b0b817c4e98b"
+     ]
+    },
+    {
+     "titre": "Perspectives en baisse pour la récolte de cacao en Côte d'Ivoire",
+     "texte": "Les prévisions sur la campagne cacaoyère ivoirienne font état de rendements inférieurs aux attentes initiales des acteurs de la filière.",
+     "articles": [
+      "688fdd777de2"
+     ]
+    },
+    {
+     "titre": "Progression de la franchise hôtelière en Afrique et projets en Tunisie",
+     "texte": "Le modèle du développement sous franchise se généralise sur le marché hôtelier africain, la Tunisie comptant actuellement sept projets recensés dans ce pipeline.",
+     "articles": [
+      "7a8dc3eb66fb",
+      "16b1baba3441"
+     ]
+    },
+    {
+     "titre": "Partenariat TABC et AGROCONNECT pour le secteur agricole africain",
+     "texte": "Le Tunisia-Africa Business Council a signé une convention avec AGROCONNECT afin de développer les synergies commerciales et technologiques dans le domaine agricole à travers le continent.",
+     "articles": [
+      "7db988431ce8"
+     ]
+    },
+    {
+     "titre": "Entrée d'un nouvel acteur télécom sur le marché kényan",
+     "texte": "Un nouvel opérateur de téléphonie mobile fait son entrée au Kenya avec l'objectif de contester l'hégémonie historique exercée par Safaricom.",
+     "articles": [
+      "98e38a99d2fd"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Innovations dans le paiement sans contact et les transferts mobiles",
+     "texte": "Getnet dote ses terminaux en Espagne de la fonction Tap to Pay sur iPhone, tandis que Paysera intègre Visa+ pour réaliser des virements à partir d'un simple numéro de téléphone.",
+     "articles": [
+      "70f7f13a283e",
+      "19f0edee67dc"
+     ]
+    },
+    {
+     "titre": "RoboCare s'associe au projet FORFIRE-AI pour la protection des forêts",
+     "texte": "La startup tunisienne RoboCare rejoint l'initiative FORFIRE-AI visant à exploiter l'intelligence artificielle pour la prévision et la surveillance des incendies forestiers en Tunisie et en Sicile.",
+     "articles": [
+      "e73a3232fd29"
+     ]
+    },
+    {
+     "titre": "Formation à l'utilisation de l'IA dans la commande publique à Bizerte",
+     "texte": "Un atelier axé sur l'intégration des outils d'intelligence artificielle dans la gestion administrative des marchés publics s'est tenu à Bizerte.",
+     "articles": [
+      "2487444f0e2f"
+     ]
+    },
+    {
+     "titre": "Préparatifs à Berlin pour la circulation de robotaxis",
+     "texte": "La municipalité de Berlin met en place les infrastructures nécessaires pour accueillir ses premières flottes de véhicules autonomes dédiés au transport de passagers.",
+     "articles": [
+      "9b1362904772"
+     ]
+    },
+    {
+     "titre": "Expansion au Canada de la startup spécialisée en IA comptable CA Assistant",
+     "texte": "La jeune pousse sud-africaine CA Assistant implante sa plateforme d'intelligence artificielle d'analyse comptable sur le marché canadien pour appuyer les professionnels du chiffre.",
+     "articles": [
+      "e876cd545486"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "02cff7f7f400": {
+   "titre": "Souveraineté économique de la France : le temps des arbitrages",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/24/souverainete-economique-de-la-france-le-temps-des-arbitrages_6825072_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T11:45:07+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "02d63ae23b07": {
+   "titre": "Une dette obligataire de 70 MDT émise par Attijari Bank",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/24/une-dette-obligataire-de-70-mdt-emise-par-attijari-bank/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "16b1baba3441": {
+   "titre": "Voici les 10 pays africains qui comptent le plus d’hôtels sous franchise en projet",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/24/voici-les-10-pays-africains-qui-comptent-le-plus-dhotels-sous-franchise-en-projet/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "19f0edee67dc": {
+   "titre": "Paysera lance Visa+, permettant à ses clients de recevoir de l'argent par numéro de mobile",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/112015/paysera-launches-visa-letting-clients-receive-money-by-mobile-number",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T10:00:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Paysera launches Visa+, letting clients receive money by mobile number"
+  },
+  "2487444f0e2f": {
+   "titre": "Bizerte : Atelier de formation sur l'intelligence artificielle dans les marchés publics",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Régions/20945968-bizerte-atelier",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "265378456e18": {
+   "titre": "7 PL sur des financements hydrauliques d’environ 726 MDT",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/adoption-de-sept-projets-de-lois-sur-des-financements-hydrauliques-denviron-726-mdt/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T09:43:28+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5342cdf23d78": {
+   "titre": "Taysir Microfinance en Bourse : BMCE Capital recommande de souscrire",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/taysir-microfinance-en-bourse-bmce-capital-recommande-de-souscrire_66555",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T08:06:27+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "56807113b8a4": {
+   "titre": "Sous le capot des voitures électriques, des logiciels américains, des moteurs et des batteries chinoises",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T14:00:26+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "5d4aa5987eb3": {
+   "titre": "Auto: L’Europe se ferme aux pièces tunisiennes !",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/auto-leurope-se-ferme-aux-pieces-tunisiennes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T14:16:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "688fdd777de2": {
+   "titre": "Pourquoi la campagne cacao en Côte d’Ivoire s’annonce déjà décevante",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1870485/economie-entreprises/pourquoi-la-campagne-cacao-en-cote-divoire-sannonce-deja-decevante/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T07:53:43+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "70cfeef85426": {
+   "titre": "Attijari bank Tunisie sacrée « Banque inclusive de l’année »",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/24/579961/attijari-bank-tunisie-sacree-banque-inclusive-de-lannee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "70f7f13a283e": {
+   "titre": "Getnet de Santander propose le « Tap to Pay » sur iPhone en Espagne",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/pressarticle/112014/santanders-getnet-offers-tap-to-pay-on-iphone-in-spain",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T10:00:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Santander's Getnet offers Tap to Pay on iPhone in Spain"
+  },
+  "75068c7a0a02": {
+   "titre": "« Made in Europe » : Après l’échec des discussions, la Tunisie toujours en attente",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/-made-in-europe--apres-lechec-des-discussions-la-tunisie-toujours-en-attente_66552",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T08:46:53+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "76115b824fd8": {
+   "titre": "La BAD accorde un don de 500 000 dollars pour moderniser le marché financier en Tunisie",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-bad-accorde-un-don-de-500-000-dollars-pour-moderniser-le-marche-financier-en-tunisie_66550",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T10:42:43+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7a8dc3eb66fb": {
+   "titre": "Hôtellerie : la franchise gagne du terrain en Afrique, la Tunisie compte 7 projets",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/24/hotellerie-la-franchise-gagne-du-terrain-en-afrique-la-tunisie-compte-7-projets/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7ac7c6460016": {
+   "titre": "CMF : un premier rapport ESG et un bilan carbone publiés pour 2025",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/23/579930/cmf-un-premier-rapport-esg-et-un-bilan-carbone-publies-pour-2025/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7db988431ce8": {
+   "titre": "Tunisie : Le TABC et AGROCONNECT unissent leurs ambitions pour l’agriculture africaine",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-le-tabc-et-agroconnect-unissent-leurs-ambitions-pour-lagriculture-africaine/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7f70e80791e7": {
+   "titre": "Bourse de Tunis : 14 valeurs changent de compartiment dès le 4 janvier 2027",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/bourse-de-tunis-14-valeurs-changent-de-compartiment-des-le-4-janvier-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8646e1a80312": {
+   "titre": "Douane et assurances: la Tunisie met fin au contrôle papier des attestations",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/24/douane-et-assurances-la-tunisie-met-fin-au-controle-papier-des-attestations/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8b898a36033f": {
+   "titre": "Greenvest, un nouveau FCPR dédié à la transition énergétique",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/24/greenvest-un-nouveau-fcpr-dedie-a-la-transition-energetique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "94e0b736ad6d": {
+   "titre": "Des pétroliers brûlent dans le détroit d’Ormuz",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/des-petroliers-brulent-dans-le-detroit-dormuz/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T09:12:57+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "98e38a99d2fd": {
+   "titre": "Kenya: un nouvel opérateur mobile veut bousculer le marché dominé par Safaricom",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/24/kenya-un-nouvel-operateur-mobile-veut-bousculer-le-marche-domine-par-safaricom/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9b1362904772": {
+   "titre": "Berlin se prépare à accueillir ses premiers robotaxis",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20947213-berlin-se-prépare-à",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9b19b263795e": {
+   "titre": "Tunisie : 726 millions de dinars pour achever des projets hydrauliques",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/24/579940/tunisie-726-millions-de-dinars-pour-achever-des-projets-hydrauliques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9c0c04b5651c": {
+   "titre": "Barrages, réseaux et stations de traitement : sept projets financés à hauteur de 213 millions d’euros",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/24/barrages-reseaux-et-stations-de-traitement-sept-projets-finances-a-hauteur-de-213-millions-deuros/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a2b408d2508d": {
+   "titre": "Pétrole : Le Brent repasse sous les 90 dollars",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/petrole-le-brent-repasse-sous-les-90-dollars_66554",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T07:52:58+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a603cea4b48b": {
+   "titre": "Huile d’olive tunisienne : « Tunisia 1000 » vise 1 000 marques à l’international",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/24/579921/huile-dolive-tunisienne-tunisia-1000-vise-1-000-marques-a-linternational/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a6bfa678fbd8": {
+   "titre": "56 agriculture Huile d’olive en Tunisie : une prime exceptionnelle de stockage décidée, son montant reste à préciser",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-huile-olive-prime-exceptionnelle-stockage/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a7c4390169b9": {
+   "titre": "SONEDE : sept projets de loi pour financer les infrastructures de l’eau en Tunisie",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/23/579929/sonede-sept-projets-de-loi-pour-financer-les-infrastructures-de-leau-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "aa4ead7fe1e6": {
+   "titre": "Sécurité hydrique : l’ARP s’interroge sur la hausse du coût des projets et les retards",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/24/579904/securite-hydrique-larp-sinterroge-sur-la-hausse-du-cout-des-projets-et-les-retards/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b0b817c4e98b": {
+   "titre": "L’Algérie lance un nouvel appel d’offres international pour l’achat de 56 avions",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/lalgerie-lance-un-nouvel-appel-doffres-international-pour-lachat-de-56-avions/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T12:34:24+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bfa6842eec5b": {
+   "titre": "Approbation de 7 projets dans le secteur de l’eau",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/approbation-de-7-projets-dans-le-secteur-de-leau/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T11:05:37+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c3ab99abc1ba": {
+   "titre": "Comment l’État tente de sauver la saison de l’huile d’olive",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/24/comment-letat-tente-de-sauver-la-saison-de-lhuile-dolive/1435174/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T10:16:16+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c914844e824b": {
+   "titre": "Filière oléicole : L’UTAP appelle à transférer la tutelle de l’Office national de l’huile au ministère du Commerce",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/24/filiere-oleicole-lutap-appelle-a-transferer-la-tutelle-de-loffice-national-de-lhuile-au-ministere-du-commerce/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:20:48+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d8e13e36811f": {
+   "titre": "213,5 millions € pour financer des projets hydrauliques",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/2135-millions-deuros-pour-le-financement-des-projets-hydrauliques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T09:45:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d9a2962a3c2a": {
+   "titre": "16 A la une Crise de l’huile d’olive : Hassan Jarboui dénonce le décalage entre les décisions présidentielles et les mesures ministérielles (Déclaration) Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/crise-de-lhuile-dolive-hassan-jarboui-denonce-le-decalage-entre-les-decisions-presidentielles-et-les-mesures-ministerielles-declaration/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dcfb03efbc58": {
+   "titre": "Filière oléicole : Prime spécifique pour le stockage de l’huile d’olive",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/filiere-oleicole-prime-specifique-pour-le-stockage-de-lhuile-dolive/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T09:23:13+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "de84f93c20b9": {
+   "titre": "37 Tunisie Huile d’olive : « Tunisia 1000 » veut aider la diaspora à lancer 1 000... Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisia-1000-huile-olive-diaspora-marques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e73a3232fd29": {
+   "titre": "La startup RoboCare rejoint FORFIRE-AI pour protéger les forêts en Tunisie et en Sicile grâce à l’IA",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-startup-robocare-rejoint-forfire-ai-pour-proteger-les-forets-en-tunisie-et-en-sicile-grace-a-lia/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e876cd545486": {
+   "titre": "Une startup sud-africaine d'IA déploie son outil comptable au Canada",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/24/south-african-ca-assistant-expands-canada/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/24/south-african-ca-assistant-expands-canada/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-24T12:38:22+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "South African AI startup takes its accounting tool to Canada"
+  },
+  "f4f1e22170b6": {
+   "titre": "Huile d’olive: la Tunisie active plusieurs leviers pour soutenir la filière",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/24/huile-dolive-la-tunisie-active-plusieurs-leviers-pour-soutenir-la-filiere/",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T13:57:07.537057+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fea19879781d": {
+   "titre": "Restrictions américaines sur les puces: l'UE dit envisager «toutes les options» pour protéger ses intérêts",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/en-bref/20261222-restrictions-am%C3%A9ricaines-sur-les-puces-l-ue-dit-envisager-toutes-les-options-pour-prot%C3%A9ger-ses-int%C3%A9r%C3%AAts",
+   "url_traduite": null,
+   "publie_le": "2026-12-22T13:07:19+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
