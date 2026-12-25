@@ -1,0 +1,1104 @@
+{
+ "version": 1,
+ "id": "2026-12-25-soir",
+ "date": "2026-12-25",
+ "edition": "soir",
+ "genere_le": "2026-12-25T23:01:54+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19133.66,
+   "variation_pct": -0.27,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-24"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3263,
+   "variation_pct": 0.39,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-24"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 88.22,
+   "variation_pct": 0.0,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-24"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Sonia Gharbi Sahli est nommée vice-gouverneure de la BCT, tandis que le président tunisien ratifie 213 millions d'euros de financements pour le secteur de l'eau.",
+   "articles": [
+    "44cd0e2307f1",
+    "b7e9318c7b39",
+    "a26c9df57101",
+    "0ac7a5edaa03",
+    "86d3bde67e99"
+   ]
+  },
+  {
+   "texte": "La STEG engage 640 millions de dinars avec un groupement chinois pour étendre la centrale de Borj El Amri, alors qu'Unilever prépare la fermeture de son usine de Mégrine.",
+   "articles": [
+    "9c27cb8310ee",
+    "123fc826e671",
+    "6696b8bd5c94",
+    "ad863930561e",
+    "5fbc715a4de9",
+    "4308bea34bbd",
+    "8713d444ecf1",
+    "7f3a1d00b884",
+    "9c5f09d5674a",
+    "267d8b9f7e1f",
+    "ace4acaca5fd"
+   ]
+  },
+  {
+   "texte": "L'introduction en Bourse de Taysir Microfinance enregistre un fort engouement avec une OPO souscrite 18,77 fois.",
+   "articles": [
+    "1382707e4b2d",
+    "9bd8b84cdfd1",
+    "198bf7413e84"
+   ]
+  },
+  {
+   "texte": "Pékin menace de répliquer aux nouvelles restrictions américaines sur les exportations de puces d'intelligence artificielle.",
+   "articles": [
+    "65741be3d9f4",
+    "87676e389d8a"
+   ]
+  },
+  {
+   "texte": "Après douze années d'interruption, l'aéroport international de Tripoli rouvre ses portes.",
+   "articles": [
+    "8cdbb96e7529",
+    "f3538bf41f5a",
+    "c150453504c7",
+    "19461f327bfa"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Nomination à la sous-direction de la Banque centrale de Tunisie",
+     "texte": "Sonia Gharbi Sahli prend ses fonctions de vice-gouverneure de la Banque centrale de Tunisie en remplacement de Mourad Abdessalem, suite à la parution du décret n° 2026-312 au Journal officiel.",
+     "articles": [
+      "b7e9318c7b39",
+      "a26c9df57101",
+      "86d3bde67e99"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Ratification de 213 millions d'euros pour le réseau hydraulique tunisien",
+     "texte": "Le chef de l'État a signé les décrets confirmant sept accords de financement d'un montant global de 213 millions d'euros pour moderniser le réseau d'eau potable et réduire les pertes estimées à 22 %.",
+     "articles": [
+      "44cd0e2307f1",
+      "0ac7a5edaa03"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Recherche de nouveaux débouchés agricoles en Afrique australe",
+     "texte": "La diplomatie tunisienne multiplie les démarches au Botswana, au Mozambique et en Namibie afin de développer les exportations d'huile d'olive et de dattes vers ces marchés.",
+     "articles": [
+      "a1c2b1e81313",
+      "42cab42dd8f4",
+      "325ee0201a7c",
+      "0a914a526457",
+      "0e6929a78658",
+      "30914d872914"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Fixation du prix de l'huile d'olive extra vierge pour la saison 2026-2027",
+     "texte": "Dans le cadre du programme national d'encouragement de la consommation locale, le prix du litre d'huile d'olive extra vierge a été établi à 9,800 dinars par le ministère de l'Agriculture.",
+     "articles": [
+      "ed9367a69a30",
+      "9b0fa88919c5",
+      "41ef7bebacca",
+      "9998b2f5c095"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Fixation du prix de l'huile d'olive extra vierge à 9,800 DT le litre pour les ménages."
+    },
+    {
+     "titre": "Tensions de gouvernance et baisse des cours dans le secteur oléicole",
+     "texte": "Les acteurs de la filière alerte sur les problèmes d'organisation interne et la baisse des cours qui compromettent la rentabilité de la collecte et la compétitivité à l'exportation.",
+     "articles": [
+      "959c5e45f514",
+      "42cc4505ccb4"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-24",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19133.66,
+      "variation_pct": -0.27,
+      "variation_annee_pct": 42.26,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14686.04,
+      "variation_pct": 0.07,
+      "variation_annee_pct": 51.88,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "wifak",
+      "libelle": "WIFAK INT BANK",
+      "valeur": 7.78,
+      "variation_pct": 3.87,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "smd",
+      "libelle": "SANIMED",
+      "valeur": 0.3,
+      "variation_pct": 3.45,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "plast",
+      "libelle": "OFFICE PLAST",
+      "valeur": 1.17,
+      "variation_pct": 1.74,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "nbl",
+      "libelle": "NEW BODY LINE",
+      "valeur": 2.15,
+      "variation_pct": -4.87,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "ecycl",
+      "libelle": "EURO-CYCLES",
+      "valeur": 8.8,
+      "variation_pct": -4.76,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "sotet",
+      "libelle": "SOTETEL",
+      "valeur": 22.0,
+      "variation_pct": -4.14,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "La STEG investit 640 millions de dinars avec un consortium chinois",
+     "texte": "La STEG confie aux entreprises chinoises TEPC et NWEPDI la construction et la maintenance d'une turbine à gaz pour étendre la centrale électrique de Borj El Amri.",
+     "articles": [
+      "9c27cb8310ee",
+      "123fc826e671",
+      "6696b8bd5c94",
+      "4308bea34bbd",
+      "8713d444ecf1",
+      "7f3a1d00b884",
+      "9c5f09d5674a",
+      "ace4acaca5fd"
+     ]
+    },
+    {
+     "titre": "Fermeture envisagée du site industriel d'Unilever à Mégrine",
+     "texte": "Le groupe de grande consommation Unilever prévoit de cesser ses activités de fabrication en Tunisie pour se concentrer sur la distribution de produits importés, menaçant plus de 150 postes.",
+     "articles": [
+      "ad863930561e",
+      "5fbc715a4de9",
+      "267d8b9f7e1f"
+     ]
+    },
+    {
+     "titre": "Succès de l'introduction boursière de Taysir Microfinance",
+     "texte": "L'offre publique à prix ferme de Taysir Microfinance s'est achevée sur une sursouscription de 18,77 fois, pour un cours fixé à 50,400 dinars l'action.",
+     "articles": [
+      "1382707e4b2d",
+      "9bd8b84cdfd1",
+      "198bf7413e84"
+     ]
+    },
+    {
+     "titre": "Renouvellement du partenariat entre BNP Paribas et l'UBCI",
+     "texte": "BNP Paribas et l'UBCI ont conclu un nouvel accord commercial destiné à poursuivre leur collaboration historique et étendre les synergies au profit de leurs clients.",
+     "articles": [
+      "ce664b398b05"
+     ]
+    },
+    {
+     "titre": "Mouvements d'actions déclarés par les dirigeants de Telnet Holding",
+     "texte": "La Bourse de Tunis a publié plusieurs notifications concernant des transactions significatives sur le capital de Telnet Holding effectuées par des membres de la famille Zghal.",
+     "articles": [
+      "d896bbf75ac3",
+      "b879a32f2174",
+      "497a956cfe86",
+      "f271cb7d3998",
+      "a9c612144926"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 88.22,
+      "unite": "USD le baril",
+      "variation_pct": 0.0,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.125,
+      "unite": "USD par MMBtu",
+      "variation_pct": 0.0,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3646.7,
+      "unite": "USD l'once",
+      "variation_pct": 0.0,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 550.25,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.0,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7430.93,
+      "unite": "points",
+      "variation_pct": 0.71,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6257.19,
+      "unite": "points",
+      "variation_pct": 1.36,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8382.2,
+      "unite": "points",
+      "variation_pct": 0.32,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0704,
+      "unite": "",
+      "variation_pct": 0.04,
+      "au": "2026-12-25",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3263,
+      "unite": "dinars",
+      "variation_pct": 0.39,
+      "au": "2026-12-24",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.14,
+      "unite": "dinars",
+      "variation_pct": 0.04,
+      "au": "2026-12-24",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Nouvelles tensions commerciales sino-américaines dans les puces d'IA",
+     "texte": "La Chine prévient qu'elle adoptera des mesures d'envergure si le texte américain durcissant les restrictions d'exportation de puces de haute technologie entre en vigueur.",
+     "articles": [
+      "65741be3d9f4",
+      "87676e389d8a"
+     ]
+    },
+    {
+     "titre": "Entrée en vigueur programmée du MACF britannique en 2027",
+     "texte": "Le Royaume-Uni confirme la mise en application de son mécanisme d'ajustement carbone aux frontières à compter du 1er janvier 2027.",
+     "articles": [
+      "5ece6b1eb260"
+     ]
+    },
+    {
+     "titre": "Faiblesse persistante de la demande intérieure en Chine",
+     "texte": "En dépit d'un appareil exportateur vigoureux, l'économie chinoise reste ralentie par des tensions salariales, le chômage des jeunes et la crise immobilière qui pèsent sur les ménages.",
+     "articles": [
+      "62d37be73eef"
+     ]
+    },
+    {
+     "titre": "Progression annuelle marquée de la devise américaine",
+     "texte": "Le dollar américain enregistre une dynamique haussière sur l'ensemble de l'année, se rapprochant de sa plus haute performance depuis 2022.",
+     "articles": [
+      "457140d34bb7"
+     ]
+    },
+    {
+     "titre": "Le Sahara Blend en tête des prix du panier de l'OPEP",
+     "texte": "Le pétrole brut algérien s'est hissé au rang de référence la plus chère au sein du panier des pays exportateurs de l'OPEP durant l'année 2026.",
+     "articles": [
+      "e1f51a134b74"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Reprise des vols à l'aéroport international de Tripoli",
+     "texte": "Fermé depuis 2012, l'aéroport international de la capitale libyenne a réouvert ses infrastructures avec l'ambition de restaurer ses liaisons aériennes.",
+     "articles": [
+      "8cdbb96e7529",
+      "f3538bf41f5a",
+      "c150453504c7",
+      "19461f327bfa"
+     ]
+    },
+    {
+     "titre": "Ambitions tunisiennes de relance des échanges avec le Sénégal",
+     "texte": "Les opérateurs économiques tunisiens recherchent de nouvelles stratégies pour redynamiser la présence de leurs produits sur le marché sénégalais.",
+     "articles": [
+      "b298e50c991e"
+     ]
+    },
+    {
+     "titre": "Performances macroéconomiques et agricoles favorables au Maroc",
+     "texte": "Le Maroc enregistre un bilan économique solide à l'échelle régionale, soutenu par une augmentation notable de sa production céréalière.",
+     "articles": [
+      "1b35e56daef9"
+     ]
+    },
+    {
+     "titre": "Projet de corridor logistique Tunisie-Libye-Sahel au FITA 2027",
+     "texte": "Le forum FITA 2027 consacrera une partie de ses travaux à la mise en place d'un axe commercial reliant la Tunisie et la Libye aux économies de la région du Sahel.",
+     "articles": [
+      "3ec9b626580f"
+     ]
+    },
+    {
+     "titre": "Partenariat maroco-turc face aux politiques de relocalisation de l'UE",
+     "texte": "Le Maroc et la Turquie unissent leurs efforts diplomatiques et industriels pour défendre leurs parts de marché auprès des institutions de l'Union européenne.",
+     "articles": [
+      "5d6c5d32e94d"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Valorisation des projets technologiques portés par les entrepreneures",
+     "texte": "La première édition du Salon national de l'entrepreneuriat féminin a mis en avant des solutions numériques dédiées à l'agriculture et aux produits du terroir.",
+     "articles": [
+      "da927b81abd1",
+      "7c0633b20167",
+      "5c305011fd35",
+      "9bda9757ce71"
+     ]
+    },
+    {
+     "titre": "Déploiement des services de télémédecine depuis l'hôpital de Sfax",
+     "texte": "L'hôpital numérique de Sfax a initié des téléconsultations médicales spécialisées au bénéfice des établissements régionaux de Gabès et de Kébili.",
+     "articles": [
+      "fe2d243a4126",
+      "8a24390159ea",
+      "3cbf0dcc3a42",
+      "76489af153e3"
+     ]
+    },
+    {
+     "titre": "Intrusion informatique sur la plateforme des PV du ministère français de l'Intérieur",
+     "texte": "Une attaque informatique en France a ciblé le portail de paiement des contraventions, affectant les données personnelles liées à près de trois millions d'amendes.",
+     "articles": [
+      "06910909a9c0",
+      "5a98b68c6975"
+     ]
+    },
+    {
+     "titre": "Lancement d'une déclinaison dédiée au marketing par OpenAI",
+     "texte": "OpenAI dévoile ChatGPT for Marketing, un nouvel outil conçu pour accompagner les entreprises dans la conduite de leurs actions publicitaires et commerciales.",
+     "articles": [
+      "c15bf006a58a"
+     ]
+    },
+    {
+     "titre": "Lancement du portail numérique « Accueil Rural Tunisie »",
+     "texte": "Une nouvelle plateforme en ligne propose de promouvoir le tourisme vert et la découverte du monde agricole tunisien.",
+     "articles": [
+      "a66202409d3f"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "06910909a9c0": {
+   "titre": "France : Près de 3 millions de contraventions piratée sur la plateforme de paiement",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-france-pr%C3%A8s-de-3-millions-de-contraventions-pirat%C3%A9e-sur-la-plateforme-de-paiement",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T14:34:32+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0a914a526457": {
+   "titre": "Tunisie/ Afrique : Promotion de l'huile d'olive et des dattes sur les marchés du...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20949651-tunisie-afrique",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0ac7a5edaa03": {
+   "titre": "Réseaux d’eau: 22 % de pertes, l’urgence de renforcer le système",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/reseaux-deau-22-de-pertes-lurgence-de-renforcer-le-systeme/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T09:41:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0e6929a78658": {
+   "titre": "Promotion de l’huile d’olive et des dattes sur les marchés du Botswana, du Mozambique et de la Namibie",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/promotion-de-lhuile-dolive-et-des-dattes-sur-les-marches-du-botswana-du-mozambique-et-de-la-namibie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:43:37+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "123fc826e671": {
+   "titre": "640 millions de dinars pour l’électricité: le défi reste celui des étés 2027 et 2028",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/25/640-millions-de-dinars-pour-lelectricite-le-defi-reste-celui-des-etes-2027-et-2028/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1382707e4b2d": {
+   "titre": "Taysir Microfinance : un franc succès pour son introduction en Bourse, l'OPO souscrite 18,77 fois",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/taysir-microfinance-un-franc-succes-pour-son-introduction-en-bourse-l-opo-souscrite-18-77-fois_66570",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:17:33+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "19461f327bfa": {
+   "titre": "Les autorités libyennes rouvrent l'aéroport international de Tripoli après 12 ans de fermeture",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/africa/libyan-authorities-reopen-tripoli-international-airport-after-12-years-closure-2026-12-24/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:03:13+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Libyan authorities reopen Tripoli International Airport after 12 years of closure"
+  },
+  "198bf7413e84": {
+   "titre": "TAYSIR MICROFINANCE (Hors Cote) - Résultat provisoire de l’Offre sur les actions de la société",
+   "source": "BVMT · Avis et décisions",
+   "url": "https://tunis-stockexchange.com/taysir-microfinance-hors-cote-r%C3%A9sultat-provisoire-de-loffre-sur-les-actions-de-la-soci%C3%A9t%C3%A9",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1b35e56daef9": {
+   "titre": "71 A la une Maroc : Le meilleur bilan macroéconomique en Afrique du Nord plus une récolte de blé... Il y a 4 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/maroc-le-meilleur-bilan-macroeconomique-en-afrique-du-nord-plus-une-recolte-de-ble-en-hausse-de-114/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "267d8b9f7e1f": {
+   "titre": "Unilever envisagerait de ne plus produire en Tunisie, des licenciements évoqués dès janvier 2027",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/unilever-envisagerait-de-ne-plus-produire-en-tunisie-des-licenciements-evoques-des-janvier-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "30914d872914": {
+   "titre": "Huile d’olive et dattes : la Tunisie veut renforcer ses exportations vers les marchés africains",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/25/huile-dolive-et-dattes-la-tunisie-veut-renforcer-ses-exportations-vers-les-marches-africains/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:41:21+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "325ee0201a7c": {
+   "titre": "Tunisie/ Afrique : Promotion de l'huile d'olive et des dattes sur les marchés du Botswana, du Mozambique et de la Namibie",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20949651-tunisie-afrique",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3cbf0dcc3a42": {
+   "titre": "Télémédecine : L'hôpital numérique de Sfax étend ses téléconsultations à Gabès et Kébili",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Régions/20948936-télémédecine",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3ec9b626580f": {
+   "titre": "FITA 2027 : un corridor commercial et logistique Tunisie-Libye-Sahel au menu d’une...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20949935-fita-2027-un",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "41ef7bebacca": {
+   "titre": "Tunisie: l’huile d’olive extra vierge à 9,8 dinars le litre, voici qui peut en bénéficier",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/25/tunisie-lhuile-dolive-extra-vierge-a-98-dinars-le-litre-voici-qui-peut-en-beneficier/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "42cab42dd8f4": {
+   "titre": "Huile d’olive : la Tunisie veut conquérir de nouveaux marchés en Afrique australe",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/25/huile-dolive-la-tunisie-veut-conquerir-de-nouveaux-marches-en-afrique-australe/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "42cc4505ccb4": {
+   "titre": "Tunisie | La campagne de l’huile d’olive menacée",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/25/tunisie-la-campagne-de-lhuile-dolive-menacee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T08:18:53+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4308bea34bbd": {
+   "titre": "Tarifa signe 640 MDT pour un appoint à la Centrale de Borj El Amri",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-steg-signe-un-contrat-de-640-md-pour-lextension-de-la-centrale-electrique-de-borj-el-amri/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T15:47:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "44cd0e2307f1": {
+   "titre": "Eau potable : Kaïs Saïed ratifie sept accords de financement, plus de 213 millions d’euros en jeu",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/25/eau-potable-kais-saied-ratifie-sept-accords-de-financement-plus-de-213-millions-deuros-en-jeu/1435405/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T20:02:23+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "457140d34bb7": {
+   "titre": "Le dollar se dirige vers sa meilleure performance annuelle depuis 2022",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/le-dollar-se-dirige-vers-sa-meilleure-performance-annuelle-depuis-2022_66565",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T09:58:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "497a956cfe86": {
+   "titre": "TELNET HOLDING - Déclaration des opérations significatives par M. Aberrahmen ZGHAL.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/telnet-holding-d%C3%A9claration-des-op%C3%A9rations-significatives-par-m-aberrahmen-zghal-25-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5a98b68c6975": {
+   "titre": "France : un système d'information du ministère de l'Intérieur visé par une cyberattaque",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20949827-france-un-système",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5c305011fd35": {
+   "titre": "Entrepreneuriat féminin : des solutions innovantes et des difficultés persistantes",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20949457-entrepreneuriat",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5d6c5d32e94d": {
+   "titre": "Made in Europe : Le Maroc et la Turquie s’allient pour défendre leurs intérêts auprès de Bruxelles",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/made-in-europe-le-maroc-et-la-turquie-sallient-pour-defendre-leurs-interets-aupres-de-bruxelles_66568",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T12:26:51+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5ece6b1eb260": {
+   "titre": "Le MACF britannique entrera en vigueur le 1er janvier 2027",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/25/le-macf-britannique-entrera-en-vigueur-le-1er-janvier-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5fbc715a4de9": {
+   "titre": "Unilever quitte la Tunisie : usine et bureaux bientôt fermés, plus de 150 emplois menacés",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/25/unilever-quitte-la-tunisie-usine-et-bureaux-bientot-fermes-plus-de-150-emplois-menaces/1435393/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T18:14:54+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "62d37be73eef": {
+   "titre": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T15:00:06+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "65741be3d9f4": {
+   "titre": "Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T15:43:55+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "6696b8bd5c94": {
+   "titre": "Énergie : La STEG signe un contrat de 640 MD pour l’extension de la centrale électrique...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20949899-énergie-la-steg",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "76489af153e3": {
+   "titre": "Télémédecine : L’hôpital numérique de Sfax étend ses téléconsultations à Gabès et Kébili",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/telemedecine-lhopital-numerique-de-sfax-etend-ses-teleconsultations-a-gabes-et-kebili/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T09:25:26+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7c0633b20167": {
+   "titre": "Tunisie : Des centaines de femmes ont lancé plus de 6 000 projets grâce au programme RAIDET",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-des-centaines-de-femmes-ont-lance-plus-de-6-000-projets-grace-au-programme-raidet/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7f3a1d00b884": {
+   "titre": "Électricité : la STEG signe un contrat de 640 millions de dinars avec un consortium chinois",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/25/electricite-la-steg-signe-un-contrat-de-640-millions-de-dinars-avec-un-consortium-chinois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T14:50:29+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "86d3bde67e99": {
+   "titre": "Nomination de Mme Sonia Gharbi Ã©pouse Sahli au poste de vice-gouverneure de la Banque Centrale de Tunisie",
+   "source": "BCT",
+   "url": "https://www.bct.gov.tn/bct/siteprod/actualites.jsp?id=1302",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8713d444ecf1": {
+   "titre": "Électricité : la Steg engage 640 MD pour renforcer ses capacités de production à Borj El Amri",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/25/electricite-la-steg-engage-640-md-pour-renforcer-ses-capacites-de-production-a-borj-el-amri/1435378/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T15:34:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "87676e389d8a": {
+   "titre": "Pékin menace de représailles si la loi américaine limitant les ventes de puces d'IA à la Chine est promulguée",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20949812-pékin-menace-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8a24390159ea": {
+   "titre": "34 Sante De Sfax à Gabès et Kébili : la télémédecine gagne du terrain Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/de-sfax-a-gabes-et-kebili-la-telemedecine-gagne-du-terrain/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8cdbb96e7529": {
+   "titre": "Libye : réouverture de l’aéroport de Tripoli après 12 ans de fermeture",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/libye-reouverture-de-laeroport-de-tripoli-apres-12-ans-de-fermeture/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T14:29:36+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "959c5e45f514": {
+   "titre": "Appel à renforcer la compétitivité de l’huile d’olive sur les marchés internationaux",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/appel-a-renforcer-la-competitivite-de-lhuile-dolive-sur-les-marches-internationaux/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T09:14:24+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9998b2f5c095": {
+   "titre": "L’huile d’olive extra vierge à 9,800 DT/L",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/lhuile-dolive-extra-vierge-a-9800-dt-l/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T09:53:53+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9b0fa88919c5": {
+   "titre": "52 Actualités Tunisie : l’huile d’olive extra vierge à 9,800 dinars le litre, qui pourra en bénéficier... Il y a 5 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-lhuile-dolive-extra-vierge-a-9800-dinars-le-litre-qui-pourra-en-beneficier/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9bd8b84cdfd1": {
+   "titre": "Taysir Microfinance : L'OPO souscrite 18,7 fois et le prix d'introduction fixé à 50,400 dinars l'action",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/taysir-microfinance-l-opo-souscrite-18-7-fois-et-le-prix-d-introduction-fixe-a-50-400-dinars-l-action_66570",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:17:33+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9bda9757ce71": {
+   "titre": "Entrepreneuriat féminin : solutions innovantes et difficultés persistantes",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/entrepreneuriat-feminin-des-solutions-innovantes-et-des-difficultes-persistantes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T12:23:50+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9c27cb8310ee": {
+   "titre": "25 Actualités Électricité : la STEG investit 640 millions de dinars dans une nouvelle turbine à gaz... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/electricite-la-steg-investit-640-millions-de-dinars-dans-une-nouvelle-turbine-a-gaz-a-borj-el-amri/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9c5f09d5674a": {
+   "titre": "14 Energie Électricité : la STEG signe un accord de 640 millions de dinars avec un groupement... Il y a 26 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/electricite-la-steg-signe-un-accord-de-640-millions-de-dinars-avec-un-groupement-chinois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a1c2b1e81313": {
+   "titre": "Huile d’olive et dattes : la Tunisie explore de nouveaux débouchés en Afrique australe",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/25/huile-dolive-et-dattes-la-tunisie-explore-de-nouveaux-debouches-en-afrique-australe/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T20:16:09+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a26c9df57101": {
+   "titre": "Sonia Sahli nommée vice-gouverneur de la Banque Centrale de Tunisie",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/sonia-sahli-nommee-vice-gouverneur%C2%A0de-la-banque-centrale-de-tunisie_66569",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T17:51:08+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a66202409d3f": {
+   "titre": "Plateforme « Accueil Rural Tunisie » : Le pari numérique d’une immersion paysanne",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/plateforme-accueil-rural-tunisie-%C2%A0le-pari-numerique-dune-immersion-paysanne_66564",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T08:44:13+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a9c612144926": {
+   "titre": "TELNET HOLDING - Déclaration des opérations significatives par M.Lotfi ZGHAL.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/telnet-holding-d%C3%A9claration-des-op%C3%A9rations-significatives-par-mlotfi-zghal-25-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ace4acaca5fd": {
+   "titre": "Électricité : Elyes Ben Ammar relativise les craintes pour l’été 2027 et renvoie la balle aux politiques",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/25/electricite-elyes-ben-ammar-relativise-les-craintes-pour-lete-2027-et-renvoie-la-balle-aux-politiques/1435317/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T10:35:47+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ad863930561e": {
+   "titre": "Unilever en Tunisie : pourquoi la production locale est-elle menacée ?",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/25/580009/unilever-en-tunisie-pourquoi-la-production-locale-est-elle-menacee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b298e50c991e": {
+   "titre": "Sénégal : le défi de la reconquête des exportations tunisiennes",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/25/580015/senegal-le-defi-de-la-reconquete-des-exportations-tunisiennes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b7e9318c7b39": {
+   "titre": "BCT : Sonia Gharbi Sahli nommée vice-gouverneure, Mourad Abdessalem écarté",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/25/bct-sonia-gharbi-sahli-nommee-vice-gouverneure-mourad-abdessalem-ecarte/1435398/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:44:15+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b879a32f2174": {
+   "titre": "TELNET HOLDING - Déclaration des opérations significatives par Mlle. Emna ZGHAL.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/telnet-holding-d%C3%A9claration-des-op%C3%A9rations-significatives-par-mlle-emna-zghal-25-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c150453504c7": {
+   "titre": "Libye : réouverture de l'aéroport de Tripoli après 12 ans de fermeture",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20949716-libye-réouverture",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c15bf006a58a": {
+   "titre": "OpenAI lance ChatGPT for Marketing pour aider les entreprises à piloter leurs campagnes",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/25/openai-lance-chatgpt-for-marketing-pour-aider-les-entreprises-a-piloter-leurs-campagnes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ce664b398b05": {
+   "titre": "BNP Paribas – UBCI : partenariat commercial renforcé dans la continuité",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/bnp-paribas-ubci-un-partenariat-commercial-renforce-dans-la-continuite/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T12:20:21+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d896bbf75ac3": {
+   "titre": "TELNET HOLDING - Déclaration des opérations significatives par M. Youssef Aziz ZGHAL.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/telnet-holding-d%C3%A9claration-des-op%C3%A9rations-significatives-par-m-youssef-aziz-zghal-25-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "da927b81abd1": {
+   "titre": "Entrepreneuriat féminin : Robocare et Oléa Amiri illustrent le potentiel de l’innovation",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/25/580013/entrepreneuriat-feminin-robocare-et-olea-amiri-illustrent-le-potentiel-de-linnovation/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e1f51a134b74": {
+   "titre": "Le Sahara Blend algérien, brut le plus cher du panier de l’OPEP en 2026",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/le-sahara-blend-algerien-brut-le-plus-cher-du-panier-de-lopep-en-2026_66566",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T09:02:12+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ed9367a69a30": {
+   "titre": "Huile d’olive en Tunisie : le litre fixé à 9,800 dinars pour 2026-2027",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/25/580003/huile-dolive-en-tunisie-le-litre-fixe-a-9800-dinars-pour-2026-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f271cb7d3998": {
+   "titre": "TELNET HOLDING - Déclaration des opérations significatives par Mme.Rym ZGHAL Ep CHERIF.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/telnet-holding-d%C3%A9claration-des-op%C3%A9rations-significatives-par-mmerym-zghal-ep-cherif-25-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f3538bf41f5a": {
+   "titre": "Libye: après 12 ans d’arrêt, Tripoli rouvre son aéroport et vise 20 millions de passagers",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/25/libye-apres-12-ans-darret-tripoli-rouvre-son-aeroport-et-vise-20-millions-de-passagers/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T13:52:30.688233+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fe2d243a4126": {
+   "titre": "Santé numérique : Sfax connecte Gabès et Kébili",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/sante-numerique-sfax-connecte-gabes-et-kebili/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T14:45:51+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
