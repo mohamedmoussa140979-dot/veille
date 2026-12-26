@@ -1,0 +1,1057 @@
+{
+ "version": 1,
+ "id": "2026-12-26-matin",
+ "date": "2026-12-26",
+ "edition": "matin",
+ "genere_le": "2026-12-26T16:03:53+01:00",
+ "modele": "gemini-3.5-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19133.66,
+   "variation_pct": -0.27,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-24"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3263,
+   "variation_pct": 0.39,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-24"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 88.22,
+   "variation_pct": 0.0,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-24"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La STEG engage 640 MD pour sécuriser la production électrique et l'État ratifie 213 M€ de financements hydrauliques, tandis que Sonia Gharbi Sahli est nommée vice-gouverneure de la BCT.",
+   "articles": [
+    "b6f552ae3f69",
+    "dc8cb89836ff",
+    "74ac0605bc2d",
+    "d53aacd4fa94",
+    "344e6e940f0d",
+    "96da54364c32",
+    "32b64b80818c",
+    "2e8b956e4c14",
+    "2b8dd3a6da8b",
+    "44cd0e2307f1",
+    "9c27cb8310ee",
+    "123fc826e671",
+    "6696b8bd5c94",
+    "b7e9318c7b39",
+    "a26c9df57101",
+    "4308bea34bbd",
+    "8713d444ecf1",
+    "86d3bde67e99"
+   ]
+  },
+  {
+   "texte": "L'introduction en Bourse de Taysir Microfinance enregistre un vif succès malgré un Tunindex en baisse continue sous la pression du marché.",
+   "articles": [
+    "1afd529485b2",
+    "c771aff36b3a",
+    "2d78aa2a74f1",
+    "f87834320d03",
+    "1aed037d1ec5",
+    "b889541e2703",
+    "44bb61d12db1",
+    "1382707e4b2d",
+    "9bd8b84cdfd1",
+    "198bf7413e84"
+   ]
+  },
+  {
+   "texte": "Les tensions sur les flux pétroliers s'intensifient dans le détroit d'Ormuz alors que Washington durcit ses sanctions technologiques contre la Chine.",
+   "articles": [
+    "e27c5ddf207a",
+    "47ff73760fe8",
+    "65741be3d9f4"
+   ]
+  },
+  {
+   "texte": "Le Maroc confirme sa solidité macroéconomique régionale et le Tchad obtient le soutien du FMI pour un prêt de 93,2 millions de dollars.",
+   "articles": [
+    "1b35e56daef9",
+    "5c7c60f7d618"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Extension de la centrale électrique de Borj El Amri par la STEG",
+     "texte": "La Société tunisienne de l'électricité et du gaz a conclu un contrat de 640 millions de dinars avec un consortium chinois pour l'extension de la centrale de Borj El Amri. Cet investissement vise à répondre aux pics de consommation électrique prévus pour les étés à venir.",
+     "articles": [
+      "b6f552ae3f69",
+      "dc8cb89836ff",
+      "74ac0605bc2d",
+      "2e8b956e4c14",
+      "9c27cb8310ee",
+      "123fc826e671",
+      "6696b8bd5c94",
+      "4308bea34bbd",
+      "8713d444ecf1"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Nomination de Sonia Gharbi Sahli comme vice-gouverneure de la BCT",
+     "texte": "Sonia Gharbi Sahli a été officiellement nommée au poste de vice-gouverneure de la Banque centrale de Tunisie par décret présidentiel. Sa nomination a fait l'objet d'une publication au Journal officiel.",
+     "articles": [
+      "d53aacd4fa94",
+      "344e6e940f0d",
+      "96da54364c32",
+      "32b64b80818c",
+      "2b8dd3a6da8b",
+      "b7e9318c7b39",
+      "a26c9df57101",
+      "86d3bde67e99"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Fermeture programmée du site industriel d'Unilever en Tunisie",
+     "texte": "Le groupe Unilever s'apprête à cesser son activité industrielle à Mégrine ainsi que ses opérations de bureau, menaçant plus de 150 postes. La marque prévoit d'orienter son modèle local exclusivement vers l'importation.",
+     "articles": [
+      "ad863930561e",
+      "5fbc715a4de9"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Ratification de financements internationaux pour le secteur de l'eau",
+     "texte": "Sept décrets de ratification d'accords financiers ont été signés par le président de la République pour soutenir des infrastructures hydrauliques. L'ensemble des fonds mobilisés dépasse 213 millions d'euros.",
+     "articles": [
+      "44cd0e2307f1"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Plan gouvernemental de numérisation de la santé et des retraites",
+     "texte": "Un conseil ministériel restreint a validé un programme de dématérialisation des demandes de remboursement de soins et des dossiers de retraite. Le projet intègre également une harmonisation du codage des médicaments.",
+     "articles": [
+      "472adafee85e",
+      "ad57b782fca2",
+      "f54a91431f63",
+      "ccd4e8d7cf78",
+      "bb7f5660116e"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": "Procédures de remboursement de soins et démarches de retraite simplifiées grâce à la numérisation."
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-24",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19133.66,
+      "variation_pct": -0.27,
+      "variation_annee_pct": 42.26,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14686.04,
+      "variation_pct": 0.07,
+      "variation_annee_pct": 51.88,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "wifak",
+      "libelle": "WIFAK INT BANK",
+      "valeur": 7.78,
+      "variation_pct": 3.87,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "smd",
+      "libelle": "SANIMED",
+      "valeur": 0.3,
+      "variation_pct": 3.45,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "plast",
+      "libelle": "OFFICE PLAST",
+      "valeur": 1.17,
+      "variation_pct": 1.74,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "nbl",
+      "libelle": "NEW BODY LINE",
+      "valeur": 2.15,
+      "variation_pct": -4.87,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "ecycl",
+      "libelle": "EURO-CYCLES",
+      "valeur": 8.8,
+      "variation_pct": -4.76,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "sotet",
+      "libelle": "SOTETEL",
+      "valeur": 22.0,
+      "variation_pct": -4.14,
+      "au": "2026-12-24",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Fort engouement pour l'introduction en Bourse de Taysir Microfinance",
+     "texte": "L'offre publique d'orientation de Taysir Microfinance a été clôturée avec un taux de souscription de 18,77 fois. La valeur d'introduction a été fixée à 50,400 dinars l'action.",
+     "articles": [
+      "1afd529485b2",
+      "1382707e4b2d",
+      "9bd8b84cdfd1",
+      "198bf7413e84"
+     ]
+    },
+    {
+     "titre": "Poursuite du repli du Tunindex à la Bourse de Tunis",
+     "texte": "La Bourse de Tunis enregistre une nouvelle journée de baisse avec un indice Tunindex cédant 0,4 % à 19 056,66 points. Le volume global des transactions a atteint 14,9 millions de dinars, dominé par le titre SFBT.",
+     "articles": [
+      "c771aff36b3a",
+      "2d78aa2a74f1",
+      "f87834320d03",
+      "1aed037d1ec5",
+      "b889541e2703",
+      "44bb61d12db1"
+     ]
+    },
+    {
+     "titre": "Déclarations d'opérations significatives chez Telnet Holding",
+     "texte": "Plusieurs actionnaires membres de la famille Zghal ont déposé des déclarations officielles concernant des mouvements sur le capital de Telnet Holding.",
+     "articles": [
+      "d896bbf75ac3",
+      "b879a32f2174",
+      "497a956cfe86",
+      "f271cb7d3998",
+      "a9c612144926"
+     ]
+    },
+    {
+     "titre": "Nomination de Mariem Ben Arab à la direction de LLOYD Assurances",
+     "texte": "Mariem Ben Arab rejoint la direction générale de LLOYD Assurances en tant que Directrice Générale Adjointe.",
+     "articles": [
+      "260dfac7f462"
+     ]
+    },
+    {
+     "titre": "Distinctions pour deux modèles Toyota aux Automobile Awards",
+     "texte": "Toyota a remporté deux prix lors des Automobile Awards 2026 pour ses modèles Aygo X hybride et Hilux 100 % électrique.",
+     "articles": [
+      "f55304fc8c09"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 88.22,
+      "unite": "USD le baril",
+      "variation_pct": 0.0,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 3.125,
+      "unite": "USD par MMBtu",
+      "variation_pct": 0.0,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3646.7,
+      "unite": "USD l'once",
+      "variation_pct": 0.0,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 550.25,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.0,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7430.93,
+      "unite": "points",
+      "variation_pct": 0.71,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6257.19,
+      "unite": "points",
+      "variation_pct": 1.36,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8382.2,
+      "unite": "points",
+      "variation_pct": 0.32,
+      "au": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0704,
+      "unite": "",
+      "variation_pct": 0.04,
+      "au": "2026-12-25",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3263,
+      "unite": "dinars",
+      "variation_pct": 0.39,
+      "au": "2026-12-24",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.14,
+      "unite": "dinars",
+      "variation_pct": 0.04,
+      "au": "2026-12-24",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Perturbations et tensions sécuritaires dans le détroit d'Ormuz",
+     "texte": "Plusieurs navires pétroliers ont été endommagés par des explosions ou des mines dans le détroit d'Ormuz. L'Iran a par ailleurs émis des avertissements visant les infrastructures numériques américaines.",
+     "articles": [
+      "e27c5ddf207a",
+      "47ff73760fe8"
+     ]
+    },
+    {
+     "titre": "Nouvelles restrictions américaines sur l'exportation de puces vers la Chine",
+     "texte": "Le gouvernement américain durcit le cadre légal encadrant les ventes de semi-conducteurs et de technologies de pointe à destination de la Chine. Pékin a rapidement annoncé son intention de répliquer.",
+     "articles": [
+      "65741be3d9f4"
+     ]
+    },
+    {
+     "titre": "Rebond de la fréquentation et des revenus du canal de Suez",
+     "texte": "Le canal de Suez a enregistré une amélioration notable de ses recettes financières, marquant une reprise du trafic maritime dans la zone.",
+     "articles": [
+      "4137c5d2b454"
+     ]
+    },
+    {
+     "titre": "Fixation du calendrier du mécanisme carbone britannique",
+     "texte": "Le Royaume-Uni confirme la mise en application au 1er janvier 2027 de son mécanisme d'ajustement carbone aux frontières pour les importations industrielles.",
+     "articles": [
+      "5ece6b1eb260"
+     ]
+    },
+    {
+     "titre": "Constitution d'un comité d'experts sur le déficit public en France",
+     "texte": "Le ministère de l'Économie a sollicité un groupe de quatre économistes pour concevoir des mesures de réduction de la dette publique en vue de la présidentielle de 2027.",
+     "articles": [
+      "63890f1e497d"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Concurrence accrue de KenGen sur le marché électrique d'Afrique australe",
+     "texte": "Le producteur d'énergie kényan KenGen renforce son implantation régionale et conteste les positions établies de l'opérateur sud-africain Eskom.",
+     "articles": [
+      "393262a96429"
+     ]
+    },
+    {
+     "titre": "Synthèse des actualités économiques et géopolitiques africaines",
+     "texte": "L'actualité du continent est marquée par les discussions sur la dette publique du Sénégal, la tenue du sommet de l'AES et des réorientations diplomatiques régionales.",
+     "articles": [
+      "44717a754773"
+     ]
+    },
+    {
+     "titre": "Maintien d'une dynamique macroéconomique solide au Maroc",
+     "texte": "Le Maroc présente les indicateurs économiques les plus favorables d'Afrique du Nord, soutenus par des perspectives agricoles très positives pour la filière céréalière.",
+     "articles": [
+      "1b35e56daef9"
+     ]
+    },
+    {
+     "titre": "Validation d'une aide financière du FMI en faveur du Tchad",
+     "texte": "Un accord conclu entre le Fonds monétaire international et le Tchad va permettre le déblocage de 93,2 millions de dollars de financements.",
+     "articles": [
+      "5c7c60f7d618"
+     ]
+    },
+    {
+     "titre": "Partenariat stratégique dans la numérisation des paiements en RDC",
+     "texte": "Le ministère des Finances de la République démocratique du Congo a signé une alliance avec la société PAYMETRUST pour moderniser les flux financiers publics.",
+     "articles": [
+      "93000c5a2c3a"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Émergence des solutions d'intelligence artificielle agentique",
+     "texte": "Les technologies d'intelligence artificielle évoluent vers des systèmes autonomes capables d'exécuter des processus métier complexes au sein des entreprises.",
+     "articles": [
+      "302e967a4760"
+     ]
+    },
+    {
+     "titre": "Contrôle des infrastructures de données avant l'échéance légale au Nigeria",
+     "texte": "Les autorités de régulation du Nigeria ont visité les centres de données de Lagos afin de vérifier leur préparation à la réglementation sur la localisation des données.",
+     "articles": [
+      "6e25079bdb58"
+     ]
+    },
+    {
+     "titre": "Réorientation des investissements de Google vers l'intelligence artificielle",
+     "texte": "Google accélère ses dépenses dans l'intelligence artificielle pour préserver sa position face à la concurrence de ChatGPT, ce qui remet en cause une partie de son modèle publicitaire.",
+     "articles": [
+      "0fcc2db29f30"
+     ]
+    },
+    {
+     "titre": "Découverte de composants américains dans des équipements militaires iraniens",
+     "texte": "Des rapports de renseignement signalent la présence de semi-conducteurs produits par l'américain Nvidia au cœur de drones fabriqués en Iran.",
+     "articles": [
+      "2e524d12199c"
+     ]
+    },
+    {
+     "titre": "Lancement d'une déclinaison marketing de ChatGPT par OpenAI",
+     "texte": "OpenAI a officialisé le lancement de ChatGPT for Marketing, une solution destinée à accompagner les entreprises dans la gestion de leurs campagnes d'engagement.",
+     "articles": [
+      "c15bf006a58a"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0fcc2db29f30": {
+   "titre": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T10:00:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "123fc826e671": {
+   "titre": "640 millions de dinars pour l’électricité: le défi reste celui des étés 2027 et 2028",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/25/640-millions-de-dinars-pour-lelectricite-le-defi-reste-celui-des-etes-2027-et-2028/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1382707e4b2d": {
+   "titre": "Taysir Microfinance : un franc succès pour son introduction en Bourse, l'OPO souscrite 18,77 fois",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/taysir-microfinance-un-franc-succes-pour-son-introduction-en-bourse-l-opo-souscrite-18-77-fois_66570",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:17:33+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "198bf7413e84": {
+   "titre": "TAYSIR MICROFINANCE (Hors Cote) - Résultat provisoire de l’Offre sur les actions de la société",
+   "source": "BVMT · Avis et décisions",
+   "url": "https://tunis-stockexchange.com/taysir-microfinance-hors-cote-r%C3%A9sultat-provisoire-de-loffre-sur-les-actions-de-la-soci%C3%A9t%C3%A9",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1aed037d1ec5": {
+   "titre": "Le Tunindex clôture vendredi sur une nouvelle baisse",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-tunindex-cloture-vendredi-sur-une-nouvelle-baisse/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T21:35:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1afd529485b2": {
+   "titre": "Taysir microfinance : L'OPO souscri...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-introductions/taysir-microfinance-l-opo-souscrite-1877-fois-par-2-023-souscripteurs-selon-le-resultat-provisoire",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1b35e56daef9": {
+   "titre": "71 A la une Maroc : Le meilleur bilan macroéconomique en Afrique du Nord plus une récolte de blé... Il y a 4 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/maroc-le-meilleur-bilan-macroeconomique-en-afrique-du-nord-plus-une-recolte-de-ble-en-hausse-de-114/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "260dfac7f462": {
+   "titre": "Mariem Ben Arab nouvelle Directrice Générale Adjointe deLLOYD Assurances",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/25/mariem-ben-arab-nouvelle-directrice-generale-adjointe-delloyd-assurances/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2b8dd3a6da8b": {
+   "titre": "Sonia Gharbi Sahli nommée vice-gouverneure de la BCT",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/sonia-gharbi-sahli-nommee-vice-gouverneure-de-la-bct/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T09:25:28+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2d78aa2a74f1": {
+   "titre": "112 Economie Semaine boursière : beaucoup de capitaux, peu de liquidité sur le marché central Il y a 17 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/semaine-boursiere-beaucoup-de-capitaux-peu-de-liquidite-sur-le-marche-central/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2e524d12199c": {
+   "titre": "Des puces Nvidia retrouvées dans des drones iraniens",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/26/des-puces-nvidia-retrouvees-dans-des-drones-iraniens/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T07:38:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2e8b956e4c14": {
+   "titre": "STEG : 640 millions de dinars pour sécuriser le pic estival de 2028",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/steg-640-millions-de-dinars-pour-securiser-le-pic-estival-de-2028/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T11:32:30+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "302e967a4760": {
+   "titre": "Agentic AI : quand l’intelligence artificielle passe à l’action",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/26/579100/agentic-ai-quand-lintelligence-artificielle-passe-a-laction/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "32b64b80818c": {
+   "titre": "BCT : Sonia Sahli nommée vice-gouverneur...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-nomination/bct-sonia-sahli-nommee-vice-gouverneure",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "344e6e940f0d": {
+   "titre": "Sonia Gharbi Sahli, une femme du sérail nommée vice-gouverneur de la Banque Centrale de Tunisie",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/sonia-gharbi-sahli-une-femme-du-serail-nommee-vice-gouverneur-de-la-banque-centrale-de-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "393262a96429": {
+   "titre": "Énergie : comment KenGen s’attaque aux chasses gardées d’Eskom en Afrique australe",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1873646/economie-entreprises/energie-comment-kengen-sattaque-aux-chasses-gardees-deskom-en-afrique-australe/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T10:05:56+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "4137c5d2b454": {
+   "titre": "Canal de Suez : un net rebond des recett...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international-mena/canal-de-suez-un-net-rebond-des-recettes-a-64-milliards-de-dollars-en-2026-apres-deux-annees-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4308bea34bbd": {
+   "titre": "Tarifa signe 640 MDT pour un appoint à la Centrale de Borj El Amri",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-steg-signe-un-contrat-de-640-md-pour-lextension-de-la-centrale-electrique-de-borj-el-amri/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T15:47:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "44717a754773": {
+   "titre": "Sommet de l’AES, dette du Sénégal, rapprochement entre le Maroc et le clan Haftar… Les 5 infos qu’il ne fallait pas manquer",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1874035/politique/sommet-de-laes-dette-du-senegal-rapprochement-entre-le-maroc-et-le-clan-haftar-les-5-infos-quil-ne-fallait-pas-manquer/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T08:41:26+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "44bb61d12db1": {
+   "titre": "Bourse de Tunis:Le Tunindex clôture vendredi sur une nouvelle baisse(-0,4%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20950109-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "44cd0e2307f1": {
+   "titre": "Eau potable : Kaïs Saïed ratifie sept accords de financement, plus de 213 millions d’euros en jeu",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/25/eau-potable-kais-saied-ratifie-sept-accords-de-financement-plus-de-213-millions-deuros-en-jeu/1435405/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T20:02:23+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "472adafee85e": {
+   "titre": "Tunisie : le remboursement des soins et les démarches de retraite bientôt numérisés",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/26/580045/tunisie-le-remboursement-des-soins-et-les-demarches-de-retraite-bientot-numerises/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "47ff73760fe8": {
+   "titre": "Iran : 5 pétroliers sont en feu après avoir heurté des mines dans le détroit d'Ormuz",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20951617-iran-5-pétroliers",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "497a956cfe86": {
+   "titre": "TELNET HOLDING - Déclaration des opérations significatives par M. Aberrahmen ZGHAL.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/telnet-holding-d%C3%A9claration-des-op%C3%A9rations-significatives-par-m-aberrahmen-zghal-25-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5c7c60f7d618": {
+   "titre": "Tchad : Un accord avec le FMI ouvre la voie à un financement de 93,2 millions de dollars",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/tchad-un-accord-avec-le-fmi-ouvre-la-voie-a-un-financement-de-93-2-millions-de-dollars_66562",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T18:44:13+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5ece6b1eb260": {
+   "titre": "Le MACF britannique entrera en vigueur le 1er janvier 2027",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/25/le-macf-britannique-entrera-en-vigueur-le-1er-janvier-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5fbc715a4de9": {
+   "titre": "Unilever quitte la Tunisie : usine et bureaux bientôt fermés, plus de 150 emplois menacés",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/25/unilever-quitte-la-tunisie-usine-et-bureaux-bientot-fermes-plus-de-150-emplois-menaces/1435393/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T18:14:54+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "63890f1e497d": {
+   "titre": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:11:54+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "65741be3d9f4": {
+   "titre": "Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T15:43:55+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "6696b8bd5c94": {
+   "titre": "Énergie : La STEG signe un contrat de 640 MD pour l’extension de la centrale électrique...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20949899-énergie-la-steg",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6e25079bdb58": {
+   "titre": "Les coulisses où vit l'économie numérique du Nigeria",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/26/inside-nigerias-data-centres/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/26/inside-nigerias-data-centres/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-26T10:58:40+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "The rooms where Nigeria’s digital economy lives"
+  },
+  "74ac0605bc2d": {
+   "titre": "Centrale de Borj El Amri : la STEG confi...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-des-societes/centrale-de-borj-el-amri-la-steg-confie-a-deux-groupes-chinois-une-turbine-de-330-mw-pour-640-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "86d3bde67e99": {
+   "titre": "Nomination de Mme Sonia Gharbi Ã©pouse Sahli au poste de vice-gouverneure de la Banque Centrale de Tunisie",
+   "source": "BCT",
+   "url": "https://www.bct.gov.tn/bct/siteprod/actualites.jsp?id=1302",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8713d444ecf1": {
+   "titre": "Électricité : la Steg engage 640 MD pour renforcer ses capacités de production à Borj El Amri",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/25/electricite-la-steg-engage-640-md-pour-renforcer-ses-capacites-de-production-a-borj-el-amri/1435378/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T15:34:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "93000c5a2c3a": {
+   "titre": "RDC : Le Ministère des Finances et PAYMETRUST concluent un partenariat public-pr",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/rdc-le-ministere-des-finances-et-paymetrust-concluent-un-partenariat-public-prive-pour-moderniser-la-gestion-du-secteur-des-jeux-de-hasard_66544",
+   "url_traduite": null,
+   "publie_le": "2026-12-24T09:14:49+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "96da54364c32": {
+   "titre": "Sonia Gharbi Sahli nommée vice-gouverneure de la Banque centrale de Tunisie",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/26/sonia-gharbi-sahli-nommee-vice-gouverneure-de-la-banque-centrale-de-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9bd8b84cdfd1": {
+   "titre": "Taysir Microfinance : L'OPO souscrite 18,7 fois et le prix d'introduction fixé à 50,400 dinars l'action",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/taysir-microfinance-l-opo-souscrite-18-7-fois-et-le-prix-d-introduction-fixe-a-50-400-dinars-l-action_66570",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:17:33+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9c27cb8310ee": {
+   "titre": "25 Actualités Électricité : la STEG investit 640 millions de dinars dans une nouvelle turbine à gaz... Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/electricite-la-steg-investit-640-millions-de-dinars-dans-une-nouvelle-turbine-a-gaz-a-borj-el-amri/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a26c9df57101": {
+   "titre": "Sonia Sahli nommée vice-gouverneur de la Banque Centrale de Tunisie",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/sonia-sahli-nommee-vice-gouverneur%C2%A0de-la-banque-centrale-de-tunisie_66569",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T17:51:08+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a9c612144926": {
+   "titre": "TELNET HOLDING - Déclaration des opérations significatives par M.Lotfi ZGHAL.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/telnet-holding-d%C3%A9claration-des-op%C3%A9rations-significatives-par-mlotfi-zghal-25-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ad57b782fca2": {
+   "titre": "Un conseil ministériel restreint approuve un plan d'action visant à simplifier et...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20950279-un-conseil",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ad863930561e": {
+   "titre": "Unilever en Tunisie : pourquoi la production locale est-elle menacée ?",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/25/580009/unilever-en-tunisie-pourquoi-la-production-locale-est-elle-menacee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b6f552ae3f69": {
+   "titre": "Énergie : La STEG signe un contrat de 640 MD pour l’extension de la centrale électrique de Borj El Amri",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/25/580023/energie-la-steg-signe-un-contrat-de-640-md-pour-lextension-de-la-centrale-electrique-de-borj-el-amri/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b7e9318c7b39": {
+   "titre": "BCT : Sonia Gharbi Sahli nommée vice-gouverneure, Mourad Abdessalem écarté",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/25/bct-sonia-gharbi-sahli-nommee-vice-gouverneure-mourad-abdessalem-ecarte/1435398/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:44:15+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b879a32f2174": {
+   "titre": "TELNET HOLDING - Déclaration des opérations significatives par Mlle. Emna ZGHAL.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/telnet-holding-d%C3%A9claration-des-op%C3%A9rations-significatives-par-mlle-emna-zghal-25-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b889541e2703": {
+   "titre": "SAH prend 0,88 %, Sotuver s’effrite et Biat s’approche de l’équilibre",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/sah-prend-088-sotuver-seffrite-et-biat-sapproche-de-lequilibre/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T20:14:04+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bb7f5660116e": {
+   "titre": "20 Actualités Protection sociale : le gouvernement approuve la numérisation des procédures de remboursement des soins et... Il y a 55 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/protection-sociale-le-gouvernement-approuve-la-numerisation-des-procedures-de-remboursement-des-soins-et-de-retraite/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c15bf006a58a": {
+   "titre": "OpenAI lance ChatGPT for Marketing pour aider les entreprises à piloter leurs campagnes",
+   "source": "Managers",
+   "url": "https://managers.tn/2026/12/25/openai-lance-chatgpt-for-marketing-pour-aider-les-entreprises-a-piloter-leurs-campagnes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T19:51:59.367844+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c771aff36b3a": {
+   "titre": "Bourse de Tunis : le Tunindex clôture la séance dans le rouge",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/25/580020/bourse-de-tunis-le-tunindex-cloture-la-seance-dans-le-rouge-10/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ccd4e8d7cf78": {
+   "titre": "Caisses sociales, santé, retraite : les grandes promesses numériques du gouvernement",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/25/caisses-sociales-sante-retraite-les-grandes-promesses-numeriques-du-gouvernement/1435410/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T21:07:55+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d53aacd4fa94": {
+   "titre": "BCT : Sonia Gharbi Sahli nommée vice-gouverneure",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/26/580049/bct-sonia-gharbi-sahli-nommee-vice-gouverneure/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d896bbf75ac3": {
+   "titre": "TELNET HOLDING - Déclaration des opérations significatives par M. Youssef Aziz ZGHAL.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/telnet-holding-d%C3%A9claration-des-op%C3%A9rations-significatives-par-m-youssef-aziz-zghal-25-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dc8cb89836ff": {
+   "titre": "Tunisie : La STEG confie à 2 groupes chinois un chantier représentant environ 640 MD d’investissement",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-la-steg-confie-a-2-groupes-chinois-un-chantier-representant-environ-640-md-dinvestissement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e27c5ddf207a": {
+   "titre": "69 International Ormuz : l’Iran signale quatre pétroliers touchés et menace les infrastructures américaines d’IA Il y a 7 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/iran-ormuz-petroliers-menaces-intelligence-artificielle-26-decembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f271cb7d3998": {
+   "titre": "TELNET HOLDING - Déclaration des opérations significatives par Mme.Rym ZGHAL Ep CHERIF.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/telnet-holding-d%C3%A9claration-des-op%C3%A9rations-significatives-par-mmerym-zghal-ep-cherif-25-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f54a91431f63": {
+   "titre": "Soins et retraites : feu vert pour la numérisation des démarches",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/soins-et-retraites-feu-vert-pour-la-numerisation-des-demarches/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T11:52:29+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f55304fc8c09": {
+   "titre": "Toyota : l’Aygo X hybride et le Hilux électrique primés aux Automobile Awards 2026",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/25/toyota-laygo-x-hybride-et-le-hilux-electrique-primes-aux-automobile-awards-2026/1435362/",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T14:53:27+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f87834320d03": {
+   "titre": "Bourse de Tunis : Cinq séances dans le r...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-cinq-seances-dans-le-rouge-le-tunindex-plonge-de-164-sur-la-semaine",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T14:54:30.310169+00:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
