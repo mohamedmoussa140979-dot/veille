@@ -951,3 +951,9 @@
 {"t": "2026-12-26T21:54:54.233986+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "la-presse : aucune entrée (HTML ou XML invalide)", "ctx": {"source": "la-presse"}}
 {"t": "2026-12-26T21:55:06.188952+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
 {"t": "2026-12-26T21:56:28.936653+01:00", "niveau": "info", "code": "collecte_terminee", "message": "50 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "48", "sources_en_erreur": "1", "lus": "2088", "rejetes": "23", "resolutions": "23", "resolutions_echec": "0"}}
+{"t": "2026-12-26T22:01:20.355610+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gnews"}}
+{"t": "2026-12-26T22:01:37.804222+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gnews"}}
+{"t": "2026-12-26T22:02:37.837932+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-26T22:05:31.395060+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-26T22:06:52.581977+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-26T22:07:40.563816+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 2, \"gdelt\": 3, \"flux\": 0}", "ctx": {}}
