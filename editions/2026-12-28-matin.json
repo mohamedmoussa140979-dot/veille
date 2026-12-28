@@ -1,0 +1,1130 @@
+{
+ "version": 1,
+ "id": "2026-12-28-matin",
+ "date": "2026-12-28",
+ "edition": "matin",
+ "genere_le": "2026-12-28T18:09:40+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19056.66,
+   "variation_pct": -0.4,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-25"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3263,
+   "variation_pct": 0.39,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-24"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 87.56,
+   "variation_pct": -0.75,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-28"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Le déficit prévisionnel des caisses de retraite publiques tunisiennes pourrait atteindre 3 milliards de dinars en 2027, poussant des députés à proposer une initiative de réforme nationale.",
+   "articles": [
+    "21f381b55615",
+    "0639a3c0be84",
+    "95910361cd46",
+    "4de26027aaca"
+   ]
+  },
+  {
+   "texte": "Les frappes militaires américaines à La Havane ont provoqué la rupture des relations diplomatiques entre Cuba et les États-Unis et fait grimper le Brent à 91,07 dollars.",
+   "articles": [
+    "7d49e9a38434",
+    "699a974938bf",
+    "df22d08bff74",
+    "2bcd7509cd62",
+    "a557be0b569c",
+    "aac8549162b3",
+    "94aa3b9e15dd",
+    "43cbe40d0a11",
+    "6b9c6941a070",
+    "dc75aa67ca20",
+    "c20905eb3ad4"
+   ]
+  },
+  {
+   "texte": "Les exportations biologiques tunisiennes progressent de 20,4 % pour atteindre 812 millions de dinars, tandis que la Bourse de Tunis enregistre le succès de l'OPO de Taysir Microfinance, souscrite 18,77 fois.",
+   "articles": [
+    "cdb83b3bd55c",
+    "6caf50732499",
+    "5b7027b628ff",
+    "ae7ea240a6ce",
+    "0b83ae52b3a7",
+    "a0cc4b505c74",
+    "a2529e975045",
+    "6e982b26d59c",
+    "38c8e755fdc1"
+   ]
+  },
+  {
+   "texte": "Le FMI boucle son plan de soutien à l'Égypte avec un ultime déboursement de 2,3 milliards de dollars, tout en appelant à poursuivre les réformes structurelles.",
+   "articles": [
+    "309cb15a6eac"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Initiative parlementaire pour la réforme des caisses sociales",
+     "texte": "Des députés du Conseil National des Régions et des Districts ont lancé une initiative de réforme des régimes de retraite. Le déficit du système public est estimé entre 2,6 et 3 milliards de dinars d'ici 2027.",
+     "articles": [
+      "21f381b55615",
+      "0639a3c0be84",
+      "95910361cd46",
+      "4de26027aaca"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": "Ajustements à prévoir sur les cotisations et les conditions d'octroi des pensions de retraite à l'horizon 2027."
+    },
+    {
+     "titre": "Exigences du CMF relatives aux prospectus d'émission",
+     "texte": "Le Conseil des Marchés Financiers a publié les dispositions et les exigences d'information financière applicables aux demandes de visa pour la soumission des prospectus.",
+     "articles": [
+      "14b8df06a3e5"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Arrêt de la production d'essence par la STIR",
+     "texte": "L'unité de reformage de la STIR étant inactive depuis début 2024, la raffinerie n'a fabriqué aucune essence sur dix mois en 2026, conduisant le pays à exporter 220 000 tonnes de naphta.",
+     "articles": [
+      "33bf62b065d4"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Nomination au sein de la gouvernance de la BCT",
+     "texte": "Sonia Gharbi Sahli prend ses fonctions à la vice-gouvernance de la Banque Centrale de Tunisie, apportant son expertise issue de la finance durable.",
+     "articles": [
+      "5a7a1d491ae9"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Forte hausse des exportations de produits biologiques",
+     "texte": "À fin novembre 2026, les ventes à l'exportation de produits agricoles issus de l'agriculture biologique ont atteint 812 millions de dinars, en croissance de 20,4 % sur un an.",
+     "articles": [
+      "cdb83b3bd55c",
+      "6caf50732499",
+      "5b7027b628ff",
+      "ae7ea240a6ce",
+      "a0cc4b505c74",
+      "a2529e975045"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-25",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19056.66,
+      "variation_pct": -0.4,
+      "variation_annee_pct": 41.69,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14597.14,
+      "variation_pct": -0.61,
+      "variation_annee_pct": 50.96,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "nbl",
+      "libelle": "NEW BODY LINE",
+      "valeur": 2.26,
+      "variation_pct": 5.12,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "wifak",
+      "libelle": "WIFAK INT BANK",
+      "valeur": 8.13,
+      "variation_pct": 4.5,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "siame",
+      "libelle": "SIAME",
+      "valeur": 3.39,
+      "variation_pct": 3.99,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "stip",
+      "libelle": "STIP",
+      "valeur": 7.45,
+      "variation_pct": -8.14,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "plast",
+      "libelle": "OFFICE PLAST",
+      "valeur": 1.1,
+      "variation_pct": -5.98,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "ubci",
+      "libelle": "UBCI",
+      "valeur": 43.0,
+      "variation_pct": -4.17,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Succès de l'introduction en bourse de Taysir Microfinance",
+     "texte": "L'Offre à Prix Ouvert visant les titres de Taysir Microfinance a généré un vif intérêt avec une demande 18,77 fois supérieure à l'offre, émanant de 2 023 souscripteurs.",
+     "articles": [
+      "0b83ae52b3a7",
+      "6e982b26d59c",
+      "38c8e755fdc1"
+     ]
+    },
+    {
+     "titre": "Réalisation de transactions de bloc sur Smart Tunisie",
+     "texte": "Le marché boursier a enregistré le débouclage de quatre transactions de bloc portant sur les actions de la société Smart Tunisie.",
+     "articles": [
+      "1f304fed2b00"
+     ]
+    },
+    {
+     "titre": "Transactions de bloc enregistrées sur le titre TPR",
+     "texte": "Deux opérations financières d'envergure sous forme de transactions de bloc ont été concrétisées sur l'action TPR.",
+     "articles": [
+      "6fe75567bb43"
+     ]
+    },
+    {
+     "titre": "Envole du Tunindex et promotion de la culture boursière",
+     "texte": "Dans le sillage d'un Tunindex en hausse de 41,69 % fin 2026 et de volumes échangés très soutenus, la FSEGT organise la deuxième édition du Tunis Bourse Challenge.",
+     "articles": [
+      "43067ac15854",
+      "3af8854b14ae",
+      "722d0cdf5456",
+      "a83270fd551b",
+      "6d50cd4023b0"
+     ]
+    },
+    {
+     "titre": "SITS : report des candidatures pour son conseil d'administration",
+     "texte": "La SITS accorde un délai supplémentaire pour la réception des dossiers de candidature aux postes d'administrateurs indépendants et représentant les actionnaires minoritaires.",
+     "articles": [
+      "512db608f28d",
+      "867750cdfe7b",
+      "8238137666f8",
+      "a8c79330722e"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 87.56,
+      "unite": "USD le baril",
+      "variation_pct": -0.75,
+      "au": "2026-12-28",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 2.727,
+      "unite": "USD par MMBtu",
+      "variation_pct": -12.74,
+      "au": "2026-12-28",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3602.4,
+      "unite": "USD l'once",
+      "variation_pct": -1.21,
+      "au": "2026-12-28",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 537.75,
+      "unite": "cents le boisseau",
+      "variation_pct": -2.27,
+      "au": "2026-12-28",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7404.12,
+      "unite": "points",
+      "variation_pct": -0.36,
+      "au": "2026-12-28",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6290.64,
+      "unite": "points",
+      "variation_pct": 0.53,
+      "au": "2026-12-28",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8401.16,
+      "unite": "points",
+      "variation_pct": 0.23,
+      "au": "2026-12-28",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0671,
+      "unite": "",
+      "variation_pct": -0.31,
+      "au": "2026-12-28",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3263,
+      "unite": "dinars",
+      "variation_pct": 0.39,
+      "au": "2026-12-24",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.14,
+      "unite": "dinars",
+      "variation_pct": 0.04,
+      "au": "2026-12-24",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Escalade militaire à Cuba et réaction sur le marché du pétrole",
+     "texte": "Des frappes américaines ciblées sur La Havane ont poussé Cuba à rompre ses liens diplomatiques avec Washington et entraîné la hausse du baril de Brent à 91,07 dollars.",
+     "articles": [
+      "7d49e9a38434",
+      "699a974938bf",
+      "df22d08bff74",
+      "2bcd7509cd62",
+      "a557be0b569c",
+      "aac8549162b3",
+      "94aa3b9e15dd",
+      "43cbe40d0a11",
+      "6b9c6941a070",
+      "dc75aa67ca20",
+      "c20905eb3ad4"
+     ]
+    },
+    {
+     "titre": "Résilience observée dans la croissance économique globale",
+     "texte": "Les prévisions de QNB Economics soulignent la capacité d'adaptation de l'économie mondiale face aux turbulences et aux chocs extérieurs survenus récemment.",
+     "articles": [
+      "e04c7edb37f6",
+      "33db79d6fbfe",
+      "91ded6e32269"
+     ]
+    },
+    {
+     "titre": "Réorientation des flux de GNL russe et baisse des stocks dans l'UE",
+     "texte": "Alors que les réserves européennes de gaz enregistrent une nette diminution, TotalEnergies réorientera ses volumes de GNL du projet Yamal hors de l'UE avant l'embargo de 2027.",
+     "articles": [
+      "971ed403baef",
+      "9961a34bcf2f"
+     ]
+    },
+    {
+     "titre": "Assouplissement des règles du Plan d'épargne-retraite",
+     "texte": "Un décret autorise désormais les parents ayant un enfant handicapé à débloquer par anticipation leur Plan d'épargne-retraite en France.",
+     "articles": [
+      "696b0d5b7cdc",
+      "937491928820"
+     ]
+    },
+    {
+     "titre": "Défis stratégiques de la politique industrielle européenne",
+     "texte": "Les blocages autour des clauses de préférence continentale et du moteur thermique mettent en évidence la complexité d'allier réindustrialisation et transition écologique dans l'UE.",
+     "articles": [
+      "cf09f6c27e9b"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Versement final de l'accord FMI avec le gouvernement égyptien",
+     "texte": "Le FMI achève son programme d'aide en accordant une dernière enveloppe de 2,3 milliards de dollars à Le Caire, saluant des avancées macroéconomiques en dépit de rigidités persistantes.",
+     "articles": [
+      "309cb15a6eac"
+     ]
+    },
+    {
+     "titre": "Perspectives économiques régionales en Afrique de l'Est et du Centre",
+     "texte": "Les prévisions macroéconomiques pour 2027 soulignent l'importance de la maîtrise des recettes pétrolières et des facilités administratives pour stimuler la croissance régionale.",
+     "articles": [
+      "7f536935a7ac",
+      "9485f1d6c285"
+     ]
+    },
+    {
+     "titre": "Remise en service de l'aéroport international de Tripoli",
+     "texte": "Les autorités libyennes ont rouvert l'aéroport international de Tripoli aux vols commerciaux après une interruption des activités de plus de dix ans.",
+     "articles": [
+      "7eb25e13bf6d",
+      "bc69f0074786"
+     ]
+    },
+    {
+     "titre": "Pourparlers et convergence politique en Libye",
+     "texte": "La médiation américaine fait état de progrès significatifs des acteurs libyens vers un compromis ouvrant la voie à la réunification des institutions publiques.",
+     "articles": [
+      "feb1a2dcae8d",
+      "f9fe1ae41c9d"
+     ]
+    },
+    {
+     "titre": "Expansion de la flotte d'Air Côte d'Ivoire",
+     "texte": "La compagnie aérienne ivoirienne réceptionne deux appareils Airbus A319 pour étendre son réseau continental vers Casablanca et Johannesburg.",
+     "articles": [
+      "dc23059d1b1e",
+      "24c525b86ce6"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Renforcement de la cybersécurité et attaque contre la BOAD",
+     "texte": "Pendant que des forums régionaux s'organisent pour sécuriser l'écosystème numérique, la Banque ouest-africaine de développement a subi une cyberattaque entraînant le vol de données.",
+     "articles": [
+      "ec2ebae7ebc0",
+      "77de3ce8115e",
+      "4717a46adfc3",
+      "f7136297de07",
+      "4627afb971b6",
+      "6d3f7c4aab0c"
+     ]
+    },
+    {
+     "titre": "Tensions réglementaires et judiciaires sur les semi-conducteurs",
+     "texte": "L'inculpation d'une entité à Singapour pour le détournement de processeurs Nvidia vers la Chine survient alors que Donald Trump remet en cause la législation bridant les puces informatiques.",
+     "articles": [
+      "540dd677d34f",
+      "a56c21c6f3b9"
+     ]
+    },
+    {
+     "titre": "Dynamisme de la Tunisie et du Maroc dans le secteur de l'IA",
+     "texte": "La Banque mondiale identifie la Tunisie et le Maroc comme les premiers pays non exportateurs de pétrole de la zone MENA en matière d'exportation de technologies et solutions IA.",
+     "articles": [
+      "4cb7f48f413d"
+     ]
+    },
+    {
+     "titre": "Rachat de licences de fréquences par MTN Nigeria",
+     "texte": "MTN Nigeria va acquérir du spectre auprès de MAFAB Communications pour un montant atteignant 539,55 millions de dollars afin d'asseoir son réseau.",
+     "articles": [
+      "aaf17cbd0db4"
+     ]
+    },
+    {
+     "titre": "Endettement et déploiement de datacenters en Chine",
+     "texte": "La création massive de centres de données consacrés à l'IA en Chine conduit des sociétés hors du secteur technologique à financer ces infrastructures par de la dette.",
+     "articles": [
+      "0930db1b75c9"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0639a3c0be84": {
+   "titre": "une initiative parlementaire pour garantir la pérennité des pensions de retraite à l’horizon 2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/une-initiative-parlementaire-pour-garantir-la-perennite-des-pensions-de-retraite-a-lhorizon-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T15:59:55+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0930db1b75c9": {
+   "titre": "L'essor des centres de données pour l'IA en Chine attire les entreprises non technologiques et de la dette",
+   "source": "Rest of World",
+   "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/",
+   "url_traduite": "https://restofworld-org.translate.goog/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-28T12:00:06+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "China’s AI data center boom is drawing in non-tech companies — and debt"
+  },
+  "0b83ae52b3a7": {
+   "titre": "Taysir Microfinance : l’offre d’actions souscrite 18,77 fois à la Bourse de Tunis",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/28/580079/taysir-microfinance-loffre-dactions-souscrite-1877-fois-a-la-bourse-de-tunis/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "14b8df06a3e5": {
+   "titre": "Modalités de dépôt des dossiers de prospectus pour visa et exigences relatives aux informations financières",
+   "source": "CMF",
+   "url": "https://www.cmf.tn/?q=modalit%C3%A9s-de-d%C3%A9p%C3%B4t-des-dossiers-de-prospectus-pour-visa-et-exigences-relatives-aux-informations",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T15:56:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1f304fed2b00": {
+   "titre": "Smart Tunisie : Quatre blocs d'acti...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/smart-tunisie-quatre-blocs-d-actions-negocies-pour-752-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "21f381b55615": {
+   "titre": "Réforme des caisses sociales : une initiative parlementaire pour garantir la pérennité des pensions de retraite à l’horizon 2027",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20956943-réforme-des-caisses",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "24c525b86ce6": {
+   "titre": "Air Côte d’Ivoire : deux Airbus A319 pour des vols régionaux réguliers, ponctuels et un nouvel essor",
+   "source": "AGENCE ECOFIN",
+   "url": "https://www.agenceecofin.com/actualites-infrastructures/2512-144691-air-cote-d-ivoire-deux-airbus-a319-pour-des-vols-regionaux-reguliers-ponctuels-et-un-nouvel-essor",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T17:03:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2bcd7509cd62": {
+   "titre": "Cuba-Donald Trump dit ne pas penser que d'autres opérations seront nécessaires",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20957622-cuba-donald-trump",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "309cb15a6eac": {
+   "titre": "Le FMI solde son programme de prêts à l’Egypte et salue des progrès « satisfaisants » mais « inégaux »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/28/le-fmi-solde-son-programme-de-prets-a-l-egypte-et-salue-des-progres-satisfaisants-mais-inegaux_6826040_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T09:00:04+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "33bf62b065d4": {
+   "titre": "La STIR ne fait plus d’essence, la Tunisie exporte son naphta",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-stir-ne-fait-plus-dessence-la-tunisie-exporte-son-naphta/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T14:54:04+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "33db79d6fbfe": {
+   "titre": "Environnement économique mondial : les c...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/environnement-economique-mondial-les-chocs-exterieurs-accentuent-les-fragilites-de-l-economie",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "38c8e755fdc1": {
+   "titre": "L’offre sur les actions de Taysir Microfinance attire 2 023 souscripteurs",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/loffre-sur-les-actions-de-taysir-microfinance-attire-2-023-souscripteurs/",
+   "url_traduite": null,
+   "publie_le": "2026-12-27T10:45:14+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3af8854b14ae": {
+   "titre": "Bourse de Tunis : 2026, l’année du record, des blocs et du marché à deux vitesses",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/bourse-de-tunis-2026-lannee-du-record-des-blocs-et-du-marche-a-deux-vitesses/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T14:59:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "43067ac15854": {
+   "titre": "Tunis Bourse Challenge 2027 : les inscriptions ouvrent le 28 décembre",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/28/580085/tunis-bourse-challenge-2027-les-inscriptions-ouvrent-le-28-decembre/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "43cbe40d0a11": {
+   "titre": "En vidéo. Etats-Unis/Cuba : comment en est-on arrivé là ? Comprendre en trois minutes",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/28/etats-unis-cuba-comment-en-est-on-arrive-la-comprendre-en-trois-minutes_6738772_6176283.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T13:00:43+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "4627afb971b6": {
+   "titre": "La BOAD victime d’une cyberattaque par rançongiciel et d’une fuite de données",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/la-boad-victime-dune-cyberattaque-par-rancongiciel-et-dune-fuite-de-donnees_66572",
+   "url_traduite": null,
+   "publie_le": "2026-12-27T16:45:21+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4717a46adfc3": {
+   "titre": "Sommet régional tripartite sur la sécurité intelligente et la gestion des crises à l’ère...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20957658-sommet-régional",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4cb7f48f413d": {
+   "titre": "La Tunisie et le Maroc en orbite pour les exportations d’IA",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-tunisie-et-le-maroc-en-orbite-pour-les-exportations-dia/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T14:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4de26027aaca": {
+   "titre": "Tunisie | Le déficit du régime de retraite atteindrait 3 milliards de dinars en 2027",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/28/tunisie-le-deficit-du-regime-de-retraire-atteindrait-3-milliards-de-dinars-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T12:49:59+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "512db608f28d": {
+   "titre": "Prolongation du délai de dépôt des candidatures pour le poste d’administrateur représentant des actionnaires minoritaires au conseil d’administration : SITS",
+   "source": "CMF",
+   "url": "https://www.cmf.tn/?q=prolongation-du-d%C3%A9lai-de-d%C3%A9p%C3%B4t-des-candidatures-pour-le-poste-d%E2%80%99administrateur-repr%C3%A9sentant-des-8",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T15:54:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "540dd677d34f": {
+   "titre": "Megaspeed, la société soupçonnée d’avoir détourné des puces Nvidia vers la Chine, inculpée d’infractions financières à Singapour",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/28/megaspeed-la-societe-soupconnee-d-avoir-detourne-des-puces-nvidia-vers-la-chine-inculpee-d-infractions-financieres-a-singapour_6826036_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T08:07:13+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "5a7a1d491ae9": {
+   "titre": "Sonia Gharbi Sahli, de la finance durable à la vice-gouvernance de la BCT",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/26/580066/sonia-gharbi-sahli-de-la-finance-durable-a-la-vice-gouvernance-de-la-bct/",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T20:54:21.145145+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5b7027b628ff": {
+   "titre": "61 Economie Tunisie : les exportations de produits biologiques bondissent de 20,4 % à 812 millions de dinars Il y a 3 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-les-exportations-de-produits-biologiques-bondissent-de-204-a-812-millions-de-dinars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "696b0d5b7cdc": {
+   "titre": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T05:00:03+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "699a974938bf": {
+   "titre": "11 International Pétrole : le Brent passe à 91,07 dollars après les frappes américaines à Cuba Il y a 7 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/petrole-brent-cuba-28-decembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6b9c6941a070": {
+   "titre": "Cuba : Washington frappe des cibles militaires à La Havane",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/cuba-washington-frappe-des-cibles-militaires-a-la-havane/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T12:54:07+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6caf50732499": {
+   "titre": "Tunisie : les exportations de produits biologiques atteignent 812 MD en 2026",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/28/580122/tunisie-les-exportations-de-produits-biologiques-atteignent-812-md-en-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6d3f7c4aab0c": {
+   "titre": "Cybersécurité : la deuxième édition des « Cybersecurity Days by Club DSI » le 13 janvier...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail_Veille-et-Suivi/20953751-cybersécurité-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-27T15:21:00.392901+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6d50cd4023b0": {
+   "titre": "Lancement de la 2e édition du challenge de simulation boursière de la FSEGT",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Société/20953172-lancement-de-la-2e",
+   "url_traduite": null,
+   "publie_le": "2026-12-27T15:21:00.392901+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6e982b26d59c": {
+   "titre": "TAYSIR MICROFINANCE - Avis et communiqués - Communiqué de Presse",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/taysir-microfinance-avis-et-communiqu%C3%A9s-communiqu%C3%A9-de-presse-28-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6fe75567bb43": {
+   "titre": "TPR : Deux transactions de blocs réalisé...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/tpr-deux-transactions-de-blocs-realisees-pour-768-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "722d0cdf5456": {
+   "titre": "2ème Challenge de simulation boursière de la FSEGT",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/lancement-de-la-2e-edition-du-challenge-de-simulation-boursiere-de-la-fsegt/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T08:52:59+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "77de3ce8115e": {
+   "titre": "Sommet régional tripartite sur la sécurité intelligente et la gestion des crises à l’ère numérique",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Politique/20957658-sommet-régional",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7d49e9a38434": {
+   "titre": "100 International Trump annonce une frappe contre Cuba : pourquoi maintenant et jusqu’où peut aller l’escalade ? Il y a 8 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/frappe-contre-cuba-trump-la-havane-risques-escalade/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7eb25e13bf6d": {
+   "titre": "La Libye rouvre son aéroport international de Tripoli après douze ans de fermeture",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-libye-rouvre-son-aeroport-international-de-tripoli-apres-douze-ans-de-fermeture_66581",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T09:35:55+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7f536935a7ac": {
+   "titre": "Afrique centrale et de l’Est : de quoi sera fait l’avenir en 2027 ?",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1874136/politique/afrique-centrale-et-de-lest-de-quoi-sera-fait-lavenir-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T15:52:52+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "8238137666f8": {
+   "titre": "SITS - Avis et communiqués - Communiqué de Presse",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/sits-avis-et-communiqu%C3%A9s-communiqu%C3%A9-de-presse-28-12-26-0",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "867750cdfe7b": {
+   "titre": "Prolongation du délai de dépôt des candidatures aux postes d’administrateurs indépendants au conseil d’administration : SITS",
+   "source": "CMF",
+   "url": "https://www.cmf.tn/?q=prolongation-du-d%C3%A9lai-de-d%C3%A9p%C3%B4t-des-candidatures-aux-postes-d%E2%80%99administrateurs-ind%C3%A9pendants-au-1",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T15:54:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "91ded6e32269": {
+   "titre": "Une année de résilience malgré un nouveau choc (Analyse QNB)",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/communiques-de-presse/une-annee-de-resilience-malgre-un-nouveau-choc-analyse-qnb",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "937491928820": {
+   "titre": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-27T11:42:57+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "9485f1d6c285": {
+   "titre": "Pétrole, visas, jihad… L’Afrique en 2026 décryptée en infographies",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1873228/archives-thematique/petrole-visas-jihad-lafrique-en-2026-decryptee-en-infographies/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T08:14:52+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "94aa3b9e15dd": {
+   "titre": "Tollé après l’attaque de Trump contre Cuba : Pékin promet son soutien à La Havane, Moscou monte au créneau",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/28/tolle-apres-lattaque-de-trump-contre-cuba-pekin-promet-son-soutien-a-la-havane-moscou-monte-au-creneau/1435618/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T13:06:51+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "95910361cd46": {
+   "titre": "Retraites : une initiative parlementaire pour garantir le versement des pensions dès 2027",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/28/retraites-une-initiative-parlementaire-pour-garantir-le-versement-des-pensions-des-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T15:20:20+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "971ed403baef": {
+   "titre": "TotalEnergies continue de miser sur le GNL russe malgré l’interdiction européenne à venir",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/28/totalenergies-continue-de-miser-sur-le-gnl-russe-malgre-l-interdiction-europeenne-a-venir_6826024_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T05:45:04+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "9961a34bcf2f": {
+   "titre": "31 Economie Moins vite que prévu, les réserves de gaz de l’UE atteignent un niveau très bas ! Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/moins-vite-que-prevu-les-reserves-de-gaz-de-lue-atteignent-un-niveau-tres-bas/",
+   "url_traduite": null,
+   "publie_le": "2026-12-27T15:21:00.392901+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a0cc4b505c74": {
+   "titre": "Exportations agricoles biologiques : 812 MD à fin novembre 2026, en hausse de 20,4 %",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/28/exportations-agricoles-biologiques-812-md-a-fin-novembre-2026-en-hausse-de-204/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T15:20:06+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a2529e975045": {
+   "titre": "Agriculture biologique: Hausse de 20,4 % des exportations",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/agriculture-biologique-hausse-de-204-des-exportations/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T13:34:58+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a557be0b569c": {
+   "titre": "Urgent : Cuba rompt ses relations diplomatiques avec les Etats-Unis",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20957293-urgent-cuba-rompt",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a56c21c6f3b9": {
+   "titre": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T02:08:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "a83270fd551b": {
+   "titre": "Bourse de Tunis : les capitaux échangés ont bondi de 73,1 % en 2025",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/27/bourse-de-tunis-les-capitaux-echanges-ont-bondi-de-731-en-2025/",
+   "url_traduite": null,
+   "publie_le": "2026-12-27T18:41:39+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a8c79330722e": {
+   "titre": "SITS - Avis et communiqués - Communiqué de Presse",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/sits-avis-et-communiqu%C3%A9s-communiqu%C3%A9-de-presse-28-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "aac8549162b3": {
+   "titre": "Ce que l’on sait des frappes américaines à Cuba",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/international/article/2026/12/28/ce-que-l-on-sait-des-frappes-americaines-a-cuba_6826068_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:39:13+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "aaf17cbd0db4": {
+   "titre": "MTN Nigeria va payer 540 millions de dollars pour acquérir les fréquences de MAFAB",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/28/mtn-nigeria-acquires-mafab-spectrum/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/28/mtn-nigeria-acquires-mafab-spectrum/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-28T12:09:32+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "MTN Nigeria to pay $540 million for MAFAB’s spectrum"
+  },
+  "ae7ea240a6ce": {
+   "titre": "Agriculture biologique : les exportation...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/agriculture-biologique-les-exportations-progressent-de-204-a-fin-novembre-2026",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bc69f0074786": {
+   "titre": "Libye: réouverture de l'aéroport international de Tripoli après plus de 10 ans de fermeture",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261225-libye-r%C3%A9ouverture-de-l-a%C3%A9roport-international-de-tripoli-apr%C3%A8s-plus-de-10-ans-de-fermeture",
+   "url_traduite": null,
+   "publie_le": "2026-12-25T23:44:23+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c20905eb3ad4": {
+   "titre": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride, accroissant la pression sur La Havane",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T22:50:27+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "cdb83b3bd55c": {
+   "titre": "Agriculture biologique : le défi tunisien de vendre mieux plutôt que plus",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/28/agriculture-biologique-le-defi-tunisien-de-vendre-mieux-plutot-que-plus/1435647/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T17:28:42+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cf09f6c27e9b": {
+   "titre": "« L’Europe ne se réindustrialisera pas en retardant sa transformation environnementale »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/28/l-europe-ne-se-reindustrialisera-pas-en-retardant-sa-transformation-environnementale_6826063_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T15:30:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "dc23059d1b1e": {
+   "titre": "Air Côte d’Ivoire réceptionne deux Airbus et annonce la reprise de ses vols vers Casablanca et Johannesburg",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/air-cote-divoire-receptionne-deux-airbus-et-annonce-la-reprise-de-ses-vols-vers-casablanca-et-johannesburg_66571",
+   "url_traduite": null,
+   "publie_le": "2026-12-26T11:00:08+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dc75aa67ca20": {
+   "titre": "La CARICOM propose sa médiation entre Cuba et les États-Unis",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-caricom-propose-sa-mediation-entre-cuba-et-les-etats-unis/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T08:27:17+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "df22d08bff74": {
+   "titre": "49 Actualités Trump, Poutine, Iran et Cuba : le grand paradoxe géopolitique de 2026 Il y a 2 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/trump-poutine-iran-cuba-ukraine-paradoxe-geopolitique-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e04c7edb37f6": {
+   "titre": "QNB Economics| Économie mondiale : une année de résilience malgré un nouveau choc",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/28/580107/qnb-economics-economie-mondiale-une-annee-de-resilience-malgre-un-nouveau-choc/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ec2ebae7ebc0": {
+   "titre": "Tunisie : le Club DSI organise une journée dédiée aux défis de la cybersécurité",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/28/580089/tunisie-le-club-dsi-organise-une-journee-dediee-aux-defis-de-la-cybersecurite/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:44:42.043443+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f7136297de07": {
+   "titre": "La vague de cyberattaques touche aussi la Banque ouest-africaine de développement",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1874214/economie-entreprises/la-vague-de-cyberattaques-touche-aussi-la-banque-ouest-africaine-de-developpement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T15:01:04+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "f9fe1ae41c9d": {
+   "titre": "Libye | Le partage des prébendes et l’avenir de l’État",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/28/libye-le-partage-des-prebendes-et-lavenir-de-letat/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T08:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "feb1a2dcae8d": {
+   "titre": "Libye : Un accord pour unifier les institutions est « à portée de main », estime Washington",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/libye-un-accord-pour-unifier-les-institutions-est-a-portee-de-main-estime-washington/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T08:40:14+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
