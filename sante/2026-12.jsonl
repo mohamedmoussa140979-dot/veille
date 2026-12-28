@@ -981,3 +981,6 @@
 {"t": "2026-12-27T22:37:40.211164+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "gtx : HTTP 429", "ctx": {}}
 {"t": "2026-12-27T22:37:41.159347+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "gtx : HTTP 429", "ctx": {}}
 {"t": "2026-12-28T00:33:08.587750+01:00", "niveau": "info", "code": "sante_controle", "message": "24 anomalie(s)", "ctx": {"editions": "8", "alertes": "4"}}
+{"t": "2026-12-28T17:46:51.190434+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-28T17:47:07.560769+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 403", "ctx": {"source": "france24-eco"}}
+{"t": "2026-12-28T17:49:58.797747+01:00", "niveau": "info", "code": "collecte_terminee", "message": "186 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "48", "sources_en_erreur": "1", "lus": "2065", "rejetes": "37", "resolutions": "52", "resolutions_echec": "0"}}
