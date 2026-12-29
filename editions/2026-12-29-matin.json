@@ -1,0 +1,1066 @@
+{
+ "version": 1,
+ "id": "2026-12-29-matin",
+ "date": "2026-12-29",
+ "edition": "matin",
+ "genere_le": "2026-12-29T16:21:52+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19056.66,
+   "variation_pct": -0.4,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-25"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3255,
+   "variation_pct": -0.02,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-25"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 88.45,
+   "variation_pct": 0.52,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-29"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "L'Assemblée des représentants du peuple examine l'octroi de garanties d'État pour 237 millions de dinars de crédits à la STEG, parallèlement à la signature par la société publique de contrats d'investissement de 50 millions de dollars dans des centrales de stockage d'électricité par batteries.",
+   "articles": [
+    "edacb706877c",
+    "2d33bb6412ba",
+    "48a6e4590464",
+    "076dc678aadc",
+    "54bff50a90ef",
+    "2445111459cb",
+    "91fcbbcf8a00",
+    "9497ed32e184",
+    "d59b94dce10e",
+    "4b6a14e7e3fc",
+    "1291fae88ac4",
+    "773518c1637b",
+    "5bc47e2adb75",
+    "f3c506f87039",
+    "a0b5ea8a21a1",
+    "4e7edf63faca",
+    "38523263a4d3",
+    "04884fac6021"
+   ]
+  },
+  {
+   "texte": "Le ministère du Commerce annonce une baisse supérieure à 20 % des prix du café destiné aux professionnels dès janvier 2027, tandis que l'OMPI enregistre la protection internationale des appellations de trois produits agricoles tunisiens.",
+   "articles": [
+    "f5014d5465f0",
+    "4f376798219e",
+    "eb1768517193",
+    "1b901adfc16b",
+    "2441c0108bfd",
+    "3cbcaa61b09f",
+    "eaa8d8b3f2a4",
+    "6e11b5cd6b4b"
+   ]
+  },
+  {
+   "texte": "Les discussions s'intensifient autour du corridor commercial terrestre « Gate of Africa » reliant la Tunisie à l'Afrique subsaharienne, alors que plusieurs pays du continent cherchent à imposer la transformation locale de leurs minerais stratégiques.",
+   "articles": [
+    "22d9a5f5e825",
+    "5b0147cb11bb"
+   ]
+  },
+  {
+   "texte": "Les acteurs des infrastructures numériques au Nigeria créent une coalition pour répondre aux exigences de relocalisation des données bancaires fixées au 1er janvier 2027, pendant qu'un mégaprojet de data centers de 14 milliards de dollars se profile en Égypte.",
+   "articles": [
+    "434fdbe88654",
+    "09fd6db0a5e8",
+    "cbc5ef3ff634"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Examen parlementaire des garanties d'État pour la STEG",
+     "texte": "L'Assemblée des représentants du peuple étudie deux projets de loi relatifs à des garanties accordées par l'État pour des prêts à la STEG totalisant environ 237 millions de dinars. Ces financements doivent être majoritairement alloués à la restructuration du réseau électrique et à l'indépendance énergétique.",
+     "articles": [
+      "edacb706877c",
+      "2d33bb6412ba",
+      "48a6e4590464",
+      "076dc678aadc",
+      "54bff50a90ef",
+      "d59b94dce10e",
+      "4b6a14e7e3fc",
+      "04884fac6021"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    },
+    {
+     "titre": "Déploiement de systèmes de stockage d'électricité par la STEG",
+     "texte": "La STEG a conclu deux contrats de 50,1 millions de dollars pour installer des systèmes de stockage par batteries d'une capacité globale de 214 MW répartis sur sept sites. Ce projet vise à stabiliser le réseau électrique national.",
+     "articles": [
+      "2445111459cb",
+      "91fcbbcf8a00",
+      "1291fae88ac4",
+      "5bc47e2adb75",
+      "f3c506f87039",
+      "a0b5ea8a21a1",
+      "4e7edf63faca",
+      "38523263a4d3"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Gestion conjointe des ressources hydriques entre la Tunisie et l'Algérie",
+     "texte": "La Tunisie et l'Algérie travaillent à la mise en place d'un système d'alerte précoce et d'un accord-cadre pour gérer en commun les ressources en eau de surface des bassins versants partagés.",
+     "articles": [
+      "079bdea6d853",
+      "209d0fb75cdb",
+      "688a81d80a4d",
+      "743726046be2",
+      "285bb8f5f052"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Réduction tarifaire du café à usage professionnel",
+     "texte": "Le ministère du Commerce applique une baisse de plus de 20 % sur les prix du café importé par l'OCT pour les professionnels à compter du 2 janvier 2027. Cette mesure entend soutenir le secteur formel face à la contrebande.",
+     "articles": [
+      "f5014d5465f0",
+      "4f376798219e",
+      "1b901adfc16b",
+      "2441c0108bfd"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": "Prix du café professionnel en baisse de 20 % : détente sur les coûts des restaurateurs et cafés."
+    },
+    {
+     "titre": "Protection internationale pour trois produits agricoles tunisiens",
+     "texte": "La grenade de Gabès ainsi que la datte Deglet Nour ont obtenu un enregistrement auprès de l'OMPI dans le cadre du système de Lisbonne. Cela leur offre un cadre de protection juridique pour leurs appellations d'origine à l'échelle internationale.",
+     "articles": [
+      "eb1768517193",
+      "3cbcaa61b09f",
+      "eaa8d8b3f2a4",
+      "6e11b5cd6b4b"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-25",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19056.66,
+      "variation_pct": -0.4,
+      "variation_annee_pct": 41.69,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14597.14,
+      "variation_pct": -0.61,
+      "variation_annee_pct": 50.96,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "nbl",
+      "libelle": "NEW BODY LINE",
+      "valeur": 2.26,
+      "variation_pct": 5.12,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "wifak",
+      "libelle": "WIFAK INT BANK",
+      "valeur": 8.13,
+      "variation_pct": 4.5,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "siame",
+      "libelle": "SIAME",
+      "valeur": 3.39,
+      "variation_pct": 3.99,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "stip",
+      "libelle": "STIP",
+      "valeur": 7.45,
+      "variation_pct": -8.14,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "plast",
+      "libelle": "OFFICE PLAST",
+      "valeur": 1.1,
+      "variation_pct": -5.98,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "ubci",
+      "libelle": "UBCI",
+      "valeur": 43.0,
+      "variation_pct": -4.17,
+      "au": "2026-12-25",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Le Tunindex s'oriente légèrement à la baisse",
+     "texte": "L'indice phare de la Bourse de Tunis enregistre un repli de 0,12 % à 19 033,16 points. La séance a néanmoins été caractérisée par un volume transigé particulièrement élevé, dominé par la valeur SFBT.",
+     "articles": [
+      "59fc952015a6",
+      "726d241c01ee",
+      "4393f23d16fd",
+      "08fa54fcc51a",
+      "08ab300e78ed"
+     ]
+    },
+    {
+     "titre": "Rappel du CMF sur le dépôt des demandes de visa",
+     "texte": "Le Conseil du marché financier réitère auprès des émetteurs et des intervenants de marché l'obligation de solliciter un rendez-vous préalable pour déposer les dossiers d'obtention de visa de prospectus.",
+     "articles": [
+      "00e7b5251123",
+      "c6b257a94f14",
+      "de56681ddcb9"
+     ]
+    },
+    {
+     "titre": "Finalisation du premier bilan carbone de BH Bank",
+     "texte": "BH Bank a achevé le calcul de son empreinte carbone pour l'exercice 2025, matérialisant son engagement dans la mesure et la réduction de ses émissions gaz à effet de serre.",
+     "articles": [
+      "bcfa5228f226",
+      "0af02a537fe4"
+     ]
+    },
+    {
+     "titre": "Résultats de l'offre publique sur Taysir Microfinance",
+     "texte": "Le CMF et la Bourse de Tunis ont communiqué les résultats officiels de l'offre publique d'achat portant sur le capital de la société Taysir Microfinance.",
+     "articles": [
+      "809425399f54",
+      "f510001008a3"
+     ]
+    },
+    {
+     "titre": "Engagement de 190 MD par la STEG pour le stockage d'énergie",
+     "texte": "La STEG alloue un montant global de 190 millions de dinars à l'acquisition d'équipements de stockage par batteries afin de moderniser les infrastructures du réseau national.",
+     "articles": [
+      "9497ed32e184",
+      "773518c1637b"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 88.45,
+      "unite": "USD le baril",
+      "variation_pct": 0.52,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 2.793,
+      "unite": "USD par MMBtu",
+      "variation_pct": 0.79,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3591.4,
+      "unite": "USD l'once",
+      "variation_pct": -0.32,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 550.75,
+      "unite": "cents le boisseau",
+      "variation_pct": 2.37,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7400.46,
+      "unite": "points",
+      "variation_pct": -0.25,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6298.39,
+      "unite": "points",
+      "variation_pct": 0.12,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8400.39,
+      "unite": "points",
+      "variation_pct": -0.01,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0676,
+      "unite": "",
+      "variation_pct": 0.01,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3255,
+      "unite": "dinars",
+      "variation_pct": -0.02,
+      "au": "2026-12-25",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1396,
+      "unite": "dinars",
+      "variation_pct": -0.01,
+      "au": "2026-12-25",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Évolution du modèle économique allemand face à la concurrence",
+     "texte": "Confrontée aux pressions de l'industrie chinoise sur ses marchés d'exportation, l'Allemagne entame une réévaluation stratégique de sa politique industrielle, de son endettement public et de ses échanges commerciaux.",
+     "articles": [
+      "71a54ddd5cde"
+     ]
+    },
+    {
+     "titre": "Positionnement d'Apple en valeur refuge face aux investissements dans l'IA",
+     "texte": "En adoptant une approche mesurée vis-à-vis des dépenses massives dans l'intelligence artificielle, Apple préserve une rentabilité élevée qui rassure les investisseurs sur les marchés financiers.",
+     "articles": [
+      "f36dfca042c2"
+     ]
+    },
+    {
+     "titre": "Ralentissement des ventes automobiles intérieures en Chine",
+     "texte": "La faiblesse de la demande interne sur le marché automobile chinois contraint les constructeurs nationaux à rediriger massivement leurs volumes de production vers les marchés d'exportation.",
+     "articles": [
+      "fb83ae86d884"
+     ]
+    },
+    {
+     "titre": "Enjeux démographiques et financement de la protection sociale en France",
+     "texte": "La baisse de la natalité combinée au vieillissement de la population française fait peser un risque structurel sur l'équilibre financier du système de retraite et du modèle social.",
+     "articles": [
+      "5585e6529fcf"
+     ]
+    },
+    {
+     "titre": "Maintien des tarifs sur certaines lignes ferroviaires en France",
+     "texte": "Les tarifs de transport des lignes Intercités Paris-Clermont et Paris-Toulouse resteront gelés pour l'année 2027 en raison des perturbations récurrentes constatées sur le réseau.",
+     "articles": [
+      "85c576516202"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Politiques d'encadrement des exportations minérales en Afrique",
+     "texte": "Plusieurs nations africaines s'inspirent des réformes menées en Indonésie pour imposer la transformation locale de ressources stratégiques telles que le cobalt, le lithium ou le manganèse.",
+     "articles": [
+      "5b0147cb11bb"
+     ]
+    },
+    {
+     "titre": "Coordination autour du corridor commercial « Gate of Africa »",
+     "texte": "Une réunion s'est tenue pour faire progresser le projet de liaison terrestre reliant la Tunisie et la Libye à plusieurs pays d'Afrique subsaharienne par le point frontalier de Ras Jedir.",
+     "articles": [
+      "22d9a5f5e825"
+     ]
+    },
+    {
+     "titre": "Adoption du budget 2027 en Mauritanie",
+     "texte": "L'Assemblée nationale mauritanienne a approuvé la loi de finances pour l'exercice 2027 lors d'une séance boycottée par l'opposition.",
+     "articles": [
+      "7349f3f4c195"
+     ]
+    },
+    {
+     "titre": "Impact débattu des labels de certification de cacao en Côte d'Ivoire",
+     "texte": "Malgré le versement de primes par les organismes de certification pour promouvoir des normes sociales et environnementales, le bénéfice financier réel pour les exploitants de cacao ivoiriens reste équivoque.",
+     "articles": [
+      "6f6bc3b948ce"
+     ]
+    },
+    {
+     "titre": "Relance d'un projet pétrolier majeur par Eni au Nigeria",
+     "texte": "La compagnie pétrolière italienne Eni franchit une étape décisive vers le lancement d'un important gisement d'hydrocarbures au Nigeria après quinze années d'arrêt.",
+     "articles": [
+      "24c9863b2d1e"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Coalition des centres de données nigérians avant l'échéance de la banque centrale",
+     "texte": "Quinze opérateurs de data centers au Nigeria s'associent en coalition pour rassurer le secteur bancaire sur les capacités locales à héberger les données de paiement avant l'échéance réglementaire du 1er janvier 2027.",
+     "articles": [
+      "09fd6db0a5e8",
+      "cbc5ef3ff634"
+     ]
+    },
+    {
+     "titre": "Appel d'offres pour des stations de recharge solaire en Tunisie",
+     "texte": "L'ANME lance l'installation de cinq bornes de recharge rapide photovoltaïques destinées aux véhicules électriques sur les zones de Bizerte, Sfax et Djerba.",
+     "articles": [
+      "991150695ecc"
+     ]
+    },
+    {
+     "titre": "Projet de centres de données de 14 milliards de dollars en Égypte",
+     "texte": "Deux acteurs européens étudient la réalisation d'un complexe d'infrastructures informatiques d'une valeur de 14 milliards de dollars en Égypte.",
+     "articles": [
+      "434fdbe88654"
+     ]
+    },
+    {
+     "titre": "Montage financier du rachat de spectre par MTN au Nigeria",
+     "texte": "Le régulateur des télécommunications apporte des précisions sur la répartition des 754 milliards de nairas engagés par MTN pour l'acquisition de fréquences auprès de Mafab.",
+     "articles": [
+      "afaeaf5ed9c1"
+     ]
+    },
+    {
+     "titre": "Priorité à la continuité de service des paiements électroniques en Tunisie",
+     "texte": "La disponibilité permanente des plateformes de paiement digital s'impose comme une condition essentielle au succès de la transition numérique du secteur financier tunisien.",
+     "articles": [
+      "fba4a805f63c"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "00e7b5251123": {
+   "titre": "Visa du CMF : ce que le conseil exige po...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/visa-du-cmf-ce-que-le-conseil-exige-pour-l-instruction-des-dossiers",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:04:27.473797+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "04884fac6021": {
+   "titre": "L’Assemblée examine deux projets de loi sur des financements accordés à la Steg",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/28/lassemblee-examine-deux-projets-de-loi-sur-des-financements-accordes-a-la-steg/1435663/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T18:49:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "076dc678aadc": {
+   "titre": "L’ARP examine deux accords de garantie de crédits au profit de la STEG",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20960466-l-arp-examine-deux",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:04:27.473797+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "079bdea6d853": {
+   "titre": "Sécurité hydrique : la Tunisie et l’Algérie renforcent leur coopération sur les eaux partagées",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/29/580147/securite-hydrique-la-tunisie-et-lalgerie-renforcent-leur-cooperation-sur-les-eaux-partagees/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:04:27.473797+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "08ab300e78ed": {
+   "titre": "Le Tunindex poursuit lundi son mouvement baissier",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-tunindex-poursuit-lundi-son-mouvement-baissier-2/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T19:21:17+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "08fa54fcc51a": {
+   "titre": "Bourse de Tunis : Le Tunindex commence l...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-le-tunindex-commence-la-semaine-en-leger-repli-1",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T02:26:36.780839+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "09fd6db0a5e8": {
+   "titre": "Les centres de données du Nigeria forment une coalition avant la date limite de la banque centrale au 1er janvier",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/28/nigeria-data-centres-coalition-deadline/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-28T18:51:24+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Nigeria’s data centres form coalition before January 1 CBN deadline"
+  },
+  "0af02a537fe4": {
+   "titre": "La BH Bank finalise son premier bilan carbone afférent à l'exercice 2025",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-bh-bank-finalise-son-premier-bilan-carbone-afferent-a-l-exercice-2025_66600",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T10:23:55+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1291fae88ac4": {
+   "titre": "Électricité : en Tunisie, la STEG engage 193 millions d’euros dans le renforcement de ses capacités",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/67702175883254/electricite-en-tunisie-la-steg-engage-193-millions-d-euros-dans-le-renforcement-de-ses-capacites",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T12:18:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1b901adfc16b": {
+   "titre": "Baisse exceptionnelle des prix du café à usage professionnel",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/baisse-exceptionnelle-des-prix-du-cafe-destine-a-lusage-professionnel/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T12:50:09+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "209d0fb75cdb": {
+   "titre": "Tunisie-Algérie : Vers un mécanisme commun d’alerte précoce dans le domaine de l’eau",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisie-algerie-vers-un-mecanisme-commun-dalerte-precoce-dans-le-domaine-de-leau/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T08:54:09+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "22d9a5f5e825": {
+   "titre": "« Gate of Africa » : Tunisiea porte terrestre vers 5 marchés africains !",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/gate-of-africa-la-tunisie-ouvre-sa-porte-terrestre-vers-5-marches-africains/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T14:56:12+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2441c0108bfd": {
+   "titre": "Café : baisse de plus de 20% des prix pour les professionnels",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/29/cafe-baisse-de-plus-de-20-des-prix-pour-les-professionnels/1435734/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T11:13:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2445111459cb": {
+   "titre": "Tunisie : la STEG lance un projet de stockage électrique de 214 MW",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/29/580160/tunisie-la-steg-lance-un-projet-de-stockage-electrique-de-214-mw/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:04:27.473797+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "24c9863b2d1e": {
+   "titre": "Après quinze ans de blocage, Eni se rapproche du lancement d’un grand projet pétrolier au Nigeria",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/51123085917264/apres-quinze-ans-de-blocage-eni-se-rapproche-du-lancement-d-un-grand-projet-petrolier-au-nigeria",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T11:15:01+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "285bb8f5f052": {
+   "titre": "Tunisie-Algérie : vers une gestion commune des eaux de surface",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/28/tunisie-algerie-vers-une-gestion-commune-des-eaux-de-surface/1435669/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T20:27:02+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2d33bb6412ba": {
+   "titre": "La dette allégée et les 17 milliards oubliés",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-dette-allegee-et-les-17-milliards-oublies/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:29:19+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "38523263a4d3": {
+   "titre": "Stockage de l’électricité : 50 millions de dollars investis par la Steg",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/28/stockage-de-lelectricite-50-millions-de-dollars-investis-par-la-steg/1435684/",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T22:58:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3cbcaa61b09f": {
+   "titre": "Trois produits agricoles tunisiens obtiennent une protection internationale auprès de l’OMPI",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/trois-produits-agricoles-tunisiens-obtiennent-une-protection-internationale-aupres-de-lompi/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T08:54:03+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "434fdbe88654": {
+   "titre": "Deux groupes européens préparent un mégaprojet de data centers en Égypte à 14 milliards de dollars",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/deux-groupes-europeens-preparent-un-megaprojet-de-data-centers-en-egypte-a-14-milliards-de-dollars_66599",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T11:14:10+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4393f23d16fd": {
+   "titre": "23 Economie Bourse de Tunis : sous le calme de l’indice, la fièvre des échanges Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bourse-de-tunis-sous-le-calme-de-lindice-la-fievre-des-echanges/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T02:26:36.780839+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "48a6e4590464": {
+   "titre": "32 Société STEG : deux prêts de 30 millions de dollars et 43 millions d’euros à l’examen au Parlement Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/steg-deux-prets-de-30-millions-de-dollars-et-43-millions-deuros-a-lexamen-au-parlement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:04:27.473797+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4b6a14e7e3fc": {
+   "titre": "Le député Maher Ketari : 90 % des prêts approuvés pour la STEG en 2026 orientés vers l’investissement",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/29/le-depute-maher-ketari-90-des-prets-approuves-pour-la-steg-en-2026-orientes-vers-linvestissement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T14:14:03+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4e7edf63faca": {
+   "titre": "STEG : signature de deux contrats pour le stockage électrique par batteries",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20958517-steg-signature-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T02:26:36.780839+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4f376798219e": {
+   "titre": "OCT-Commerce : baisse exceptionnelle des prix du café destiné à l’usage professionnel",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20959922-oct-commerce",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:04:27.473797+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "54bff50a90ef": {
+   "titre": "L’ARP examine deux accords de garantie de crédits au profit de la STEG",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20960466-l-arp-examine-deux",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:04:27.473797+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5585e6529fcf": {
+   "titre": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T06:00:15+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "59fc952015a6": {
+   "titre": "SFBT perd, BH Bank dégringole et Biat s’effrite",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/sfbt-perd-bh-bank-degringole-et-biat-seffrite/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T12:58:52+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "5b0147cb11bb": {
+   "titre": "Cobalt, lithium, manganèse : l’Afrique applique la méthode indonésienne à ses minerais",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1870882/economie-entreprises/cobalt-lithium-manganese-lafrique-applique-la-methode-indonesienne-a-ses-minerais/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T08:32:17+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "5bc47e2adb75": {
+   "titre": "Signature de deux contrats pour le stockage électrique par batteries",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/signature-de-deux-contrats-pour-le-stockage-electrique-par-batteries/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T08:49:28+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "688a81d80a4d": {
+   "titre": "Tunisie-Algérie : Vers un mécanisme commun d’alerte précoce dans le domaine de l’eau",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20958427-tunisie-algérie",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T02:26:36.780839+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6e11b5cd6b4b": {
+   "titre": "Trois produits agricoles tunisiens obtiennent une protection internationale auprès de...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20958472-trois-produits",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T02:26:36.780839+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "6f6bc3b948ce": {
+   "titre": "En Côte d’Ivoire, derrière le cacao labellisé, une grande confusion",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/29/en-cote-d-ivoire-derriere-le-cacao-labellise-une-grande-confusion_6826238_3212.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T11:41:42+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "71a54ddd5cde": {
+   "titre": "2026, l’année où le « modèle allemand », bousculé par la concurrence chinoise, a basculé",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T06:00:27+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "726d241c01ee": {
+   "titre": "Bourse de Tunis : Le Tunindex clôture la séance du lundi dans le rouge",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/28/580133/bourse-de-tunis-le-tunindex-cloture-la-seance-du-lundi-dans-le-rouge-11/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T02:26:36.780839+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7349f3f4c195": {
+   "titre": "Mauritanie: le budget 2027 adopté durant une séance boycottée par les députés d’opposition",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261229-mauritanie-le-budget-2027-adopt%C3%A9-durant-une-s%C3%A9ance-boycott%C3%A9e-par-les-d%C3%A9put%C3%A9s-d-opposition",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T13:48:13+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "743726046be2": {
+   "titre": "Tunisie-Algérie : Vers un mécanisme commun d’alerte précoce dans le domaine de l’eau",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20958427-tunisie-algérie",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T02:26:36.780839+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "773518c1637b": {
+   "titre": "La STEG investit 190 millions de dinars dans le stockage d'électricité par batteries",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-steg-investit-190-millions-de-dinars-dans-le-stockage-d-electricite-par-batteries_66602",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T11:04:49+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "809425399f54": {
+   "titre": "Taysir Microfinance : L'OPO souscri...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-introductions/taysir-microfinance-l-opo-souscrite-1842-fois-18-institutionnels-au-rendez-vous-selon-le-resultat",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:04:27.473797+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "85c576516202": {
+   "titre": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse resteront gelés en 2027",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/29/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-resteront-geles-en-2027_6826250_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T13:01:54+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "91fcbbcf8a00": {
+   "titre": "Tunisie : La STEG signe deux contrats pour équiper 7 sites de batteries pour sécuriser son réseau électrique",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-la-steg-signe-deux-contrats-pour-equiper-7-sites-de-batteries-pour-securiser-son-reseau-electrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:04:27.473797+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "9497ed32e184": {
+   "titre": "Énergie : la STEG signe deux contrats po...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/energie-la-steg-signe-deux-contrats-pour-le-stockage-de-l-electricite-par-batteries-d-une-capacite",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:04:27.473797+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "991150695ecc": {
+   "titre": "Bizerte, Sfax et Djerba passent à la recharge rapide solaire",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-reseau-tunisien-sagrandit-avec-5-bornes-solaires-de-60-kw/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T13:19:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a0b5ea8a21a1": {
+   "titre": "STEG : signature de deux contrats pour le stockage électrique par batteries",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20958517-steg-signature-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T02:26:36.780839+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "afaeaf5ed9c1": {
+   "titre": "Deux bandes, trois bénéficiaires : les chiffres derrière l'accord de 754 milliards de nairas entre MTN et Mafab",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/29/the-math-behind-mtns-%e2%82%a6754bn-mafab-deal/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/29/the-math-behind-mtns-%e2%82%a6754bn-mafab-deal/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-29T10:45:41+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Two bands, three recipients: The math behind MTN’s ₦754 billion Mafab deal"
+  },
+  "bcfa5228f226": {
+   "titre": "Tunisie : La BH Bank finalise son premier bilan carbone",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-la-bh-bank-finalise-son-premier-bilan-carbone/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:04:27.473797+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "c6b257a94f14": {
+   "titre": "Le CMF rappelle les modalités de dépôt de prospectus-visa",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-cmf-rappelle-les-modalites-de-depot-des-dossiers-de-prospectus-pour-visa/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T12:40:59+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "cbc5ef3ff634": {
+   "titre": "Nigeria : Les datacenters passés au crible avant l’échéance de janvier 2027 sur",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/nigeria-les-datacenters-passes-au-crible-avant-lecheance-de-janvier-2027-sur-lhebergement-local-des-donnees-de-paiement_66586",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T11:04:24+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d59b94dce10e": {
+   "titre": "Steg : à force d’emprunter pour gérer l’urgence, quand traitera-t-on le fond ?",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/29/steg-a-force-demprunter-pour-gerer-lurgence-quand-traitera-t-on-le-fond/1435761/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T14:35:43+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "de56681ddcb9": {
+   "titre": "Le CMF rappelle les règles de dépôt des dossiers de prospectus",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/le-cmf-rappelle-les-regles-de-depot-des-dossiers-de-prospectus_66596",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T06:03:19+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eaa8d8b3f2a4": {
+   "titre": "Trois produits agricoles tunisiens obtiennent une protection internationale auprès de...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20958472-trois-produits",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T02:26:36.780839+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "eb1768517193": {
+   "titre": "Grenade de Gabès, Deglet Nour : la Tunisie renforce la protection de ses produits agricoles",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/29/580145/grenade-de-gabes-deglet-nour-la-tunisie-renforce-la-protection-de-ses-produits-agricoles/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:04:27.473797+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "edacb706877c": {
+   "titre": "L’ARP examine deux accords de garantie de crédits au profit de la STEG",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/larp-examine-deux-accords-de-garantie-de-credits-au-profit-de-la-steg/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T16:02:04+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f36dfca042c2": {
+   "titre": "« Apple représente aux yeux des marchés la valeur refuge à l’ère de l’IA, qui charrie autant de promesses que d’inquiétudes »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:00:07+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "f3c506f87039": {
+   "titre": "9 Actualités Énergie : la STEG signe deux contrats pour la réalisation de centrales de stockage par batteries Il y a 4 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/energie-la-steg-signe-deux-contrats-pour-la-realisation-de-centrales-de-stockage-par-batteries/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T02:26:36.780839+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f5014d5465f0": {
+   "titre": "Tunisie : le café vendu aux professionnels moins cher dès janvier 2027",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/29/580169/tunisie-le-cafe-vendu-aux-professionnels-moins-cher-des-janvier-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:04:27.473797+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f510001008a3": {
+   "titre": "TAYSIR MICROFINANCE - Résultat de l'offre sur les actions de la société",
+   "source": "BVMT · Avis et décisions",
+   "url": "https://tunis-stockexchange.com/taysir-microfinance-r%C3%A9sultat-de-loffre-sur-les-actions-de-la-soci%C3%A9t%C3%A9",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fb83ae86d884": {
+   "titre": "En Chine, l’effondrement du marché automobile déroute les experts",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/29/en-chine-l-effondrement-du-marche-automobile-deroute-les-experts_6826257_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T15:00:05+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "fba4a805f63c": {
+   "titre": "La continuité opérationnelle, principal enjeu des services de paiement en Tunisie",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/29/la-continuite-operationnelle-principal-enjeu-des-services-de-paiement-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T08:46:00+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
