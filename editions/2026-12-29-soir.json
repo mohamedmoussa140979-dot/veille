@@ -1,0 +1,789 @@
+{
+ "version": 1,
+ "id": "2026-12-29-soir",
+ "date": "2026-12-29",
+ "edition": "soir",
+ "genere_le": "2026-12-29T23:46:43+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19033.16,
+   "variation_pct": -0.12,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-28"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3126,
+   "variation_pct": -0.39,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-28"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 86.92,
+   "variation_pct": -1.22,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-29"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Les banques tunisiennes se mobilisent pour financer la campagne oléicole 2026-2027 dans un contexte marqué par un élargissement du déficit commercial.",
+   "articles": [
+    "dbbbacbf7b9f",
+    "949ca6a1742f",
+    "42e9a18a92e8"
+   ]
+  },
+  {
+   "texte": "Le CMF suspend l'activité d'Alternative Capital Partners, tandis que le Tunindex rebondit de 0,54 % porté par le marché des blocs.",
+   "articles": [
+    "966a2221681b",
+    "03a9dfff0875",
+    "d1ab4efabe2c",
+    "7d2130273d74",
+    "81d36ab4ecd3",
+    "f9ec640aa44a",
+    "e01ab37a5881",
+    "3f9cd9ec1902",
+    "0d8d8ac7af0e",
+    "4897c8cd7602"
+   ]
+  },
+  {
+   "texte": "La Tunisie accélère les travaux de planification du corridor commercial « Gate of Africa » vers l'Afrique subsaharienne.",
+   "articles": [
+    "0a06cd66de9b",
+    "f9fef383488a",
+    "823a82522701"
+   ]
+  },
+  {
+   "texte": "Une étude prospective prévient du risque de destructions massives d'emplois en Tunisie sous l'effet de l'intelligence artificielle.",
+   "articles": [
+    "12b197a7b8a0"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Mobilisation bancaire pour la filière oléicole 2026-2027",
+     "texte": "Le Conseil bancaire et financier organise le soutien prioritaire du secteur bancaire aux acteurs de l'huile d'olive pour la nouvelle campagne. Le dispositif vise à financer l'ensemble de la chaîne, depuis la collecte jusqu'à l'exportation.",
+     "articles": [
+      "dbbbacbf7b9f",
+      "949ca6a1742f"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Repli des réserves de devises",
+     "texte": "Les avoirs nets en devises enregistrent une baisse et repassent sous leur niveau précédent.",
+     "articles": [
+      "bf96a47da159"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Progression du dollar face au dinar",
+     "texte": "Le dollar américain enregistre un niveau haut inédit par rapport à la monnaie tunisienne depuis le mois de mars 2025.",
+     "articles": [
+      "8d58779e9b57"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Creusement du déficit commercial à fin novembre 2026",
+     "texte": "Le solde négatif des échanges commerciaux de la Tunisie s'est dégradé de 6,19 milliards de dinars au terme des onze premiers mois de l'année 2026.",
+     "articles": [
+      "42e9a18a92e8"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Progrès du projet de corridor commercial « Gate of Africa »",
+     "texte": "Une réunion de coordination au ministère du Commerce s'est tenue pour faire évoluer la création d'un corridor terrestre reliant la Tunisie et la Libye à plusieurs pays d'Afrique subsaharienne. L'infrastucture doit desservir sept nations au total.",
+     "articles": [
+      "0a06cd66de9b",
+      "f9fef383488a",
+      "823a82522701"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-28",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19033.16,
+      "variation_pct": -0.12,
+      "variation_annee_pct": 41.51,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14572.24,
+      "variation_pct": -0.17,
+      "variation_annee_pct": 50.7,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "assad",
+      "libelle": "ASSAD",
+      "valeur": 2.81,
+      "variation_pct": 8.49,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bnass",
+      "libelle": "BNA ASSURANCES",
+      "valeur": 3.8,
+      "variation_pct": 4.68,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "smart",
+      "libelle": "SMART TUNISIE",
+      "valeur": 31.59,
+      "variation_pct": 4.6,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "atb",
+      "libelle": "ARAB TUNISIAN BANK",
+      "valeur": 3.33,
+      "variation_pct": -5.4,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mnp",
+      "libelle": "MONOPRIX",
+      "valeur": 10.75,
+      "variation_pct": -4.44,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bh",
+      "libelle": "BH BANK",
+      "valeur": 10.64,
+      "variation_pct": -3.18,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Suspension de la société Alternative Capital Partners",
+     "texte": "Le Conseil du marché financier a suspendu à titre conservatoire l'activité de l'intermédiaire. La décision fait suite au constat d'indices sérieux quant au non-respect du périmètre accordé par son agrément.",
+     "articles": [
+      "966a2221681b",
+      "0d8d8ac7af0e",
+      "4897c8cd7602"
+     ]
+    },
+    {
+     "titre": "Rebond de 0,54 % du Tunindex",
+     "texte": "La Bourse de Tunis interrompt une suite de huit séances baissières pour clôturer à 19 135,95 points. La reprise a été appuyée par la performance des grandes capitalisations et un volume de transactions soutenu.",
+     "articles": [
+      "03a9dfff0875",
+      "d1ab4efabe2c",
+      "7d2130273d74",
+      "e01ab37a5881",
+      "3f9cd9ec1902"
+     ]
+    },
+    {
+     "titre": "Transactions de blocs soutenues en fin d'année",
+     "texte": "Le marché hors-cote des blocs a enregistré 18,9 millions de dinars d'échanges répartis sur huit opérations. Les flux ont majoritairement ciblé des titres du secteur financier.",
+     "articles": [
+      "81d36ab4ecd3",
+      "f9ec640aa44a"
+     ]
+    },
+    {
+     "titre": "Franchissements de seuils au capital de Magasin Général",
+     "texte": "Des déclarations de franchissement de seuils de participation à la baisse (50 %) et à la hausse (5 % et 10 %) ont été transmises concernant le capital du distributeur.",
+     "articles": [
+      "bfde6b4aad00",
+      "90bd4edc1ba7"
+     ]
+    },
+    {
+     "titre": "Publication du rapport ESG 2025 de la STB",
+     "texte": "La Société Tunisienne de Banque a rendu public son document de reporting sur les critères environnementaux, sociaux et de gouvernance relatifs à l'exercice 2025.",
+     "articles": [
+      "5b08a7d34e8d"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 86.92,
+      "unite": "USD le baril",
+      "variation_pct": -1.22,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 2.793,
+      "unite": "USD par MMBtu",
+      "variation_pct": 0.79,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3556.2,
+      "unite": "USD l'once",
+      "variation_pct": -1.3,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 548.25,
+      "unite": "cents le boisseau",
+      "variation_pct": 1.91,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7393.4,
+      "unite": "points",
+      "variation_pct": -0.34,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6296.88,
+      "unite": "points",
+      "variation_pct": 0.1,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8396.09,
+      "unite": "points",
+      "variation_pct": -0.06,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0628,
+      "unite": "",
+      "variation_pct": -0.44,
+      "au": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3126,
+      "unite": "dinars",
+      "variation_pct": -0.39,
+      "au": "2026-12-28",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1432,
+      "unite": "dinars",
+      "variation_pct": 0.11,
+      "au": "2026-12-28",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Fragilité bancaire dans les pays émergents",
+     "texte": "Une étude indique que 77 % des pays émergents particulièrement exposés au risque bancaire ne disposent pas d'un niveau de protection adéquat.",
+     "articles": [
+      "251b6dbbae55"
+     ]
+    },
+    {
+     "titre": "Tensions sur le budget de défense en Israël",
+     "texte": "Les orientations de hausse des dépenses militaires décidées par le gouvernement font face à de fortes contraintes de programmation budgétaire.",
+     "articles": [
+      "8c40ce9217aa"
+     ]
+    },
+    {
+     "titre": "Solidité des partenariats et résilience des entreprises",
+     "texte": "Une tribune souligne que la résistance des sociétés privées face aux chocs économiques majeurs s'appuie sur la qualité de leurs relations avec l'ensemble des parties prenantes.",
+     "articles": [
+      "df647708c432"
+     ]
+    },
+    {
+     "titre": "Prévalence féminine dans le surendettement",
+     "texte": "Plus de la moitié des demandes de traitement du surendettement proviennent de femmes. Cette situation s'explique par la fréquence des charges d'incapacité monoparentale et par la précarité des parcours professionnels.",
+     "articles": [
+      "7b7faac8742b"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Ambitions énergétiques mondiales du groupe Dangote",
+     "texte": "Le groupe industriel formalise un plan d'investissement de 68 milliards de dollars pour renforcer sa projection internationale dans l'énergie.",
+     "articles": [
+      "555f6dfa7c7d"
+     ]
+    },
+    {
+     "titre": "Adoption du code minier tchadien",
+     "texte": "L'Assemblée nationale du Tchad a voté un nouveau texte législatif encadrant les activités de prospection et d'exploitation minières.",
+     "articles": [
+      "fe794185f768"
+     ]
+    },
+    {
+     "titre": "Plan d'investissement pour la pêche au Kenya",
+     "texte": "Le gouvernement kényan cherche à mobiliser 230 millions d'euros afin de restructurer le secteur halieutique sur le lac Victoria.",
+     "articles": [
+      "b1919e632651"
+     ]
+    },
+    {
+     "titre": "Inquiétudes sur les transferts financiers vers la Somalie",
+     "texte": "Une menace de restriction sur les flux de remises de fonds à destination du territoire somalien a été formulée par l'exécutif américain.",
+     "articles": [
+      "0ca34e8c797b"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Avertissement sur l'emploi face à l'IA en Tunisie",
+     "texte": "Les travaux menés par le ministère des Affaires sociales mettent en avant la menace de suppressions d'emplois importantes liées à l'automatisation par l'intelligence artificielle.",
+     "articles": [
+      "12b197a7b8a0"
+     ]
+    },
+    {
+     "titre": "Intrusion informatique chez Google durant les fêtes",
+     "texte": "Une attaque ciblant les systèmes d'Alphabet a débouché sur l'extraction non autorisée de données informatiques associées à deux modèles d'IA Gemini à la fin du mois de décembre.",
+     "articles": [
+      "d58d72d2501a"
+     ]
+    },
+    {
+     "titre": "Huawei met en vente son site industriel d'Alsace",
+     "texte": "Face aux contraintes réglementaires européennes visant ses équipements de réseaux mobiles, le groupe chinois cherche un acquéreur pour son usine nouvellement construite en France.",
+     "articles": [
+      "145b4e594d38"
+     ]
+    },
+    {
+     "titre": "Généralisation des usages de l'intelligence artificielle en 2026",
+     "texte": "L'année 2026 s'est caractérisée par une pénétration accrue des applications fondées sur l'intelligence artificielle au quotidien et au sein des organisations.",
+     "articles": [
+      "179ad2c17603"
+     ]
+    },
+    {
+     "titre": "Suivi des cibles de réchauffement climatique",
+     "texte": "Les analyses prévoient un dépassement du seuil de 1,5 °C de réchauffement mondial, tout en préconisant de maintenir cet objectif comme repère pour les politiques publiques.",
+     "articles": [
+      "a8d8c18e7467"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "03a9dfff0875": {
+   "titre": "16 Economie Marché boursier : le rebond qui réclame des preuves Il y a 45 minutes",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/marche-boursier-le-rebond-qui-reclame-des-preuves/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T22:14:23.439937+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0a06cd66de9b": {
+   "titre": "83 Economie Gate of Africa : la Tunisie accélère les préparatifs d’un corridor commercial terrestre reliant sept pays africains Il y a 6 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/gate-of-africa-la-tunisie-accelere-les-preparatifs-dun-corridor-commercial-terrestre-reliant-sept-pays-africains/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T22:14:23.439937+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0ca34e8c797b": {
+   "titre": "États-Unis: Donald Trump menace d'interdire les transferts d'argent vers la Somalie",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261228-%C3%A9tats-unis-donald-trump-menace-d-interdire-les-transferts-d-argent-vers-la-somalie",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T23:11:26+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0d8d8ac7af0e": {
+   "titre": "Le CMF suspend l'activité de la société « Alternative Capital Partners » à la suite du constat de l’existence de présomptions sérieuses quant au non-respect du périmètre de l'agrément qui lui a été accordé",
+   "source": "CMF",
+   "url": "https://www.cmf.tn/?q=le-cmf-suspend-lactivit%C3%A9-de-la-soci%C3%A9t%C3%A9-%C2%AB-alternative-capital-partners-%C2%BB-%C3%A0-la-suite-du-constat-de-l",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T17:33:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "12b197a7b8a0": {
+   "titre": "29 Tunisie Étude du ministère des Affaires sociales : l’intelligence artificielle pourrait entraîner la suppression d’un grand nombre d’emplois Il y a 1 heure",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/etude-du-ministere-des-affaires-sociales-lintelligence-artificielle-pourrait-entrainer-la-suppression-dun-grand-nombre-demplois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T22:14:23.439937+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "145b4e594d38": {
+   "titre": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T17:15:10+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "179ad2c17603": {
+   "titre": "En images : 2026, l'année où l'IA est (vraiment) entrée dans nos vies",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261229-en-images-2026-ann%C3%A9e-o%C3%B9-ia-est-vraiment-entr%C3%A9e-dans-nos-vies-intelligence-artificielle-tech",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T11:51:31+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "251b6dbbae55": {
+   "titre": "77% des pays émergents les plus exposés au risque bancaire sont mal protégés con",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/77-des-pays-emergents-les-plus-exposes-au-risque-bancaire-sont-mal-proteges-contre-les-cyberattaques-banque-mondiale_66617",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T16:26:58+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3f9cd9ec1902": {
+   "titre": "OTH grignote et MG prend 3,14% grâce à son CA",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/oth-grignote-et-mg-prend-314-grace-a-son-ca/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T17:48:01+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "42e9a18a92e8": {
+   "titre": "Tunisie : le déficit commercial se creuse de 6,19 milliards de dinars à fin novembre 2026",
+   "source": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/29/tunisie-deficit-commercial-6-19-milliards-dinars-novembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T16:57:38+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4897c8cd7602": {
+   "titre": "Le CMF suspend l'activité de la société « Alternative Capital Partners » à la suite du constat d'indices sérieux quant au non-respect du périmètre de l'agrément accordé",
+   "source": "CMF",
+   "url": "https://www.cmf.tn/?q=%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%82-%D9%86%D8%B4%D8%A7%D8%B7-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%86%D8%AA%D9%8A%D9%81-%D9%83%D8%A8%D8%AA%D8%A7%D9%84-%D8%A8%D8%B1%D8%AA%D9%86%D8%A7%D8%B1%D8%B2-%D8%A5%D8%AB%D8%B1-%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9-%D9%88%D8%AC%D9%88%D8%AF-%D9%82%D8%B1%D8%A7%D8%A6%D9%86-%D8%AC%D8%AF%D9%8A%D8%A9-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%AA%D9%87%D8%A7",
+   "url_traduite": "https://www-cmf-tn.translate.goog/?q=%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%82-%D9%86%D8%B4%D8%A7%D8%B7-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%86%D8%AA%D9%8A%D9%81-%D9%83%D8%A8%D8%AA%D8%A7%D9%84-%D8%A8%D8%B1%D8%AA%D9%86%D8%A7%D8%B1%D8%B2-%D8%A5%D8%AB%D8%B1-%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9-%D9%88%D8%AC%D9%88%D8%AF-%D9%82%D8%B1%D8%A7%D8%A6%D9%86-%D8%AC%D8%AF%D9%8A%D8%A9-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%AA%D9%87%D8%A7&_x_tr_sl=ar&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-29T17:33:00+01:00",
+   "langue": "ar",
+   "payant": false,
+   "titre_origine": "هيئة السوق المالية تعلق نشاط شركة \"التارنتيف كبتال برتنارز\" إثر معاينة وجود قرائن جدية بشأن مخالفتها لنطاق الترخيص الممنوح لها"
+  },
+  "555f6dfa7c7d": {
+   "titre": "Le plan à 68 milliards de dollars de Dangote pour devenir un géant mondial de l’énergie",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1874386/economie-entreprises/le-plan-a-68-milliards-de-dollars-de-dangote-pour-devenir-un-geant-mondial-de-lenergie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T17:28:49+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "5b08a7d34e8d": {
+   "titre": "Rapport ESG 2025 : la STB ancre la durab...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-indicateurs-intermediaires/rapport-esg-2025-la-stb-ancre-la-durabilite-dans-sa-trajectoire-strategique",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T22:14:23.439937+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7b7faac8742b": {
+   "titre": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T16:15:05+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "7d2130273d74": {
+   "titre": "Bourse de Tunis : Le Tunindex reprend de...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-le-tunindex-reprend-des-couleurs-apres-huit-baisses-de-suite",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T22:14:23.439937+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "81d36ab4ecd3": {
+   "titre": "Bourse de Tunis : 18,9 MD traités sur le...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/bourse-de-tunis-189-md-traites-sur-le-marche-des-blocs-le-29-decembre",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T22:14:23.439937+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "823a82522701": {
+   "titre": "Avancement du corridor commercial « Gate of Africa »",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/avancement-du-corridor-commercial-gate-of-africa/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T18:49:41+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8c40ce9217aa": {
+   "titre": "En Israël, les ambitions militaires du nouveau gouvernement se heurtent aux exigences budgétaires",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/international/article/2026/12/29/en-israel-les-ambitions-militaires-du-nouveau-gouvernement-se-heurtent-aux-exigences-budgetaires_6826281_3210.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T17:30:06+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "8d58779e9b57": {
+   "titre": "Le dollar atteint un record depuis mars 2025 face au dinar tunisien",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/le-dollar-atteint-un-record-depuis-mars-2025-face-au-dinar-tunisien_66619",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T19:28:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "90bd4edc1ba7": {
+   "titre": "MAGASIN GENERAL - Déclaration de Franchissement du seuil à la Hausse de 5% et 10% directement.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/magasin-general-d%C3%A9claration-de-franchissement-du-seuil-%C3%A0-la-hausse-de-5-et-10-29-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "949ca6a1742f": {
+   "titre": "Huile d’olive : les banques tunisiennes mobilisent les financements pour la campagne 2026-2027",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/29/huile-dolive-les-banques-tunisiennes-mobilisent-les-financements-pour-la-campagne-2026-2027/1435785/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T16:58:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "966a2221681b": {
+   "titre": "Le CMF suspend à titre conservatoire l’a...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/le-cmf-suspend-a-titre-conservatoire-l-activite-d-alternative-capital-partners",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T22:14:23.439937+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "a8d8c18e7467": {
+   "titre": "Le réchauffement climatique dépassera 1,5 °C mais cet objectif ne doit pas être perdu de vue",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/29/le-rechauffement-climatique-depassera-1-5-c-mais-cet-objectif-ne-doit-pas-etre-perdu-de-vue_6826227_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T10:00:07+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "b1919e632651": {
+   "titre": "Le Kenya veut mobiliser 230 millions d'euros pour relancer la pêche du lac Victoria",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/35432048523218/le-kenya-veut-mobiliser-230-millions-deuros-pour-relancer-la-peche-du-lac-victoria",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T20:16:17+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bf96a47da159": {
+   "titre": "Les réserves de devises redescendent à 8...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-devises/les-reserves-de-devises-redescendent-a-89-jours-d-importation",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T22:14:23.439937+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "bfde6b4aad00": {
+   "titre": "MAGASIN GENERAL - Déclaration de Franchissement du seuil à la Baisse de 50% directement.",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/magasin-general-d%C3%A9claration-de-franchissement-du-seuil-%C3%A0-la-baisse-de-50-directement-29-12-26",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d1ab4efabe2c": {
+   "titre": "Bourse de Tunis: Le Tunindex clôture mardi dans le vert(+0,54%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20961153-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T22:14:23.439937+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "d58d72d2501a": {
+   "titre": "Google cambriolé à Noël",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/google-cambriole-a-noel/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T22:06:23+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "dbbbacbf7b9f": {
+   "titre": "Les banques verrouillent le financement oléicole 2026-2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/aucun-taux-nest-detaille-aucun-volume-de-collecte-vise/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T16:59:35+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "df647708c432": {
+   "titre": "« La capacité des entreprises à traverser les crises dépend aussi de la solidité des relations nouées avec leurs parties prenantes »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/29/la-capacite-des-entreprises-a-traverser-les-crises-depend-aussi-de-la-solidite-des-relations-nouees-avec-leurs-parties-prenantes_6826278_3232.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T17:00:08+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "e01ab37a5881": {
+   "titre": "Le Tunindex clôture mardi dans le vert",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-tunindex-cloture-mardi-dans-le-vert/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T21:21:27+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f9ec640aa44a": {
+   "titre": "Des transaction de blocs, toujours et encore",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/des-transaction-de-blocs-toujours-et-encore/",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T22:02:31+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f9fef383488a": {
+   "titre": "Réunion de coordination pour évaluer l'avancement du projet de création d’un corridor...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20960776-réunion-de",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T22:14:23.439937+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fe794185f768": {
+   "titre": "Tchad : l'Assemblée nationale adopte un nouveau code minier",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20961608-tchad-l-assemblée",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T22:14:23.439937+00:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
