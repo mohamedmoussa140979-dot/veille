@@ -1011,3 +1011,7 @@
 {"t": "2026-12-29T03:28:52.022029+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
 {"t": "2026-12-29T03:30:27.132056+01:00", "niveau": "info", "code": "collecte_terminee", "message": "74 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "49", "sources_en_erreur": "0", "lus": "2092", "rejetes": "20", "resolutions": "24", "resolutions_echec": "0"}}
 {"t": "2026-12-29T03:50:28.988574+01:00", "niveau": "info", "code": "sante_controle", "message": "25 anomalie(s)", "ctx": {"editions": "7", "alertes": "2"}}
+{"t": "2026-12-29T16:05:10.222695+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-29T16:05:19.823308+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 403", "ctx": {"source": "france24-eco"}}
+{"t": "2026-12-29T16:06:48.967533+01:00", "niveau": "avertissement", "code": "gnews_resolution_echec", "message": "page d'article inexploitable (HTTP 429)", "ctx": {"lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOTURqMkF6RmNlUjkwLVljTDJzZk9"}}
+{"t": "2026-12-29T16:08:34.504357+01:00", "niveau": "info", "code": "collecte_terminee", "message": "192 nouveau(x), 1 alerte(s)", "ctx": {"sources_ok": "48", "sources_en_erreur": "1", "lus": "2063", "rejetes": "29", "resolutions": "63", "resolutions_echec": "1"}}
