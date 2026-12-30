@@ -1,0 +1,855 @@
+{
+ "version": 2,
+ "id": "2026-12-30-soir",
+ "date": "2026-12-30",
+ "edition": "soir",
+ "genere_le": "2026-12-30T21:07:39+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19135.95,
+   "variation_pct": 0.54,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-29"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3159,
+   "variation_pct": 0.1,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-29"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 84.61,
+   "variation_pct": -2.95,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-30"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Les contrats de travaux de l'interconnexion électrique ELMED entre la Tunisie et l'Italie ont été signés pour 591 millions d'euros, mais la mise en service est repoussée à 2031.",
+   "articles": [
+    "8a020ff2a0f8",
+    "a5cffacdf650"
+   ]
+  },
+  {
+   "texte": "Les flux d'investissements étrangers en Tunisie ont progressé de 15,8 % en 2026 à 3 518,9 millions de dinars, tandis qu'un rapport du CGCDP met en évidence de lourds écarts de gestion publique.",
+   "articles": [
+    "6ac2f664d1a3",
+    "a33883bb35e0",
+    "9ed5807207bf",
+    "6ede14e0dbcc",
+    "b5a5ec118fa0",
+    "b43f1a472d3a"
+   ]
+  },
+  {
+   "texte": "Le secteur de la microfinance affiche un fort dynamisme boursier en Tunisie avec la clôture de l'emprunt d'Enda Tamweel de 120 millions de dinars et la sursouscription de l'IPO de Taysir.",
+   "articles": [
+    "1da22d934d45",
+    "775ffc3f3180",
+    "4b1a3d956176"
+   ]
+  },
+  {
+   "texte": "Face à la persistance de l'inflation, les autorités prévoient des aides pour les batteries solaires et confirment la mesure de la loi de finances facilitant l'acquisition d'un véhicule par famille.",
+   "articles": [
+    "bc66b76a61e0",
+    "0b67d1d2c758",
+    "9a4d77019b1f",
+    "d55b5162d136"
+   ]
+  },
+  {
+   "texte": "En France, le Conseil constitutionnel a validé l'essentiel du budget 2027 en censurant onze dispositions, alors que le pays subit une recrudescence de cyberattaques institutionnelles.",
+   "articles": [
+    "62ef169ed717",
+    "61ffde72bb94",
+    "7b65dcf6b237",
+    "e4a0bbbc4cee",
+    "faae574c8af3"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Projet ELMED : signature des contrats et report de la mise en service à 2031",
+     "texte": "Les contrats de travaux de la liaison électrique sous-marine entre la Tunisie et l'Italie ont été signés avec la mobilisation de 591 millions d'euros auprès de six bailleurs de fonds. L'exploitation commerciale du projet, initialement prévue pour 2028, est désormais reportée à 2031.",
+     "articles": [
+      "8a020ff2a0f8",
+      "a5cffacdf650"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Maintien de la pression sur le coût de la vie en Tunisie",
+     "texte": "L'indice des prix à la consommation continue de peser sur le pouvoir d'achat des ménages tunisiens. Des opérations promotionnelles ont été mises en place dans la grande distribution pour tenter d'atténuer ces hausses tarifaires.",
+     "articles": [
+      "d55b5162d136"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Perte de pouvoir d'achat sous l'effet de la hausse continue des prix à la consommation.",
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Hausse de 15,8 % des investissements étrangers en Tunisie en 2026",
+     "texte": "Les flux d'investissements directs étrangers vers la Tunisie ont atteint 3 518,9 millions de dinars au cours de l'année 2026. Ce volume marque une progression annuelle de 15,8 % selon le ministère de l'Économie et de la Planification.",
+     "articles": [
+      "6ac2f664d1a3"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Le CGCDP pointe des anomalies dans l'allocation des fonds publics",
+     "texte": "Le rapport annuel d'audit met au jour plus de 110 millions de dinars d'écart de décaissement pour la mise à niveau industrielle et 8 487 millions de dinars de subventions aux transports octroyés sans cadre précis. Il relève aussi 15 millions de dinars d'indemnités agricoles indues et un rééquilibrage de crédits défavorable aux hôpitaux régionaux.",
+     "articles": [
+      "a33883bb35e0",
+      "9ed5807207bf",
+      "6ede14e0dbcc",
+      "b5a5ec118fa0",
+      "b43f1a472d3a"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Loi de finances 2027 : confirmation du régime automobile familial et garantie de prêt",
+     "texte": "L'Assemblée des représentants du peuple a confirmé l'application du dispositif d'importation d'une voiture par famille inscrit dans la loi de finances 2027. Les députés ont également adopté une garantie étatique pour un prêt de 43 millions d'euros.",
+     "articles": [
+      "bc66b76a61e0",
+      "0b67d1d2c758"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": "Facilité d'importation d'une voiture par foyer via les dispositions de la loi de finances 2027.",
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-29",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19135.95,
+      "variation_pct": 0.54,
+      "variation_annee_pct": 42.28,
+      "au": "2026-12-29",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14601.68,
+      "variation_pct": 0.2,
+      "variation_annee_pct": 51.01,
+      "au": "2026-12-29",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "mpbs",
+      "libelle": "MPBS",
+      "valeur": 10.6,
+      "variation_pct": 6.0,
+      "au": "2026-12-29",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tpr",
+      "libelle": "TPR",
+      "valeur": 14.8,
+      "variation_pct": 4.59,
+      "au": "2026-12-29",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "sotuv",
+      "libelle": "SOTUVER",
+      "valeur": 25.99,
+      "variation_pct": 3.92,
+      "au": "2026-12-29",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "mag",
+      "libelle": "MAGASIN GENERAL",
+      "valeur": 9.2,
+      "variation_pct": -13.94,
+      "au": "2026-12-29",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bl",
+      "libelle": "BEST LEASE",
+      "valeur": 2.59,
+      "variation_pct": -4.43,
+      "au": "2026-12-29",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "ubci",
+      "libelle": "UBCI",
+      "valeur": 41.2,
+      "variation_pct": -4.16,
+      "au": "2026-12-29",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Poursuite de la hausse du Tunindex à la Bourse de Tunis",
+     "texte": "L'indice de référence de la cote tunisienne a progressé de 0,44 % à la clôture de sa séance de mercredi. La place boursière enregistre ainsi un gain de valorisation estimé à 983 millions de dollars sur un mois.",
+     "articles": [
+      "7b1741782398",
+      "ec2d3747615c",
+      "3b924219918e"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Enda Tamweel boucle son emprunt de 120 millions de dinars en une journée",
+     "texte": "L'institution de microfinance Enda Tamweel a achevé avec succès et en une seule journée la souscription de son emprunt obligataire émis par appel public à l'épargne. L'opération a permis de lever un montant total de 120 millions de dinars.",
+     "articles": [
+      "775ffc3f3180",
+      "4b1a3d956176"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "La STAR cède son portefeuille vie à Alyssa Vie",
+     "texte": "La Société Tunisienne d'Assurances et de Réassurances a engagé le transfert de son portefeuille d'assurance vie vers la compagnie spécialisée Alyssa Vie. L'opération a été formellement annoncée via les canaux de communication du marché financier.",
+     "articles": [
+      "3fb3d0016cb6",
+      "71830d352ab4"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Succès d'introduction pour Taysir Microfinance, souscrite plus de 18 fois",
+     "texte": "L'entrée sur le marché boursier de Taysir Microfinance a bénéficié d'un très fort engouement des investisseurs. L'offre destinée au public a été souscrite à hauteur de 18,42 fois le montant initialement proposé.",
+     "articles": [
+      "1da22d934d45"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 84.61,
+      "unite": "USD le baril",
+      "variation_pct": -2.95,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 2.733,
+      "unite": "USD par MMBtu",
+      "variation_pct": -1.19,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3539.8,
+      "unite": "USD l'once",
+      "variation_pct": -0.68,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 551.25,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.55,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7306.94,
+      "unite": "points",
+      "variation_pct": -1.17,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6311.32,
+      "unite": "points",
+      "variation_pct": 0.23,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8405.01,
+      "unite": "points",
+      "variation_pct": 0.11,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0603,
+      "unite": "",
+      "variation_pct": -0.25,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3159,
+      "unite": "dinars",
+      "variation_pct": 0.1,
+      "au": "2026-12-29",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1491,
+      "unite": "dinars",
+      "variation_pct": 0.19,
+      "au": "2026-12-29",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Budget français 2027 : validation globale et onze censures constitutionnelles",
+     "texte": "Le Conseil constitutionnel a jugé conforme la quasi-totalité des textes budgétaires et de sécurité sociale pour l'exercice 2027. Seules onze dispositions ont fait l'objet d'une censure lors du contrôle de constitutionnalité.",
+     "articles": [
+      "62ef169ed717",
+      "61ffde72bb94",
+      "7b65dcf6b237"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Repli des cours de l'or sur les marchés européens",
+     "texte": "Les cours du métal précieux ont enregistré un fléchissement lors des dernières séances en Europe. Le marché physique et financier de l'or marque un mouvement de temporisation.",
+     "articles": [
+      "db7ae019375d"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Le PMI manufacturier russe atteint un plus haut de 23 mois",
+     "texte": "L'indice d'activité manufacturière en Russie s'est établi à 51,9 points en décembre. Cet indicateur signe son plus haut niveau constaté au cours des vingt-trois derniers mois.",
+     "articles": [
+      "8cbc1fdc39fe"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Le Nigeria soumet un budget de 50 milliards de dollars pour 2027",
+     "texte": "Le président Bola Tinubu a présenté les grandes orientations budgétaires nigérianes pour 2027, prévoyant une enveloppe de 50 milliards de dollars. Ce cadre financier vise à soutenir les priorités de relance économique fédérale.",
+     "articles": [
+      "c66d3629e471"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Pluviométrie favorable et investissements hydriques au Maroc",
+     "texte": "Des précipitations récentes sont venues soulager la gestion des ressources en eau du Maroc. Cet apport naturel vient appuyer les programmes d'infrastructures pour lesquels 14 milliards de dollars avaient été annoncés en 2024.",
+     "articles": [
+      "697a9d1d86bc"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Eramet réorganise ses opérations minières au Gabon",
+     "texte": "À la suite de sa recapitalisation, le groupe français Eramet adapte son dispositif d'extraction et de logistique au Gabon. L'entreprise doit concilier ses impératifs de rentabilité avec les équilibres économiques locaux.",
+     "articles": [
+      "9ceec2f4f089"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Rétablissement sous contrainte des liaisons aériennes Libye-Europe",
+     "texte": "La réouverture progressive du trafic aérien direct entre la Libye et les aéroports européens demeure complexe. Les compagnies et régulateurs font face à d'importantes exigences sécuritaires et opérationnelles.",
+     "articles": [
+      "54098a903130"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Le Sénégal engage la cession de ses 54,46 % dans la BRM",
+     "texte": "L'État sénégalais a mis à l'étude la vente de sa participation majoritaire de 54,46 % dans la Banque régionale des marchés. Cette réorientation s'inscrit dans le cadre de la gestion active des participations publiques.",
+     "articles": [
+      "f9c23d23d71f"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie et IA",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Multiplication des cyberattaques contre les institutions en France",
+     "texte": "Des infrastructures informatiques publiques comme Bercy et l'Assemblée nationale ont été ciblées par des attaques numériques successives. Une enquête judiciaire a également été ouverte après l'intrusion touchant la filiale de La Poste, Isoskèle.",
+     "articles": [
+      "e4a0bbbc4cee",
+      "faae574c8af3"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Aides publiques prévues en 2027 pour les batteries solaires en Tunisie",
+     "texte": "Un mécanisme de soutien financier est prévu dès 2027 pour inciter les ménages tunisiens à s'équiper en batteries de stockage photovoltaïque. Le dispositif a pour but d'accélérer l'adoption de l'énergie solaire résidentielle.",
+     "articles": [
+      "9a4d77019b1f"
+     ],
+     "impact_menage": "Allègement du coût d'achat des équipements de stockage solaire résidentiel grâce aux subventions publiques de 2027.",
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "État d'urgence décrété face aux cyberattaques dans quatre États américains",
+     "texte": "Quatre administrations étatiques aux États-Unis ont proclamé l'état d'urgence après des piratages de grande envergure. Cette mesure exceptionnelle permet de mobiliser des ressources d'intervention pour protéger les réseaux publics.",
+     "articles": [
+      "0a9df68f6e90"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Refonte des règles de partage des réseaux télécoms au Botswana",
+     "texte": "Le Botswana appliquera en janvier 2027 de nouvelles directives imposant la négociation de l'accès partagé aux tours, à la fibre et aux équipements réseau. Ce texte actualise un cadre réglementaire vieux de quinze ans.",
+     "articles": [
+      "c4936904847e"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0a9df68f6e90": {
+   "titre": "25 International Quatre États américains déclarent l’état d’urgence en raison de cyberattaques",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/quatre-etats-americains-declarent-letat-durgence-en-raison-de-cyberattaques/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:04:10.830918+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "0b67d1d2c758": {
+   "titre": "ARP: Adoption d'une convention de garantie de prêt de 43 millions d’euros pour la...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20964346-arp-adoption-d-une",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:04:10.830918+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "1da22d934d45": {
+   "titre": "Tunisie : l’IPO de Taysir Microfinance souscrite 18,42 fois par le public",
+   "source": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/30/tunisie-taysir-microfinance-ipo-18-42-fois-resultat-definitif/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:55:37+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "3b924219918e": {
+   "titre": "Bourse de Tunis: Le Tunindex clôture mercredi dans le vert(+0,44%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20964443-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:04:10.830918+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "3fb3d0016cb6": {
+   "titre": "Tunisie : STAR prépare le transfert de son portefeuille vie à Alyssa Vie",
+   "source": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/30/tunisie-star-transfert-portefeuille-vie-alyssa-vie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:51:46+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "4b1a3d956176": {
+   "titre": "Clôture des souscriptions : Emprunt obligataire « ENDA Tamweel 2026-1 » émis par Appel Public à l'Epargne",
+   "source": "CMF · Communiqués des sociétés",
+   "url": "https://www.cmf.tn/?q=cl%C3%B4ture-des-souscriptions-emprunt-obligataire-%C2%AB-enda-tamweel-2026-1-%C2%BB-%C3%A9mis-par-appel-public-%C3%A0",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T17:02:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "54098a903130": {
+   "titre": "Entre la Libye et l’Europe, la difficile reprise des liaisons aériennes",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/30453155536413/entre-la-libye-et-l-europe-la-difficile-reprise-des-liaisons-aeriennes",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T16:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "61ffde72bb94": {
+   "titre": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS, en censurant onze mesures",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:43:00+01:00",
+   "langue": "fr",
+   "payant": true,
+   "heure_connue": true
+  },
+  "62ef169ed717": {
+   "titre": "Budget 2027 : que contiennent les textes définitifs après leur passage par le Conseil constitutionnel ? Le détail mesure par mesure",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/budget-2027-que-contiennent-les-textes-definitifs-apres-leur-passage-par-le-conseil-constitutionnel-le-detail-mesure-par-mesure_6822890_4355771.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:56:01+01:00",
+   "langue": "fr",
+   "payant": true,
+   "heure_connue": true
+  },
+  "697a9d1d86bc": {
+   "titre": "33 Actualités Maroc : 14 milliards de dollars annoncés en 2024, la pluie solutionne tout finalement…",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/maroc-14-milliards-de-dollars-annonces-en-2024-la-pluie-solutionne-tout-finalement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:04:10.830918+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "6ac2f664d1a3": {
+   "titre": "Confiance renouvelée : +15,8 % d’investissements étrangers vers la Tunisie en 2026",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/confiance-renouvelee-158-dinvestissements-etrangers-vers-la-tunisie-en-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T17:17:46+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "6ede14e0dbcc": {
+   "titre": "Transport, 8,5 Mds DT et pas de boussole",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/transport-85-mds-dt-et-pas-de-boussole/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T16:30:51+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "71830d352ab4": {
+   "titre": "Communiqué de presse : STAR",
+   "source": "CMF · Communiqués des sociétés",
+   "url": "https://www.cmf.tn/?q=communiqu%C3%A9-de-presse-star-32",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T17:19:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "775ffc3f3180": {
+   "titre": "Tunisie : Enda Tamweel lève 120 millions de dinars en une journée",
+   "source": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/30/tunisie-enda-tamweel-120-millions-dinars-emprunt-obligataire-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:52:03+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "7b1741782398": {
+   "titre": "76 Economie Bourse de Tunis : 983 millions de dollars de valeur gagnés en un mois",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bourse-de-tunis-983-millions-de-dollars-de-valeur-gagnes-en-un-mois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:04:10.830918+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "7b65dcf6b237": {
+   "titre": "Budget 2027 : le Conseil constitutionnel valide quasi intégralement la copie du gouvernement",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:39:41+01:00",
+   "langue": "fr",
+   "payant": true,
+   "heure_connue": true
+  },
+  "8a020ff2a0f8": {
+   "titre": "Projet ELMED: 591 millions d'euros mobilisés auprès de six bailleurs de fonds pour une...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20964191-projet-elmed-591",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:04:10.830918+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "8cbc1fdc39fe": {
+   "titre": "DATAWATCH : Le PMI manufacturier de la Russie grimpe à 51,9 en décembre, un plus haut de 23 mois",
+   "source": "IntelliNews",
+   "url": "https://www.intellinews.com/datawatch-russias-manufacturing-pmi-rises-to-51-9-in-december-a-23-month-high/",
+   "url_traduite": "https://www-intellinews-com.translate.goog/datawatch-russias-manufacturing-pmi-rises-to-51-9-in-december-a-23-month-high/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-29T12:46:53+01:00",
+   "langue": "en",
+   "payant": false,
+   "heure_connue": true,
+   "titre_origine": "DATAWATCH: Russia’s manufacturing PMI rises to 51.9 in December, a 23-month high"
+  },
+  "9a4d77019b1f": {
+   "titre": "80 Energie Bonne nouvelle pour les ménages tunisiens : des aides à l’achat de batteries de stockage solaire prévues en 2027",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bonne-nouvelle-pour-les-menages-tunisiens-des-aides-a-lachat-de-batteries-de-stockage-solaire-prevues-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:04:10.830918+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "9ceec2f4f089": {
+   "titre": "Mines : après la recapitalisation, le défi gabonais du français Eramet",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1873999/economie-entreprises/mines-apres-la-recapitalisation-le-defi-gabonais-du-francais-eramet/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T17:03:24+01:00",
+   "langue": "fr",
+   "payant": true,
+   "heure_connue": true
+  },
+  "9ed5807207bf": {
+   "titre": "Mise à niveau, 214 MDT promis et 102 payés",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/mise-a-niveau-214-mdt-promis-et-102-payes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T16:32:56+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "a33883bb35e0": {
+   "titre": "Agriculture, l’eau a l’argent et les forêts ont les bras",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/agriculture-leau-a-largent-et-les-forets-ont-les-bras/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T16:35:49+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "a5cffacdf650": {
+   "titre": "Elmed : les contrats de travaux enfin signés, mais la mise en service repoussée à 2031",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/30/elmed-les-contrats-de-travaux-enfin-signes-mais-la-mise-en-service-repoussee-a-2031/1435974/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T16:17:26+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "b43f1a472d3a": {
+   "titre": "Soins gratuits en région, la facture monte et l’aide descend",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/soins-gratuits-en-region-la-facture-monte-et-laide-descend/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T16:28:12+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "b5a5ec118fa0": {
+   "titre": "Sécheresse, 15 MDT ont plu au mauvais endroit",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/secheresse-15-mdt-ont-plu-au-mauvais-endroit/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T16:28:38+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "bc66b76a61e0": {
+   "titre": "Voiture pour chaque famille : la mesure prévue dans la loi de finances 2027 sera appliquée",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/30/voiture-pour-chaque-famille-la-mesure-prevue-dans-la-loi-de-finances-2027-sera-appliquee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:28:16+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "c4936904847e": {
+   "titre": "Le Botswana révise ses règles obsolètes de partage des infrastructures de télécommunications datant de 15 ans",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/30/botswana-new-infrastructure-sharing-rules/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/30/botswana-new-infrastructure-sharing-rules/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-30T16:56:23+01:00",
+   "langue": "en",
+   "payant": false,
+   "heure_connue": true,
+   "titre_origine": "Botswana overhauls outdated 15-year-old telecoms infrastructure rules"
+  },
+  "c66d3629e471": {
+   "titre": "Nigeria : Bola Tinubu dévoile un budget de 50 milliards USD pour 2027 et mise su",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/nigeria-bola-tinubu-devoile-un-budget-de-50-milliards-usd-pour-2027-et-mise-sur-des-baisses-dimpots-pour-relancer-la-croissance_66630",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T12:48:30+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "d55b5162d136": {
+   "titre": "Prix en hausse, pouvoir d’achat érodé : On n’est pas sorti de l’auberge !",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/30/prix-en-hausse-pouvoir-dachat-erode-on-nest-pas-sorti-de-lauberge/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T19:45:20+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "db7ae019375d": {
+   "titre": "Métaux précieux: l’or se replie sur les marchés européens",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20964527-métaux-précieux",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:04:10.830918+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "e4a0bbbc4cee": {
+   "titre": "Après Bercy, l’Assemblée nationale : la France confrontée à une série de piratages",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/30/apres-bercy-lassemblee-nationale-la-france-confrontee-a-une-serie-de-piratages/1435992/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T17:53:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "ec2d3747615c": {
+   "titre": "Bourse de Tunis: Le Tunindex clôture mercredi dans le vert(+0,44%)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20964443-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T20:04:10.830918+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "f9c23d23d71f": {
+   "titre": "Sénégal : Pourquoi l’État veut céder la Banque régionale des marchés (BRM) qu’il détient à 54,46% ?",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/senegal-pourquoi-letat-veut-ceder-la-banque-regionale-des-marches-brm-quil-detient-a-54-46-_66598",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T09:32:09+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "faae574c8af3": {
+   "titre": "Cyberattaque d’Isoskèle : la justice ouvre une enquête sur l’attaque ayant touché la filiale de La Poste et prestataire de Canal+",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/30/cyberattaque-d-isoskele-la-justice-ouvre-une-enquete-sur-l-attaque-ayant-touche-la-filiale-de-la-poste-et-prestataire-de-canal_6826614_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T17:15:01+01:00",
+   "langue": "fr",
+   "payant": true,
+   "heure_connue": true
+  }
+ },
+ "videos": []
+}
