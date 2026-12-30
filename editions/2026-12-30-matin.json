@@ -1,0 +1,845 @@
+{
+ "version": 1,
+ "id": "2026-12-30-matin",
+ "date": "2026-12-30",
+ "edition": "matin",
+ "genere_le": "2026-12-30T15:39:13+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19033.16,
+   "variation_pct": -0.12,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-28"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3126,
+   "variation_pct": -0.39,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-28"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 85.33,
+   "variation_pct": -2.12,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-30"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "L'APIA valide 104,6 millions de dinars d'investissements prioritaires en Tunisie, alors que le gouvernement appelle à intensifier les efforts d'exportation et les liaisons commerciales avec l'Afrique.",
+   "articles": [
+    "45c4ca94d103",
+    "07378296b027",
+    "79292cd81a44",
+    "41410f896ae3",
+    "03586b960503",
+    "4c63780846e6",
+    "1f1b66fc7ed5",
+    "1297d41d5162",
+    "0d164f50aa26"
+   ]
+  },
+  {
+   "texte": "Google est confronté à une attaque informatique majeure ayant entraîné le vol de code source de ses modèles IA Gemini 4, sur fond d'accélération de l'IA agentique et des technologies financières.",
+   "articles": [
+    "819a1b4430eb",
+    "1b222b0f3ee6",
+    "e17ac2af2e26",
+    "6534c70d3af9",
+    "e0a901123754"
+   ]
+  },
+  {
+   "texte": "Les tensions ravivent les craintes sur l'approvisionnement pétrolier au large d'Ormuz, tandis que l'Égypte accélère sa transition en atteignant 11 GW de capacité renouvelable.",
+   "articles": [
+    "905a00b45cc0",
+    "adf5b8990f4a"
+   ]
+  },
+  {
+   "texte": "À la Bourse de Tunis, le Tunindex rebondit de 0,54 % et Attijari bank annonce la clôture de la souscription à son emprunt obligataire subordonné.",
+   "articles": [
+    "754fa60e82f6",
+    "2bdd13927df0"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Approbation de 22 projets par l'APIA pour 104,6 MDT",
+     "texte": "La Commission nationale d’octroi des avantages a donné son accord pour 22 opérations d’investissement d’un montant global de 104,6 millions de dinars. Ces projets ciblent la création, la modernisation et l'extension d'unités dans l'agriculture, la pêche et l'aquaculture à travers huit gouvernorats.",
+     "articles": [
+      "45c4ca94d103",
+      "07378296b027",
+      "1f1b66fc7ed5",
+      "1297d41d5162"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null
+    },
+    {
+     "titre": "Inquiétudes des oléiculteurs à Mahdia face à la chute des cours",
+     "texte": "Dans le gouvernorat de Mahdia, la campagne oléicole se déroule dans un climat d'incertitude lié au recul des prix de vente et au renchérissement des coûts de récolte. Le secteur local rassemble 5,7 millions d'arbres et procure environ deux millions de journées de travail par saison.",
+     "articles": [
+      "33420f4ba689",
+      "3cccdb665982",
+      "7e9e8b56e8e2"
+     ],
+     "rubrique": "presse",
+     "impact_menage": "Baisse du prix des olives : repli potentiel du coût d'achat de l'huile d'olive pour les ménages mais détérioration des revenus des producteurs."
+    },
+    {
+     "titre": "Renforcement de la stratégie nationale de promotion des exportations",
+     "texte": "Le ministre du Commerce, Samir Abid, a préconisé une plus grande synergie entre les structures chargées des exportations afin d'accéder à de nouveaux marchés. L'objectif consiste à optimiser la valorisation de l'offre exportable tunisienne.",
+     "articles": [
+      "79292cd81a44",
+      "41410f896ae3",
+      "0d164f50aa26"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Valorisation du rôle économique des Tunisiens à l'étranger",
+     "texte": "Le ministère des Affaires sociales appelle à dépasser la simple dimension des transferts financiers des résidents à l'étranger. Les autorités entendent faire de la diaspora un véritable levier de développement économique et d'investissement direct.",
+     "articles": [
+      "f22b1fe2ca55",
+      "fc7f0a5d58ed"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    },
+    {
+     "titre": "Suivi de l'avancement du projet « Gate of Africa »",
+     "texte": "La Tunisie fait le point sur le projet « Gate of Africa », visant la mise en place d'un corridor commercial vers cinq pays africains. Ce projet cherche à amplifier l'intégration logistique et les échanges de marchandises à l'échelle continentale.",
+     "articles": [
+      "03586b960503",
+      "4c63780846e6"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-28",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19033.16,
+      "variation_pct": -0.12,
+      "variation_annee_pct": 41.51,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14572.24,
+      "variation_pct": -0.17,
+      "variation_annee_pct": 50.7,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "assad",
+      "libelle": "ASSAD",
+      "valeur": 2.81,
+      "variation_pct": 8.49,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bnass",
+      "libelle": "BNA ASSURANCES",
+      "valeur": 3.8,
+      "variation_pct": 4.68,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "smart",
+      "libelle": "SMART TUNISIE",
+      "valeur": 31.59,
+      "variation_pct": 4.6,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "atb",
+      "libelle": "ARAB TUNISIAN BANK",
+      "valeur": 3.33,
+      "variation_pct": -5.4,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mnp",
+      "libelle": "MONOPRIX",
+      "valeur": 10.75,
+      "variation_pct": -4.44,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bh",
+      "libelle": "BH BANK",
+      "valeur": 10.64,
+      "variation_pct": -3.18,
+      "au": "2026-12-28",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Clôture de l'emprunt subordonné d'Attijari bank",
+     "texte": "Attijari bank a finalisé l'émission de son emprunt obligataire subordonné « Attijari bank subordonné 2026-1 ». L'opération s'est achevée sans recourir à l'appel public à l'épargne.",
+     "articles": [
+      "754fa60e82f6"
+     ]
+    },
+    {
+     "titre": "Lancement industriel d'AKSA Composite prévu en 2028",
+     "texte": "La société AKSA Composite programme le démarrage de sa production industrielle sur le sol tunisien à l'horizon 2028.",
+     "articles": [
+      "8927eb01513a"
+     ]
+    },
+    {
+     "titre": "Progression de 0,54 % du Tunindex",
+     "texte": "Le marché boursier tunisien s'inscrit en hausse avec un gain de 0,54 % pour l'indice Tunindex lors de la dernière séance.",
+     "articles": [
+      "2bdd13927df0"
+     ]
+    },
+    {
+     "titre": "Changement de direction au Golden Tulip President Hammamet",
+     "texte": "Anis Suissi est nommé directeur général de l'hôtel Golden Tulip President Hammamet.",
+     "articles": [
+      "b6f56584a186"
+     ]
+    },
+    {
+     "titre": "Action solidaire de la BH BANK en période de froid",
+     "texte": "Dans le cadre de sa responsabilité sociétale, la BH BANK déploie un programme d'aide destiné aux familles défavorisées pour affronter la baisse des températures.",
+     "articles": [
+      "0df8589eb3fa"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 85.33,
+      "unite": "USD le baril",
+      "variation_pct": -2.12,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 2.757,
+      "unite": "USD par MMBtu",
+      "variation_pct": -0.33,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3555.3,
+      "unite": "USD l'once",
+      "variation_pct": -0.25,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 548.75,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.09,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7394.82,
+      "unite": "points",
+      "variation_pct": 0.02,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6316.54,
+      "unite": "points",
+      "variation_pct": 0.31,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8405.51,
+      "unite": "points",
+      "variation_pct": 0.11,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "masi",
+      "libelle": "MASI",
+      "valeur": null,
+      "unite": "points",
+      "variation_pct": null,
+      "au": null,
+      "source_url": null
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0625,
+      "unite": "",
+      "variation_pct": -0.05,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3126,
+      "unite": "dinars",
+      "variation_pct": -0.39,
+      "au": "2026-12-28",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1432,
+      "unite": "dinars",
+      "variation_pct": 0.11,
+      "au": "2026-12-28",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Pétroliers ciblés près d'Ormuz et mises en garde iraniennes",
+     "texte": "L'Iran fait état de quatre navires pétroliers touchés à l'est du détroit d'Ormuz et met en garde la Corée du Sud. Cette zone maritime demeure stratégique alors que le Golfe concentre 28 % des exportations mondiales de brut.",
+     "articles": [
+      "adf5b8990f4a"
+     ]
+    },
+    {
+     "titre": "Ralentissement de la hausse des prix à 3,5 % en Espagne",
+     "texte": "L'institut national de statistique espagnol indique que le taux d'inflation s'est modéré à 3,5 % au terme du mois de décembre.",
+     "articles": [
+      "e248c8316ad6"
+     ]
+    },
+    {
+     "titre": "Objectifs renforcés de recyclage textile en France",
+     "texte": "Le gouvernement français fixe un seuil de 165 000 tonnes de vêtements à traiter chaque année sous cinq ans et exige une réduction de 35 % des déchets non triés d'ici 2031 par rapport à 2024. Les acteurs du secteur jugent ces cibles excessives.",
+     "articles": [
+      "4ffe06cfd5f6"
+     ]
+    },
+    {
+     "titre": "Détournement record de 7 milliards de dollars d'actifs virtuels",
+     "texte": "La Corée du Sud accuse Pyongyang d'avoir dérobé 7 milliards de dollars de cryptomonnaies au cours de l'année 2026.",
+     "articles": [
+      "146572a74171"
+     ]
+    },
+    {
+     "titre": "Ajustement de la valeur des licornes de la tech française",
+     "texte": "Le durcissement des conditions financières entraîne un repli des valorisations des entreprises technologiques françaises, réduisant la valeur estimée de plusieurs pépites de la French Tech.",
+     "articles": [
+      "7bb71d3dd7dd"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Séance haussière à la BRVM emmenée par Orange CI",
+     "texte": "La Bourse régionale d'Abidjan termine sur une progression marquée, tirée par le secteur automobile et par la capitalisation de 67 milliards FCFA d'Orange Côte d'Ivoire.",
+     "articles": [
+      "ef419b1ff09c",
+      "1be6bb5861e4"
+     ]
+    },
+    {
+     "titre": "Égypte : franchissement du cap des 11 GW d'énergies renouvelables",
+     "texte": "Pour contourner les crises au Moyen-Orient, l'Égypte a accéléré ses investissements verts pour atteindre près de 11 gigawatts de capacité renouvelable fin 2026.",
+     "articles": [
+      "905a00b45cc0"
+     ]
+    },
+    {
+     "titre": "Mise en service d'une centrale solaire de 27 MWc au Burkina Faso",
+     "texte": "Le Burkina Faso renforce son offre énergétique grâce au raccordement d'une nouvelle infrastructure solaire photovoltaïque d'une puissance de 27 MWc.",
+     "articles": [
+      "011e5fa1bb38"
+     ]
+    },
+    {
+     "titre": "Réorganisation des exportateurs de cobalt en RDC",
+     "texte": "Les entreprises minières exploitant le cobalt en République démocratique du Congo adaptent leurs canaux de commercialisation pour faire face aux embargos récurrents.",
+     "articles": [
+      "3f44ff9cfd25"
+     ]
+    },
+    {
+     "titre": "Fin du contrat de gestion d'Orange chez l'opérateur public béninois",
+     "texte": "Le contrat de gestion déléguée attribuant l'administration de l'opérateur public des télécoms au groupe Orange touche à sa fin au Bénin.",
+     "articles": [
+      "4fbc7c099916"
+     ]
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Piratage informatique de données confidentielles chez Google",
+     "texte": "Google a révélé une intrusion survenue fin décembre ayant permis à un pirate de dérober du code source lié à ses modèles IA Gemini 4 Hydrogen et Gemini 4 Carbon via un identifiant d'employé compromis.",
+     "articles": [
+      "819a1b4430eb",
+      "1b222b0f3ee6",
+      "e17ac2af2e26",
+      "e0a901123754"
+     ]
+    },
+    {
+     "titre": "Usage de TPE portables pour le recouvrement municipal à Johannesburg",
+     "texte": "La ville de Johannesburg utilise des terminaux de paiement électroniques portables directement auprès des résidents et des entreprises afin de récupérer plusieurs milliards de rands de créances impayées.",
+     "articles": [
+      "5f6f19ed121f"
+     ]
+    },
+    {
+     "titre": "Propositions pour l'écosystème tech en vue des présidentielles au Nigeria",
+     "texte": "Les principaux candidats à la présidentielle de 2027 au Nigeria dévoilent des stratégies divergentes pour le secteur des technologies, qui contribue à hauteur de 9,84 % au PIB national.",
+     "articles": [
+      "357fa975717e"
+     ]
+    },
+    {
+     "titre": "Starlink prend la tête du marché des FAI au Nigeria",
+     "texte": "Starlink devient le premier fournisseur d'accès Internet au Nigeria au troisième trimestre 2026 en franchissant 108 072 clients actifs, devant Spectranet réajusté à 83 615 abonnés.",
+     "articles": [
+      "49c39bee13a1"
+     ]
+    },
+    {
+     "titre": "Tendances majeures de la fintech enregistrées en 2026",
+     "texte": "L'évolution du secteur financier en 2026 a été marquée par le développement de l'IA agentique, la progression des stablecoins et des dépôts tokenisés, ainsi que la quête de souveraineté dans les systèmes de paiement.",
+     "articles": [
+      "6534c70d3af9"
+     ]
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "011e5fa1bb38": {
+   "titre": "Le Burkina Faso renforce sa production électrique avec la mise en service d'une centrale solaire de 27 MWc",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20963540-le-burkina-faso",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "03586b960503": {
+   "titre": "Gate of Africa : la Tunisie accélère son projet de corridor commercial vers l’Afrique",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/30/580181/gate-of-africa-la-tunisie-accelere-son-projet-de-corridor-commercial-vers-lafrique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "07378296b027": {
+   "titre": "Tunisie : L’APIA annonce 22 opérations d’investissement validées dans 8 gouvernorats",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-lapia-annonce-22-operations-dinvestissement-validees-dans-8-gouvernorats/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0d164f50aa26": {
+   "titre": "Abid appelle à renforcer la coordination pour conquérir de nouveaux marchés",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/abid-appelle-a-renforcer-la-coordination-pour-conquerir-de-nouveaux-marches/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T08:33:19+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "0df8589eb3fa": {
+   "titre": "La BH BANK réitère son engagement sociétal en faveur des familles démunies pour faire face à la vague de froid",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/30/la-bh-bank-reitere-son-engagement-societal-en-faveur-des-familles-demunies-pour-faire-face-a-la-vague-de-froid/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T13:26:06+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1297d41d5162": {
+   "titre": "22 projets d’investissement approuvés pour 104,6 millions DT",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/22-projets-dinvestissement-approuves-pour-1046-millions-dt/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T08:35:49+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "146572a74171": {
+   "titre": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
+   "source": "Le Monde.fr",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T06:04:35+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "1b222b0f3ee6": {
+   "titre": "Cyberattaque: Des secrets de l’IA de Google dérobés !",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/cyberattaque-des-secrets-de-lia-de-google-derobes/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T11:55:19+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1be6bb5861e4": {
+   "titre": "BRVM : Orange CI dynamise les indices avec 67 milliards FCFA de capitalisation",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/brvm-orange-ci-dynamise-les-indices-avec-67-milliards-fcfa-de-capitalisation_66593",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T16:26:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "1f1b66fc7ed5": {
+   "titre": "Feu vert pour 22 projets d’investissement de plus de 104 millions DT",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/feu-vert-pour-22-projets-dinvestissement-de-plus-de-104-millions-dt/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T09:27:42+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "2bdd13927df0": {
+   "titre": "Bourse de Tunis : le Tunindex reprend des couleurs et gagne 0,54 %",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/29/580185/bourse-de-tunis-le-tunindex-reprend-des-couleurs-et-gagne-054/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "33420f4ba689": {
+   "titre": "Huile d’olive en Tunisie : la chute des prix plonge les oléiculteurs dans l’inquiétude",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/30/580213/huile-dolive-en-tunisie-la-chute-des-prix-plonge-les-oleiculteurs-dans-linquietude/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "357fa975717e": {
+   "titre": "Tinubu, Obi et Atiku présentent leurs visions concurrentes pour la tech nigériane",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/30/tinubu-obi-atiku-election-tech-policies/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/30/tinubu-obi-atiku-election-tech-policies/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-30T11:00:22+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Tinubu, Obi, and Atiku pitch rival visions for Nigerian tech"
+  },
+  "3cccdb665982": {
+   "titre": "À Mahdia, la cueillette des olives vire à l'inquiétude face à la hausse des charges et à la baisse des prix",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20962839-à-mahdia-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "3f44ff9cfd25": {
+   "titre": "En RDC, comment les producteurs de cobalt s’adaptent aux embargos successifs",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/94284093222039/en-rdc-comment-les-producteurs-de-cobalt-s-adaptent-aux-embargos-successifs",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:05:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "41410f896ae3": {
+   "titre": "Exportations : Samir Abid appelle à renforcer la coordination pour conquérir de nouveaux...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20961725-exportations",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "45c4ca94d103": {
+   "titre": "APIA : 22 projets agricoles bénéficient de 104,6 millions de dinars",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/30/580200/apia-22-projets-agricoles-beneficient-de-1046-millions-de-dinars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "49c39bee13a1": {
+   "titre": "Comment Starlink est passé de 11 000 abonnés au premier FAI du Nigeria en trois ans",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/30/ncc-data-starlink-tops-nigeria-isp-market/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/30/ncc-data-starlink-tops-nigeria-isp-market/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-30T10:37:26+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "How Starlink went from 11,000 subscribers to Nigeria’s biggest ISP in three years"
+  },
+  "4c63780846e6": {
+   "titre": "La Tunisie fait le point sur Gate of Africa, sa future route commerciale vers 5 pays africains",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-tunisie-fait-le-point-sur-gate-of-africa-sa-future-route-commerciale-vers-5-pays-africains/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4fbc7c099916": {
+   "titre": "Télécoms : au Bénin, la gestion déléguée de l'opérateur public par Orange touche à sa fin",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/28286843267578/telecoms-au-benin-la-gestion-deleguee-de-loperateur-public-par-orange-touche-a-sa-fin",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T12:27:46+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "4ffe06cfd5f6": {
+   "titre": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T11:01:01+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "5f6f19ed121f": {
+   "titre": "La campagne de recouvrement des dettes du maire de Johannesburg s'accompagne de terminaux de paiement",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/30/johannesburg-speedpoint-debt-collection/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/30/johannesburg-speedpoint-debt-collection/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-30T11:36:05+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "Johannesburg mayor’s debt crackdown comes with a payment terminal"
+  },
+  "6534c70d3af9": {
+   "titre": "Les plus grandes tendances de la fintech en 2026",
+   "source": "Finextra",
+   "url": "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T10:00:00+01:00",
+   "langue": "en",
+   "payant": false,
+   "titre_origine": "The biggest fintech trends of 2026"
+  },
+  "754fa60e82f6": {
+   "titre": "Clôture des souscriptions : Emprunt obligataire subordonné «Attijari bank subordonné 2026-1 » émis sans recours à l’Appel Public à l’Epargne",
+   "source": "CMF",
+   "url": "https://www.cmf.tn/?q=cl%C3%B4ture-des-souscriptions-emprunt-obligataire-subordonn%C3%A9-%C2%ABattijari-bank-subordonn%C3%A9-2026-1-%C2%BB-%C3%A9mis",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:49:00+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "79292cd81a44": {
+   "titre": "Tunisie : le Tunisia Export Team renforce sa stratégie de promotion des exportations",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/30/580199/tunisie-le-tunisia-export-team-renforce-sa-strategie-de-promotion-des-exportations/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "7bb71d3dd7dd": {
+   "titre": "Le difficile retour sur terre des licornes de la tech française",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/30/dans-la-tech-le-difficile-retour-sur-terre-des-licornes-francaises_6826555_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T06:00:20+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "7e9e8b56e8e2": {
+   "titre": "Mahdia : cueillette des olives sous tension",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/mahdia-cueillette-des-olives-sous-tension/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T12:04:48+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "819a1b4430eb": {
+   "titre": "76 IA Piratage de Google : du code de deux modèles Gemini dérobé pendant Noël Il y a 5 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/piratage-google-code-gemini-4-hydrogen-carbon/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "8927eb01513a": {
+   "titre": "AKSA Composite démarrera sa production en Tunisie en 2028",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/aksa-composite-demarrera-sa-production-en-tunisie-en-2028/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "905a00b45cc0": {
+   "titre": "L’Egypte accélère dans les énergies renouvelables, poussée par la succession de crises au Moyen-Orient",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/30/l-egypte-accelere-dans-les-energies-renouvelables-poussee-par-la-succession-de-crises-au-moyen-orient_6826596_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T15:00:03+01:00",
+   "langue": "fr",
+   "payant": true
+  },
+  "adf5b8990f4a": {
+   "titre": "101 International L’Iran signale quatre pétroliers touchés à l’est d’Ormuz et met en garde la Corée du Sud, le Golfe exporte 28 % de pétrole Il y a 6 heures",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/iran-detroit-ormuz-quatre-petroliers-coree-du-sud-30-decembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "b6f56584a186": {
+   "titre": "Tunisie : Anis Suissi nommé directeur général du Golden Tulip President Hammamet",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-anis-suissi-nomme-directeur-general-du-golden-tulip-president-hammamet/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e0a901123754": {
+   "titre": "Des secrets de l'IA de Google dérobés, l'ampleur du vol inconnue",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261230-des-secrets-de-l-ia-de-google-d%C3%A9rob%C3%A9s-l-ampleur-du-vol-inconnue",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T09:31:18+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e17ac2af2e26": {
+   "titre": "Cyberattaque : Google confirme le vol de code de deux modèles d'IA Gemini",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/cyberattaque-google-confirme-le-vol-de-code-de-deux-modeles-d-ia-gemini_66627",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T10:50:56+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "e248c8316ad6": {
+   "titre": "Espagne : l'inflation ralentit à 3,5 % en décembre (INE)",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20963561-espagne",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "ef419b1ff09c": {
+   "titre": "BRVM : L'automobile vole la vedette dans une séance largement haussière",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/brvm-l-automobile-vole-la-vedette-dans-une-seance-largement-haussiere_66616",
+   "url_traduite": null,
+   "publie_le": "2026-12-29T16:09:41+01:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "f22b1fe2ca55": {
+   "titre": "Tunisiens résidant à l’étranger : au-delà des transferts, un potentiel économique",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/30/580184/tunisiens-residant-a-letranger-au-dela-des-transferts-un-potentiel-economique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T14:24:08.395083+00:00",
+   "langue": "fr",
+   "payant": false
+  },
+  "fc7f0a5d58ed": {
+   "titre": "Tunisiens de l’étranger : moteurs du développement",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/tunisiens-de-letranger-moteurs-du-developpement/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T08:43:52+01:00",
+   "langue": "fr",
+   "payant": false
+  }
+ }
+}
