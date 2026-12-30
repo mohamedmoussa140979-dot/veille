@@ -1085,3 +1085,11 @@
 {"t": "2026-12-30T23:09:48.292749+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 404", "ctx": {"source": "economiste-maghrebin"}}
 {"t": "2026-12-30T23:09:48.292809+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "managers : page lue mais aucun article reconnu", "ctx": {"source": "managers"}}
 {"t": "2026-12-30T23:09:58.038176+01:00", "niveau": "info", "code": "collecte_terminee", "message": "29 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "47", "sources_en_erreur": "2", "lus": "2365", "rejetes": "5", "resolutions": "1", "resolutions_echec": "0"}}
+{"t": "2026-12-30T23:51:18.526072+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gnews"}}
+{"t": "2026-12-30T23:52:17.693721+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gnews"}}
+{"t": "2026-12-30T23:53:13.144457+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-30T23:54:12.862870+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-30T23:54:53.484612+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-30T23:56:18.693517+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-30T23:57:26.900033+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2026-12-30T23:57:31.182374+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 2, \"gdelt\": 5, \"flux\": 0}", "ctx": {}}
