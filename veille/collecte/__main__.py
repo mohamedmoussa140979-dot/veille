@@ -17,6 +17,7 @@ import sys
 
 from veille import temps
 from veille.collecte import essai_source
+from veille.collecte.agenda import actualiser_agenda
 from veille.collecte.alertes import construire_message
 from veille.collecte.filtre import Filtre
 from veille.collecte.liens import lien_traduit
@@ -102,6 +103,11 @@ def main(argv: list[str]) -> int:
         chat_id=chat_id,
         plage_silencieuse=config.plage_silencieuse,
     )
+
+    try:
+        actualiser_agenda(client, etat, journal, temps.maintenant())
+    except Exception as exc:  # noqa: BLE001 - l'agenda ne fait jamais échouer la collecte
+        journal.erreur("agenda_ins_erreur", journal.masquer(str(exc))[:200])
 
     r = rapport
     print(f"\n=== Collecte : {r.sources_ok}/{len(sources)} sources lues, {r.lus} articles")

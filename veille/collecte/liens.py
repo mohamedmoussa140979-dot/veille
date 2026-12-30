@@ -35,13 +35,17 @@ def detecter_langue(texte: str, defaut: str) -> str:
 # --- Google News ------------------------------------------------------------------------
 
 
-def resoudre_google_news(client, url: str, journal=None) -> str | None:
+REFUS_GOOGLE = (429, 503)
+
+
+def resoudre_google_news(client, url: str, journal=None, refus: list | None = None) -> str | None:
     """Résout un lien `news.google.com/rss/articles/…` vers l'URL de l'article.
 
     Les identifiants actuels ne se décodent plus hors ligne (jeton opaque). Méthode : la page
     de l'article fournit une signature et un horodatage, qu'un appel `batchexecute` échange
     contre l'URL réelle. Point d'accès non documenté de Google, utilisé avec l'accord du
     porteur (14/11/2026) ; en cas d'échec on renvoie None et l'article n'est pas publié.
+    Un refus (429, 503) est en plus ajouté à `refus` : l'appelant espace ses essais.
     """
     m = re.search(r"/articles/([^/?#]+)", url)
     if not m:
@@ -51,6 +55,8 @@ def resoudre_google_news(client, url: str, journal=None) -> str | None:
         page = client.get(f"https://news.google.com/rss/articles/{ident}", essais=2)
         signature = re.search(r'data-n-a-sg="([^"]+)"', page.text)
         horodatage = re.search(r'data-n-a-ts="([^"]+)"', page.text)
+        if refus is not None and page.status_code in REFUS_GOOGLE:
+            refus.append(page.status_code)
         if page.status_code != 200 or not signature or not horodatage:
             raise ValueError(f"page d'article inexploitable (HTTP {page.status_code})")
         interne = json.dumps(
@@ -72,6 +78,8 @@ def resoudre_google_news(client, url: str, journal=None) -> str | None:
             headers={"Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"},
             essais=2,
         )
+        if refus is not None and r.status_code in REFUS_GOOGLE:
+            refus.append(r.status_code)
         reel = json.loads(json.loads(r.text.split("\n\n")[1])[0][2])[1]
     except (ErreurReseau, ValueError, IndexError, KeyError, TypeError) as exc:
         if journal:

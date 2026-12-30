@@ -8,7 +8,7 @@ from pathlib import Path
 
 import jsonschema
 
-SCHEMA_CHEMIN = Path(__file__).resolve().parent.parent.parent / "schema" / "edition.v1.json"
+DOSSIER_SCHEMAS = Path(__file__).resolve().parent.parent.parent / "schema"
 
 # Ordre d'affichage des chapitres (le chapitre 1, « L'essentiel », est un bloc à part).
 CHAPITRES = [
@@ -16,7 +16,7 @@ CHAPITRES = [
     ("bourse-entreprises", "Bourse, entreprises et acteurs économiques"),
     ("international", "Économie et marchés internationaux"),
     ("afrique", "Économie africaine"),
-    ("technologie", "Technologie"),
+    ("technologie", "Technologie et IA"),
 ]
 TITRES = dict(CHAPITRES)
 RUBRIQUES = {
@@ -27,6 +27,7 @@ RUBRIQUES = {
 }
 MAX_SUJETS = 5
 MAX_ESSENTIEL = 5
+MAX_VIDEOS = 3
 
 # Les quatre chiffres de l'en-tête Mizeniti : à `null` jusqu'au lot V3.
 CHIFFRES_VIDES = [
@@ -41,25 +42,30 @@ class EditionInvalide(Exception):
     pass
 
 
-def charger_schema() -> dict:
-    return json.loads(SCHEMA_CHEMIN.read_text(encoding="utf-8"))
+def charger_schema(version: int = 1) -> dict:
+    return json.loads((DOSSIER_SCHEMAS / f"edition.v{version}.json").read_text(encoding="utf-8"))
 
 
 def valider_edition(edition: dict) -> None:
-    """Schéma v1 + règles du § 4 : liens présents, aucun Google News, aucun `utm_`, ids connus."""
+    """Schéma de sa version + règles du § 4 : liens, aucun Google News ni `utm_`, ids connus."""
+    version = 2 if edition.get("version") == 2 else 1
     try:
-        jsonschema.validate(edition, charger_schema())
+        jsonschema.validate(edition, charger_schema(version))
     except jsonschema.ValidationError as exc:
         champ = ".".join(str(p) for p in exc.absolute_path) or "racine"
-        raise EditionInvalide(f"schéma v1 : {champ} : {exc.message}") from exc
+        raise EditionInvalide(f"schéma v{version} : {champ} : {exc.message}") from exc
     articles = edition["articles"]
     references = [a for p in edition["essentiel"] for a in p["articles"]]
     references += [a for c in edition["chapitres"] for s in c["sujets"] for a in s["articles"]]
+    for n in edition.get("ia", []):
+        if "news.google.com" in n["url"] or re.search(r"[?&](utm_[a-z]+|fbclid|gclid)=", n["url"]):
+            raise EditionInvalide("ia : lien Google News ou paramètre de suivi")
     inconnus = sorted({a for a in references if a not in articles})
     if inconnus:
         raise EditionInvalide(f"articles cités mais absents : {', '.join(inconnus)}")
     for c in edition["chapitres"]:
-        if not c["sujets"] and not c["tableau"]:
+        a_part = c["cle"] == "technologie" and bool(edition.get("ia"))
+        if not c["sujets"] and not c["tableau"] and not a_part:
             raise EditionInvalide(f"chapitre {c['cle']} vide : ni sujet ni tableau")
     ordre = [c for c, _ in CHAPITRES]
     cles = [c["cle"] for c in edition["chapitres"]]

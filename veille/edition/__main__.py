@@ -1,10 +1,14 @@
 """Produit une édition.
 
-Usage : `python -m veille.edition [--type matin|soir|weekend] [--heures N] [--a-blanc]`.
+Usage : `python -m veille.edition [--type matin|midi|soir|weekend] [--heures N]
+[--refaire] [--a-blanc]`.
 
 Sans option : lit l'état sur `data`, écrit `editions/AAAA-MM-JJ-<type>.json` et envoie le message
 Telegram. --heures N : fenêtre forcée aux N dernières heures (premier essai, reprise).
 --a-blanc : état local `_etat_local/`, aucun envoi Telegram.
+
+Un passage dont l'édition existe déjà (secours GitHub, double lancement) ne produit et n'envoie
+rien. --refaire (republication demandée), --heures (reprise) et --a-blanc refont.
 """
 
 from __future__ import annotations
@@ -21,6 +25,7 @@ from veille.edition import message
 from veille.edition.envoi import envoyer_edition
 from veille.edition.fenetre import (
     CHEMIN_HISTORIQUE,
+    CRONS_SECOURS,
     calculer_fenetre,
     charger_articles,
     fichier_et_id,
@@ -36,7 +41,9 @@ from veille.journal import Journal
 from veille.marches import mizeniti, tableaux, yahoo
 from veille.telegram import envoyer
 
-NOMS = {"matin": "du matin", "soir": "du soir", "weekend": "du week-end"}
+# Messages déjà partis sans édition écrite : rien à publier, ou échec signalé.
+CHEMIN_ECHEANCES = "state/echeances.json"
+NOMS = {"matin": "du matin", "midi": "de 13 h", "soir": "du soir", "weekend": "du week-end"}
 
 
 def url_pages() -> str | None:
@@ -103,32 +110,66 @@ def main(argv: list[str]) -> int:
         if demande != "auto"
         else type_depuis_cron(os.environ.get("EDITION_SCHEDULE", "")) or type_pour(maintenant)
     )
-    ident, enregistre = fichier_et_id(type_edition, maintenant)
+    cron = os.environ.get("EDITION_SCHEDULE", "").strip()
+    ident, enregistre = fichier_et_id(
+        type_edition, maintenant, secours=CRONS_SECOURS.get(cron) == type_edition
+    )
+    forcee = a_blanc or "--refaire" in argv or option(argv, "--heures") is not None
+    suivi = {} if forcee else etat.lire_json(CHEMIN_ECHEANCES, {}).get(ident, {})
+    if not forcee and (etat.lire(f"editions/{ident}.json") or suivi.get("vide")):
+        print(f"Édition {ident} déjà traitée : rien à faire (--refaire pour forcer).")
+        return 0
+
+    def marquer(cle: str) -> None:
+        def ajouter(d: dict) -> dict:
+            d[ident] = {**d.get(ident, {}), cle: temps.en_tunis(maintenant).isoformat()}
+            return dict(sorted(d.items())[-60:])
+
+        etat.modifier_json(CHEMIN_ECHEANCES, ajouter, defaut={})
+
     historique = etat.lire_json(CHEMIN_HISTORIQUE, [])
     if option(argv, "--heures"):
         debut, fin = maintenant - timedelta(hours=float(option(argv, "--heures"))), maintenant
     else:
-        debut, fin = calculer_fenetre(type_edition, maintenant, historique)
+        debut, fin = calculer_fenetre(type_edition, maintenant, historique, ident)
     articles = charger_articles(etat, debut, fin)
     print(f"Édition {ident} ({type_edition}) : fenêtre {debut.isoformat()} → {fin.isoformat()}, "
           f"{len(articles)} article(s)")  # fmt: skip
 
+    reglages = params.get("edition") or {}
+    midi = enregistre == "midi"
+    # au point de 13 h, Telegram n'est envoyé que si le réglage le demande (à décider)
+    avec_telegram = not midi or bool(reglages.get("midi_telegram"))
     ia = Ia.depuis_environnement(params, client, journal, etat=etat)
+    marches = donnees_marches(client, params, journal) if articles else None
+    if marches and midi:  # pas de tableaux à 13 h
+        marches = {**marches, "tableaux": {}}
     try:
         edition = produire_edition(
             ia=ia, articles=articles, type_enregistre=enregistre, ident=ident,
             maintenant=maintenant, journal=journal,
-            marches=donnees_marches(client, params, journal),
+            marches=marches,
+            ecart_max_chiffres_pct=reglages.get("ecart_max_chiffres_pct"),
+            format_version=2 if midi else reglages.get("format", 1),
+            precedentes=editions_du_jour(etat, ident),
         )  # fmt: skip
     except AucuneActualite as exc:
         journal.avertir("edition_vide", str(exc), edition=ident)
-        telegram(enregistre, f"Aucune actualité retenue pour la synthèse {NOMS[type_edition]}.")
+        # à 13 h, rien de neuf : pas d'édition et pas de message (un passage suivant peut réessayer)
+        if not midi and telegram(
+            enregistre, f"Aucune actualité retenue pour la synthèse {NOMS[type_edition]}."
+        ):
+            marquer("vide")
         print("Aucune actualité retenue :", exc)
         return 0
     except (ErreurIa, EditionInvalide) as exc:
         raison = journal.masquer(str(exc))[:300]
         journal.erreur("edition_non_generee", raison, edition=ident)
-        telegram("sante", f"Synthèse {NOMS[type_edition]} non générée : {message_echapper(raison)}")
+        # le secours réessaie de produire, sans redire la même panne
+        if not suivi.get("echec_signale") and telegram(
+            "sante", f"Synthèse {NOMS[type_edition]} non générée : {message_echapper(raison)}"
+        ):
+            marquer("echec_signale")
         print("ÉCHEC :", raison)
         _journal(etat, journal, a_blanc)
         return 1
@@ -137,16 +178,26 @@ def main(argv: list[str]) -> int:
 
     def ecrire(tx) -> None:
         tx.ecrire(f"editions/{ident}.json", contenu)
-        entrees = [
-            h for h in json.loads(tx.lire(CHEMIN_HISTORIQUE, "[]") or "[]") if h["id"] != ident
-        ]
-        entrees.append({"id": ident, "debut": debut.isoformat(), "fin": fin.isoformat()})
+        historique_complet = json.loads(tx.lire(CHEMIN_HISTORIQUE, "[]") or "[]")
+        # heure de la première sortie : un renvoi manuel ne fait pas passer l'édition pour tardive
+        produite = next(
+            (h.get("produite_le") for h in historique_complet if h["id"] == ident), None
+        )
+        entrees = [h for h in historique_complet if h["id"] != ident]
+        entrees.append(
+            {
+                "id": ident,
+                "debut": debut.isoformat(),
+                "fin": fin.isoformat(),
+                "produite_le": produite or temps.en_tunis(maintenant).isoformat(),
+            }
+        )
         tx.ecrire(CHEMIN_HISTORIQUE, json.dumps(entrees[-60:], ensure_ascii=False) + "\n")
 
     etat.transaction(f"data: édition {ident}", ecrire)
     base = url_pages()
     texte = message.construire_message(edition, f"{base}editions/{ident}.html" if base else None)
-    envoye = telegram(enregistre, texte)
+    envoye = telegram(enregistre, texte) if avec_telegram else False
     if a_blanc:
         journal.info("ingest_saute", f"édition {ident} : --a-blanc, aucun envoi à Mizeniti")
     else:  # après Telegram : un Worker lent ne retarde jamais le message ; ne lève jamais
@@ -159,6 +210,19 @@ def main(argv: list[str]) -> int:
     )
     _journal(etat, journal, a_blanc)
     return 0
+
+
+def editions_du_jour(etat, ident: str) -> list[dict]:
+    """Éditions déjà produites ce jour-là, avant celle-ci (matin, puis 13 h)."""
+    jour, type_ = ident[:10], ident[11:]
+    avant = {"midi": ("matin",), "soir": ("matin", "midi")}.get(type_, ())
+    editions = []
+    for t in avant:
+        try:
+            editions.append(json.loads(etat.lire(f"editions/{jour}-{t}.json") or "null"))
+        except ValueError:
+            continue
+    return [e for e in editions if e]
 
 
 def message_echapper(texte: str) -> str:

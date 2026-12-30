@@ -1,0 +1,46 @@
+name: edition-midi
+
+# Point de 13 h (Tunis), en semaine : seulement le neuf depuis le matin ; rien de neuf, rien.
+# Pas de publication de l'archive : elle reprend ce point à l'édition du soir.
+on:
+  schedule:
+    - cron: "0 12 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      refaire:
+        description: "Refaire et renvoyer une édition déjà faite"
+        type: boolean
+        default: false
+
+concurrency:
+  group: veille-edition
+  cancel-in-progress: false
+
+jobs:
+  edition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # écriture de l'édition sur la branche data
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Édition
+        env:
+          PYTHONUNBUFFERED: "1"
+          EDITION_SCHEDULE: ${{ github.event.schedule }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TG_TOKEN_VEILLE: ${{ secrets.TG_TOKEN_VEILLE }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CLAUDE_PLAFOND_USD_MOIS: ${{ vars.CLAUDE_PLAFOND_USD_MOIS }}
+          # Pilotage depuis Mizeniti (AC3) : configuration lue, édition envoyée à l'application.
+          VEILLE_CONFIG_TOKEN: ${{ secrets.VEILLE_CONFIG_TOKEN }}
+          MIZENITI_INGEST_TOKEN: ${{ secrets.MIZENITI_INGEST_TOKEN }}
+        run: python -m veille.edition --type midi ${{ inputs.refaire && '--refaire' || '' }}

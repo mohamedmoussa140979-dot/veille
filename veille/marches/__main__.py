@@ -4,6 +4,9 @@
   encore publiée ; 18:20 (essai 2) : message « séance du JJ/MM non encore publiée ». Jours sans
   séance (week-end, jours fériés de `config/jours_feries.yaml`) : aucun message.
 - international : clôture internationale (Yahoo) et taux BCT, 22:45.
+
+Chaque point part une fois par jour d'échéance ; un passage retardé après minuit reste celui de la
+veille. `--jour` (essai manuel) ignore ces deux règles.
 """
 
 from __future__ import annotations
@@ -11,6 +14,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+from datetime import timedelta
 
 import yaml
 
@@ -65,18 +69,21 @@ def main(argv: list[str]) -> int:
 
     maintenant = temps.maintenant()
     essai_manuel = option(argv, "--jour")  # essai : jour imposé, sans garde-fou ni mémorisation
-    jour = essai_manuel or temps.en_tunis(maintenant).date().isoformat()
-    sans_seance = temps.en_tunis(maintenant).weekday() >= 5 or jour in jours_feries()
+    echeance = temps.en_tunis(maintenant)
+    if echeance.hour < 12:  # les points partent l'après-midi et le soir : c'est celui de la veille
+        echeance -= timedelta(days=1)
+    jour = essai_manuel or echeance.date().isoformat()
+    sans_seance = echeance.weekday() >= 5 or jour in jours_feries()
     if sans_seance and not essai_manuel:
         print(f"{jour} : jour sans séance, aucun point.")
         return 0
 
     base = params["marches"]["mizeniti_url"]
     etat_marches = etat.lire_json(CHEMIN_ETAT, {})
+    if etat_marches.get(f"{point}_envoye") == jour and not essai_manuel:
+        print(f"Point {point} déjà envoyé pour le {jour}.")
+        return 0
     if point == "bourse":
-        if etat_marches.get("bourse_envoye") == jour and not essai_manuel:
-            print("Point Bourse déjà envoyé aujourd'hui.")
-            return 0
         bourse, _taux = mizeniti.charger(client, base, journal)
         publiee = bourse is not None and bourse["seance"] == jour
         if not publiee and essai == 1:
@@ -99,12 +106,12 @@ def main(argv: list[str]) -> int:
         except Exception as exc:  # noqa: BLE001 - journalisé, code de sortie non nul
             journal.erreur("marches_telegram_echec", journal.masquer(str(exc))[:200], point=point)
             code = 1
-    if envoye and point == "bourse" and not essai_manuel:
+    if envoye and not essai_manuel:
         etat.modifier_json(
             CHEMIN_ETAT,
-            lambda d: {**d, "bourse_envoye": jour},
+            lambda d: {**d, f"{point}_envoye": jour},
             defaut={},
-            message="data: point Bourse",
+            message=f"data: point {point}",
         )
     if not a_blanc:
         utiles = [e for e in journal.evenements if e["niveau"] != "info"]

@@ -11,7 +11,7 @@ from veille.http import ErreurReseau
 API = "https://query1.finance.yahoo.com/v8/finance/chart/"
 PAGE = "https://finance.yahoo.com/quote/"
 
-# (clé, libellé, symbole Yahoo, unité). Le MASI n'a pas de symbole Yahoo : tiret (constat V3).
+# (clé, libellé, symbole Yahoo, unité).
 INSTRUMENTS = [
     ("brent", "Brent", "BZ=F", "USD le baril"),
     ("gaz", "Gaz naturel", "NG=F", "USD par MMBtu"),
@@ -20,7 +20,6 @@ INSTRUMENTS = [
     ("sp500", "S&P 500", "^GSPC", "points"),
     ("eurostoxx50", "Euro Stoxx 50", "^STOXX50E", "points"),
     ("cac40", "CAC 40", "^FCHI", "points"),
-    ("masi", "MASI", None, "points"),
     ("eurusd", "EUR/USD", "EURUSD=X", ""),
 ]
 

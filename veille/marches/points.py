@@ -99,7 +99,7 @@ def _element(ligne: dict) -> str:
 
 GROUPES_INTERNATIONAL = [
     ("Matières premières", ("brent", "gaz", "or", "ble")),
-    ("Indices", ("sp500", "eurostoxx50", "cac40", "masi")),
+    ("Indices", ("sp500", "eurostoxx50", "cac40")),
     ("Devises", ("eurusd", "eur_tnd", "usd_tnd")),
 ]
 

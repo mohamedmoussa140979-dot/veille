@@ -57,6 +57,8 @@ class Article:
     media_url: str | None = None  # site annoncé par Google News, pour contrôler la résolution
     groupe: str | None = None  # identifiant du premier article traitant le même fait
     vu_le: str | None = None  # première observation par la collecte (fenêtre des éditions)
+    heure_connue: bool | None = None  # False : la source ne donne que le jour (ou aucune date)
+    video: bool | None = None  # vidéo d'une chaîne : jamais un sujet d'actualité
 
     @property
     def id(self) -> str:

@@ -81,8 +81,12 @@ class Gemini:
         attentes: tuple[float, ...] = (10, 30, 60),
         max_modeles: int = 6,
         sleep: Callable[[float], None] = time.sleep,
+        budget_s: float | None = None,
+        horloge: Callable[[], float] = time.monotonic,
     ):
         self._cle = cle
+        self.budget_s = budget_s  # temps total par demande : au-delà, le secours prend la main
+        self._horloge = horloge
         self.client = client
         self.journal = journal
         self.attentes = tuple(attentes)
@@ -122,14 +126,16 @@ class Gemini:
         self.journal.info("gemini_modeles", ", ".join(self._modeles[: self.max_modeles]))
         return self._modeles
 
-    def _appel(self, modele: str, charge: dict) -> tuple[int | None, str | None, str]:
+    def _appel(
+        self, modele: str, charge: dict, delai: float = 180
+    ) -> tuple[int | None, str | None, str]:
         try:
             r = self.client.post(
                 f"{GEMINI_API}/models/{modele}:generateContent",
                 headers=self._en_tetes,
                 json=charge,
                 essais=1,
-                timeout=180,
+                timeout=delai,
             )
         except ErreurReseau as exc:
             return None, None, str(exc)
@@ -155,11 +161,18 @@ class Gemini:
             }
         ecartes: set[str] = set()
         derniere = "aucun modèle disponible"
+        fin = None if self.budget_s is None else self._horloge() + self.budget_s
+
+        def reste() -> float:
+            return 180 if fin is None else min(180, fin - self._horloge())
+
         for tour in range(len(self.attentes) + 1):
             transitoire = False
             candidats = [m for m in self.modeles() if m not in ecartes][: self.max_modeles]
             for modele in candidats:
-                statut, texte, detail = self._appel(modele, charge)
+                if reste() <= 0:
+                    raise ErreurIa(f"Gemini trop lent, temps épuisé ({derniere})")
+                statut, texte, detail = self._appel(modele, charge, reste())
                 if texte:
                     self.journal.info("gemini_modele_utilise", modele, tour=tour + 1)
                     return texte, modele
@@ -172,7 +185,7 @@ class Gemini:
                     transitoire = True
                 derniere = f"{modele} : HTTP {statut} {detail}".strip()
                 self.journal.avertir("gemini_modele_echec", derniere, tour=tour + 1)
-            if not transitoire or tour >= len(self.attentes):
+            if not transitoire or tour >= len(self.attentes) or reste() <= self.attentes[tour]:
                 break
             self._sleep(self.attentes[tour])
         raise ErreurIa(f"Gemini indisponible ({derniere})")
@@ -354,6 +367,7 @@ class Ia:
                 journal,
                 attentes=tuple(parametres["gemini"]["attentes_s"]),
                 max_modeles=parametres["gemini"]["max_modeles"],
+                budget_s=parametres["gemini"].get("budget_s"),
             )
             if cle_gemini
             else None

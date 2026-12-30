@@ -70,11 +70,12 @@ def test_weekend_et_jour_ferie_aucun_message(env):
 
 
 def test_cloture_internationale(env):
-    _, envoyes, _, heure = env
+    _, envoyes, mp, heure = env
+    mp.setattr(cli.yahoo, "lire_internationaux", lambda *a, **k: {**yahoo_complet(), "gaz": None})
     heure(datetime(2026, 11, 13, 21, 45, tzinfo=UTC))
     assert cli.main(["--point", "international"]) == 0
     assert envoyes[0][0] == "marches" and "Clôture internationale" in envoyes[0][1]
-    assert "MASI : —" in envoyes[0][1] and "Sources : Yahoo Finance, BCT" in envoyes[0][1]
+    assert "Gaz naturel : —" in envoyes[0][1] and "Sources : Yahoo Finance, BCT" in envoyes[0][1]
 
 
 def test_point_et_essai_lus_dans_l_horaire_du_workflow(env):

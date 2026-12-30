@@ -24,6 +24,8 @@ def _registre() -> dict[str, Callable[[bytes, dict], list[Article]]]:
     from veille.collecte.lecteurs.html_generique import lire_html
     from veille.collecte.lecteurs.ins import lire_ins
     from veille.collecte.lecteurs.rss import lire_rss
+    from veille.collecte.lecteurs.terafinances import lire_terafinances
+    from veille.collecte.lecteurs.youtube import lire_youtube
 
     return {
         "rss": lire_rss,
@@ -33,6 +35,8 @@ def _registre() -> dict[str, Callable[[bytes, dict], list[Article]]]:
         "ins": lire_ins,
         "cmf": lire_cmf,
         "bvmt": lire_bvmt,
+        "terafinances": lire_terafinances,
+        "youtube": lire_youtube,
     }
 
 

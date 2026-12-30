@@ -7,10 +7,13 @@ from datetime import date, datetime, timedelta
 
 from veille import temps
 
-# Délai de silence au-delà duquel une source est signalée (spec § 10) : presse 3 jours ouvrés,
-# INS 10 jours, BCT, CMF et BVMT 7 jours.
-SEUIL_PRESSE_JOURS_OUVRES = 3
-SEUILS_JOURS = {"ins": 10, "bct": 7, "cmf": 7, "bvmt": 7}
+# Silence au-delà duquel une source active est signalée (R8). Les sources lentes ont leur propre
+# délai (réglage « sante.delais_jours », par identifiant de source ou par type).
+SEUIL_SILENCE_JOURS = 14
+RETARD_EDITION = timedelta(minutes=60)
+HEURES_PREVUES = {"matin": (7, 30), "soir": (18, 30), "weekend": (9, 30)}
+# Faits ponctuels : signalés une fois, sans message de résolution.
+PONCTUELLES = ("tache_en_echec", "edition_manquante", "edition_en_retard", "resume_manquant")
 ERREURS_CONSECUTIVES_MAX = 6  # environ une journée de passages en échec
 
 # Plus long silence normal de chaque workflow planifié, en heures (week-ends compris) + marge.
@@ -37,7 +40,9 @@ def _jour(iso: str | None) -> date | None:
     return temps.en_tunis(datetime.fromisoformat(iso)).date() if iso else None
 
 
-def controle_sources(sources: list[dict], stats: dict, maintenant: datetime) -> list[Anomalie]:
+def controle_sources(
+    sources: list[dict], stats: dict, maintenant: datetime, delais: dict | None = None
+) -> list[Anomalie]:
     """Sources sans aucun nouvel article au-delà de leur délai, ou illisibles depuis longtemps."""
     anomalies, aujourdhui = [], temps.en_tunis(maintenant).date()
     for s in sources:
@@ -57,16 +62,14 @@ def controle_sources(sources: list[dict], stats: dict, maintenant: datetime) -> 
         derniere = _jour(st.get("dernier_nouvel_article")) or _jour(st.get("premier_passage"))
         if derniere is None:
             continue  # pas encore observée : rien à reprocher
-        if s["type"] in SEUILS_JOURS:
-            silence, limite, unite = (aujourdhui - derniere).days, SEUILS_JOURS[s["type"]], "jours"
-        else:
-            silence = jours_ouvres_depuis(derniere, aujourdhui)
-            limite, unite = SEUIL_PRESSE_JOURS_OUVRES, "jours ouvrés"
+        delais = delais or {}
+        limite = delais.get(s["id"]) or delais.get(s["type"]) or SEUIL_SILENCE_JOURS
+        silence = (aujourdhui - derniere).days
         if silence >= limite:
             anomalies.append(
                 Anomalie(
                     f"source_muette:{s['id']}",
-                    f"{s['nom']} : aucun nouvel article depuis {silence} {unite} "
+                    f"{s['nom']} : aucun nouvel article depuis {silence} jours "
                     f"(dernier le {derniere.strftime('%d/%m')})",
                     "vérifier la source, ou la mettre en pause (actif: false) dans sources.yaml",
                 )
@@ -74,14 +77,44 @@ def controle_sources(sources: list[dict], stats: dict, maintenant: datetime) -> 
     return anomalies
 
 
+# Une page injoignable un jour n'est pas une panne ; une page de forme changée l'est tout de suite.
+ECHECS_AGENDA_MAX = 3
+
+
+def controle_agenda(suivi: dict) -> list[Anomalie]:
+    """Calendrier des statistiques de l'INS : forme changée, page illisible, cases non reconnues."""
+    echecs = suivi.get("echecs", 0)
+    if echecs and (suivi.get("nature") == "forme" or echecs >= ECHECS_AGENDA_MAX):
+        return [
+            Anomalie(
+                "agenda_ins_illisible",
+                f"Calendrier de l'INS non lu ({suivi.get('erreur', 'erreur inconnue')[:80]}) : "
+                "la carte « À venir à l'INS » n'est plus mise à jour",
+                "ouvrir ins.tn/calendar : le tableau a peut-être changé de forme",
+            )
+        ]
+    if suivi.get("illisibles"):
+        return [
+            Anomalie(
+                "agenda_ins_cases",
+                f"Calendrier de l'INS : {suivi['illisibles']} case(s) non reconnue(s), écartée(s)",
+                "comparer avec ins.tn/calendar",
+            )
+        ]
+    return []
+
+
 def controle_taches(runs: list[dict], maintenant: datetime) -> list[Anomalie]:
     """Tâches planifiées en échec dans les dernières 24 h, ou qui ne tournent plus."""
     anomalies = []
-    for nom, silence_max in SILENCE_MAX_H.items():
+    # le point de 13 h n'a pas de silence maximal (rien de neuf : rien), seulement ses échecs
+    for nom, silence_max in {**SILENCE_MAX_H, "edition-midi": None}.items():
         des_runs = [r for r in runs if r["name"] == nom]
         reussis = [r for r in des_runs if r.get("conclusion") == "success"]
         dernier_ok = max((datetime.fromisoformat(r["created_at"]) for r in reussis), default=None)
-        if dernier_ok is None or maintenant - dernier_ok > timedelta(hours=silence_max):
+        if silence_max and (
+            dernier_ok is None or maintenant - dernier_ok > timedelta(hours=silence_max)
+        ):
             anomalies.append(
                 Anomalie(
                     f"tache_muette:{nom}",
@@ -112,18 +145,58 @@ def dernier_jour_ouvre(maintenant: datetime, jours_feries: set[str]) -> date:
     return jour
 
 
-def controle_editions(fichiers: set[str], maintenant: datetime) -> list[Anomalie]:
-    """Édition manquante : matin et soir en semaine, une seule (matin) le week-end."""
+def jour_controle(maintenant: datetime) -> date:
+    """Jour examiné : un contrôle retardé après minuit regarde encore la veille."""
     t = temps.en_tunis(maintenant)
-    attendues = ["matin"] if t.weekday() >= 5 else ["matin", "soir"]
+    return (t - timedelta(days=1)).date() if t.hour < 12 else t.date()
+
+
+def controle_editions(
+    fichiers: set[str], maintenant: datetime, historique: list[dict] | None = None
+) -> list[Anomalie]:
+    """Édition manquante ou en retard : matin et soir en semaine, une seule le week-end."""
+    jour = jour_controle(maintenant)
+    week_end = jour.weekday() >= 5
+    attendues = ["matin"] if week_end else ["matin", "soir"]
+    produites = {h["id"]: h.get("produite_le") for h in historique or []}
+    anomalies = []
+    for e in attendues:
+        ident = f"{jour.isoformat()}-{e}"
+        if f"editions/{ident}.json" not in fichiers:
+            anomalies.append(
+                Anomalie(
+                    f"edition_manquante:{ident}",
+                    f"Édition {e} du {jour:%d/%m} absente",
+                    "relancer le workflow « edition » (type et heures) ; voir l'alerte ⚠️ de l'édition",
+                )
+            )
+            continue
+        if not produites.get(ident):
+            continue
+        h, m = HEURES_PREVUES["weekend" if week_end else e]
+        prevue = datetime(jour.year, jour.month, jour.day, h, m, tzinfo=temps.TUNIS)
+        sortie = temps.en_tunis(datetime.fromisoformat(produites[ident]))
+        if sortie - prevue > RETARD_EDITION:
+            anomalies.append(
+                Anomalie(
+                    f"edition_en_retard:{ident}",
+                    f"Édition {e} du {jour:%d/%m} sortie en retard, à {sortie:%H:%M}",
+                    "vérifier les horaires du workflow « edition » dans l'onglet Actions",
+                )
+            )
+    return anomalies
+
+
+def controle_resumes(evenements: list[dict]) -> list[Anomalie]:
+    """Sujets publiés avec leur titre seul (R3)."""
     return [
         Anomalie(
-            f"edition_manquante:{t.date()}-{e}",
-            f"Édition {e} du {t:%d/%m} absente",
-            "relancer le workflow « edition » (type et heures) ; voir l'alerte ⚠️ de l'édition",
+            f"resume_manquant:{e.get('t', '')}",
+            f"{e.get('ctx', {}).get('nb', '?')} sujet(s) publié(s) sans résumé",
+            "ouvrir l'édition concernée ; si cela se répète, voir le journal de l'IA",
         )
-        for e in attendues
-        if f"editions/{t.date().isoformat()}-{e}.json" not in fichiers
+        for e in evenements
+        if e["code"] == "edition_resume_manquant"
     ]
 
 

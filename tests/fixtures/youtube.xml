@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns="http://www.w3.org/2005/Atom">
+ <title>Chaîne inventée</title>
+ <entry><yt:videoId>aaaaaaaaaaa</yt:videoId><title>Première vidéo inventée sur un modèle d'IA</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=aaaaaaaaaaa"/><published>2026-12-24T10:00:00+00:00</published></entry>
+ <entry><yt:videoId>bbbbbbbbbbb</yt:videoId><title>Deuxième vidéo inventée, format court</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/bbbbbbbbbbb"/><published>2026-12-23T10:00:00+00:00</published></entry>
+</feed>

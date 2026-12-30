@@ -24,6 +24,9 @@ from veille.sante import controle
 from veille.sante.message import message_anomalies, message_semaine_complete, phrase_semaine
 from veille.telegram import envoyer
 
+CHEMIN_SIGNALEES = "state/sante.json"
+CHEMIN_SEMAINE = "state/sante_semaine.json"  # message du dimanche : une fois
+
 
 def charger_evenements(etat, maintenant: datetime) -> list[dict]:
     """Événements de `sante/` des dernières 24 h (mois courant et précédent)."""
@@ -88,10 +91,16 @@ def rassembler(
     plafond = plafond_claude_usd(params)
     attendue = controle.dernier_jour_ouvre(maintenant, jours_feries())
     anomalies = (
-        controle.controle_sources(sources, stats, maintenant)
+        controle.controle_sources(
+            sources, stats, maintenant, (params.get("sante") or {}).get("delais_jours")
+        )
+        + controle.controle_agenda(etat.lire_json("state/agenda.json", {}))
         + controle.controle_taches(runs, maintenant)
         + controle.controle_pilotage(evenements)
-        + controle.controle_editions(set(etat.lister("editions")), maintenant)
+        + controle.controle_editions(
+            set(etat.lister("editions")), maintenant, etat.lire_json("state/editions.json", [])
+        )
+        + controle.controle_resumes(evenements)
         + controle.controle_ia(
             evenements, etat.lire_json("state/claude.json", {}), plafond, maintenant
         )
@@ -135,15 +144,30 @@ def main(argv: list[str]) -> int:
     anomalies, editions, alertes = rassembler(
         etat, client, journal, maintenant, params, runs, config
     )
-    dimanche = "--dimanche" in argv or temps.en_tunis(maintenant).weekday() == 6
+    jour = controle.jour_controle(maintenant)
+    force = "--dimanche" in argv
+    deja_semaine = etat.lire_json(CHEMIN_SEMAINE, {}).get("envoyee") == jour.isoformat()
+    dimanche = force or (jour.weekday() == 6 and not deja_semaine)
 
     for a in anomalies:
         print(f"⚠ {a.texte}\n   ➜ {a.action}")
     print(f"{len(anomalies)} anomalie(s) ; semaine : {editions} édition(s), {alertes} alerte(s)")
+    # chaque échec est signalé une fois, puis à sa résolution
+    deja = etat.lire_json(CHEMIN_SIGNALEES, {})
+    nouvelles = [a for a in anomalies if a.code not in deja]
+    en_cours = {a.code for a in anomalies}
+    resolues = [
+        texte
+        for code, texte in deja.items()
+        if code not in en_cours and not code.startswith(controle.PONCTUELLES)
+    ]
     messages = []
-    if anomalies:
-        semaine = phrase_semaine(editions, alertes) if dimanche else None
-        messages.append(("sante", message_anomalies(anomalies, semaine)))
+    semaine = phrase_semaine(editions, alertes) if dimanche else None
+    if nouvelles or resolues:
+        messages.append(("sante", message_anomalies(nouvelles, semaine, resolues)))
+    elif dimanche and anomalies:
+        suite = f"{len(anomalies)} anomalie(s) déjà signalée(s), toujours en cours. {semaine}"
+        messages.append(("sante", suite))
     elif dimanche:
         messages.append(("sante_ok", message_semaine_complete(editions, alertes)))
     code = 0
@@ -154,6 +178,20 @@ def main(argv: list[str]) -> int:
             except Exception as exc:  # noqa: BLE001
                 journal.erreur("sante_telegram_echec", journal.masquer(str(exc))[:200])
                 code = 1
+        if code == 0 and not a_blanc:  # retenu seulement si le message est bien parti
+            etat.modifier_json(
+                CHEMIN_SIGNALEES,
+                lambda _: {a.code: a.texte for a in anomalies},
+                defaut={},
+                message="data: anomalies signalées",
+            )
+            if dimanche and not force:
+                etat.modifier_json(
+                    CHEMIN_SEMAINE,
+                    lambda _: {"envoyee": jour.isoformat()},
+                    defaut={},
+                    message="data: message de la semaine",
+                )
     journal.info(
         "sante_controle", f"{len(anomalies)} anomalie(s)", editions=editions, alertes=alertes
     )

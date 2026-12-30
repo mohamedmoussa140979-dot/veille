@@ -114,15 +114,16 @@ def test_site_sans_edition_reste_valide(tmp_path):
 # --- V3 : tableaux des chapitres 3 et 4 -------------------------------------------------
 
 
-def edition_avec_marches():
+def edition_avec_marches(absents=()):
     from tests.test_marches import bourse, taux, yahoo_complet
     from veille.marches import tableaux
 
+    cours = {**yahoo_complet(), **dict.fromkeys(absents)}
     marches = {
         "chiffres": tableaux.chiffres(bourse(), yahoo_complet(), taux()),
         "tableaux": {
             "bourse-entreprises": tableaux.tableau_bourse(bourse()),
-            "international": tableaux.tableau_international(yahoo_complet(), taux()),
+            "international": tableaux.tableau_international(cours, taux()),
         },
     }
     from tests.test_edition import ARTICLES, CLASSEMENT_OK, MAINTENANT, FauxIa, redaction
@@ -155,17 +156,17 @@ def test_edition_avec_tableaux_et_quatre_chiffres_valide_le_contrat():
 
 
 def test_message_telegram_contient_les_tableaux():
-    m = message.construire_message(edition_avec_marches())
+    m = message.construire_message(edition_avec_marches(absents=["gaz"]))
     assert "Bourse de Tunis · séance du 13/11/2026" in m and "TUNINDEX" in m and "▲ Hausses" in m
-    assert "Matières premières" in m and "MASI —" in m and "EUR/TND (BCT)" in m
+    assert "Matières premières" in m and "Gaz naturel —" in m and "EUR/TND (BCT)" in m
     assert equilibre(m)
 
 
 def test_archive_affiche_les_tableaux_avec_liens_et_tirets(tmp_path):
-    archive.construire_site([edition_avec_marches()], tmp_path, date(2026, 11, 17))
+    archive.construire_site([edition_avec_marches(absents=["gaz"])], tmp_path, date(2026, 11, 17))
     p = (tmp_path / "editions" / "2026-11-17-matin.html").read_text(encoding="utf-8")
     assert '<table class="tab">' in p and "Depuis le 1er janvier" in p and "Instrument" in p
-    assert "+0,79 %" in p and "<td>—</td>" in p  # MASI sans source : tiret
+    assert "+0,79 %" in p and "<td>—</td>" in p  # instrument sans valeur : tiret
     assert 'rel="noopener noreferrer"' in p
 
 

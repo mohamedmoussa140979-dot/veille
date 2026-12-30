@@ -10,7 +10,17 @@ import jsonschema
 import yaml
 
 RACINE = Path(__file__).resolve().parent.parent
-TYPES_SOURCE = ["rss", "html-generique", "bct", "ins", "cmf", "bvmt", "google-news"]
+TYPES_SOURCE = [
+    "rss",
+    "html-generique",
+    "bct",
+    "ins",
+    "cmf",
+    "bvmt",
+    "google-news",
+    "terafinances",
+    "youtube",
+]
 CHAPITRES = ["eco-tunisie", "bourse-entreprises", "international", "afrique", "technologie"]
 
 SCHEMA_SOURCES = {

@@ -15,6 +15,7 @@ API = "https://api.telegram.org"
 ENTETES = {
     "alerte": "🔔 Alerte",
     "matin": "🌅 Synthèse matin",
+    "midi": "🕐 Point de 13 h",
     "soir": "🌆 Synthèse soir",
     "marches": "📈 Marchés",
     "awb": "🏦 AWB",

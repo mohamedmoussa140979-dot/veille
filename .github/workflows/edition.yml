@@ -18,6 +18,10 @@ on:
         description: "Forcer la fenêtre aux N dernières heures (vide = fenêtre normale)"
         type: string
         default: ""
+      refaire:
+        description: "Refaire et renvoyer une édition déjà faite"
+        type: boolean
+        default: false
 
 concurrency:
   group: veille-edition
@@ -53,6 +57,7 @@ jobs:
         run: >-
           python -m veille.edition --type ${{ inputs.type || 'auto' }}
           ${{ inputs.heures && format('--heures {0}', inputs.heures) || '' }}
+          ${{ inputs.refaire && '--refaire' || '' }}
 
   pages:
     needs: edition

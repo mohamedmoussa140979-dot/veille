@@ -7,8 +7,16 @@ import sys
 from pathlib import Path
 
 from veille import temps
+from veille.collecte.accents import reparer
 from veille.edition.archive import construire_site
 from veille.edition.modele import EditionInvalide, valider_edition
+
+
+def _reparer_accents(edition: dict) -> None:
+    """Titres BCT déjà publiés avec des accents abîmés : réparés à l'affichage de l'archive."""
+    for a in (edition.get("articles") or {}).values():
+        if a.get("source") == "BCT":
+            a["titre"] = reparer(a["titre"])
 
 
 def charger_editions(dossier_data: Path) -> tuple[list[dict], list[str]]:
@@ -16,6 +24,7 @@ def charger_editions(dossier_data: Path) -> tuple[list[dict], list[str]]:
     for f in sorted((Path(dossier_data) / "editions").glob("*.json")):
         try:
             e = json.loads(f.read_text(encoding="utf-8"))
+            _reparer_accents(e)
             valider_edition(e)
         except (ValueError, EditionInvalide) as exc:
             ignorees.append(f"{f.name} : {exc}")  # une édition invalide n'arrête pas l'archive

@@ -4,15 +4,20 @@ from __future__ import annotations
 
 import json
 import re
+import time
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
+from urllib.parse import urlsplit
 
 from veille import temps
 from veille.collecte import alertes, dedup
+from veille.collecte.accents import reparer_lignes_bct
 from veille.collecte.article import Article, nettoyer_url
+from veille.collecte.dates import heure_donnee
 from veille.collecte.filtre import Filtre
 from veille.collecte.lecteurs import ErreurLecture, lire
 from veille.collecte.liens import (
+    REFUS_GOOGLE,
     detecter_langue,
     est_google_news,
     lien_traduit,
@@ -28,6 +33,12 @@ VUS_JOURS = 60
 TITRES_JOURS = 3
 PURGE_ARTICLES_JOURS = 90
 MAX_RESOLUTIONS = 80
+TOLERANCE_HORLOGE = timedelta(hours=1)
+PAUSE_APRES_REFUS_S = 60  # un seul nouvel essai, espacé ; ensuite la source est marquée en panne
+# Sources dont la façon d'être lues a changé : un passage de démarrage est rejoué (tout est
+# mémorisé, seul le très récent est gardé, aucune alerte). Sans cela, les publications devenues
+# visibles d'un coup partiraient en alertes. Augmenter le numéro à chaque nouveau changement.
+REVISIONS_LECTURE = {"bct-circulaires": 2, "economiste-maghrebin": 2}
 
 
 @dataclass
@@ -59,25 +70,45 @@ def _ident_gnews(url: str) -> str | None:
     return m.group(1) if m else None
 
 
-def _recolter(sources, client, journal, maintenant, stats, rapport) -> list[Article]:
-    """Lit chaque source ; une source en panne n'arrête jamais les autres."""
+def _lire_source(client, journal, s) -> tuple[list[Article] | None, str, int | None]:
+    """(articles, erreur, statut HTTP) ; `articles` vaut None en cas d'échec."""
+    statut = None
+    try:
+        r = client.get(s["url"], ssl_repli=True)
+        statut = r.status_code
+        if statut != 200:
+            raise ErreurLecture(f"HTTP {statut}")
+        return lire(s, r.content), "", statut
+    except (ErreurReseau, ErreurLecture, ValueError) as exc:
+        return None, journal.masquer(str(exc))[:200], statut
+
+
+def _recolter(sources, client, journal, maintenant, stats, rapport, attendre=None) -> list[Article]:
+    """Lit chaque source ; une source en panne n'arrête jamais les autres. Les flux Google News
+    refusés sont relus une fois après une pause (`attendre` ; sans lui, pas de nouvel essai)."""
+    resultats = {s["id"]: _lire_source(client, journal, s) for s in sources}
+    refusees = [
+        s for s in sources if s["type"] == "google-news" and resultats[s["id"]][2] in REFUS_GOOGLE
+    ]
+    if refusees and attendre:
+        attendre(PAUSE_APRES_REFUS_S)
+        resultats.update({s["id"]: _lire_source(client, journal, s) for s in refusees})
     articles: list[Article] = []
     for s in sources:
         st = stats.setdefault(s["id"], {})
         st["dernier_essai"] = maintenant.isoformat()
-        try:
-            r = client.get(s["url"], ssl_repli=True)
-            if r.status_code != 200:
-                raise ErreurLecture(f"HTTP {r.status_code}")
-            lus = lire(s, r.content)
-        except (ErreurReseau, ErreurLecture, ValueError) as exc:
+        lus, erreur, statut = resultats[s["id"]]
+        if lus is None:
             st["erreurs_consecutives"] = st.get("erreurs_consecutives", 0) + 1
-            st["derniere_erreur"] = journal.masquer(str(exc))[:200]
-            rapport.sources_en_erreur[s["id"]] = st["derniere_erreur"]
-            journal.avertir("source_en_erreur", st["derniere_erreur"], source=s["id"])
+            st["derniere_erreur"] = erreur
+            if s["type"] == "google-news" and statut in REFUS_GOOGLE:
+                st.setdefault("en_panne_depuis", maintenant.isoformat())
+            rapport.sources_en_erreur[s["id"]] = erreur
+            journal.avertir("source_en_erreur", erreur, source=s["id"])
             continue
         st["erreurs_consecutives"] = 0
         st.pop("derniere_erreur", None)
+        st.pop("en_panne_depuis", None)
         st["dernier_ok"] = maintenant.isoformat()
         st["n_dernier"] = len(lus)
         rapport.sources_ok += 1
@@ -86,8 +117,21 @@ def _recolter(sources, client, journal, maintenant, stats, rapport) -> list[Arti
     return articles
 
 
+def _est_accueil_cmf(source: dict) -> bool:
+    p = urlsplit(source["url"])
+    return source["type"] == "cmf" and p.path in ("", "/") and not p.query
+
+
 def _resoudre_liens(
-    articles, client, journal, cache, maintenant, rapport, premieres=frozenset()
+    articles,
+    client,
+    journal,
+    cache,
+    maintenant,
+    rapport,
+    premieres=frozenset(),
+    attendre=None,
+    stats=None,
 ) -> list[Article]:
     """Remplace les liens Google News par l'URL réelle ; un lien non résolu écarte l'article.
 
@@ -95,7 +139,7 @@ def _resoudre_liens(
     résolu (inutile et coûteux) : on mémorise son identifiant comme « vu » (URL vide), pour qu'il
     ne soit jamais pris pour une nouveauté aux passages suivants.
     """
-    gardes, restantes = [], MAX_RESOLUTIONS
+    gardes, restantes, pause_faite = [], MAX_RESOLUTIONS, False
     for a in articles:
         if not est_google_news(a.url):
             gardes.append(a)
@@ -109,7 +153,17 @@ def _resoudre_liens(
             cache[ident] = ["", _jour(maintenant)]
         elif ident and restantes > 0:
             restantes -= 1
-            reel = resoudre_google_news(client, a.url, journal)
+            refus: list[int] = []
+            reel = resoudre_google_news(client, a.url, journal, refus)
+            if refus and attendre and not pause_faite:  # un seul nouvel essai, espacé
+                attendre(PAUSE_APRES_REFUS_S)
+                pause_faite, refus = True, []
+                reel = resoudre_google_news(client, a.url, journal, refus)
+            if refus:  # Google refuse toujours : on s'arrête, reprise au passage suivant
+                restantes = 0
+                if stats is not None:
+                    st = stats.setdefault(a.source_id, {})
+                    st.setdefault("en_panne_depuis", maintenant.isoformat())
             if reel:
                 rapport.resolutions += 1
                 cache[ident] = [reel, _jour(maintenant)]
@@ -132,6 +186,7 @@ def collecter(
     chat_id: str | None = None,
     envoyer=envoyer_telegram,
     plage_silencieuse: tuple[int, int] = alertes.PLAGE_PAR_DEFAUT,
+    attendre=time.sleep,
 ) -> Rapport:
     rapport = Rapport()
     etat.synchroniser()
@@ -140,16 +195,34 @@ def collecter(
     cache_gn: dict[str, list[str]] = etat.lire_json("state/gnews.json", {})
     titres: list[dict] = etat.lire_json("state/titres.json", [])
     # « Premier passage » : tant qu'aucune lecture de la source n'a réussi (même après un échec).
-    premieres = {s["id"] for s in sources if "premier_passage" not in stats.get(s["id"], {})}
+    premieres = set()
+    for s in sources:
+        st = stats.get(s["id"], {})
+        if st.get("revision", 1) != REVISIONS_LECTURE.get(s["id"], 1):
+            st.pop("premier_passage", None)
+        if "premier_passage" not in st:
+            premieres.add(s["id"])
     par_id = {s["id"]: s for s in sources}
 
-    articles = _recolter(sources, client, journal, maintenant, stats, rapport)
+    articles = _recolter(sources, client, journal, maintenant, stats, rapport, attendre)
+    for a in articles:
+        if not heure_donnee(a.publie_le):
+            a.heure_connue = False
+        # date future : refusée, c'est la date de collecte qui est gardée
+        if a.publie_le and datetime.fromisoformat(a.publie_le) - maintenant > TOLERANCE_HORLOGE:
+            a.publie_le, a.heure_connue = maintenant.isoformat(), False
+    # La page d'accueil du CMF reprend les avis et les communiqués : la page précise passe
+    # d'abord, sinon l'accueil garde l'article, sa nature et son alerte sont perdues.
+    accueils = {s["id"] for s in sources if _est_accueil_cmf(s)}
+    articles.sort(key=lambda a: a.source_id in accueils)  # tri stable
     articles = [
         a
         for a in articles
         if not a.publie_le or maintenant - datetime.fromisoformat(a.publie_le) <= AGE_MAX
     ]
-    articles = _resoudre_liens(articles, client, journal, cache_gn, maintenant, rapport, premieres)
+    articles = _resoudre_liens(
+        articles, client, journal, cache_gn, maintenant, rapport, premieres, attendre, stats
+    )
 
     nouveaux: list[Article] = []
     ids_du_passage: set[str] = set()
@@ -193,6 +266,8 @@ def collecter(
     for sid in premieres:
         if stats.get(sid, {}).get("dernier_ok") == maintenant.isoformat():
             stats[sid]["premier_passage"] = maintenant.isoformat()
+            if sid in REVISIONS_LECTURE:
+                stats[sid]["revision"] = REVISIONS_LECTURE[sid]
     for a in a_ecrire:
         stats[a.source_id]["dernier_nouvel_article"] = maintenant.isoformat()
 
@@ -237,6 +312,11 @@ def collecter(
         for chemin in tx.lister("articles"):
             if chemin.removeprefix("articles/").removesuffix(".jsonl") < limite:
                 tx.supprimer(chemin)
+                continue
+            contenu = tx.lire(chemin, "") or ""
+            repare = reparer_lignes_bct(contenu)
+            if repare != contenu:
+                tx.ecrire(chemin, repare)
 
     etat.transaction("data: collecte", ecrire_etat)
     rapport.alertes_en_attente = len(en_attente)

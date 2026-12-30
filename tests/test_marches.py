@@ -176,9 +176,7 @@ def test_internationaux_un_instrument_en_panne_n_arrete_pas_les_autres():
     res = yahoo.lire_internationaux(client, j)
     assert res["brent"] and res["sp500"] and res["blé" if False else "ble"]
     assert res["gaz"] is None and res["or"] is None  # tiret, jamais 0
-    assert res["masi"] is None and not any(
-        "MASI" in u for u in client.appels
-    )  # pas de symbole : pas d'appel
+    assert "masi" not in res and not any("MASI" in u for u in client.appels)  # retiré (S7)
     assert res["brent"]["source_url"] == "https://finance.yahoo.com/quote/BZ%3DF"
     codes = [e["code"] for e in j.evenements]
     assert "yahoo_echec" in codes and "yahoo_sans_donnee" in codes
@@ -204,13 +202,13 @@ def test_tableau_bourse_chapitre_3():
     assert tableaux.tableau_bourse(None) is None
 
 
-def test_tableau_international_chapitre_4_neuf_instruments_et_deux_cours_bct():
-    t = tableaux.tableau_international(yahoo_complet(), taux())
+def test_tableau_international_chapitre_4_huit_instruments_et_deux_cours_bct():
+    t = tableaux.tableau_international({**yahoo_complet(), "gaz": None}, taux())
     assert [x["cle"] for x in t["lignes"]] == [
-        "brent", "gaz", "or", "ble", "sp500", "eurostoxx50", "cac40", "masi", "eurusd", "eur_tnd", "usd_tnd"
+        "brent", "gaz", "or", "ble", "sp500", "eurostoxx50", "cac40", "eurusd", "eur_tnd", "usd_tnd"
     ]  # fmt: skip
-    masi = next(x for x in t["lignes"] if x["cle"] == "masi")
-    assert masi["valeur"] is None and masi["source_url"] is None
+    gaz = next(x for x in t["lignes"] if x["cle"] == "gaz")
+    assert gaz["valeur"] is None and gaz["source_url"] is None  # absent : tiret, jamais 0
     eur = next(x for x in t["lignes"] if x["cle"] == "eur_tnd")
     assert eur["valeur"] == 3.3639 and eur["unite"] == "dinars"
 
@@ -245,9 +243,13 @@ def test_message_bourse_provisoire_non_publiee_et_muette():
 
 
 def test_message_international_tiret_pour_les_absents():
-    t = tableaux.tableau_international(yahoo_complet(), taux())
+    t = tableaux.tableau_international({**yahoo_complet(), "gaz": None}, taux())
     m = points.message_international(t, taux())
     assert (
-        "Brent" in m and "MASI : —" in m and "EUR/TND (BCT)" in m and "TMM" in m and "7,00 %" in m
+        "Brent" in m
+        and "Gaz naturel : —" in m
+        and "EUR/TND (BCT)" in m
+        and "TMM" in m
+        and "7,00 %" in m
     )
     assert "Source" in m and equilibre(m)

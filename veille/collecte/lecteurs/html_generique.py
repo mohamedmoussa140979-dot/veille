@@ -1,20 +1,41 @@
 """Lecteur HTML générique : liens du même site dont le texte ressemble à un titre.
 
 Repris de `get_articles` de l'ancien `monitor.py`. Sert aux sites sans flux exploitable (presse
-tunisienne). Pas de date : l'orchestrateur date l'article à sa première observation.
+tunisienne). Une date n'est lue que si l'adresse de l'article la porte (/2026/12/24/) ; sinon
+l'orchestrateur date l'article à sa première observation.
 """
 
 from __future__ import annotations
 
+import re
 from urllib.parse import urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 
 from veille.collecte.article import Article, depuis_source, nettoyer_espaces
+from veille.collecte.dates import lire_date
 
 LONGUEUR_MIN_TITRE = 30
 MAX_ARTICLES = 80
 TITRES_IGNORES = ("Information économique et financière", "Bloomberg LEI")
+_DATE_DANS_L_ADRESSE = re.compile(r"/(20\d\d)/(\d\d)/(\d\d)/")
+
+
+_IL_Y_A = r"il y a\s+\d+\s*(?:min(?:ute)?s?|h(?:eures?)?|jours?)\b"
+_RESTES = re.compile(
+    rf"^(?:{_IL_Y_A}\s*[-–|:]?\s*)+|(?:\s*[-–|]?\s*(?:{_IL_Y_A}|lire la suite\W*))+$",
+    re.IGNORECASE,
+)
+
+
+def _sans_restes(titre: str) -> str:
+    """Retire les restes de page (« Il y a 1 heure », « Lire la suite ») collés au titre."""
+    return _RESTES.sub("", titre).strip()
+
+
+def _date_de_l_adresse(url: str) -> str | None:
+    m = _DATE_DANS_L_ADRESSE.search(urlsplit(url).path)
+    return lire_date("-".join(m.groups())) if m else None
 
 
 def _domaine(url: str) -> str:
@@ -51,10 +72,11 @@ def lire_html(contenu: bytes, source: dict) -> list[Article]:
         url = urljoin(base, href).split("#")[0]
         if _domaine(url) != _domaine(base) or url.rstrip("/") == base.rstrip("/"):
             continue
-        titre = nettoyer_espaces(a.get_text(" "))
+        titre = _sans_restes(nettoyer_espaces(a.get_text(" ")))
         if not titre and url.lower().endswith(".pdf"):
             titre = url.rsplit("/", 1)[-1].rsplit(".", 1)[0].replace("_", " ")
         if len(titre) < LONGUEUR_MIN_TITRE or titre in TITRES_IGNORES:
             continue
-        articles.setdefault(url, depuis_source(source, titre[:200], url))
+        article = depuis_source(source, titre[:200], url, publie_le=_date_de_l_adresse(url))
+        articles.setdefault(url, article)
     return list(articles.values())[:MAX_ARTICLES]

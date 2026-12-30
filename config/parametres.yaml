@@ -10,6 +10,7 @@ claude:
 gemini:
   attentes_s: [10, 30, 60]     # pauses entre les tours complets de modèles
   max_modeles: 6
+  budget_s: 240                # temps total laissé à Gemini par demande, puis Claude prend la main
 http:
   essais: 3
   delai_hote_s: 1.0
@@ -23,3 +24,11 @@ mizeniti:
   # (GET /veille/config), réception des éditions (POST /actualites/ingest) et des résultats
   # de test de source (POST /veille/resultat-test). Aucune constante en dur dans le code.
   actualites_url: https://pfm-actualites-recette.abt-mohamed-moussa.workers.dev
+edition:
+  format: 2                    # 2 : vidéos, « suite du matin » ; renvoyé en 1 si le serveur le refuse
+  midi_telegram: false         # message Telegram au point de 13 h (à décider)
+  ecart_max_chiffres_pct:      # R5 : écart toléré avec nos repères (à décider) ; vide = contrôle inactif
+sante:
+  delais_jours:                # sources lentes : silence toléré avant signalement (14 jours sinon)
+    ins: 30                    # valeurs proposées, à confirmer
+    cmf-indicateurs-activite: 120

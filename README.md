@@ -14,14 +14,15 @@ Les six lots V0 à V5 sont livrés (bilans dans `docs/bilans/`). Le dépôt remp
 |---|---|---|
 | `tests` | à chaque `push` (hors branche `data`) | `ruff` + `pytest`, sans réseau |
 | `smoke` | manuel (`Actions` → `smoke` → *Run workflow*) | Essai réel : branche `data`, Gemini, Claude, Telegram. Case « tester_claude » : un appel Claude minimal (quelques millièmes de dollar) |
-| `collecte` | planifié (heure de Tunis) : lun–ven 07:15, 09:15, 11:15, 13:15, 15:15, 17:15, 20:15 ; sam–dim 09:15 et 18:15 ; manuel possible | Lit les 49 sources, résout les liens, filtre, déduplique, écrit les articles du jour sur `data`, envoie les alertes 🔔 (plage silencieuse 22:00–07:00 : envoi groupé à 07:00). Case « essai_alerte » : envoie deux alertes d'exemple et ne collecte rien |
+| `collecte` | planifié (heure de Tunis) : lun–ven 07:15, 09:15, 11:15, 13:15, 15:15, 17:15, 20:15 ; sam–dim 09:15 et 18:15 ; manuel possible | Lit les sources actives de `config/sources.yaml` (ou de Mizeniti), résout les liens, filtre, déduplique, écrit les articles du jour sur `data`, envoie les alertes 🔔 (plage silencieuse 22:00–07:00 : envoi groupé à 07:00). Case « essai_alerte » : envoie deux alertes d'exemple et ne collecte rien |
 
-| `edition` | planifié (heure de Tunis) : lun–ven 07:30 (matin) et 18:30 (soir), sam–dim 09:30 (week-end) ; manuel possible | Classe et rédige la synthèse avec l'IA (Gemini, Claude en secours), écrit `editions/AAAA-MM-JJ-matin|soir.json` sur `data`, envoie le message 🌅/🌆 et publie l'archive sur GitHub Pages. Entrées manuelles : `type` (auto, matin, soir, weekend), `heures` (fenêtre forcée) |
+| `edition` | planifié (heure de Tunis) : lun–ven 07:30 (matin) et 18:30 (soir), sam–dim 09:30 (week-end) ; manuel possible | Classe et rédige la synthèse avec l'IA (Gemini, Claude en secours), écrit `editions/AAAA-MM-JJ-matin|midi|soir.json` (format v2, voir `schema/`) sur `data`, envoie le message 🌅/🌆 et publie l'archive sur GitHub Pages. Entrées manuelles : `type` (auto, matin, soir, weekend), `heures` (fenêtre forcée) |
+| `edition-midi` | planifié : lun–ven 13:00 (heure de Tunis) ; manuel possible | Point de 13 h : seulement le neuf depuis le matin ; rien de neuf, ni fichier ni message. Message Telegram seulement si `edition.midi_telegram` |
 
 | `marches` | planifié (heure de Tunis, jours ouvrés) : 17:20 point Bourse, 18:20 nouvel essai si la séance du jour n'est pas encore publiée, 22:45 clôture internationale ; manuel possible | Point 📈 : Bourse de Tunis (TUNINDEX, indice Banques, trois plus fortes hausses et baisses, capitaux) lue chez Mizeniti en lecture seule ; clôture internationale (Yahoo Finance) et cours BCT. Entrées manuelles : `point`, `essai`, `jour` (essai avec un jour imposé, sans anti-doublon) |
 
 | `awb` | planifié : tous les jours 08:30 et 18:30 (heure de Tunis) ; manuel possible | Veille AWB : Attijariwafa bank et filiales, secteur bancaire tunisien, risque souverain, cas d'usage technologiques (Google News, GDELT, Finextra) ; articles notés, regroupés par événement, titres traduits en français ; un message 🏦 groupé (rien s'il n'y a rien de nouveau) |
-| `sante` | planifié : tous les jours à 21:00 (heure de Tunis) ; manuel possible | Contrôle de santé : sources muettes, workflows en échec ou arrêtés, éditions manquantes, secours Claude utilisé ou plafond à 80 %, Yahoo et traduction AWB sans donnée, Bourse de Mizeniti périmée. Message ⚠️ seulement en cas d'anomalie ; le dimanche, message « ✅ Semaine complète » sinon. Case `dimanche` pour simuler |
+| `sante` | planifié : tous les jours à 21:00 (heure de Tunis) ; manuel possible | Contrôle de santé : source active muette depuis 14 jours (délai propre aux sources lentes, `sante.delais_jours`) ou illisible, workflows en échec ou arrêtés, édition absente ou en retard, sujets sans résumé, secours Claude utilisé ou plafond à 80 %, Yahoo et traduction AWB sans donnée, Bourse de Mizeniti périmée. Chaque panne est signalée une fois puis à sa résolution (`state/sante.json`). Message ⚠️ seulement en cas d'anomalie ; le dimanche, message « ✅ Semaine complète » sinon. Case `dimanche` pour simuler |
 
 Relancer un essai depuis un terminal :
 
@@ -43,7 +44,7 @@ Essai local sur de vraies pages, sans Git ni Telegram (état dans `_etat_local/`
 
 ### Ajouter, modifier ou désactiver une source
 
-Dans `config/sources.yaml` : copier une entrée de même type, changer `id`, `nom`, `url`. Type `rss` si le site publie un flux, `html-generique` sinon ; `google-news` pour un flux de recherche Google News. `alerte: true` pour une alerte immédiate, `payant: true` pour la pastille 🔒 (pas de lien traduit), `langue` en `fr`, `en` ou `ar`, `actif: false` pour la mettre en pause, `filtre: false` pour l'exempter du filtre éditorial. Le premier passage d'une nouvelle source mémorise ses articles sans envoyer d'alerte. Les mots exclus se modifient dans `config/exclusions.yaml`.
+Dans `config/sources.yaml` : copier une entrée de même type, changer `id`, `nom`, `url`. Type `rss` si le site publie un flux, `html-generique` sinon ; `google-news` pour un flux de recherche Google News, `youtube` pour le flux public d'une chaîne (titres seulement), `terafinances` pour sa page « tous les articles ». `alerte: true` pour une alerte immédiate, `payant: true` pour la pastille 🔒 (pas de lien traduit), `langue` en `fr`, `en` ou `ar`, `actif: false` pour la mettre en pause, `filtre: false` pour l'exempter du filtre éditorial. Le premier passage d'une nouvelle source mémorise ses articles sans envoyer d'alerte. Les mots exclus se modifient dans `config/exclusions.yaml`.
 
 ### Lire l'état de la collecte
 
@@ -67,7 +68,7 @@ Sur la branche `data` : `articles/AAAA-MM-JJ.jsonl` (articles du jour), `state/s
 
 ## Configuration
 
-- `config/parametres.yaml` : modèle et tarifs de secours Claude, plafond, pauses Gemini, essais HTTP, plage silencieuse des alertes.
+- `config/parametres.yaml` : modèle et tarifs de secours Claude, plafond, pauses et temps total Gemini, format des éditions, santé, essais HTTP, plage silencieuse des alertes.
 - `config/sources.yaml` : liste des sources (remplie au lot V1). Pour ajouter une source : une entrée avec `id`, `nom`, `url`, `type`, `chapitre`, `langue`, `alerte`, `payant`, `actif`.
 - `config/exclusions.yaml` : mots exclus (lot V1).
 - `config/awb.yaml` : sujets, requêtes, poids, seuils et signaux de la veille AWB (reprise de `veille_awb.py`).

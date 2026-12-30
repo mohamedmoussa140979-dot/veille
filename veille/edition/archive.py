@@ -14,7 +14,8 @@ from pathlib import Path
 from veille.edition.modele import RUBRIQUES
 from veille.marches.formats import date_courte, nombre, signe
 
-NOMS_EDITION = {"matin": "🌅 Matin", "soir": "🌆 Soir"}
+NOMS_EDITION = {"matin": "🌅 Matin", "midi": "🕐 13 h", "soir": "🌆 Soir"}
+RANG_EDITION = {"matin": 0, "midi": 1, "soir": 2}
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre",
         "octobre", "novembre", "décembre"]  # fmt: skip
 JOURS_RECHERCHE = 30
@@ -171,7 +172,7 @@ def _liste_editions(editions: list[dict], prefixe: str) -> str:
 
 
 def _tri(editions: list[dict]) -> list[dict]:
-    return sorted(editions, key=lambda e: (e["date"], e["edition"] == "soir"), reverse=True)
+    return sorted(editions, key=lambda e: (e["date"], RANG_EDITION[e["edition"]]), reverse=True)
 
 
 def entrees_recherche(editions: list[dict], aujourdhui: date) -> list[dict]:

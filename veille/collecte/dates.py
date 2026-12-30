@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import re
-from datetime import datetime
+from datetime import UTC, datetime
 
 from veille.temps import TUNIS
 
@@ -50,3 +50,15 @@ def lire_date(texte: str | None) -> str | None:
     if m and m.group(2).lower() in MOIS:
         return _construire(int(m.group(3)), MOIS[m.group(2).lower()], int(m.group(1)))
     return None
+
+
+def heure_donnee(iso: str | None) -> bool:
+    """Faux sans date, ou à minuit pile (à Tunis ou en UTC) : la source n'a donné que le jour."""
+    if not iso:
+        return False
+    instant = datetime.fromisoformat(iso)
+    minuit = (0, 0, 0)
+    return all(
+        (t.hour, t.minute, t.second) != minuit
+        for t in (instant.astimezone(TUNIS), instant.astimezone(UTC))
+    )

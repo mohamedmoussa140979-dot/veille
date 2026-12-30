@@ -40,7 +40,7 @@ def tableau_bourse(bourse: dict | None) -> dict | None:
 
 
 def tableau_international(yahoo: dict[str, dict | None], taux: dict) -> dict:
-    """Chapitre 4 : Brent, gaz, or, blé ; S&P 500, Euro Stoxx 50, CAC 40, MASI ; EUR/USD ;
+    """Chapitre 4 : Brent, gaz, or, blé ; S&P 500, Euro Stoxx 50, CAC 40 ; EUR/USD ;
     cours moyens BCT EUR/TND et USD/TND. Une donnée absente garde sa ligne, avec `valeur: null`."""
     lignes = []
     for cle, libelle, _symbole, unite in INSTRUMENTS:

@@ -5,7 +5,7 @@ from datetime import UTC, date, datetime, timedelta
 
 import pytest
 
-from veille.config import charger_sources
+from veille.config import charger_parametres, charger_sources
 from veille.etat import EtatGit, EtatLocal
 from veille.sante import __main__ as cli
 from veille.sante import controle
@@ -30,36 +30,40 @@ def codes(anomalies):
 # --- A8 : sources muettes selon leur type -----------------------------------------------
 
 
-def test_a8_source_de_presse_muette_apres_trois_jours_ouvres():
+def test_a8_source_de_presse_muette_apres_quatorze_jours():
     s = [src()]
-    # dernier article vendredi 13/11 ; mardi 17/11 = lundi + mardi ouvrés après lui : 2 jours -> pas d'alerte
+    # 13 jours de silence : pas d'alerte ; 14 jours : signalée (R8)
     assert (
         controle.controle_sources(
-            s, {"business-news": stats_dernier("2026-11-13T10:00:00+01:00")}, MARDI_21H
+            s, {"business-news": stats_dernier("2026-11-04T10:00:00+01:00")}, MARDI_21H
         )
         == []
     )
-    # dernier article jeudi 12/11 : vendredi, lundi, mardi = 3 jours ouvrés -> signalée
     a = controle.controle_sources(
-        s, {"business-news": stats_dernier("2026-11-12T10:00:00+01:00")}, MARDI_21H
+        s, {"business-news": stats_dernier("2026-11-03T10:00:00+01:00")}, MARDI_21H
     )
     assert codes(a) == ["source_muette:business-news"]
-    assert (
-        "3 jours ouvrés" in a[0].texte and "12/11" in a[0].texte and "actif: false" in a[0].action
-    )
+    assert "14 jours" in a[0].texte and "03/11" in a[0].texte and "actif: false" in a[0].action
 
 
-def test_a8_delais_par_type_ins_dix_jours_bct_cmf_bvmt_sept_jours():
+def test_a8_delais_des_sources_lentes_lus_dans_les_parametres():
     maintenant = MARDI_21H
+    delais = charger_parametres()["sante"]["delais_jours"]
     il_y_a = lambda j: (maintenant - timedelta(days=j)).isoformat()  # noqa: E731
-    for type_, limite in (("ins", 10), ("bct", 7), ("cmf", 7), ("bvmt", 7)):
-        s = [src("x", type_)]
-        assert (
-            controle.controle_sources(s, {"x": stats_dernier(il_y_a(limite - 1))}, maintenant) == []
-        )
-        assert codes(
-            controle.controle_sources(s, {"x": stats_dernier(il_y_a(limite))}, maintenant)
-        ) == ["source_muette:x"]
+    for id_, type_, limite in (
+        ("x", "ins", 30),
+        ("x", "bct", 14),
+        ("x", "cmf", 14),
+        ("x", "bvmt", 14),
+        ("cmf-indicateurs-activite", "cmf", 120),
+    ):
+        s = [src(id_, type_)]
+        avant = {id_: stats_dernier(il_y_a(limite - 1))}
+        assert controle.controle_sources(s, avant, maintenant, delais) == []
+        au_dela = {id_: stats_dernier(il_y_a(limite))}
+        assert codes(controle.controle_sources(s, au_dela, maintenant, delais)) == [
+            f"source_muette:{id_}"
+        ]
 
 
 def test_source_inactive_jamais_observee_ou_recente_pas_signalee():
@@ -268,7 +272,7 @@ def test_source_muette_message_groupe_avec_action(env):
     etat, envoyes, _ = env
     etat.modifier_json(
         "state/sources.json",
-        lambda d: {**d, "business-news": stats_dernier("2026-11-10T10:00:00+01:00")},
+        lambda d: {**d, "business-news": stats_dernier("2026-11-03T10:00:00+01:00")},
         defaut={},
     )
     assert cli.main([]) == 0

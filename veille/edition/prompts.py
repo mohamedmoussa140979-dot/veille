@@ -10,7 +10,8 @@ d'une grande banque tunisienne. Tu écris en français.
 LIGNE ÉDITORIALE
 - Gardé : économie, finance, réglementation, entreprises et acteurs économiques (cotés ou non), \
 marchés, technologie à fort impact sur les économies, les entreprises ou les ménages.
-- Exclu : sport, arts et culture, guerres et conflits, politique, faits divers, catastrophes \
+- Exclu : contenus promotionnels d'entreprises (lancement de produit, prix reçu, opération de \
+communication), sport, arts et culture, guerres et conflits, politique, faits divers, catastrophes \
 naturelles, people, santé grand public. Un article exclu reçoit le chapitre « hors-ligne ».
 - Finance personnelle et vie pratique (retraite, épargne ou immobilier des particuliers, conseils \
 à un lecteur) : « hors-ligne », sauf fait macroéconomique ou réglementaire.
@@ -41,6 +42,8 @@ RÈGLES
 - Un fait couvert par plusieurs sources reçoit le MÊME identifiant de sujet (un mot ou deux, en \
 minuscules et tirets) ; des faits différents reçoivent des identifiants différents.
 - Les articles hors ligne éditoriale reçoivent le chapitre « hors-ligne ». Tu peux aussi les omettre.
+- Chaque chapitre compte de 0 à 5 sujets. Cinq est un plafond, pas un objectif : n'ajoute jamais un \
+sujet secondaire pour remplir, et laisse un chapitre vide s'il n'y a rien d'important.
 - N'invente aucun identifiant : utilise uniquement ceux de la liste.
 - Réponds uniquement par UN OBJET JSON de cette forme (pas un tableau seul) :
 {"articles": [{"id": "a1b2c3", "chapitre": "eco-tunisie", "rubrique": "presse", "sujet": "taux-directeur", "importance": 2}]}"""
@@ -52,9 +55,10 @@ RÈGLES
 - Pour chaque sujet : un titre court et 1 à 2 phrases rédigées par toi, factuelles, sans superlatif ni \
 remplissage. Reformule : aucune phrase recopiée d'un article. N'écris aucune information absente des \
 articles fournis, ni aucun chiffre qui n'y figure pas.
-- Pour les sujets eco-tunisie qui s'y prêtent seulement, une ligne « impact_menage » concrète (par \
-exemple « TMM +0,25 pt : les crédits à taux variable augmentent »), sinon null.
-- « essentiel » : 3 à 5 points, tous chapitres confondus, du plus important au moins important ; chaque \
+- Pour CHAQUE sujet qui concerne la Tunisie, quel que soit son chapitre, cherche l'effet sur le budget \
+d'un ménage. S'il existe, écris-le dans « impact_menage », concret (par exemple « TMM +0,25 pt : les \
+crédits à taux variable augmentent »). S'il n'existe pas, mets null : n'invente jamais un effet.
+- « essentiel » : 5 points au plus (moins s'il y a peu à dire, sans remplissage), tous chapitres confondus, du plus important au moins important ; chaque \
 point cite les clés des sujets (« sujets ») qu'il résume. Il y a toujours un essentiel.
 - Pour chaque article non francophone listé dans « a_traduire », donne son titre en français \
 (« titres_fr »), fidèle au titre d'origine.
@@ -63,6 +67,11 @@ point cite les clés des sujets (« sujets ») qu'il résume. Il y a toujours un
 {"essentiel": [{"texte": "…", "sujets": ["s1", "s2"]}],
  "sujets": [{"cle": "s1", "titre": "…", "texte": "…", "impact_menage": null}],
  "titres_fr": [{"id": "a1b2c3", "titre": "…"}]}"""
+
+CONSIGNE_RESUMES = """Il manque le résumé des SUJETS ci-dessous. Pour chacun, rédige 1 à 2 phrases \
+factuelles à partir de ses seuls articles, sans recopier un titre ni ajouter d'information.
+Réponds uniquement par UN OBJET JSON de cette forme (« essentiel » reprend un des sujets) :
+{"essentiel": [{"texte": "…", "sujets": ["s1"]}], "sujets": [{"cle": "s1", "titre": "…", "texte": "…"}]}"""
 
 _CLES = [c for c, _ in CHAPITRES]
 
@@ -77,7 +86,7 @@ SCHEMA_CLASSEMENT = {
                 "required": ["id", "chapitre"],
                 "properties": {
                     "id": {"type": "string"},
-                    "chapitre": {"enum": [*_CLES, "hors-ligne"]},
+                    "chapitre": {"enum": [*_CLES, "hors-ligne", "video"]},
                     "rubrique": {"enum": [*RUBRIQUES, None]},
                     "sujet": {"type": ["string", "null"]},
                     "importance": {"type": ["integer", "null"], "minimum": 1, "maximum": 3},
@@ -139,16 +148,30 @@ def _court(texte: str, n: int) -> str:
     return texte if len(texte) <= n else texte[: n - 1].rstrip() + "…"
 
 
+CONSIGNE_VIDEOS = """VIDÉOS : les lignes dont le chapitre suggéré est « video » sont des vidéos. Donne-leur \
+le chapitre « video » seulement si le titre porte sur l'intelligence artificielle, sinon « hors-ligne ». \
+Une vidéo n'entre jamais dans un autre chapitre."""
+
+
 def prompt_classement(articles: list[dict]) -> str:
     lignes = [
         f"{a['id']} | {a['source']} | {a['langue']} | {a.get('chapitre', '')} | "
         f"{_court(a['titre'], 160)} | {_court(a.get('resume', ''), 160)}"
         for a in articles
     ]
-    return f"{CONSIGNE_CLASSEMENT}\n\nARTICLES ({len(articles)}) :\n" + "\n".join(lignes)
+    consigne = CONSIGNE_CLASSEMENT
+    if any(a.get("video") for a in articles):
+        consigne += f"\n\n{CONSIGNE_VIDEOS}"
+    return f"{consigne}\n\nARTICLES ({len(articles)}) :\n" + "\n".join(lignes)
 
 
-def prompt_redaction(sujets: list[dict], articles: dict[str, dict], a_traduire: list[str]) -> str:
+def prompt_redaction(
+    sujets: list[dict],
+    articles: dict[str, dict],
+    a_traduire: list[str],
+    videos: list[str] = (),
+    ia: list[str] = (),
+) -> str:
     blocs = []
     for s in sujets:
         entete = f"SUJET {s['cle']} | chapitre {s['chapitre']}"
@@ -160,5 +183,16 @@ def prompt_redaction(sujets: list[dict], articles: dict[str, dict], a_traduire: 
             for i in s["articles"]
         ]
         blocs.append(entete + "\n" + "\n".join(corps))
+    if ia:
+        lignes = [f"  - {i} | {_court(articles[i]['titre'], 200)}" for i in ia]
+        blocs.append("IA (titre à traduire seulement, aucun sujet)\n" + "\n".join(lignes))
+    if videos:
+        lignes = [f"  - {i} | {_court(articles[i]['titre'], 200)}" for i in videos]
+        blocs.append("VIDÉOS (titre à traduire seulement, aucun sujet)\n" + "\n".join(lignes))
     liste = ", ".join(a_traduire) if a_traduire else "aucun"
     return f"{CONSIGNE_REDACTION}\n\na_traduire : {liste}\n\n" + "\n\n".join(blocs)
+
+
+def prompt_resumes(sujets: list[dict], articles: dict[str, dict]) -> str:
+    corps = prompt_redaction(sujets, articles, []).split("a_traduire : aucun\n\n", 1)[1]
+    return f"{CONSIGNE_RESUMES}\n\n{corps}"
