@@ -1067,3 +1067,8 @@
 {"t": "2026-12-30T16:28:20.188753+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-30T16:29:19.658022+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-30T16:29:28.308331+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 0, \"gdelt\": 5, \"flux\": 0}", "ctx": {}}
+{"t": "2026-12-30T21:05:00.385356+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-30T21:05:30.415234+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 404", "ctx": {"source": "economiste-maghrebin"}}
+{"t": "2026-12-30T21:05:30.415313+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "managers : page lue mais aucun article reconnu", "ctx": {"source": "managers"}}
+{"t": "2026-12-30T21:05:30.415337+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 503", "ctx": {"source": "tustex"}}
+{"t": "2026-12-30T21:06:59.648060+01:00", "niveau": "info", "code": "collecte_terminee", "message": "85 nouveau(x), 1 alerte(s)", "ctx": {"sources_ok": "46", "sources_en_erreur": "3", "lus": "2313", "rejetes": "15", "resolutions": "30", "resolutions_echec": "0"}}
