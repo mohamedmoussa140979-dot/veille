@@ -1,0 +1,643 @@
+{
+ "version": 2,
+ "id": "2026-12-31-matin",
+ "date": "2026-12-31",
+ "edition": "matin",
+ "genere_le": "2026-12-31T07:30:50+01:00",
+ "modele": "gemini-3.6-flash",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19219.92,
+   "variation_pct": 0.44,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-30"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3159,
+   "variation_pct": 0.1,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-29"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 87.54,
+   "variation_pct": 0.41,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-31"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La Banque Centrale de Tunisie maintient son taux directeur inchangé.",
+   "articles": [
+    "9191ce0c9012",
+    "7578244fcf78"
+   ]
+  },
+  {
+   "texte": "La Bourse de Tunis poursuit sa hausse tandis que ENDA Tamweel et Attijari Bank mobilisent respectivement 120 MD et 70 MD sur le marché obligataire.",
+   "articles": [
+    "61aa24f78461",
+    "e17511abf60f",
+    "fce73e5bf688",
+    "1ebf54403d0e",
+    "794b074e419a",
+    "973107586f81",
+    "0f608f8393b5"
+   ]
+  },
+  {
+   "texte": "La Tunisie avance sur sa transition énergétique avec 591 millions d'euros mobilisés pour le projet ELMED et l'attribution d'une centrale photovoltaïque de 200 MW à la STEG.",
+   "articles": [
+    "d947da9dba30",
+    "643367f95ce4",
+    "c5b43b793f27"
+   ]
+  },
+  {
+   "texte": "L'ANME prévoit l'instauration en 2027 de subventions pour équiper les ménages en batteries de stockage solaire.",
+   "articles": [
+    "d53f15bab4c7"
+   ]
+  },
+  {
+   "texte": "Les États-Unis instaurent des droits de douane sur le cuivre affiné et excluent l'Afrique du Sud ainsi que le Rwanda d'un programme commercial préférentiel.",
+   "articles": [
+    "ea447d50ec81",
+    "dc0f0f0f82c1"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Maintien du taux directeur de la BCT",
+     "texte": "Le Conseil d'Administration de la Banque Centrale de Tunisie réuni le 30 décembre 2026 a décidé de maintenir le taux directeur inchangé.",
+     "articles": [
+      "9191ce0c9012",
+      "7578244fcf78"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null,
+     "resume_manquant": false
+    },
+    {
+     "titre": "Mobilisation de financements pour le projet ELMED",
+     "texte": "Une enveloppe de 591 millions d'euros a été réunie pour le projet d'interconnexion électrique entre la Tunisie et l'Italie, qui vise une mise en service à l'horizon 2031.",
+     "articles": [
+      "643367f95ce4",
+      "c5b43b793f27"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null,
+     "resume_manquant": false
+    },
+    {
+     "titre": "Projet de centrale photovoltaïque à Borj Bourguiba",
+     "texte": "La Société tunisienne de l'électricité et du gaz a été désignée pour concrétiser la réalisation d'une centrale solaire de 200 MW dotée d'une capacité de stockage de 100 MW.",
+     "articles": [
+      "d947da9dba30"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null,
+     "resume_manquant": false
+    },
+    {
+     "titre": "Plan d'approvisionnement électrique de la STEG pour 2027",
+     "texte": "La STEG prépare son plan d'équipement électrique afin d'assurer la continuité de la fourniture durant l'été 2027.",
+     "articles": [
+      "3d98df080cf1"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null,
+     "resume_manquant": false
+    },
+    {
+     "titre": "Cours du dinar tunisien face aux devises",
+     "texte": "La monnaie nationale s'établit à 3,3159 dinars pour un euro et à 3,1491 dinars pour un dollar américain.",
+     "articles": [
+      "a2f4637dffef"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null,
+     "resume_manquant": false
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-30",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19219.92,
+      "variation_pct": 0.44,
+      "variation_annee_pct": 42.9,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14673.75,
+      "variation_pct": 0.49,
+      "variation_annee_pct": 51.75,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "city",
+      "libelle": "CITY CARS",
+      "valeur": 20.3,
+      "variation_pct": 5.45,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "plast",
+      "libelle": "OFFICE PLAST",
+      "valeur": 1.21,
+      "variation_pct": 5.22,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bl",
+      "libelle": "BEST LEASE",
+      "valeur": 2.7,
+      "variation_pct": 4.25,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "ast",
+      "libelle": "ASTREE",
+      "valeur": 80.03,
+      "variation_pct": -4.16,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tair",
+      "libelle": "TUNISAIR",
+      "valeur": 0.28,
+      "variation_pct": -3.45,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "icf",
+      "libelle": "ICF",
+      "valeur": 131.6,
+      "variation_pct": -3.03,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Progression du Tunindex à la Bourse de Tunis",
+     "texte": "Le Tunindex s'est adjugé 0,44 % pour atteindre 19 219,92 points dans un volume totalisé de 49,5 millions de dinars soutenu par treize transactions de bloc.",
+     "articles": [
+      "61aa24f78461",
+      "e17511abf60f",
+      "fce73e5bf688",
+      "973107586f81",
+      "0f608f8393b5"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Émission obligataire d'ENDA Tamweel",
+     "texte": "L'institution de microfinance ENDA Tamweel a levé un montant de 120 millions de dinars sur le marché obligataire.",
+     "articles": [
+      "1ebf54403d0e"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Levée de fonds d'Attijari Bank",
+     "texte": "Attijari Bank a clôturé avec succès une émission obligataire d'une valeur de 70 millions de dinars.",
+     "articles": [
+      "794b074e419a"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Opération financière en vue chez la STAR",
+     "texte": "La compagnie d'assurances STAR engage les démarches préparatoires relatives à un transfert sur le marché financier.",
+     "articles": [
+      "742edd2ff39d"
+     ],
+     "resume_manquant": false
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 87.54,
+      "unite": "USD le baril",
+      "variation_pct": 0.41,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 2.751,
+      "unite": "USD par MMBtu",
+      "variation_pct": -0.54,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3576.1,
+      "unite": "USD l'once",
+      "variation_pct": 0.33,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 552.0,
+      "unite": "cents le boisseau",
+      "variation_pct": 0.68,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7331.44,
+      "unite": "points",
+      "variation_pct": -0.84,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6311.32,
+      "unite": "points",
+      "variation_pct": 0.23,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8405.01,
+      "unite": "points",
+      "variation_pct": 0.11,
+      "au": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0593,
+      "unite": "",
+      "variation_pct": -0.09,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3159,
+      "unite": "dinars",
+      "variation_pct": 0.1,
+      "au": "2026-12-29",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1491,
+      "unite": "dinars",
+      "variation_pct": 0.19,
+      "au": "2026-12-29",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Droits de douane américains sur le cuivre",
+     "texte": "Les États-Unis ont promulgué l'instauration de tarifs douaniers de 15 % applicables aux importations de cuivre affiné.",
+     "articles": [
+      "ea447d50ec81"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Expansion des data centers à Ulanqab",
+     "texte": "La ville chinoise d'Ulanqab attire de nombreux centres de données dédiés à l'intelligence artificielle grâce à des conditions climatiques propices et une énergie abordable.",
+     "articles": [
+      "53482364c4ba"
+     ],
+     "resume_manquant": false
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Mesures commerciales américaines envers l'Afrique du Sud et le Rwanda",
+     "texte": "L'administration américaine a décidé de retirer l'Afrique du Sud et le Rwanda de la liste des pays bénéficiaires de son programme commercial préférentiel.",
+     "articles": [
+      "dc0f0f0f82c1"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Réserves stratégiques de carburant en Guinée équatoriale",
+     "texte": "Face aux récurrentes tensions d'approvisionnement, la Guinée équatoriale a créé un système national de stocks de sécurité pétroliers.",
+     "articles": [
+      "5a38666492ae"
+     ],
+     "resume_manquant": false
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie et IA",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Subventions à l'équipement en stockage solaire résidentiel",
+     "texte": "L'Agence nationale de maîtrise de l'énergie instaurera en 2027 des aides financières destinées à soutenir l'achat de batteries de stockage solaire pour les habitations.",
+     "articles": [
+      "d53f15bab4c7"
+     ],
+     "impact_menage": "Subventions prévues en 2027 pour l'acquisition de batteries de stockage d'énergie solaire domestique.",
+     "resume_manquant": false
+    },
+    {
+     "titre": "Levées de fonds record des startups européennes",
+     "texte": "Les écosystèmes européens de jeunes entreprises innovantes ont franchi de nouveaux seuils historiques de financements au cours de l'année 2026.",
+     "articles": [
+      "70d6ec262c72"
+     ],
+     "resume_manquant": false
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0f608f8393b5": {
+   "titre": "Bourse de Tunis : le Tunindex progresse de 0,44 % à 19 219 points",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/30/580230/bourse-de-tunis-le-tunindex-progresse-de-044-a-19-219-points/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "1ebf54403d0e": {
+   "titre": "ENDA Tamweel lève 120 MD sur le marché o...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-emprunts-obligataires/enda-tamweel-leve-120-md-sur-le-marche-obligataire-en-une-journee",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T22:08:32.529032+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "3d98df080cf1": {
+   "titre": "Été 2027 : le plan électrique de la STEG permettra-t-il d’éviter les coupures ?",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/30/580228/ete-2027-le-plan-electrique-de-la-steg-permettra-t-il-deviter-les-coupures/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "53482364c4ba": {
+   "titre": "A Ulanqab, dans la capitale chinoise des centres de données : « On ne parle plus que d’IA en ce moment »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T06:00:09+01:00",
+   "langue": "fr",
+   "payant": true,
+   "heure_connue": true
+  },
+  "5a38666492ae": {
+   "titre": "Guinée équatoriale : Face aux pénuries de carburants, Malabo instaure un dispositif de réserves nationales de sécurité",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/guinee-equatoriale-face-aux-penuries-de-carburants-malabo-instaure-un-dispositif-de-reserves-nationales-de-securite_66589",
+   "url_traduite": null,
+   "publie_le": "2026-12-28T13:15:06+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "61aa24f78461": {
+   "titre": "OTH cède, Attijari Bank s’effrite et CC prend 1,7 %",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/oth-cede-attijari-bank-seffrite-et-cc-prend-17/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T06:42:09+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "643367f95ce4": {
+   "titre": "Elmed : 591 millions d’euros mobilisés pour l’interconnexion électrique Tunisie-Italie",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/30/580231/elmed-591-millions-deuros-mobilises-pour-linterconnexion-electrique-tunisie-italie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "70d6ec262c72": {
+   "titre": "Les records de financement battus par les startups européennes en 2026",
+   "source": "Sifted",
+   "url": "https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026/",
+   "url_traduite": "https://sifted-eu.translate.goog/articles/the-funding-records-broken-by-european-startups-in-2026/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-31T06:00:52+01:00",
+   "langue": "en",
+   "payant": false,
+   "heure_connue": true,
+   "titre_origine": "The funding records broken by European startups in 2026"
+  },
+  "742edd2ff39d": {
+   "titre": "Assurances : la STAR prépare le transfer...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-divers/assurances-la-star-prepare-le-transfert-de-son-portefeuille-vie-et-capitalisation-vers-alyssa-vie",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T22:08:32.529032+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "7578244fcf78": {
+   "titre": "Communiqué de presse du Conseil d'Administration de la Banque Centrale de Tunisie réuni le 30 décembre 2026",
+   "source": "BCT",
+   "url": "https://www.bct.gov.tn/bct/siteprod/actualites.jsp?id=1304",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "794b074e419a": {
+   "titre": "Attijari Bank lève 70 MD sur le marché obligataire",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-emprunts-obligataires/attijari-bank-leve-70-md-sur-le-marche-obligataire",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T22:08:32.529032+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "9191ce0c9012": {
+   "titre": "La BCT maintient son taux directeur inch...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/economie-actualites-economiques/la-bct-maintient-son-taux-directeur-inchange-a-7-2",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T06:15:50.130288+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "973107586f81": {
+   "titre": "Bourse de Tunis: Le Tunindex clôture mercredi dans le vert",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/bourse-de-tunis-le-tunindex-cloture-mercredi-dans-le-vert-5/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T21:44:54+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "a2f4637dffef": {
+   "titre": "26 Economie Dinar tunisien : l’euro monte à 3,3159 DT, le dollar monte à 3,1491 DT",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/taux-de-change-dinar-tunisien-2026-12-29/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T06:15:50.130288+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "c5b43b793f27": {
+   "titre": "ELMED : après le vote sur Grombalia–Kondar, le défi du calendrier 2031",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/30/580227/elmed-apres-le-vote-sur-grombalia-kondar-le-defi-du-calendrier-2031/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "d53f15bab4c7": {
+   "titre": "news Agence nationale de maîtrise de l’énergie : des subventions prévues en 2027 pour l’acquisition de batteries de stockage de l’énergie solaire domestique Il y a quelques instants",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/agence-nationale-de-maitrise-de-lenergie-des-subventions-prevues-en-2027-pour-lacquisition-de-batteries-de-stockage-de-lenergie-solaire-domestique/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T22:08:32.529032+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "d947da9dba30": {
+   "titre": "La STEG chargée de réaliser une centrale photovoltaïque de 200 MW à Borj Bourguiba",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-steg-chargee-de-realiser-une-centrale-photovoltaique-de-200-mw-a-borj-bourguiba/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T21:39:37+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "dc0f0f0f82c1": {
+   "titre": "Afrique du Sud et Rwanda retirés par Trump des bénéficiaires d'un programme commercial US",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20965512-afrique-du-sud-et",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T06:15:50.130288+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "e17511abf60f": {
+   "titre": "Bourse de Tunis : Le Tunindex enchaîne u...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/bourse-de-tunis-le-tunindex-enchaine-une-deuxieme-seance-dans-le-vert",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T22:08:32.529032+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "ea447d50ec81": {
+   "titre": "Trump proclame des droits de douane de 15% sur le cuivre affiné",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20965529-trump-proclame-des",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T06:15:50.130288+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "fce73e5bf688": {
+   "titre": "16 Economie Bourse de Tunis : l’envolée du Tunindex ouvre une nouvelle séquence boursière",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bourse-de-tunis-lenvolee-du-tunindex-ouvre-une-nouvelle-sequence-boursiere/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T22:08:32.529032+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  }
+ },
+ "videos": []
+}
