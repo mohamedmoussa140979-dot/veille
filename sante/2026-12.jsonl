@@ -1133,3 +1133,7 @@
 {"t": "2026-12-31T13:19:47.260071+01:00", "niveau": "avertissement", "code": "gemini_echec", "message": "Gemini trop lent, temps épuisé (gemini-3.8-flash : HTTP None POST generativelanguage.googleapis.com : ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=59.81589271099995))", "ctx": {}}
 {"t": "2026-12-31T13:19:57.345849+01:00", "niveau": "avertissement", "code": "claude_secours_utilise", "message": "Gemini en échec", "ctx": {"modele": "claude-sonnet-5-5"}}
 {"t": "2026-12-31T13:20:11.287166+01:00", "niveau": "info", "code": "edition_produite", "message": "2026-12-31-midi", "ctx": {"sujets": "10", "articles": "19", "modele": "gemini-flash-latest"}}
+{"t": "2026-12-31T15:17:41.156491+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-31T15:18:01.653164+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 404", "ctx": {"source": "economiste-maghrebin"}}
+{"t": "2026-12-31T15:18:01.653214+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "managers : page lue mais aucun article reconnu", "ctx": {"source": "managers"}}
+{"t": "2026-12-31T15:18:21.981508+01:00", "niveau": "info", "code": "collecte_terminee", "message": "54 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "47", "sources_en_erreur": "2", "lus": "2373", "rejetes": "4", "resolutions": "5", "resolutions_echec": "0"}}
