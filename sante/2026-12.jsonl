@@ -1094,3 +1094,7 @@
 {"t": "2026-12-30T23:57:26.900033+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-30T23:57:31.182374+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 2, \"gdelt\": 5, \"flux\": 0}", "ctx": {}}
 {"t": "2026-12-31T01:55:28.769990+01:00", "niveau": "info", "code": "sante_controle", "message": "11 anomalie(s)", "ctx": {"editions": "7", "alertes": "5"}}
+{"t": "2026-12-31T07:19:11.705676+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2026-12-31T07:19:57.036948+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "GET www.leconomistemaghrebin.com : ReadTimeout: HTTPSConnectionPool(host='www.leconomistemaghrebin.com', port=443): Read timed out. (read timeout=25.0)", "ctx": {"source": "economiste-maghrebin"}}
+{"t": "2026-12-31T07:19:57.037004+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "managers : page lue mais aucun article reconnu", "ctx": {"source": "managers"}}
+{"t": "2026-12-31T07:20:48.157473+01:00", "niveau": "info", "code": "collecte_terminee", "message": "47 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "47", "sources_en_erreur": "2", "lus": "2367", "rejetes": "11", "resolutions": "17", "resolutions_echec": "0"}}
