@@ -1093,3 +1093,4 @@
 {"t": "2026-12-30T23:56:18.693517+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-30T23:57:26.900033+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
 {"t": "2026-12-30T23:57:31.182374+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 2, \"gdelt\": 5, \"flux\": 0}", "ctx": {}}
+{"t": "2026-12-31T01:55:28.769990+01:00", "niveau": "info", "code": "sante_controle", "message": "11 anomalie(s)", "ctx": {"editions": "7", "alertes": "5"}}
