@@ -1,0 +1,1093 @@
+{
+ "version": 2,
+ "id": "2026-12-31-soir",
+ "date": "2026-12-31",
+ "edition": "soir",
+ "genere_le": "2026-12-31T18:30:46+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19219.92,
+   "variation_pct": 0.44,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-30"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3159,
+   "variation_pct": 0.1,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-29"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 89.99,
+   "variation_pct": 6.72,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-31"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La Banque centrale de Tunisie maintient son taux directeur à 7 % mais porte le taux de réserve obligatoire des banques à 10 % afin de resserrer la liquidité.",
+   "articles": [
+    "53725ff9f8d8",
+    "20f9a4fbf2eb",
+    "8085d2339d48",
+    "8e341321e768",
+    "ba9f08e68a6c",
+    "3ec5c013cc97",
+    "744b873cb793",
+    "ffe7b8519230",
+    "ae485a75dd9e"
+   ]
+  },
+  {
+   "texte": "Le déficit courant tunisien s'est creusé de 130 % à fin novembre 2026 pour atteindre 8 milliards de dinars, malgré une progression de 15,8 % des flux d'investissements étrangers.",
+   "articles": [
+    "4db31d557c3c",
+    "efa1b5428a28"
+   ]
+  },
+  {
+   "texte": "La BAD accorde un prêt de 154 millions d'euros pour moderniser la ligne ferroviaire Tunis-Bizerte, tandis que l'industriel chinois 5Elem projette 450 emplois en Tunisie.",
+   "articles": [
+    "63b298689ae6",
+    "f2d8946c390b",
+    "abdc8038e374",
+    "0c09b5af8722",
+    "781f7d387e41",
+    "8dd5c62d8029",
+    "5d3c3613aa3d",
+    "e51c14af7fc9",
+    "e3d9f08cca01",
+    "e1f648ceac4a"
+   ]
+  },
+  {
+   "texte": "Secteur de la microfinance : Taysir fait ses premiers pas à la Bourse de Tunis avec une hausse de plus de 15 %, tandis qu'Enda Tamweel lève 120 millions de dinars en une journée.",
+   "articles": [
+    "a47e93b6f3ea",
+    "e3dff589dd4e",
+    "e56fafd19e05",
+    "da7013a7b437",
+    "19e58e691fd0",
+    "f2c8b065bc1a",
+    "0b1f75ccebc7",
+    "6151a7e5bd2f",
+    "b5832ab56a95",
+    "f8e4d59e8751"
+   ]
+  },
+  {
+   "texte": "Les États-Unis bannissent pour au moins quinze ans les véhicules chinois et taxent le cuivre, tandis que l'Europe exempte la Tunisie, l'Algérie et l'Égypte de ses quotas sur les hybrides.",
+   "articles": [
+    "e6265f46487c",
+    "d10d4a337a71",
+    "afb489a6e031",
+    "127a9044a3d2",
+    "ca30b5b642de"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "BCT : maintien du taux directeur et bond de la réserve obligatoire",
+     "texte": "Le conseil d'administration de la Banque centrale de Tunisie a laissé son taux directeur inchangé à 7 %. Il a en revanche relevé le taux de la réserve obligatoire de 3 % à 10 % pour encadrer la liquidité bancaire.",
+     "articles": [
+      "53725ff9f8d8",
+      "20f9a4fbf2eb",
+      "8085d2339d48",
+      "8e341321e768",
+      "ba9f08e68a6c",
+      "3ec5c013cc97",
+      "744b873cb793",
+      "ffe7b8519230",
+      "ae485a75dd9e"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "suite"
+    },
+    {
+     "titre": "Prêt de 154 millions d'euros de la BAD pour le rail tunisien",
+     "texte": "La Banque africaine de développement a accordé un financement de 154 millions d'euros à la Tunisie. Les fonds serviront aux travaux de modernisation de la ligne ferroviaire reliant Tunis à Bizerte.",
+     "articles": [
+      "63b298689ae6",
+      "f2d8946c390b",
+      "e3d9f08cca01"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Forte détérioration du déficit courant tunisien à fin novembre",
+     "texte": "Le déficit courant de la Tunisie a augmenté de 130 % sur les onze premiers mois de l'année. Il atteint désormais 8 milliards de dinars.",
+     "articles": [
+      "4db31d557c3c"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Projet d'usine du groupe chinois 5Elem en Tunisie",
+     "texte": "Le fabricant de matériaux industriels 5Elem prépare l'implantation d'une usine de 55 000 m² en Tunisie afin d'exporter vers l'Europe et l'Amérique du Nord. L'investissement prévoit la création de près de 450 postes.",
+     "articles": [
+      "abdc8038e374",
+      "0c09b5af8722",
+      "781f7d387e41",
+      "8dd5c62d8029",
+      "5d3c3613aa3d",
+      "e51c14af7fc9",
+      "e1f648ceac4a"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "suite"
+    },
+    {
+     "titre": "Hausse de 15,8 % des flux d'investissements étrangers en Tunisie",
+     "texte": "Les investissements étrangers reçus par la Tunisie se sont élevés à 3 512,9 millions de dinars sur onze mois en 2026. Cela représente une progression annuelle de 15,8 % selon le ministère de l'Économie.",
+     "articles": [
+      "efa1b5428a28"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "suite"
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-30",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19219.92,
+      "variation_pct": 0.44,
+      "variation_annee_pct": 42.9,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14673.75,
+      "variation_pct": 0.49,
+      "variation_annee_pct": 51.75,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "city",
+      "libelle": "CITY CARS",
+      "valeur": 20.3,
+      "variation_pct": 5.45,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "plast",
+      "libelle": "OFFICE PLAST",
+      "valeur": 1.21,
+      "variation_pct": 5.22,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "bl",
+      "libelle": "BEST LEASE",
+      "valeur": 2.7,
+      "variation_pct": 4.25,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "ast",
+      "libelle": "ASTREE",
+      "valeur": 80.03,
+      "variation_pct": -4.16,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "tair",
+      "libelle": "TUNISAIR",
+      "valeur": 0.28,
+      "variation_pct": -3.45,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "icf",
+      "libelle": "ICF",
+      "valeur": 131.6,
+      "variation_pct": -3.03,
+      "au": "2026-12-30",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Débuts boursiers en forte hausse pour Taysir Microfinance",
+     "texte": "Taysir Microfinance est devenue la 76e société cotée sur le marché tunisien. L'action a progressé de plus de 15 % lors de sa première séance de négociation.",
+     "articles": [
+      "a47e93b6f3ea",
+      "e3dff589dd4e",
+      "e56fafd19e05",
+      "da7013a7b437",
+      "19e58e691fd0",
+      "f2c8b065bc1a",
+      "f8e4d59e8751"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Enda Tamweel boucle son emprunt obligataire de 120 MDT en une séance",
+     "texte": "L'institution de microfinance ENDA Tamweel a clos le jour même de son ouverture la souscription à son emprunt obligataire par appel public à l'épargne. L'opération a permis de lever 120 millions de dinars.",
+     "articles": [
+      "0b1f75ccebc7",
+      "6151a7e5bd2f",
+      "b5832ab56a95"
+     ],
+     "resume_manquant": false,
+     "etat": "suite"
+    },
+    {
+     "titre": "STAR prépare le transfert de son pôle vie vers Alyssa Vie",
+     "texte": "La compagnie d'assurance STAR organise la filialisation de son activité vie. Cette dernière doit être transférée à son entité dédiée Alyssa Vie.",
+     "articles": [
+      "9613ee15c9c1",
+      "53f7e0743440"
+     ],
+     "resume_manquant": false,
+     "etat": "suite"
+    },
+    {
+     "titre": "Révision de la composition des indices de la BVMT pour 2027",
+     "texte": "Le Comité des indices boursiers a publié son avis annuel concernant les ajustements applicables dès 2027. Ces modifications concernent notamment les titres ASSAD, TELNET et Air Liquide Tunisie.",
+     "articles": [
+      "ccb15c285298",
+      "a9f977eec7db"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Clôture de l'emprunt obligataire non public de Tunisair",
+     "texte": "Le Conseil du marché financier a annoncé la clôture des souscriptions de l'emprunt obligataire « Tunisair 2026-1 ». L'émission a été réalisée sans recours à l'appel public à l'épargne.",
+     "articles": [
+      "343813574f97"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 89.99,
+      "unite": "USD le baril",
+      "variation_pct": 6.72,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 2.674,
+      "unite": "USD par MMBtu",
+      "variation_pct": -2.69,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3593.7,
+      "unite": "USD l'once",
+      "variation_pct": 1.7,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 543.5,
+      "unite": "cents le boisseau",
+      "variation_pct": -1.36,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7235.28,
+      "unite": "points",
+      "variation_pct": -1.31,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6300.81,
+      "unite": "points",
+      "variation_pct": 0.06,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8377.92,
+      "unite": "points",
+      "variation_pct": -0.32,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0552,
+      "unite": "",
+      "variation_pct": -0.48,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3159,
+      "unite": "dinars",
+      "variation_pct": 0.1,
+      "au": "2026-12-29",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1491,
+      "unite": "dinars",
+      "variation_pct": 0.19,
+      "au": "2026-12-29",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Washington interdit les importations de véhicules chinois pendant 15 ans",
+     "texte": "Le président Donald Trump a ratifié une loi proscrivant pour une durée minimale de quinze ans l'importation et la vente de véhicules en provenance de certains pays, au premier rang desquels figure la Chine.",
+     "articles": [
+      "e6265f46487c",
+      "d10d4a337a71",
+      "127a9044a3d2"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Flambée des cours du cuivre après l'instauration d'une taxe américaine",
+     "texte": "Les prix mondiaux du cuivre ont enregistré une nette hausse à la suite de la mise en place d'un nouveau droit de douane aux États-Unis.",
+     "articles": [
+      "ca30b5b642de"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Promulgation du budget français 2027 au Journal officiel",
+     "texte": "La loi de finances pour 2027 a été officiellement publiée après validation par le Conseil constitutionnel. Le texte évite ainsi le recours aux lois spéciales de fin d'année appliquées lors des exercices précédents.",
+     "articles": [
+      "d74c0d25bb6e"
+     ],
+     "resume_manquant": false,
+     "etat": "suite"
+    },
+    {
+     "titre": "Voitures hybrides : Tunisie, Algérie et Égypte exemptées de quotas dans l'UE",
+     "texte": "L'Union européenne n'appliquera pas ses quotas d'importation de véhicules hybrides aux flux en provenance de Tunisie, d'Algérie et d'Égypte.",
+     "articles": [
+      "afb489a6e031"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Les États-Unis retirent l'Afrique du Sud et le Rwanda de l'AGOA",
+     "texte": "L'administration américaine a acté l'exclusion formelle de l'Afrique du Sud et du Rwanda des avantages commerciaux accordés dans le cadre de l'African Growth and Opportunity Act.",
+     "articles": [
+      "2f4e1fbc0770"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Le Mali s'appuie sur son réseau bancaire pour les projets aurifères",
+     "texte": "Les établissements bancaires maliens s'organisent pour financer directement la mise en valeur des nouveaux gisements d'or au niveau local.",
+     "articles": [
+      "37d0508bfa0e"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Sénégal : 300 millions d'euros mobilisés pour l'énergie et l'agriculture",
+     "texte": "Le gouvernement sénégalais a levé 300 millions d'euros de financements. Ces ressources serviront à consolider la résilience des secteurs agricole et énergétique face aux turbulences économiques mondiales.",
+     "articles": [
+      "f641cc276e70"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "L'Ouganda annonce le début de sa production pétrolière en janvier 2027",
+     "texte": "Les autorités ougandaises ont confirmé que le pays entamera l'exploitation commerciale de ses gisements de pétrole dès le mois de janvier 2027.",
+     "articles": [
+      "8dd2016cfdab"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Création de la Compagnie nationale de transport au Gabon",
+     "texte": "Le Gabon a regroupé les sociétés publiques SOGATRA et Trans’Urb au sein d'une seule entité dénommée Compagnie nationale de transport.",
+     "articles": [
+      "1811b6df38f0"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie et IA",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Vol de portions de code des modèles d'intelligence artificielle de Google",
+     "texte": "Google a révélé la soustraction de copies de code relatives à deux de ses modèles Gemini. Cet incident suscite des inquiétudes quant à la sécurité de ses technologies d'intelligence artificielle.",
+     "articles": [
+      "c7fcbb301543"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Nigeria : recouvrement automatique de créances étendu aux fintechs en 2027",
+     "texte": "La Banque centrale du Nigeria souhaite intégrer les néobanques et prestataires de services de paiement dans son dispositif de recouvrement. Le système permettra le prélèvement direct sur ces comptes pour rembourser les crédits bancaires en défaut.",
+     "articles": [
+      "e58011a1ce54"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Enquête de l'autorité kényane sur la concurrence dans le paiement mobile",
+     "texte": "Le régulateur kényan de la concurrence lance des investigations sur les obstacles au marché du mobile money. L'examen portera sur les coûts de changement d'opérateur, l'accès aux infrastructures et l'émergence des stablecoins.",
+     "articles": [
+      "4bf47dddecb1"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Partenariat pour l'alimentation électrique des centres de données en Afrique",
+     "texte": "Endeavor Energy et Cybastion s'associent pour fournir des solutions de production d'électricité dédiées aux datacenters sur le continent africain.",
+     "articles": [
+      "35bb71bd79a7"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Tech africaine : légère baisse des levées de fonds à 3,28 milliards de dollars",
+     "texte": "Les investissements dans les jeunes pousses africaines ont reculé de 1,24 % sur un an pour atteindre 3,28 milliards de dollars sur les onze premiers mois de 2026. La fintech conserve la plus forte part des capitaux alloués.",
+     "articles": [
+      "9d9bb3321941"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0b1f75ccebc7": {
+   "titre": "Obligataire « Enda Tamweel 2026-1 » : clôturé le jour même de son ouverture.",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/obligataire-enda-tamweel-2026-1-cloture-le-jour-meme-de-son-ouverture/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T11:14:46+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "0c09b5af8722": {
+   "titre": "Le groupe chinois 5Elem envisage de s’implanter en Tunisie",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/31/le-groupe-chinois-5elem-envisage-de-simplanter-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T12:09:57+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "127a9044a3d2": {
+   "titre": "11 Autos Trump signe la loi contre les voitures chinoises : ce qui sera interdit dès le 1er janvier aux États-Unis",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/voitures-chinoises-etats-unis-loi-trump-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T10:15:49.675283+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "1811b6df38f0": {
+   "titre": "Gabon : La fusion de SOGATRA et Trans’Urb donne naissance à la Compagnie nationale de transport",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/gabon-la-fusion-de-sogatra-et-transurb-donne-naissance-a-la-compagnie-nationale-de-transport_66638",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T09:20:54+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "19e58e691fd0": {
+   "titre": "Taysir Microfinance fait son entrée à la Bourse de Tunis et porte à 76 le nombre de sociétés cotées",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/taysir-microfinance-fait-son-entree-a-la-bourse-de-tunis-et-porte-a-76-le-nombre-de-societes-cotees/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T14:15:50.285521+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "20f9a4fbf2eb": {
+   "titre": "41 Economie BCT : le taux directeur maintenu à 7 %, le taux de réserve obligatoire relevé de 3 à 10 %",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bct-le-taux-directeur-maintenu-a-7-le-taux-de-reserve-obligatoire-releve-de-3-a-10/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T10:15:49.675283+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "2f4e1fbc0770": {
+   "titre": "Agoa : Donald Trump officialise l’exclusion de l’Afrique du Sud et du Rwanda",
+   "source": "Jeune Afrique",
+   "url": "https://www.jeuneafrique.com/1874715/economie-entreprises/agoa-donald-trump-officialise-lexclusion-de-lafrique-du-sud-et-du-rwanda/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T13:02:50+01:00",
+   "langue": "fr",
+   "payant": true,
+   "heure_connue": true
+  },
+  "343813574f97": {
+   "titre": "Clôture des souscriptions : «Emprunt Obligataire Tunisair 2026-1» émis sans recours à l’Appel Public à l’Epargne",
+   "source": "CMF · Communiqués des sociétés",
+   "url": "https://www.cmf.tn/?q=cl%C3%B4ture-des-souscriptions-%C2%ABemprunt-obligataire-tunisair-2026-1%C2%BB-%C3%A9mis-sans-recours-%C3%A0-l%E2%80%99appel-public-%C3%A0",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T14:39:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "35bb71bd79a7": {
+   "titre": "Endeavor Energy et Cybastion s'associent pour alimenter en électricité les datacenters africains",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/endeavor-energy-et-cybastion-s-associent-pour-alimenter-en-electricite-les-datacenters-africains_66636",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T05:08:10+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "37d0508bfa0e": {
+   "titre": "Or : au Mali, les banques locales deviennent une piste de financement pour les nouvelles mines",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/20366054147733/or-au-mali-les-banques-locales-deviennent-une-piste-de-financement-pour-les-nouvelles-mines",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T10:10:01+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "3ec5c013cc97": {
+   "titre": "La BCT maintient le taux directeur inchangé à 7%",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/la-bct-maintient-le-taux-directeur-inchange-a-7/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T08:50:09+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "4bf47dddecb1": {
+   "titre": "Le Kenya veut savoir ce qui freine la concurrence sur son marché du mobile money",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/31/kenya-mobile-money-competition-authority/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/31/kenya-mobile-money-competition-authority/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-31T12:21:11+01:00",
+   "langue": "en",
+   "payant": false,
+   "heure_connue": true,
+   "titre_origine": "Kenya wants to know what makes its mobile money market hard to compete in"
+  },
+  "4db31d557c3c": {
+   "titre": "Le déficit courant de la Tunisie se creuse de 130% à fin novembre à 8 milliards de dinars",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/le-deficit-courant-de-la-tunisie-se-creuse-de-130-a-fin-novembre-a-8-milliards-de-dinars_66645",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T14:00:21+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "53725ff9f8d8": {
+   "titre": "La BCT relève fortement le taux de la réserve obligatoire à 10 %",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-bct-releve-fortement-le-taux-de-la-reserve-obligatoire-a-10-_66644",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T11:00:38+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "53f7e0743440": {
+   "titre": "STAR Assurances prépare la filialisation de son activité assurance vie",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/star-assurances-prepare-la-filialisation-de-son-activite-assurance-vie_66637",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T09:25:27+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "5d3c3613aa3d": {
+   "titre": "Le géant chinois 5ELEM envisage l’implantation d’une usine en Tunisie pour exporter vers 3 marchés",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/le-geant-chinois-5elem-envisage-limplantation-dune-usine-en-tunisie-pour-exporter-vers-3-marches/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T10:15:49.675283+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "6151a7e5bd2f": {
+   "titre": "Tunisie : ENDA Tamweel lève 120 MDT sur le marché obligataire en une seule journée",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-enda-tamweel-leve-120-mdt-sur-le-marche-obligataire-en-une-seule-journee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T10:15:49.675283+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "63b298689ae6": {
+   "titre": "La BAD accorde un prêt de 154 millions d’euros à la Tunisie pour moderniser la ligne ferroviaire Tunis–Bizerte",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20966879-la-bad-accorde-un",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T16:16:05.653430+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "744b873cb793": {
+   "titre": "Tunisie : la BCT maintient son taux directeur à 7% et relève fortement la réserve obligatoire des banques",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/31/tunisie-la-bct-maintient-son-taux-directeur-a-7-et-releve-fortement-la-reserve-obligatoire-des-banques/1436034/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T08:48:48+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "781f7d387e41": {
+   "titre": "Tunisie-Chine :un groupe industriel chinois envisage une implantation en Tunisie...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20966151-tunisie-chine-un",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T11:45:50.492389+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "8085d2339d48": {
+   "titre": "La Banque Centrale de Tunisie maintient son taux directeur à 7% et relève la réserve obligatoire à 10%",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/la-banque-centrale-de-tunisie-maintient-son-taux-directeur-a-7-et-releve-la-reserve-obligatoire-a-10/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T10:15:49.675283+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "8dd2016cfdab": {
+   "titre": "L'Ouganda lancera sa production commerciale de pétrole en janvier 2027, selon son président",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20966204-l-ouganda-lancera",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T11:45:50.492389+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "8dd5c62d8029": {
+   "titre": "Tunisie : le groupe chinois 5Elem envisage un projet industriel de près de 450 emplois",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/31/tunisie-le-groupe-chinois-5elem-envisage-un-projet-industriel-de-pres-de-450-emplois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T10:53:52+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "8e341321e768": {
+   "titre": "12 Economie Tunisie : la BCT relève les réserves des banques de 3 à 10 %, que change la décision pour votre crédit ?",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bct-reserves-obligatoires-banques-credit-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T10:15:49.675283+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "9613ee15c9c1": {
+   "titre": "Tunisie : STAR veut transférer son assurance vie à sa filiale Alyssa Vie",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-star-veut-transferer-son-assurance-vie-a-sa-filiale-alyssa-vie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T11:45:50.492389+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "9d9bb3321941": {
+   "titre": "Où les investisseurs de la tech africaine placeront leur argent en 2027",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/31/african-tech-investment-trends-2027/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/31/african-tech-investment-trends-2027/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-31T14:02:38+01:00",
+   "langue": "en",
+   "payant": false,
+   "heure_connue": true,
+   "titre_origine": "Where African tech investors will put their money in 2027"
+  },
+  "a47e93b6f3ea": {
+   "titre": "8 Economie Bourse de Tunis : une nouvelle société fait son entrée en cote, portant à 76 le nombre de sociétés cotées",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/bourse-de-tunis-une-nouvelle-societe-fait-son-entree-en-cote-portant-a-76-le-nombre-de-societes-cotees/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T16:16:05.653430+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "a9f977eec7db": {
+   "titre": "CIB - AVIS N°60 DU COMITE DES INDICES BOURSIERS",
+   "source": "BVMT · Avis et décisions",
+   "url": "https://tunis-stockexchange.com/cib-avis-n60-du-comite-des-indices-boursiers",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "abdc8038e374": {
+   "titre": "40 Economie Tunisie : un groupe industriel chinois envisage une implantation susceptible de créer 450 emplois",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-un-groupe-industriel-chinois-envisage-une-implantation-susceptible-de-creer-450-emplois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T14:15:50.285521+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "ae485a75dd9e": {
+   "titre": "BCT : le taux directeur maintenu à 7%, la réserve obligatoire relevée à 10%",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/31/580253/bct-le-taux-directeur-maintenu-a-7-la-reserve-obligatoire-relevee-a-10/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "afb489a6e031": {
+   "titre": "La Tunisie, l’Algérie et l’Égypte échappent aux quotas européens sur les voitures hybrides",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-tunisie-lalgerie-et-legypte-echappent-aux-quotas-europeens-sur-les-voitures-hybrides_66640",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T10:17:58+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "b5832ab56a95": {
+   "titre": "Enda Tamweel clôture son emprunt obligataire le jour même de son ouverture à 120 millions de dinars",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/enda-tamweel-cloture-son-emprunt-obligataire-le-jour-meme-de-son-ouverture-a-120-millions-de-dinars_66639",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T08:10:32+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "ba9f08e68a6c": {
+   "titre": "BCT : de 1% à 10% de réserve obligatoire, Ridha Chkoundali interroge la cohérence de la politique monétaire",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/31/bct-de-1-a-10-de-reserve-obligatoire-ridha-chkoundali-interroge-la-coherence-de-la-politique-monetaire/1436044/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T09:56:20+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "c7fcbb301543": {
+   "titre": "À quel point le vol des modèles d'IA de Google est-il dangereux ?",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20261231-quel-point-vol-mod%C3%A8les-ia-google-dangereux",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T16:02:59+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "ca30b5b642de": {
+   "titre": "Une nouvelle taxe américaine fait flamber les cours du cuivre",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/une-nouvelle-taxe-americaine-fait-flamber-les-cours-du-cuivre_66643",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T08:53:26+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "ccb15c285298": {
+   "titre": "Indices boursiers : Ce qui change en 2027 pour ASSAD, TELNET et Air Liquide Tunisie",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/indices-boursiers-ce-qui-change-en-2027-pour-assad-telnet-et-air-liquide-tunisie_66646",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T14:44:56+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "d10d4a337a71": {
+   "titre": "Étas Unis : Trump bannit les véhicules c...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/international-usa-canada/etas-unis-trump-bannit-les-vehicules-chinois-au-moins-jusqu-en-2042",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T14:15:50.285521+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "d74c0d25bb6e": {
+   "titre": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T07:31:01+01:00",
+   "langue": "fr",
+   "payant": true,
+   "heure_connue": true
+  },
+  "da7013a7b437": {
+   "titre": "Bourse de Tunis: La cloche sonne la première cotation de « Taysir Microfinance»",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20966813-bourse-de-tunis-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T14:36:36.053770+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "e1f648ceac4a": {
+   "titre": "Investissement chinois en Tunisie : 5ELEM prévoit une usine de 450 emplois",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/31/580267/investissement-chinois-en-tunisie-5elem-prevoit-une-usine-de-450-emplois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "e3d9f08cca01": {
+   "titre": "Tunisie : la BAD accorde 154 millions d’euros pour moderniser la ligne ferroviaire Tunis-Bizerte",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/31/580275/tunisie-la-bad-accorde-154-millions-deuros-pour-moderniser-la-ligne-ferroviaire-tunis-bizerte/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "e3dff589dd4e": {
+   "titre": "Taysir Microfinance réussit ses débuts en Bourse avec un bond de plus de 15 %",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/taysir-microfinance-reussit-ses-debuts-en-bourse-avec-un-bond-de-plus-de-15-_66647",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T15:21:42+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "e51c14af7fc9": {
+   "titre": "5Elem : Un géant chinois des matériaux avancés prépare son implantation en Tunisie",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/5elem-un-geant-chinois-des-materiaux-avances-prepare-son-implantation-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T07:32:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "e56fafd19e05": {
+   "titre": "Bourse de Tunis: La cloche sonne la première cotation de « Taysir Microfinance»",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20966813-bourse-de-tunis-la",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T14:36:36.053770+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "e58011a1ce54": {
+   "titre": "Votre compte fintech pourrait rembourser automatiquement votre prêt bancaire en 2027",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/31/cbn-fintechs-bank-loan-recovery/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/31/cbn-fintechs-bank-loan-recovery/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-31T12:53:55+01:00",
+   "langue": "en",
+   "payant": false,
+   "heure_connue": true,
+   "titre_origine": "Your fintech account could automatically repay your bank loan in 2027"
+  },
+  "e6265f46487c": {
+   "titre": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T15:37:45+01:00",
+   "langue": "fr",
+   "payant": true,
+   "heure_connue": true
+  },
+  "efa1b5428a28": {
+   "titre": "La Tunisie attire plus de 3,5 milliards de dinars d’investissements étrangers en onze mois",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/31/la-tunisie-attire-plus-de-35-milliards-de-dinars-dinvestissements-etrangers-en-onze-mois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T09:51:11+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "f2c8b065bc1a": {
+   "titre": "La ministre des Finances sonne la cloche de la Bourse pour Taysir Microfinance",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/la-ministre-des-finances-sonne-la-cloche-de-la-bourse-pour-taysir-microfinance_66641",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T12:24:43+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "f2d8946c390b": {
+   "titre": "La BAD accorde un prêt de 154 millions d’euros à la Tunisie pour moderniser la ligne...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20966879-la-bad-accorde-un",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T16:16:05.653430+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "f641cc276e70": {
+   "titre": "Energie, agriculture : le Sénégal mobilise 300 millions d’euros pour faire face aux chocs internationaux",
+   "source": "La Tribune",
+   "url": "https://www.latribune.fr/article/afrique/1333808332102314/energie-agriculture-le-senegal-mobilise-300-millions-d-euros-pour-faire-face-aux-chocs-internationaux",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T16:30:01+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "f8e4d59e8751": {
+   "titre": "Bourse de Tunis : Taysir Microfinance devient la 76e société cotée",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/31/580272/bourse-de-tunis-taysir-microfinance-devient-la-76e-societe-cotee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "ffe7b8519230": {
+   "titre": "Circulaire aux banques n°2026-13 du 31 décembre 2026",
+   "source": "BCT · Circulaires",
+   "url": "https://www.bct.gov.tn/bct/siteprod/documents/Cir_2026_13_fr.pdf",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  }
+ },
+ "videos": []
+}
