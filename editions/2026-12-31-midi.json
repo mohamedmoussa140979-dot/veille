@@ -1,0 +1,408 @@
+{
+ "version": 2,
+ "id": "2026-12-31-midi",
+ "date": "2026-12-31",
+ "edition": "midi",
+ "genere_le": "2026-12-31T13:15:45+01:00",
+ "modele": "gemini-flash-latest",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19219.92,
+   "variation_pct": 0.44,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-30"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3159,
+   "variation_pct": 0.1,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-29"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 89.42,
+   "variation_pct": 2.57,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-31"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Les investissements directs étrangers en Tunisie ont progressé de 15,8 % sur onze mois pour atteindre 3,5 milliards de dinars, tandis que le groupe chinois 5Elem prépare l'implantation d'une usine prévoyant 450 emplois.",
+   "articles": [
+    "0c09b5af8722",
+    "8dd5c62d8029",
+    "efa1b5428a28",
+    "e51c14af7fc9"
+   ]
+  },
+  {
+   "texte": "Sur le front des infrastructures, le début des travaux du port d'Enfidha (6 milliards de dinars) est désormais fixé avant fin 2028, et le projet d'interconnexion électrique Elmed a bouclé 591 millions d'euros de financements.",
+   "articles": [
+    "0ab095aa0d59",
+    "a5a139ffb125",
+    "e32ac18d5e2a",
+    "66079ce4056d"
+   ]
+  },
+  {
+   "texte": "Pour combler le déficit de production électrique, la Tunisie prévoit de mobiliser une capacité additionnelle de 1 000 MW d'ici l'été 2027.",
+   "articles": [
+    "ecb3a67ab918",
+    "c2c7f23b799b",
+    "71b4f4568a42"
+   ]
+  },
+  {
+   "texte": "Sur le marché de la dette, Enda Tamweel a bouclé son emprunt obligataire de 120 millions de dinars le jour même de son ouverture.",
+   "articles": [
+    "0b1f75ccebc7",
+    "6151a7e5bd2f",
+    "b5832ab56a95"
+   ]
+  },
+  {
+   "texte": "À l'international, les tensions dans le détroit d'Ormuz portent le Brent près des 88 dollars, tandis que la France a promulgué son budget 2027.",
+   "articles": [
+    "af1743144f35",
+    "d74c0d25bb6e"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Port d'Enfidha : travaux annoncés avant fin 2028",
+     "texte": "Le démarrage de la réalisation du port en eaux profondes d'Enfidha et de sa plateforme logistique est prévu avant la fin de l'année 2028. L'investissement global est évalué à 6 milliards de dinars, avec un objectif de création de 52 000 emplois.",
+     "articles": [
+      "0ab095aa0d59",
+      "a5a139ffb125"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Projet Elmed : 591 millions d'euros réunis",
+     "texte": "Le projet d'interconnexion électrique entre la Tunisie et l'Italie a sécurisé 591 millions d'euros auprès de six bailleurs de fonds, dont plus de 25 % sous forme de dons. La mise en service complète de cette liaison est programmée pour 2031 afin d'appuyer la sécurité énergétique nationale.",
+     "articles": [
+      "e32ac18d5e2a",
+      "66079ce4056d"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "IDE : hausse de 15,8 % sur onze mois",
+     "texte": "Les investissements étrangers reçus par la Tunisie se sont élevés à 3 512,9 millions de dinars sur les onze premiers mois de 2026. Ce montant traduit une progression de 15,8 % en glissement annuel.",
+     "articles": [
+      "efa1b5428a28"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Électricité : 1 000 MW supplémentaires d'ici l'été 2027",
+     "texte": "Le gouvernement prévoit d'ajouter une puissance de production de près de 1 000 MW d'ici l'été 2027. L'objectif est de résorber l'écart entre la demande de pointe et l'offre d'énergie disponible.",
+     "articles": [
+      "ecb3a67ab918",
+      "c2c7f23b799b",
+      "71b4f4568a42"
+     ],
+     "rubrique": "presse",
+     "impact_menage": "Risque réduit de coupures de courant durant les fortes chaleurs estivales de 2027.",
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Enda Tamweel : emprunt obligataire de 120 MDT clôturé avec succès",
+     "texte": "L'institution de microfinance Enda Tamweel a finalisé les souscriptions à son émission obligataire par appel public à l'épargne en une seule journée. L'opération a permis de lever l'intégralité des 120 millions de dinars sollicités.",
+     "articles": [
+      "0b1f75ccebc7",
+      "6151a7e5bd2f",
+      "b5832ab56a95"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Industrie : le groupe chinois 5Elem prépare une usine en Tunisie",
+     "texte": "Le fabricant chinois de matériaux industriels 5Elem projette l'ouverture d'un site de 55 000 m² en Tunisie afin de fournir les marchés européen et américain. Cet investissement devrait aboutir au recrutement de 450 personnes.",
+     "articles": [
+      "0c09b5af8722",
+      "8dd5c62d8029",
+      "e51c14af7fc9"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "STAR : filialisation en cours de la branche assurance vie",
+     "texte": "La compagnie d'assurances STAR engage les démarches nécessaires au transfert de son portefeuille d'assurance vie vers sa structure dédiée Alyssa Vie.",
+     "articles": [
+      "9613ee15c9c1",
+      "53f7e0743440"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "CMF : suspension d'Alternative Capital Partners",
+     "texte": "Le Conseil du marché financier a ordonné la suspension des activités de l'établissement Alternative Capital Partners.",
+     "articles": [
+      "43a48363436a"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Matières premières : tensions à Ormuz et poussée du brut",
+     "texte": "Des incidents signalés sur sept navires pétroliers au niveau du détroit d'Ormuz ont ravivé les craintes sur l'approvisionnement en brut. Le cours du baril de Brent s'est rapidement approché du seuil des 88 dollars.",
+     "articles": [
+      "af1743144f35"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "France : entrée en vigueur de la loi de finances 2027",
+     "texte": "Le budget 2027 a été officialisé par sa publication au Journal officiel français, après l'arbitrage rendu par le Conseil constitutionnel. Ce calendrier évite le recours aux lois spéciales utilisées lors des deux exercices précédents.",
+     "articles": [
+      "d74c0d25bb6e"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0ab095aa0d59": {
+   "titre": "Port en eaux profondes d’Enfidha : un investissement de 6 milliards de dinars et 52 000 emplois attendus",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/31/port-en-eaux-profondes-denfidha-un-investissement-de-6-milliards-de-dinars-et-52-000-emplois-attendus/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T11:50:56+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "0b1f75ccebc7": {
+   "titre": "Obligataire « Enda Tamweel 2026-1 » : clôturé le jour même de son ouverture.",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/obligataire-enda-tamweel-2026-1-cloture-le-jour-meme-de-son-ouverture/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T11:14:46+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "0c09b5af8722": {
+   "titre": "Le groupe chinois 5Elem envisage de s’implanter en Tunisie",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/31/le-groupe-chinois-5elem-envisage-de-simplanter-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T12:09:57+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "43a48363436a": {
+   "titre": "Tunisie : Le CMF suspend l’activité de la société « Alternative Capital Partners »",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-le-cmf-suspend-lactivite-de-la-societe-alternative-capital-partners/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T10:15:49.675283+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "53f7e0743440": {
+   "titre": "STAR Assurances prépare la filialisation de son activité assurance vie",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/star-assurances-prepare-la-filialisation-de-son-activite-assurance-vie_66637",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T09:25:27+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "6151a7e5bd2f": {
+   "titre": "Tunisie : ENDA Tamweel lève 120 MDT sur le marché obligataire en une seule journée",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-enda-tamweel-leve-120-mdt-sur-le-marche-obligataire-en-une-seule-journee/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T10:15:49.675283+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "66079ce4056d": {
+   "titre": "Projet ELMED : 591 M€ mobilisés, mise en service en 2031",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/projet-elmed-591-me-mobilises-mise-en-service-en-2031/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T08:42:37+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "71b4f4568a42": {
+   "titre": "Électricité en Tunisie : 1 000 MW supplémentaires prévus pour l’été 2027",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2026/12/31/580232/electricite-en-tunisie-1-000-mw-supplementaires-prevus-pour-lete-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "8dd5c62d8029": {
+   "titre": "Tunisie : le groupe chinois 5Elem envisage un projet industriel de près de 450 emplois",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/31/tunisie-le-groupe-chinois-5elem-envisage-un-projet-industriel-de-pres-de-450-emplois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T10:53:52+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "9613ee15c9c1": {
+   "titre": "Tunisie : STAR veut transférer son assurance vie à sa filiale Alyssa Vie",
+   "source": "Entreprises Magazine",
+   "url": "https://www.entreprises-magazine.com/tunisie-star-veut-transferer-son-assurance-vie-a-sa-filiale-alyssa-vie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T11:45:50.492389+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "a5a139ffb125": {
+   "titre": "Port en eau profonde d’Enfidha : après deux décennies d’attente, les travaux annoncés avant fin 2028",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/31/port-en-eau-profonde-denfidha-apres-deux-decennies-dattente-les-travaux-annonces-avant-fin-2028/1436071/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T11:37:46+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "af1743144f35": {
+   "titre": "29 International Iran : Téhéran fait état de sept pétroliers en feu à Ormuz, le Brent frôle 88 dollars",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/iran-direct-ormuz-sept-petroliers-petrole-31-decembre-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T11:45:50.492389+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "b5832ab56a95": {
+   "titre": "Enda Tamweel clôture son emprunt obligataire le jour même de son ouverture à 120 millions de dinars",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/enda-tamweel-cloture-son-emprunt-obligataire-le-jour-meme-de-son-ouverture-a-120-millions-de-dinars_66639",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T08:10:32+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "c2c7f23b799b": {
+   "titre": "Près de 1 000 MW de capacité supplémentaire prévus pour l’été 2027",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/pres-de-1-000-mw-de-capacite-supplementaire-prevus-pour-lete-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T08:45:30+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "d74c0d25bb6e": {
+   "titre": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T07:31:01+01:00",
+   "langue": "fr",
+   "payant": true,
+   "heure_connue": true
+  },
+  "e32ac18d5e2a": {
+   "titre": "Dhafer Sghiri : le projet Elmed renforcera la souveraineté énergétique de la Tunisie",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/31/dhafer-sghiri-le-projet-elmed-renforcera-la-souverainete-energetique-de-la-tunisie/1436036/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T09:19:48+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "e51c14af7fc9": {
+   "titre": "5Elem : Un géant chinois des matériaux avancés prépare son implantation en Tunisie",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/5elem-un-geant-chinois-des-materiaux-avances-prepare-son-implantation-en-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T07:32:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "ecb3a67ab918": {
+   "titre": "Électricité : Près de 1.000 MW de capacité supplémentaire prévus pour l’été 2027",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/31/electricite-pres-de-1-000-mw-de-capacite-supplementaire-prevus-pour-lete-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T11:23:08+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "efa1b5428a28": {
+   "titre": "La Tunisie attire plus de 3,5 milliards de dinars d’investissements étrangers en onze mois",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/31/la-tunisie-attire-plus-de-35-milliards-de-dinars-dinvestissements-etrangers-en-onze-mois/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T09:51:11+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  }
+ },
+ "videos": []
+}
