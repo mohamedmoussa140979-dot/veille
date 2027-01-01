@@ -1,0 +1,482 @@
+{
+ "version": 2,
+ "id": "2027-01-01-midi",
+ "date": "2027-01-01",
+ "edition": "midi",
+ "genere_le": "2027-01-01T13:00:46+01:00",
+ "modele": "claude-sonnet-5-5",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19270.29,
+   "variation_pct": 0.26,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-31"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3159,
+   "variation_pct": 0.1,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-29"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 90.26,
+   "variation_pct": 7.04,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-31"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Fin 2026, le dinar s'apprécie de 2,1 % face à l'euro, mais recule d'environ 9 % face au dollar. Le TMM retombe à 6,99 % et les réserves en devises se contractent, selon les données de la BCT.",
+   "articles": [
+    "988e2cf8808c",
+    "ac948138cb9d",
+    "c1d9f3c69965",
+    "efbe1e9645f7"
+   ]
+  },
+  {
+   "texte": "Les recettes touristiques et les revenus du travail des Tunisiens à l'étranger atteignent 16 841,1 MDT au 20 décembre 2026, soit environ 2,5 % de plus qu'un an plus tôt. Les réserves en devises couvrent 87 jours d'importation.",
+   "articles": [
+    "9929e2108459",
+    "19a7f9726bf1"
+   ]
+  },
+  {
+   "texte": "La BAD accorde à la Tunisie un prêt de 154 M€ pour moderniser la ligne ferroviaire Tunis–Bizerte. Par ailleurs, des députés critiquent le recours aux prêts extérieurs pour financer les achats de gaz algérien.",
+   "articles": [
+    "7a915faa4ceb",
+    "eb4fa756e47d"
+   ]
+  },
+  {
+   "texte": "Taysir Microfinance fait sa première cotation sur le marché principal de la Bourse de Tunis, une première pour une institution de microfinance en Tunisie.",
+   "articles": [
+    "730ce220ea7f"
+   ]
+  },
+  {
+   "texte": "Washington ferme son marché aux véhicules chinois jusqu'en 2042 et surtaxe les automobiles canadiennes. Pékin promet une riposte et Ottawa réagit vivement.",
+   "articles": [
+    "07adf3c35918",
+    "1865255ee243",
+    "100e35342237"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Fin 2026 : dinar, TMM et réserves en devises",
+     "texte": "Le dinar gagne 2,1 % face à l'euro en 2026 mais perd près de 9 % face au dollar. Le TMM recule à 6,99 %, proche du palier de 7 %, et les réserves en devises diminuent.",
+     "articles": [
+      "988e2cf8808c",
+      "ac948138cb9d",
+      "c1d9f3c69965",
+      "efbe1e9645f7"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "TMM à 6,99 % : les crédits à taux variable indexés sur le TMM ne subissent pas de hausse de taux. Un dinar plus faible face au dollar renchérit les produits importés facturés en dollars.",
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Recettes touristiques et revenus du travail en hausse",
+     "texte": "Les recettes touristiques et les revenus du travail des Tunisiens à l'étranger atteignent 16 841,1 MDT au 20 décembre 2026, contre 16 433,2 MDT un an plus tôt. Les réserves en devises s'établissent à 87 jours d'importation.",
+     "articles": [
+      "9929e2108459",
+      "19a7f9726bf1"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Diplomatie économique : investissement, export, tourisme",
+     "texte": "La diplomatie économique est présentée comme un soutien à l'attraction des investissements étrangers, aux exportations et à l'image de la destination Tunisie. L'ambassadeur de Tunisie en France, Dhia Khaled, souhaite en faire un levier d'investissement et de rapprochement entre entreprises.",
+     "articles": [
+      "96a298bd014b",
+      "09dacdaa468c",
+      "82925ad042d5",
+      "789bfa86a01d"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Grandes cultures 2026/2027 : semis à 80 %",
+     "texte": "Au 25 décembre 2026, environ 80 % des semis de la campagne des grandes cultures sont réalisés. Le Nord progresse, tandis que le Centre et le Sud prennent du retard faute de pluies.",
+     "articles": [
+      "9f1ca0659b82",
+      "a5eb4cf13e56",
+      "e65f71fad045"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Importations de gaz financées par l'emprunt extérieur",
+     "texte": "Des députés critiquent le recours systématique à des prêts extérieurs pour financer les achats de gaz naturel à l'Algérie.",
+     "articles": [
+      "7a915faa4ceb"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null,
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Taysir Microfinance entre à la Bourse de Tunis",
+     "texte": "La première cotation de Taysir Microfinance sur le marché principal a été célébrée en présence de la ministre des Finances, Michket Slama Khaldi. C'est la première institution de microfinance cotée en Tunisie.",
+     "articles": [
+      "730ce220ea7f"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "États-Unis : interdiction des voitures chinoises jusqu'en 2042",
+     "texte": "Donald Trump a signé une loi sur la sécurité des véhicules connectés qui interdit la vente de véhicules chinois aux États-Unis jusqu'en 2042 au moins. Pékin promet une riposte sans en préciser la nature.",
+     "articles": [
+      "1865255ee243",
+      "100e35342237"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Opposition d'Ottawa aux surtaxes automobiles américaines",
+     "texte": "Le gouvernement canadien a vivement contesté la décision de Washington d'appliquer des surtaxes douanières sur les importations de véhicules canadiens.",
+     "articles": [
+      "07adf3c35918"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Corée du Sud : exportations record en décembre",
+     "texte": "Les exportations sud-coréennes atteignent un niveau record en décembre.",
+     "articles": [
+      "707a2a54f83f"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "BAD : 154 M€ pour la ligne Tunis–Bizerte",
+     "texte": "Le conseil d'administration de la BAD accorde un prêt de 154 M€ à la Tunisie pour moderniser la ligne ferroviaire Tunis–Bizerte. Le projet vise le développement économique et l'inclusion sociale des régions desservies.",
+     "articles": [
+      "eb4fa756e47d"
+     ],
+     "impact_menage": "Modernisation de la ligne Tunis–Bizerte : amélioration attendue du service ferroviaire pour les usagers, sans effet immédiat sur le budget.",
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Côte d'Ivoire : 13e mois, hausse du SMIG et fonds souverain",
+     "texte": "Le président Alassane Ouattara annonce un 13e mois, une hausse du SMIG et la création d'un fonds souverain.",
+     "articles": [
+      "07be02efd479"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Côte d'Ivoire : création de la CDC-CI",
+     "texte": "La Côte d'Ivoire crée la CDC-CI, un investisseur public de long terme.",
+     "articles": [
+      "d692ac13261d"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    },
+    {
+     "titre": "Afrique du Sud : l'exclusion de l'AGOA inquiète l'agriculture",
+     "texte": "Une organisation agricole sud-africaine alerte sur les conséquences de l'exclusion du pays de l'AGOA.",
+     "articles": [
+      "877f4e901ea2"
+     ],
+     "resume_manquant": false,
+     "etat": "nouveau"
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "07adf3c35918": {
+   "titre": "Ottawa réagit vivement à la décision de Washington de surtaxer les automobiles canadiennes",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20968638-ottawa-réagit",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T11:45:48.577095+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "07be02efd479": {
+   "titre": "Côte d’Ivoire : 13e mois, hausse du SMIG, Fonds souverain… les bonnes nouvelles d’Alassane Ouattara",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/cote-divoire-13e-mois-hausse-du-smig-fonds-souverain-les-bonnes-nouvelles-dalassane-ouattara_66653",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T01:08:36+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "09dacdaa468c": {
+   "titre": "Investir, exporter, attirer : les trois axes de la diplomatie économique tunisienne",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2027/01/01/investir-exporter-attirer-les-trois-axes-de-la-diplomatie-economique-tunisienne/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T12:05:46+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "100e35342237": {
+   "titre": "La Chine menace de représailles après l'interdiction de la vente de ses voitures aux États-Unis",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20270101-la-chine-menace-de-repr%C3%A9sailles-apr%C3%A8s-l-interdiction-de-la-vente-de-ses-voitures-aux-%C3%A9tats-unis",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T06:44:14+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "1865255ee243": {
+   "titre": "Trump signe une loi interdisant la vente de voitures chinoises aux États-Unis pendant 15 ans",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/trump-signe-une-loi-interdisant-la-vente-de-voitures-chinoises-aux-etats-unis-pendant-15-ans/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T10:51:02+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "19a7f9726bf1": {
+   "titre": "9 Economie Tunisie : hausse des recettes touristiques et des transferts des TRE, les réserves en devises à 87 jours d’importation",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-hausse-des-recettes-touristiques-et-des-transferts-des-tre-les-reserves-en-devises-a-87-jours-dimportation/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T11:45:48.577095+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "707a2a54f83f": {
+   "titre": "Corée du Sud : les exportations à un niveau record en décembre",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20968548-corée-du-sud-les",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T10:15:44.332863+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "730ce220ea7f": {
+   "titre": "Bourse de Tunis: La ministre des Finances sonne la cloche pour la première cotation de Taysir Microfinance",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2027/01/01/bourse-de-tunis-la-ministre-des-finances-sonne-la-cloche-pour-la-premiere-cotation-de-taysir-microfinance/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T09:18:58+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "789bfa86a01d": {
+   "titre": "Diplomatie économique : comment la Tunisie joue la carte de l’influence en France",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2027/01/01/diplomatie-economique-comment-la-tunisie-joue-la-carte-de-linfluence-en-france/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T11:41:49+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "7a915faa4ceb": {
+   "titre": "La Tunisie continue de s’endetter pour financer ses importations d’énergie",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2027/01/01/la-tunisie-continue-de-sendetter-pour-financer-ses-importations-denergie/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T12:43:28+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "82925ad042d5": {
+   "titre": "La diplomatie économique contribue à soutenir les exportations, à attirer les...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20968599-la-diplomatie",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T11:45:48.577095+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "877f4e901ea2": {
+   "titre": "Afrique du Sud : une organisation agricole alerte sur les conséquences de l'exclusion de l'AGOA",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20968288-afrique-du-sud",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T08:15:42.280828+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "96a298bd014b": {
+   "titre": "Diplomatie économique : booster l’export, l’investissement et le tourisme",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/diplomatie-economique-booster-lexport-linvestissement-et-le-tourisme/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T12:11:48+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "988e2cf8808c": {
+   "titre": "Le dinar tunisien reprend des couleurs face à l’euro, mais perd près de 9 % face au dollar",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2027/01/01/le-dinar-tunisien-reprend-des-couleurs-face-a-leuro-mais-perd-pres-de-9-face-au-dollar/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T12:45:47+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "9929e2108459": {
+   "titre": "Plus de 16,8 milliards de dinars de recettes touristiques et de revenus du travail au 20 décembre",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2027/01/01/plus-de-168-milliards-de-dinars-de-recettes-touristiques-et-de-revenus-du-travail-au-20-decembre/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T12:10:34+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "9f1ca0659b82": {
+   "titre": "Grandes cultures 2026/2027 : 80 % des semis réalisés malgré le manque de pluies",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/grandes-cultures-2026-2027-80-des-semis-realises-malgre-le-manque-de-pluies/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T11:11:03+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "a5eb4cf13e56": {
+   "titre": "Campagne des grandes cultures 2026/2027 : 80 % des semis réalisés, le manque de pluies freine les opérations au Centre et au Sud",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20967051-campagne-des",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T10:15:44.332863+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "ac948138cb9d": {
+   "titre": "BCT : Le dinar s'apprécie de 2,1% face à l'euro et le TMM recule à 6,99% à fin 2026",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20968698-bct-le-dinar",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T11:45:48.577095+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "c1d9f3c69965": {
+   "titre": "BCT : Le dinar s'apprécie de 2,1% face à l'euro et le TMM recule à 6,99% à fin 2026",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20968698-bct-le-dinar",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T11:45:48.577095+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "d692ac13261d": {
+   "titre": "CDC-CI : Pourquoi la Côte d'Ivoire a choisi de créer son investisseur public de long terme",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/cdc-ci-pourquoi-la-cote-d-ivoire-a-choisi-de-creer-son-investisseur-public-de-long-terme_66632",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T15:00:14+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "e65f71fad045": {
+   "titre": "Campagne des grandes cultures 2026/2027 : 80 % des semis réalisés, le manque de pluies...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20967051-campagne-des",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T10:15:44.332863+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "eb4fa756e47d": {
+   "titre": "154 M€ de la BAD pour moderniser la ligne Tunis–Bizerte",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/154-me-de-la-bad-pour-moderniser-la-ligne-tunis-bizerte/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T12:09:04+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "efbe1e9645f7": {
+   "titre": "TMM : 2026, l’année du palier à 7 %",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/tmm-2026-lannee-du-palier-a-7-_66654",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T09:29:52+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  }
+ },
+ "videos": []
+}
