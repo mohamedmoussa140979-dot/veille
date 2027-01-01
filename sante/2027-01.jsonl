@@ -117,3 +117,15 @@
 {"t": "2027-01-01T23:21:38.434572+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "la-presse : aucune entrée (HTML ou XML invalide)", "ctx": {"source": "la-presse"}}
 {"t": "2027-01-01T23:21:38.434591+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "managers : page lue mais aucun article reconnu", "ctx": {"source": "managers"}}
 {"t": "2027-01-01T23:21:57.203092+01:00", "niveau": "info", "code": "collecte_terminee", "message": "21 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "43", "sources_en_erreur": "6", "lus": "1810", "rejetes": "6", "resolutions": "6", "resolutions_echec": "0"}}
+{"t": "2027-01-01T23:52:05.936495+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2027-01-01T23:52:44.521139+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2027-01-01T23:53:23.983737+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2027-01-01T23:54:02.738784+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2027-01-01T23:54:40.891318+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2027-01-01T23:55:20.814148+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2027-01-01T23:56:02.335049+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2027-01-01T23:56:41.475210+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2027-01-01T23:56:46.762339+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 0, \"gdelt\": 8, \"flux\": 0}", "ctx": {}}
+{"t": "2027-01-01T23:56:47.135573+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "gtx : HTTP 429", "ctx": {}}
+{"t": "2027-01-01T23:56:49.239383+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "gtx : HTTP 429", "ctx": {}}
+{"t": "2027-01-01T23:56:50.738570+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "gtx : HTTP 429", "ctx": {}}
