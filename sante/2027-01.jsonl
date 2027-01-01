@@ -23,3 +23,10 @@
 {"t": "2027-01-01T07:37:08.051519+01:00", "niveau": "avertissement", "code": "gemini_echec", "message": "Gemini trop lent, temps épuisé (gemini-3.8-flash : HTTP None POST generativelanguage.googleapis.com : ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=59.89880578399993))", "ctx": {}}
 {"t": "2027-01-01T07:37:28.539709+01:00", "niveau": "avertissement", "code": "claude_secours_utilise", "message": "Gemini en échec", "ctx": {"modele": "claude-sonnet-5-5"}}
 {"t": "2027-01-01T07:37:28.564252+01:00", "niveau": "info", "code": "edition_produite", "message": "2027-01-01-matin", "ctx": {"sujets": "24", "articles": "36", "modele": "claude-sonnet-5-5"}}
+{"t": "2027-01-01T09:19:41.484087+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2027-01-01T09:20:02.287365+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 500", "ctx": {"source": "bct-actualites"}}
+{"t": "2027-01-01T09:20:02.287403+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 500", "ctx": {"source": "bct-circulaires"}}
+{"t": "2027-01-01T09:20:02.287416+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "GET www.ins.tn : ConnectTimeout: HTTPSConnectionPool(host='www.ins.tn', port=443): Max retries exceeded with url: /communique-de-presse (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ins.tn", "ctx": {"source": "ins"}}
+{"t": "2027-01-01T09:20:02.287499+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 404", "ctx": {"source": "economiste-maghrebin"}}
+{"t": "2027-01-01T09:20:02.287549+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "managers : page lue mais aucun article reconnu", "ctx": {"source": "managers"}}
+{"t": "2027-01-01T09:20:23.545761+01:00", "niveau": "info", "code": "collecte_terminee", "message": "23 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "44", "sources_en_erreur": "5", "lus": "1818", "rejetes": "6", "resolutions": "7", "resolutions_echec": "0"}}
