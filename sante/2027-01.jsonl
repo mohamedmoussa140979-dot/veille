@@ -37,3 +37,10 @@
 {"t": "2027-01-01T11:18:41.811749+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 404", "ctx": {"source": "economiste-maghrebin"}}
 {"t": "2027-01-01T11:18:41.811782+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "managers : page lue mais aucun article reconnu", "ctx": {"source": "managers"}}
 {"t": "2027-01-01T11:18:57.666027+01:00", "niveau": "info", "code": "collecte_terminee", "message": "30 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "44", "sources_en_erreur": "5", "lus": "1820", "rejetes": "17", "resolutions": "4", "resolutions_echec": "0"}}
+{"t": "2027-01-01T12:48:12.432864+01:00", "niveau": "avertissement", "code": "http_ssl_repli", "message": "certificat invalide", "ctx": {"hote": "www.tap.info.tn"}}
+{"t": "2027-01-01T12:48:35.809459+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 500", "ctx": {"source": "bct-actualites"}}
+{"t": "2027-01-01T12:48:35.809504+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 500", "ctx": {"source": "bct-circulaires"}}
+{"t": "2027-01-01T12:48:35.809517+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "GET www.ins.tn : ConnectTimeout: HTTPSConnectionPool(host='www.ins.tn', port=443): Max retries exceeded with url: /communique-de-presse (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ins.tn", "ctx": {"source": "ins"}}
+{"t": "2027-01-01T12:48:35.809601+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 404", "ctx": {"source": "economiste-maghrebin"}}
+{"t": "2027-01-01T12:48:35.809635+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "managers : page lue mais aucun article reconnu", "ctx": {"source": "managers"}}
+{"t": "2027-01-01T12:49:01.171403+01:00", "niveau": "info", "code": "collecte_terminee", "message": "34 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "44", "sources_en_erreur": "5", "lus": "1820", "rejetes": "9", "resolutions": "9", "resolutions_echec": "0"}}
