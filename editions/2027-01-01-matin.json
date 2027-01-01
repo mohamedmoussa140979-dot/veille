@@ -1,0 +1,876 @@
+{
+ "version": 2,
+ "id": "2027-01-01-matin",
+ "date": "2027-01-01",
+ "edition": "matin",
+ "genere_le": "2027-01-01T07:30:57+01:00",
+ "modele": "claude-sonnet-5-5",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19270.29,
+   "variation_pct": 0.26,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-31"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3159,
+   "variation_pct": 0.1,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-29"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 90.26,
+   "variation_pct": 7.04,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-31"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "La Bourse de Tunis termine 2026 sur une sixième hausse annuelle consécutive : le Tunindex clôture à 19 270,29 points, la capitalisation atteint 47,5 milliards de dinars et 59 des 76 valeurs finissent l'année en hausse.",
+   "articles": [
+    "8a3dafa8286d",
+    "0166fcf09958",
+    "f91b23f13f82",
+    "ab0aa3ab8787",
+    "2b5123a6da6b",
+    "c9c156feb32d",
+    "6305fda9bc47",
+    "458f340d58cf"
+   ]
+  },
+  {
+   "texte": "Le bilan économique tunisien de 2026 est contrasté : récolte record d'huile d'olive et remboursement d'une échéance extérieure importante, mais déficit commercial en hausse, réserves en devises en recul et notes souveraines maintenues.",
+   "articles": [
+    "864b92cd8564",
+    "d143a6282036",
+    "6e1bd958b4eb"
+   ]
+  },
+  {
+   "texte": "Les demandes de licences d'exportation d'huile d'olive vers le Royaume-Uni pourront être déposées à partir du 1er janvier.",
+   "articles": [
+    "bc1544f782be",
+    "b1e65f966c46"
+   ]
+  },
+  {
+   "texte": "Les États-Unis relèvent leurs droits de douane : 15 % sur le cuivre raffiné dès le 1er janvier (30 % en 2028), avec une forte hausse des cours, et hausse des droits sur les voitures canadiennes.",
+   "articles": [
+    "faaa0c61707d",
+    "0c686fe7a148",
+    "ac2149b41bd8"
+   ]
+  },
+  {
+   "texte": "Tunisair finalise son émission obligataire ; la BCT prévoit une ouverture exceptionnelle des guichets bancaires le samedi 2 janvier 2027, de 9h à 12h.",
+   "articles": [
+    "50399f15e364",
+    "2031f83dfffa"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Huile d'olive : licences d'export vers le Royaume-Uni",
+     "texte": "Le dépôt des demandes de licences d'exportation d'huile d'olive vers le Royaume-Uni ouvrira le 1er janvier.",
+     "articles": [
+      "bc1544f782be",
+      "b1e65f966c46"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null,
+     "resume_manquant": false
+    },
+    {
+     "titre": "Rétrospectives économiques de l'année 2026",
+     "texte": "La presse dresse le bilan de 2026 : récolte record d'huile d'olive, remboursement d'une importante échéance extérieure, investissements industriels et projets énergétiques. Elle relève aussi le creusement du déficit commercial, le recul des réserves en devises et le maintien des notes souveraines.",
+     "articles": [
+      "d143a6282036",
+      "6e1bd958b4eb"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null,
+     "resume_manquant": false
+    },
+    {
+     "titre": "Dinar : cours face à l'euro et au dollar",
+     "texte": "Le dinar gagne face à l'euro, qui recule à 3,3071 DT, et perd face au dollar, qui monte à 3,1512 DT.",
+     "articles": [
+      "631f9b83a8ac"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Un euro moins cher en dinars allège légèrement le coût des voyages et des achats en zone euro ; un dollar plus cher renchérit les produits facturés en dollars.",
+     "resume_manquant": false
+    },
+    {
+     "titre": "Exportations et trésorerie de l'État",
+     "texte": "La presse présente les exportations comme un apport appréciable à la trésorerie de l'État, en particulier en devises fortes, et l'attribue aux mesures décidées par le Président.",
+     "articles": [
+      "864b92cd8564"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null,
+     "resume_manquant": false
+    },
+    {
+     "titre": "Guichets bancaires ouverts le 2 janvier",
+     "texte": "La BCT annonce l'ouverture des banques au public le samedi 2 janvier 2027, de 9h à 12h, à l'occasion du congé du Jour de l'an.",
+     "articles": [
+      "50399f15e364"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": "Les clients peuvent effectuer leurs opérations bancaires courantes le samedi 2 janvier matin.",
+     "resume_manquant": false
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-31",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19270.29,
+      "variation_pct": 0.26,
+      "variation_annee_pct": 43.27,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14716.67,
+      "variation_pct": 0.29,
+      "variation_annee_pct": 52.2,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "plast",
+      "libelle": "OFFICE PLAST",
+      "valeur": 1.28,
+      "variation_pct": 5.79,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mnp",
+      "libelle": "MONOPRIX",
+      "valeur": 10.88,
+      "variation_pct": 5.43,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "sipha",
+      "libelle": "SIPHAT",
+      "valeur": 3.65,
+      "variation_pct": 4.29,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "hl",
+      "libelle": "HANNIBAL LEASE",
+      "valeur": 9.0,
+      "variation_pct": -6.25,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "city",
+      "libelle": "CITY CARS",
+      "valeur": 19.48,
+      "variation_pct": -4.04,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "atb",
+      "libelle": "ARAB TUNISIAN BANK",
+      "valeur": 3.36,
+      "variation_pct": -3.45,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Bourse de Tunis : bilan 2026",
+     "texte": "Le Tunindex clôture l'année à 19 270,29 points, avec des échanges en hausse de 43,05 % et une capitalisation de 47,5 milliards de dinars. La presse note toutefois que l'essor des volumes masque des défis pour la place.",
+     "articles": [
+      "8a3dafa8286d",
+      "0166fcf09958",
+      "f91b23f13f82",
+      "ab0aa3ab8787",
+      "2b5123a6da6b",
+      "c9c156feb32d",
+      "6305fda9bc47",
+      "458f340d58cf"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Tunisair : émission obligataire finalisée",
+     "texte": "Tunisair finalise son émission obligataire, selon Tustex.",
+     "articles": [
+      "2031f83dfffa"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "SITEX : informations post-AGO",
+     "texte": "SITEX (hors cote) publie les informations faisant suite à son assemblée générale ordinaire du 25/11/2026.",
+     "articles": [
+      "55b3917bf92a"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Attijari Leasing : informations post-AGO",
+     "texte": "Attijari Leasing publie les informations faisant suite à son assemblée générale ordinaire du 21/05/2026.",
+     "articles": [
+      "01bbd6af2d40"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "STAR : AGO du 14 janvier 2027",
+     "texte": "La STAR tiendra son assemblée générale ordinaire le 14/01/2027.",
+     "articles": [
+      "507fbb6ffe24"
+     ],
+     "resume_manquant": false
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 90.26,
+      "unite": "USD le baril",
+      "variation_pct": 7.04,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 2.697,
+      "unite": "USD par MMBtu",
+      "variation_pct": -1.86,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3588.9,
+      "unite": "USD l'once",
+      "variation_pct": 1.56,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 547.75,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.59,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7265.61,
+      "unite": "points",
+      "variation_pct": -0.9,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6300.81,
+      "unite": "points",
+      "variation_pct": 0.06,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8377.92,
+      "unite": "points",
+      "variation_pct": -0.32,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0552,
+      "unite": "",
+      "variation_pct": 0.11,
+      "au": "2027-01-01",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3159,
+      "unite": "dinars",
+      "variation_pct": 0.1,
+      "au": "2026-12-29",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1491,
+      "unite": "dinars",
+      "variation_pct": 0.19,
+      "au": "2026-12-29",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Droits de douane américains : cuivre et automobiles",
+     "texte": "Washington impose 15 % de droits sur le cuivre raffiné dès le 1er janvier, portés à 30 % en 2028, ce qui fait flamber les cours. Les droits sur les voitures canadiennes augmentent, avec un taux réduit de 10 % pour les constructeurs qui développent leur production aux États-Unis ; Ottawa dénonce des mesures injustifiées.",
+     "articles": [
+      "faaa0c61707d",
+      "0c686fe7a148",
+      "ac2149b41bd8"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Varoufakis : confisquer des actions des géants de la tech",
+     "texte": "Yanis Varoufakis propose de constituer un fonds public détenant des titres des grandes entreprises technologiques, afin de verser un dividende universel aux citoyens, plutôt que de taxer les robots ou la fortune.",
+     "articles": [
+      "9098ed9293a2"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "France : hausse des ventes de voitures neuves",
+     "texte": "Les ventes de voitures neuves progressent en France en décembre et sur l'ensemble de 2026, selon la PFA.",
+     "articles": [
+      "9bb6e137aba6"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Turquie : marchés stables après la dégradation de Moody's",
+     "texte": "Les marchés turcs ont peu réagi à la dégradation de la note du pays par Moody's.",
+     "articles": [
+      "3d3717601357"
+     ],
+     "resume_manquant": false
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Nigeria : délai repoussé pour la localisation des données de paiement",
+     "texte": "La banque centrale du Nigeria reporte de neuf mois, du 1er janvier au 30 septembre 2027, l'échéance de localisation des données de transactions par les banques et prestataires de paiement.",
+     "articles": [
+      "c76839b981be"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "BRVM : le Composite repasse 500 points",
+     "texte": "Le BRVM Composite repasse au-dessus de 500 points à la dernière séance de 2026, porté par Coris Bank BF et BOA Niger.",
+     "articles": [
+      "3547b6d63ce0"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Sénégal : dette et rôle de White & Case",
+     "texte": "Financial Afrik s'interroge sur le rôle du cabinet White & Case dans le dossier de la dette du Sénégal.",
+     "articles": [
+      "865c157f7d14"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Sénégal : coût de la liquidation de la Banque régionale des marchés",
+     "texte": "La liquidation de la Banque régionale des marchés pourrait coûter 224,7 milliards FCFA à l'État sénégalais.",
+     "articles": [
+      "e57f6eae2dbe"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Dattes du Maghreb : exporter toute l'année",
+     "texte": "Les producteurs de dattes du Maghreb adaptent leur offre pour exporter tout au long de l'année, au-delà des fêtes de fin d'année.",
+     "articles": [
+      "8550eec48c54"
+     ],
+     "resume_manquant": false
+    }
+   ]
+  },
+  {
+   "cle": "technologie",
+   "titre": "Technologie et IA",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Afrique : bilan de l'IA en 2026",
+     "texte": "En 2026, l'IA africaine a attiré des investissements dans les centres de données, vu naître des modèles en langues locales et des restructurations d'effectifs. La question de la captation de la valeur reste posée.",
+     "articles": [
+      "fead7323a6f7"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Formation des agents publics à l'IA",
+     "texte": "La Présidence du gouvernement organise une formation à l'IA pour les agents publics.",
+     "articles": [
+      "af41d08475e4",
+      "9d524497293d"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Afrique : le rôle des business angels",
+     "texte": "Selon Briter Intelligence, 56 % des transactions d'investisseurs providentiels divulguées concernant des startups africaines portent sur le premier tour de financement de l'entreprise.",
+     "articles": [
+      "a01504cfa045"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "NSA : systèmes de chiffrement menacés",
+     "texte": "La NSA identifie plusieurs systèmes de chiffrement menacés par les avancées technologiques.",
+     "articles": [
+      "0a31d67e5dba"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Cameroun : 36,2 milliards FCFA pour le solaire",
+     "texte": "Un financement de 36,2 milliards FCFA doit accélérer la part du solaire dans le mix énergétique camerounais dès 2027.",
+     "articles": [
+      "3e56ada9acaf"
+     ],
+     "resume_manquant": false
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "0166fcf09958": {
+   "titre": "Rétrospective 2026 : Le Tunindex signe l...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/retrospective-2026-le-tunindex-signe-la-troisieme-meilleure-performance-de-son-histoire-malgre-les",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T21:52:43.793155+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "01bbd6af2d40": {
+   "titre": "ATTIJARI LEASING - Informations Post Assemblée Générale Ordinaire en date du 21/05/2026",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/attijari-leasing-informations-post-assembl%C3%A9e-g%C3%A9n%C3%A9rale-ordinaire-en-date-du-21052026",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "0a31d67e5dba": {
+   "titre": "USA : la NSA identifie plusieurs systèmes de chiffrement menacés par les avancées technologiques",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20967265-usa-la-nsa",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T19:15:43.901997+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "0c686fe7a148": {
+   "titre": "27 Economie États-Unis : Trump impose 15 % de droits sur le cuivre raffiné dès le 1er janvier",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/etats-unis-droits-douane-cuivre-raffine-2027/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T21:52:43.793155+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "2031f83dfffa": {
+   "titre": "Tunisair finalise son émission obligatai...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-emprunts-obligataires/tunisair-finalise-son-emission-obligataire-de-24-md",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T19:15:43.901997+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "2b5123a6da6b": {
+   "titre": "Bourse de Tunis: Hausse de 37,04% de la capitalisation boursière durant l’année 2026",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20967220-bourse-de-tunis",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T19:15:43.901997+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "3547b6d63ce0": {
+   "titre": "BRVM : Le Composite repasse les 500 points, Coris Bank BF et BOA Niger brillent pour l'ultime séance de 2026",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/brvm-le-composite-repasse-les-500-points-coris-bank-bf-et-boa-niger-brillent-pour-l-ultime-seance-de-2026_66648",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T15:35:25+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "3d3717601357": {
+   "titre": "Les marchés turcs indifférents à la dégradation de la note par Moody's",
+   "source": "IntelliNews",
+   "url": "https://www.intellinews.com/turkish-markets-got-no-moodys-blues-after-rating-downgrade-107081/",
+   "url_traduite": "https://www-intellinews-com.translate.goog/turkish-markets-got-no-moodys-blues-after-rating-downgrade-107081/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-30T20:59:19+01:00",
+   "langue": "en",
+   "payant": false,
+   "heure_connue": true,
+   "titre_origine": "Turkish markets got no Moody’s blues after rating downgrade"
+  },
+  "3e56ada9acaf": {
+   "titre": "Cameroun : 36,2 milliards FCFA pour accélérer la montée du solaire dans le mix énergétique dès 2027",
+   "source": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/cameroun-36-2-milliards-fcfa-pour-accelerer-la-montee-du-solaire-dans-le-mix-energetique-des-2027_66629",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T12:10:56+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "458f340d58cf": {
+   "titre": "2026, une année faste pour la Bourse de Tunis",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/2026-une-annee-faste-pour-la-bourse-de-tunis_66652",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T19:04:03+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "50399f15e364": {
+   "titre": "Tunisie | Ouverture exceptionnelle des guichets bancaires le 2 janvier (BCT)",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2026/12/31/tunisie-ouverture-exceptionnelle-des-guichets-bancaires-le-2-janvier-bct/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T19:54:04+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "507fbb6ffe24": {
+   "titre": "STAR - Assemblée Générale Ordinaire en date du 14/01/2027",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/star-assembl%C3%A9e-g%C3%A9n%C3%A9rale-ordinaire-en-date-du-14012027",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "55b3917bf92a": {
+   "titre": "SITEX (Hors Cote) - Informations Post Assemblée Générale Ordinaire en date du 25/11/2026",
+   "source": "BVMT · Publications des sociétés",
+   "url": "https://tunis-stockexchange.com/sitex-hors-cote-informations-post-assembl%C3%A9e-g%C3%A9n%C3%A9rale-ordinaire-en-date-du-25112026",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "6305fda9bc47": {
+   "titre": "En dépit d’un contexte économique morose...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/en-depit-d-un-contexte-economique-morose-la-bourse-realise-une-annee-exceptionnelle-avec-une",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T19:15:43.901997+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "631f9b83a8ac": {
+   "titre": "2 Economie Dinar tunisien : l’euro recule à 3,3071 DT, le dollar monte à 3,1512 DT Il y a quelques instants",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/taux-de-change-dinar-tunisien-2026-12-30/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T06:15:44.536473+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "6e1bd958b4eb": {
+   "titre": "Tunisie : les faits économiques qui ont marqué l’année 2026",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/31/tunisie-les-faits-economiques-qui-ont-marque-lannee-2026/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T19:33:16+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "8550eec48c54": {
+   "titre": "Produits africains et fêtes de fin d'année: les dattes du Maghreb s'adaptent pour s'exporter toute l'année [5/5]",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261231-produits-africains-et-f%C3%AAtes-de-fin-d-ann%C3%A9e-les-dattes-du-maghreb-s-adaptent-pour-s-exporter-toute-l-ann%C3%A9e-5-5",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T00:23:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "864b92cd8564": {
+   "titre": "Boostées par les mesures décidées par le Président Saïed : Les exportations, un apport appréciable pour la Trésorerie de l’Etat",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/31/boostees-par-les-mesures-decidees-par-le-president-saied-les-exportations-un-apport-appreciable-pour-la-tresorerie-de-letat/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T20:30:39+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "865c157f7d14": {
+   "titre": "Sénégal – Dette : le jeu trouble de White & Case ?",
+   "source": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/30/senegal-dette-le-jeu-trouble-de-white-case/",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T18:45:07+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "8a3dafa8286d": {
+   "titre": "14 Economie Semaine boursière : l’euphorie des volumes masque les défis de la place tunisienne",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/semaine-boursiere-leuphorie-des-volumes-masque-les-defis-de-la-place-tunisienne/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T21:52:43.793155+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "9098ed9293a2": {
+   "titre": "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/idees/article/2027/01/01/yanis-varoufakis-economiste-imposer-les-magnats-de-la-tech-ne-suffit-pas-il-faut-confisquer-leurs-actions_6827277_3232.html",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T07:00:06+01:00",
+   "langue": "fr",
+   "payant": true,
+   "heure_connue": true
+  },
+  "9bb6e137aba6": {
+   "titre": "France-Les ventes de voitures neuves en hausse en décembre et sur l'année 2026-PFA",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Monde/20968192-france-les-ventes",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T06:15:44.536473+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "9d524497293d": {
+   "titre": "Présidence du gouvernement : formation des agents publics à l’IA",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20967639-présidence-du",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T06:15:44.536473+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "a01504cfa045": {
+   "titre": "Pourquoi le financement des startups africaines a besoin de business angels prenant le premier risque",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/31/angel-investors-africa-funding-landscape/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/31/angel-investors-africa-funding-landscape/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-31T15:34:42+01:00",
+   "langue": "en",
+   "payant": false,
+   "heure_connue": true,
+   "titre_origine": "Why Africa’s startup funding system needs angel investors to take the first risk"
+  },
+  "ab0aa3ab8787": {
+   "titre": "Bourse de Tunis : En 2026, la capitalisation atteint 47,5 milliards de dinars",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/31/bourse-de-tunis-en-2026-la-capitalisation-atteint-475-milliards-de-dinars/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T19:40:41+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "ac2149b41bd8": {
+   "titre": "Trump taxe le cuivre importé, les cours s’envolent",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2026/12/31/trump-taxe-le-cuivre-importe-les-cours-senvolent/1436144/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T20:22:04+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "af41d08475e4": {
+   "titre": "Présidence du gouvernement : formation des agents publics à l’IA",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Politique/20967639-présidence-du",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T06:15:44.536473+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "b1e65f966c46": {
+   "titre": "Huile d’olive : ouverture du dépôt des demandes de licences d’exportation vers le Royaume-Uni le 1er janvier",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20967347-huile-d-olive",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T21:52:43.793155+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "bc1544f782be": {
+   "titre": "Huile d’olive : ouverture du dépôt des demandes de licences d’exportation vers le Royaume-Uni le 1er janvier",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20967347-huile-d-olive",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T21:52:43.793155+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "c76839b981be": {
+   "titre": "La CBN donne aux banques jusqu'en septembre 2027 pour rapatrier les données de transactions",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/31/cbn-data-localisation-extension-2027/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-31T23:43:32+01:00",
+   "langue": "en",
+   "payant": false,
+   "heure_connue": true,
+   "titre_origine": "CBN gives banks till September 2027 to move transaction data home"
+  },
+  "c9c156feb32d": {
+   "titre": "Bourse de Tunis: Le Tunindex signe une sixième hausse annuelle consécutive de 43,27% en...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20967192-bourse-de-tunis-le",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T19:15:43.901997+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "d143a6282036": {
+   "titre": "Rétrospective de l’année 2026 – 2027 : La dialectique des défis et des enjeux !",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2026/12/31/retrospective-de-lannee-2026-2027-la-dialectique-des-defis-et-des-enjeux/",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T20:00:24+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "e57f6eae2dbe": {
+   "titre": "Sénégal : la liquidation de la Banque régionale des marchés pourrait coûter 224,7 milliards FCFA à l’État",
+   "source": "AGENCE ECOFIN",
+   "url": "https://www.agenceecofin.com/actualites-finance/3012-144734-senegal-la-liquidation-de-la-banque-regionale-des-marches-pourrait-couter-224-7-milliards-fcfa-a-l-etat",
+   "url_traduite": null,
+   "publie_le": "2026-12-30T03:06:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "f91b23f13f82": {
+   "titre": "Smart Finance: Année boursière exceptio...",
+   "source": "Tustex",
+   "url": "https://www.tustex.com/bourse-analyse-marche/smart-finance-annee-boursiere-exceptionnelle-avec-une-performance-de-4327",
+   "url_traduite": null,
+   "publie_le": "2026-12-31T21:52:43.793155+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "faaa0c61707d": {
+   "titre": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T02:56:56+01:00",
+   "langue": "fr",
+   "payant": true,
+   "heure_connue": true
+  },
+  "fead7323a6f7": {
+   "titre": "Bilan 2026 : qu'a réellement fait l'Afrique de l'IA ?",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/31/2026-in-review-what-did-africa-do-with-ai/",
+   "url_traduite": "https://techcabal-com.translate.goog/2026/12/31/2026-in-review-what-did-africa-do-with-ai/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2026-12-31T17:28:59+01:00",
+   "langue": "en",
+   "payant": false,
+   "heure_connue": true,
+   "titre_origine": "2026 in review: What did Africa actually do with AI?"
+  }
+ },
+ "videos": []
+}
