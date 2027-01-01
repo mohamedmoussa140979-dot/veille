@@ -80,3 +80,17 @@
 {"t": "2027-01-01T16:03:10.702211+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "HTTP 404", "ctx": {"source": "economiste-maghrebin"}}
 {"t": "2027-01-01T16:03:10.702258+01:00", "niveau": "avertissement", "code": "source_en_erreur", "message": "managers : page lue mais aucun article reconnu", "ctx": {"source": "managers"}}
 {"t": "2027-01-01T16:03:17.049604+01:00", "niveau": "info", "code": "collecte_terminee", "message": "10 nouveau(x), 0 alerte(s)", "ctx": {"sources_ok": "44", "sources_en_erreur": "5", "lus": "1823", "rejetes": "1", "resolutions": "1", "resolutions_echec": "0"}}
+{"t": "2027-01-01T16:59:09.819864+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2027-01-01T16:59:47.680512+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2027-01-01T17:02:29.940612+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2027-01-01T17:03:19.390541+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2027-01-01T17:04:04.065462+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 429", "ctx": {"flux": "gdelt"}}
+{"t": "2027-01-01T17:04:04.103388+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur", "message": "HTTP 403", "ctx": {"flux": "Finextra"}}
+{"t": "2027-01-01T17:04:09.385660+01:00", "niveau": "avertissement", "code": "awb_flux_en_erreur_resume", "message": "{\"gnews\": 0, \"gdelt\": 5, \"flux\": 1}", "ctx": {}}
+{"t": "2027-01-01T17:04:09.651992+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "gtx : HTTP 429", "ctx": {}}
+{"t": "2027-01-01T17:04:09.942853+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "clients5 : HTTP 429", "ctx": {}}
+{"t": "2027-01-01T17:04:10.284011+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "mymemory : HTTP 429", "ctx": {}}
+{"t": "2027-01-01T17:04:10.533050+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "gtx : HTTP 429", "ctx": {}}
+{"t": "2027-01-01T17:04:10.994462+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "clients5 : HTTP 429", "ctx": {}}
+{"t": "2027-01-01T17:04:11.100543+01:00", "niveau": "avertissement", "code": "awb_traduction_service", "message": "mymemory : HTTP 429", "ctx": {}}
+{"t": "2027-01-01T17:04:13.676404+01:00", "niveau": "erreur", "code": "awb_traduction_sans_donnee", "message": "2 traduction(s) sans résultat", "ctx": {}}
