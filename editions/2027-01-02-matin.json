@@ -1,0 +1,746 @@
+{
+ "version": 2,
+ "id": "2027-01-02-matin",
+ "date": "2027-01-02",
+ "edition": "matin",
+ "genere_le": "2027-01-02T09:30:44+01:00",
+ "modele": "claude-sonnet-5-5",
+ "chiffres": [
+  {
+   "cle": "tunindex",
+   "libelle": "TUNINDEX",
+   "valeur": 19270.29,
+   "variation_pct": 0.26,
+   "source_url": "https://tunis-stockexchange.com/emetteurs",
+   "au": "2026-12-31"
+  },
+  {
+   "cle": "eur_tnd_bct",
+   "libelle": "EUR/TND (BCT)",
+   "valeur": 3.3159,
+   "variation_pct": 0.1,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp",
+   "au": "2026-12-29"
+  },
+  {
+   "cle": "brent",
+   "libelle": "Brent",
+   "valeur": 90.26,
+   "variation_pct": 7.04,
+   "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
+   "au": "2026-12-31"
+  },
+  {
+   "cle": "tmm",
+   "libelle": "TMM",
+   "valeur": 6.99,
+   "variation_pct": null,
+   "source_url": "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params=PL203105",
+   "au": "2026-11-01"
+  }
+ ],
+ "essentiel": [
+  {
+   "texte": "Fin 2026, le dinar s'apprécie de 2,1 % face à l'euro (3,3071 D contre 3,3766 D un an plus tôt) mais perd près de 9 % face au dollar ; le TMM recule à 6,99 % et les réserves en devises se contractent.",
+   "articles": [
+    "1e525b012f99",
+    "dd78fd0c1461",
+    "988e2cf8808c",
+    "9929e2108459",
+    "ac948138cb9d",
+    "c1d9f3c69965",
+    "19a7f9726bf1",
+    "efbe1e9645f7",
+    "6c607071adaa"
+   ]
+  },
+  {
+   "texte": "Le Tunindex clôt 2026 sur une hausse de 43,27 %, sixième progression annuelle consécutive, et la capitalisation boursière atteint 47 507 MD (+37,04 %) ; trois valeurs intégreront l'indice en 2027.",
+   "articles": [
+    "9da61bf09d02",
+    "65f9450bf720",
+    "62fc7d238244",
+    "e65aed27355c",
+    "76ee2f679178",
+    "f735620b24d5",
+    "9a7013e325f8",
+    "b896f027d883"
+   ]
+  },
+  {
+   "texte": "La facture énergétique reste une fragilité : l'énergie pèse 51 % du déficit commercial tunisien alors que le Brent dépasse 90 dollars sur fond de tensions à Ormuz, et des députés critiquent le recours à l'emprunt extérieur pour acheter du gaz.",
+   "articles": [
+    "86bbe5c39227",
+    "a9b98507a0a3",
+    "88176a4d81c1",
+    "7a915faa4ceb"
+   ]
+  },
+  {
+   "texte": "La loi de finances 2027 entre en application avec un arrêté fixant le calendrier de paiement échelonné des droits, taxes et amendes douanières.",
+   "articles": [
+    "c8524b541f5b",
+    "2fa5f0d4fccc",
+    "6fec07ec3395",
+    "38712c3aa548"
+   ]
+  },
+  {
+   "texte": "À l'international, les États-Unis interdisent les voitures chinoises jusqu'en 2042 et Pékin promet une riposte ; l'UE interdit le GNL russe sous contrat de long terme.",
+   "articles": [
+    "07ccf5e24972",
+    "199fbb8dc49f",
+    "1865255ee243",
+    "100e35342237"
+   ]
+  }
+ ],
+ "chapitres": [
+  {
+   "cle": "eco-tunisie",
+   "titre": "Économie tunisienne",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Dinar : hausse face à l'euro, baisse face au dollar, TMM à 6,99 %",
+     "texte": "Selon la BCT, l'euro valait en moyenne 3,3071 D le 30 décembre 2026 contre 3,3766 D un an plus tôt, soit un dinar en hausse de 2,1 %. Le dinar perd près de 9 % face au dollar, le TMM revient à 6,99 % et les réserves en devises reculent.",
+     "articles": [
+      "1e525b012f99",
+      "dd78fd0c1461",
+      "988e2cf8808c",
+      "ac948138cb9d",
+      "c1d9f3c69965",
+      "6c607071adaa"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": "Le recul du TMM à 6,99 % allège légèrement les mensualités des crédits à taux variable. Un dinar plus fort face à l'euro peut modérer le coût des produits importés de la zone euro, alors que le repli face au dollar renchérit ceux facturés en dollars.",
+     "resume_manquant": false
+    },
+    {
+     "titre": "Loi de finances 2027 : paiement échelonné des créances douanières",
+     "texte": "Un arrêté du ministère des Finances, publié au JORT le 31 décembre 2026, fixe le calendrier de paiement échelonné des droits et taxes ainsi que des amendes douanières. Il applique la loi de finances 2027, promulguée le 10 décembre 2026.",
+     "articles": [
+      "c8524b541f5b",
+      "2fa5f0d4fccc",
+      "6fec07ec3395",
+      "38712c3aa548"
+     ],
+     "rubrique": "reglementation",
+     "impact_menage": null,
+     "resume_manquant": false
+    },
+    {
+     "titre": "Recettes touristiques et revenus du travail en hausse de 2,5 %",
+     "texte": "Les recettes touristiques et les revenus du travail des Tunisiens à l'étranger atteignent 16 841,1 MD au 20 décembre 2026, contre 16 433,2 MD un an plus tôt. Les réserves en devises couvrent 87 jours d'importation.",
+     "articles": [
+      "9929e2108459",
+      "19a7f9726bf1"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null,
+     "resume_manquant": false
+    },
+    {
+     "titre": "Emprunts extérieurs et achats de gaz",
+     "texte": "Des députés critiquent le recours systématique aux prêts extérieurs pour financer les achats de gaz naturel à l'Algérie. Une analyse souligne que l'endettement finance la consommation courante d'énergie plutôt que l'investissement.",
+     "articles": [
+      "86bbe5c39227",
+      "7a915faa4ceb"
+     ],
+     "rubrique": "presse",
+     "impact_menage": null,
+     "resume_manquant": false
+    },
+    {
+     "titre": "Brent au-dessus de 90 dollars et déficit commercial",
+     "texte": "Avec le Brent au-dessus de 90 dollars sur fond de tensions à Ormuz, l'énergie représente déjà 51 % du déficit commercial tunisien.",
+     "articles": [
+      "88176a4d81c1"
+     ],
+     "rubrique": "statistiques",
+     "impact_menage": null,
+     "resume_manquant": false
+    }
+   ]
+  },
+  {
+   "cle": "bourse-entreprises",
+   "titre": "Bourse, entreprises et acteurs économiques",
+   "tableau": {
+    "titre": "Bourse de Tunis",
+    "source": "Bourse de Tunis",
+    "seance": "2026-12-31",
+    "provisoire": false,
+    "lignes": [
+     {
+      "cle": "tunindex",
+      "libelle": "TUNINDEX",
+      "valeur": 19270.29,
+      "variation_pct": 0.26,
+      "variation_annee_pct": 43.27,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "banques",
+      "libelle": "Indice des Banques",
+      "valeur": 14716.67,
+      "variation_pct": 0.29,
+      "variation_annee_pct": 52.2,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "hausses": [
+     {
+      "cle": "plast",
+      "libelle": "OFFICE PLAST",
+      "valeur": 1.28,
+      "variation_pct": 5.79,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "mnp",
+      "libelle": "MONOPRIX",
+      "valeur": 10.88,
+      "variation_pct": 5.43,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "sipha",
+      "libelle": "SIPHAT",
+      "valeur": 3.65,
+      "variation_pct": 4.29,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ],
+    "baisses": [
+     {
+      "cle": "hl",
+      "libelle": "HANNIBAL LEASE",
+      "valeur": 9.0,
+      "variation_pct": -6.25,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "city",
+      "libelle": "CITY CARS",
+      "valeur": 19.48,
+      "variation_pct": -4.04,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     },
+     {
+      "cle": "atb",
+      "libelle": "ARAB TUNISIAN BANK",
+      "valeur": 3.36,
+      "variation_pct": -3.45,
+      "au": "2026-12-31",
+      "source_url": "https://tunis-stockexchange.com/emetteurs"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "Bourse de Tunis : bilan 2026",
+     "texte": "Le Tunindex progresse de 43,27 % en 2026, sixième hausse annuelle consécutive. La capitalisation passe de 34 666 MD à 47 507 MD (+37,04 %), les sociétés financières en dominant toujours la structure.",
+     "articles": [
+      "e65aed27355c",
+      "76ee2f679178",
+      "f735620b24d5",
+      "9a7013e325f8",
+      "b896f027d883"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Tunindex : révision des échantillons",
+     "texte": "Le Comité des Indices Boursiers a décidé le 30 décembre 2026 de mettre à jour les échantillons du Tunindex et des indices sectoriels. Air Liquide Tunisie y fait son entrée, avec trois nouvelles valeurs au total en 2027.",
+     "articles": [
+      "9da61bf09d02",
+      "65f9450bf720",
+      "62fc7d238244"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "TMM : 2026, année du palier à 7 %",
+     "texte": "Ilboursa revient sur l'évolution du TMM en 2026, année marquée par un palier autour de 7 %.",
+     "articles": [
+      "efbe1e9645f7"
+     ],
+     "impact_menage": "Un TMM stabilisé près de 7 % donne de la visibilité sur le coût des crédits à taux variable, sans hausse supplémentaire des mensualités.",
+     "resume_manquant": false
+    }
+   ]
+  },
+  {
+   "cle": "international",
+   "titre": "Économie et marchés internationaux",
+   "tableau": {
+    "titre": "Marchés internationaux",
+    "lignes": [
+     {
+      "cle": "brent",
+      "libelle": "Brent",
+      "valeur": 90.26,
+      "unite": "USD le baril",
+      "variation_pct": 7.04,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF"
+     },
+     {
+      "cle": "gaz",
+      "libelle": "Gaz naturel",
+      "valeur": 2.697,
+      "unite": "USD par MMBtu",
+      "variation_pct": -1.86,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/NG%3DF"
+     },
+     {
+      "cle": "or",
+      "libelle": "Or",
+      "valeur": 3588.9,
+      "unite": "USD l'once",
+      "variation_pct": 1.56,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF"
+     },
+     {
+      "cle": "ble",
+      "libelle": "Blé",
+      "valeur": 547.75,
+      "unite": "cents le boisseau",
+      "variation_pct": -0.59,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/ZW%3DF"
+     },
+     {
+      "cle": "sp500",
+      "libelle": "S&P 500",
+      "valeur": 7265.61,
+      "unite": "points",
+      "variation_pct": -0.9,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "cle": "eurostoxx50",
+      "libelle": "Euro Stoxx 50",
+      "valeur": 6300.81,
+      "unite": "points",
+      "variation_pct": 0.06,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+     },
+     {
+      "cle": "cac40",
+      "libelle": "CAC 40",
+      "valeur": 8377.92,
+      "unite": "points",
+      "variation_pct": -0.32,
+      "au": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/quote/%5EFCHI"
+     },
+     {
+      "cle": "eurusd",
+      "libelle": "EUR/USD",
+      "valeur": 1.0544,
+      "unite": "",
+      "variation_pct": 0.04,
+      "au": "2027-01-01",
+      "source_url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+     },
+     {
+      "cle": "eur_tnd",
+      "libelle": "EUR/TND (BCT)",
+      "valeur": 3.3159,
+      "unite": "dinars",
+      "variation_pct": 0.1,
+      "au": "2026-12-29",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     },
+     {
+      "cle": "usd_tnd",
+      "libelle": "USD/TND (BCT)",
+      "valeur": 3.1491,
+      "unite": "dinars",
+      "variation_pct": 0.19,
+      "au": "2026-12-29",
+      "source_url": "https://www.bct.gov.tn/bct/siteprod/cours.jsp"
+     }
+    ]
+   },
+   "sujets": [
+    {
+     "titre": "États-Unis : interdiction des voitures chinoises jusqu'en 2042",
+     "texte": "Donald Trump a signé une loi sur la sécurité des véhicules connectés interdisant l'importation, la fabrication et la vente de véhicules chinois pendant au moins quinze ans. Pékin promet une riposte sans en préciser la nature.",
+     "articles": [
+      "07ccf5e24972",
+      "1865255ee243",
+      "100e35342237"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Ormuz : pétroliers touchés par des mines",
+     "texte": "Sept pétroliers ont pris feu après avoir heurté des mines dans une zone que la marine iranienne dit interdite, portant à 13 le nombre de pétroliers ayant explosé en deux nuits dans l'est du détroit.",
+     "articles": [
+      "a9b98507a0a3"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "Cryptomonnaies : chute des cours en 2026",
+     "texte": "Les cryptomonnaies ont reculé en 2026 après les records de 2025. Le Monde cite les craintes sur le chiffrement, l'échec de la dérégulation américaine, la concurrence de l'IA et des scandales de piratage.",
+     "articles": [
+      "a37e5a3fcc8b"
+     ],
+     "resume_manquant": false
+    },
+    {
+     "titre": "UE : fin du GNL russe sous contrat long terme",
+     "texte": "L'Union européenne interdit les importations de GNL russe sous contrat de long terme.",
+     "articles": [
+      "199fbb8dc49f"
+     ],
+     "resume_manquant": false
+    }
+   ]
+  },
+  {
+   "cle": "afrique",
+   "titre": "Économie africaine",
+   "tableau": null,
+   "sujets": [
+    {
+     "titre": "Kenya : banques étrangères recapitalisent leurs filiales",
+     "texte": "Les maisons mères étrangères ont engagé plus de 4,3 milliards de KES (33,1 M$) dans leurs filiales kenyanes fin décembre. Trois petits établissements se rapprochent ainsi du seuil de fonds propres de 5 milliards de KES, dont l'échéance était le 31 décembre.",
+     "articles": [
+      "bcff71923486"
+     ],
+     "resume_manquant": false
+    }
+   ]
+  }
+ ],
+ "articles": {
+  "07ccf5e24972": {
+   "titre": "Pékin promet une riposte après l’interdiction des voitures chinoises aux États-Unis",
+   "source": "Business News",
+   "url": "https://businessnews.com.tn/2027/01/01/pekin-promet-une-riposte-apres-linterdiction-des-voitures-chinoises-aux-etats-unis/1436179/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T16:58:47+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "100e35342237": {
+   "titre": "La Chine menace de représailles après l'interdiction de la vente de ses voitures aux États-Unis",
+   "source": "France 24 · Éco et tech",
+   "url": "https://www.france24.com/fr/%C3%A9co-tech/20270101-la-chine-menace-de-repr%C3%A9sailles-apr%C3%A8s-l-interdiction-de-la-vente-de-ses-voitures-aux-%C3%A9tats-unis",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T06:44:14+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "1865255ee243": {
+   "titre": "Trump signe une loi interdisant la vente de voitures chinoises aux États-Unis pendant 15 ans",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/trump-signe-une-loi-interdisant-la-vente-de-voitures-chinoises-aux-etats-unis-pendant-15-ans/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T10:51:02+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "199fbb8dc49f": {
+   "titre": "17 International L’Union européenne interdit les importations de GNL russe sous contrat de long terme",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/ue-interdiction-gnl-russe-janvier-2027/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T14:15:44.119710+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "19a7f9726bf1": {
+   "titre": "9 Economie Tunisie : hausse des recettes touristiques et des transferts des TRE, les réserves en devises à 87 jours d’importation",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-hausse-des-recettes-touristiques-et-des-transferts-des-tre-les-reserves-en-devises-a-87-jours-dimportation/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T11:45:48.577095+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "1e525b012f99": {
+   "titre": "2 Actualités Tunisie – BCT : le TMM termine 2026 sous la barre des 7 % Il y a quelques instants",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-bct-le-tmm-termine-2026-sous-la-barre-des-7/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T14:15:44.119710+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "2fa5f0d4fccc": {
+   "titre": "Finances: Publication du calendrier de paiement des droits et taxes et des amendes...",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20969093-finances",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T19:15:48.847024+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "38712c3aa548": {
+   "titre": "20 Actualités Tunisie – Loi de finances 2027: Calendrier de paiement des droits et taxes et des amendes douanières",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/tunisie-loi-de-finances-2027-calendrier-de-paiement-des-droits-et-taxes-et-des-amendes-douanieres/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T16:15:46.031786+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "62fc7d238244": {
+   "titre": "Mise à jour des échantillons des indices TUNINDEX et TUNINDEX20",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20969249-mise-à-jour-des",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T19:15:48.847024+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "65f9450bf720": {
+   "titre": "Bourse de Tunis : trois nouvelles valeurs intégreront le TUNINDEX en 2027",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2027/01/02/bourse-de-tunis-trois-nouvelles-valeurs-integreront-le-tunindex-en-2027/",
+   "url_traduite": null,
+   "publie_le": "2027-01-02T08:42:47+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "6c607071adaa": {
+   "titre": "Dinar tunisien : une appréciation de 2,1 % face à l’euro en 2026",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2027/01/01/580303/dinar-tunisien-une-appreciation-de-21-face-a-leuro-en-2026/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "6fec07ec3395": {
+   "titre": "25 Actualités Douane : le ministère des Finances fixe les modalités de paiement échelonné des créances douanières",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/douane-le-ministere-des-finances-fixe-les-modalites-de-paiement-echelonne-des-creances-douanieres/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T19:15:48.847024+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "76ee2f679178": {
+   "titre": "Hausse de 37,04% de la capitalisation boursière durant l’année 2026",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/hausse-de-3704-de-la-capitalisation-boursiere-durant-lannee-2026/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T11:18:18+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "7a915faa4ceb": {
+   "titre": "La Tunisie continue de s’endetter pour financer ses importations d’énergie",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2027/01/01/la-tunisie-continue-de-sendetter-pour-financer-ses-importations-denergie/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T12:43:28+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "86bbe5c39227": {
+   "titre": "La Tunisie doit-elle emprunter pour acheter du gaz ou investir pour produire sa propre énergie ?",
+   "source": "Kapitalis",
+   "url": "https://kapitalis.com/tunisie/2027/01/02/la-tunisie-doit-elle-emprunter-pour-acheter-du-gaz-ou-investir-pour-produire-sa-propre-energie/",
+   "url_traduite": null,
+   "publie_le": "2027-01-02T07:30:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "88176a4d81c1": {
+   "titre": "12 A la une Ormuz : le Brent dépasse 90 dollars, l’énergie pèse déjà 51 % du déficit commercial tunisien",
+   "source": "Tunisie Numérique",
+   "url": "https://www.tunisienumerique.com/ormuz-brent-petrole-deficit-energetique-tunisie/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T15:00:02.273982+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "988e2cf8808c": {
+   "titre": "Le dinar tunisien reprend des couleurs face à l’euro, mais perd près de 9 % face au dollar",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2027/01/01/le-dinar-tunisien-reprend-des-couleurs-face-a-leuro-mais-perd-pres-de-9-face-au-dollar/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T12:45:47+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "9929e2108459": {
+   "titre": "Plus de 16,8 milliards de dinars de recettes touristiques et de revenus du travail au 20 décembre",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2027/01/01/plus-de-168-milliards-de-dinars-de-recettes-touristiques-et-de-revenus-du-travail-au-20-decembre/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T12:10:34+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "9a7013e325f8": {
+   "titre": "Bourse de Tunis : le Tunindex en hausse de 43,27 % pour la sixième année consécutive",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2027/01/01/580290/bourse-de-tunis-le-tunindex-en-hausse-de-4327-pour-la-sixieme-annee-consecutive/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "9da61bf09d02": {
+   "titre": "Mise à jour des échantillons des indices TUNINDEX et TUNINDEX20",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/mise-a-jour-des-echantillons-des-indices-tunindex-et-tunindex20/",
+   "url_traduite": null,
+   "publie_le": "2027-01-02T08:50:24+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "a37e5a3fcc8b": {
+   "titre": "Pourquoi les cours des cryptomonnaies ont plongé en 2026",
+   "source": "Le Monde · Économie",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html",
+   "url_traduite": null,
+   "publie_le": "2027-01-02T06:30:04+01:00",
+   "langue": "fr",
+   "payant": true,
+   "heure_connue": true
+  },
+  "a9b98507a0a3": {
+   "titre": "Détroit d’Ormuz: Sept pétroliers «en infraction» prennent feu après avoir heurté des mines",
+   "source": "La Presse",
+   "url": "https://www.lapresse.tn/2027/01/01/detroit-dormuz-sept-petroliers-en-infraction-prennent-feu-apres-avoir-heurte-des-mines/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T20:00:09+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "ac948138cb9d": {
+   "titre": "BCT : Le dinar s'apprécie de 2,1% face à l'euro et le TMM recule à 6,99% à fin 2026",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Economie/20968698-bct-le-dinar",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T11:45:48.577095+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "b896f027d883": {
+   "titre": "Bourse de Tunis : la capitalisation boursière bondit de 37 % en 2026",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2027/01/01/580289/bourse-de-tunis-la-capitalisation-boursiere-bondit-de-37-en-2026/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "bcff71923486": {
+   "titre": "Les banques étrangères injectent 33 millions de dollars dans leurs filiales kényanes à l'expiration du délai de capitalisation",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2027/01/01/foreign-parents-bail-kenya-units-bank/",
+   "url_traduite": "https://techcabal-com.translate.goog/2027/01/01/foreign-parents-bail-kenya-units-bank/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr",
+   "publie_le": "2027-01-01T18:56:43+01:00",
+   "langue": "en",
+   "payant": false,
+   "heure_connue": true,
+   "titre_origine": "Foreign banks inject $33 million into Kenyan units as capital deadline expires"
+  },
+  "c1d9f3c69965": {
+   "titre": "BCT : Le dinar s'apprécie de 2,1% face à l'euro et le TMM recule à 6,99% à fin 2026",
+   "source": "TAP",
+   "url": "https://www.tap.info.tn/fr/Portail-Titres-de-l-actualité/20968698-bct-le-dinar",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T11:45:48.577095+00:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  },
+  "c8524b541f5b": {
+   "titre": "Publication du calendrier de paiement des droits et taxes et des amendes douanières",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/publication-du-calendrier-de-paiement-des-droits-et-taxes-et-des-amendes-douanieres/",
+   "url_traduite": null,
+   "publie_le": "2027-01-02T08:50:54+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "dd78fd0c1461": {
+   "titre": "BCT : Le dinar s’apprécie de 2,1% face à l’euro et le TMM recule à 6,99% à fin 2026",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/bct-le-dinar-sapprecie-de-21-face-a-leuro-et-le-tmm-recule-a-699-a-fin-2026/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T13:30:42+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "e65aed27355c": {
+   "titre": "Le Tunindex signe une sixième hausse annuelle consécutive de 43,27% en 2026",
+   "source": "African Manager",
+   "url": "https://africanmanager.com/le-tunindex-signe-une-sixieme-hausse-annuelle-consecutive-de-4327-en-2026/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T11:19:51+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "efbe1e9645f7": {
+   "titre": "TMM : 2026, l’année du palier à 7 %",
+   "source": "Ilboursa.com",
+   "url": "https://www.ilboursa.com/marches/tmm-2026-lannee-du-palier-a-7-_66654",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T09:29:52+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": true
+  },
+  "f735620b24d5": {
+   "titre": "Bourse de Tunis : le Tunindex progresse de 43,27 % en 2026",
+   "source": "Web Manager Center",
+   "url": "https://www.webmanagercenter.com/2027/01/01/580291/bourse-de-tunis-le-tunindex-progresse-de-4327-en-2026/",
+   "url_traduite": null,
+   "publie_le": "2027-01-01T00:00:00+01:00",
+   "langue": "fr",
+   "payant": false,
+   "heure_connue": false
+  }
+ },
+ "videos": []
+}
